@@ -42,7 +42,7 @@ export function chapterAt(steps: Chapter[], time: number) {
 /** Pose the actual drawing on a repeatable tour. Time in the hover loop continues through pressure and release. */
 export function sample(step: Chapter, progress: number, curve: Curve): Pose {
   const u = clamp(progress);
-  const elapsed = u * step.duration;
+  const elapsed = (step.id === "hover" ? Math.max(0, progress) : u) * step.duration;
   const pose = { ...rest };
   if (step.id === "rest") return pose;
   if (step.id === "near") {

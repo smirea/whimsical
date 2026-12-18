@@ -27,12 +27,16 @@
   let position = $state<number | null>(null);
   let pinned = $state(false);
   let discovered = $state(false);
-  let single = $state(false);
+  let single = $state.raw<Chapter>();
   let drag: { id: number; x: number; left: number; width: number } | null = null;
   let dragged = false;
   let raf = 0;
 
-  const step = $derived(position === null ? null : chapterAt(tour.steps, position));
+  const step = $derived(position === null ? null : single ?? chapterAt(tour.steps, position));
+  // Only the progress line wraps. Individual parts can have different
+  // periods, and the drawing should enter its hover pose just once.
+  const cursor = $derived(single?.id === "hover" && position !== null
+    ? single.start + (position - single.start) % single.duration : position);
   const pose = $derived.by(() => {
     if (position === null || !step) return rest;
     return sample(step, (position - step.start) / step.duration, curve);
@@ -45,6 +49,7 @@
   }
   function live() {
     pause();
+    single = undefined;
     position = null;
   }
   function interact() {
@@ -55,7 +60,7 @@
     pause();
     if (reduced) return;
     discovered = true;
-    single = !!part;
+    single = part;
     pinned = false;
     playing = true;
     position = start;
@@ -63,10 +68,10 @@
     function advance(now: number) {
       const time = (position ?? start) + Math.max(0, Math.min(now - previous, 64)) / 1000 * tempo;
       previous = now;
-      if (part && time >= part.start + part.duration) {
+      if (part && part.id !== "hover" && time >= part.start + part.duration) {
         pause();
         position = part.start + part.pose * part.duration;
-      } else if (time >= tour.duration) {
+      } else if (!part && time >= tour.duration) {
         live();
       } else {
         position = time;
@@ -78,7 +83,7 @@
   function inspect(part: Chapter) {
     pinned = false;
     pause();
-    single = true;
+    single = part;
     discovered = true;
     if (reduced || part.id === "rest") position = part.start + part.pose * part.duration;
     else run(part.start, part);
@@ -95,7 +100,8 @@
     dragged = true;
     pause();
     discovered = true;
-    pinned = single = false;
+    pinned = false;
+    single = undefined;
     // Give a short press the same room to scrub as a long hover.
     const offset = clamp((e.clientX - drag.left) / drag.width) * tour.steps.length;
     const i = Math.min(tour.steps.length - 1, Math.floor(offset));
@@ -107,9 +113,11 @@
     e.preventDefault();
     pause();
     discovered = true;
-    pinned = single = false;
-    const at = position ?? part.start + part.pose * part.duration;
-    position = Math.min(tour.duration, Math.max(0, at + (e.key === "ArrowLeft" ? -1 : 1) * (step ?? part).duration / 20));
+    const at = cursor ?? part.start + part.pose * part.duration;
+    const delta = (step ?? part).duration / 20;
+    pinned = false;
+    single = undefined;
+    position = Math.min(tour.duration, Math.max(0, at + (e.key === "ArrowLeft" ? -delta : delta)));
   }
   function move(by: number) {
     choose(names[(index + by + names.length) % names.length]);
@@ -191,7 +199,7 @@
         {@const selected = step?.id === part.id}
         <button type="button" class:chosen={selected} aria-current={selected ? "step" : undefined}
           aria-label={`${part.label}. ${part.note}`}
-          style:--fill={clamp(((position ?? 0) - part.start) / part.duration) * 100 + "%"}
+          style:--fill={clamp(((cursor ?? 0) - part.start) / part.duration) * 100 + "%"}
           onpointerdown={grab} onpointermove={scrub} onlostpointercapture={() => drag = null}
           onkeydown={e => nudge(e, part)} onclick={e => { if (!e.detail || !dragged) inspect(part); }}>
           <span><Frame {draw} state={selected ? pose : frames[i]} {stroke} size={25} zoomed={false}/></span>
