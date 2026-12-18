@@ -20,6 +20,7 @@
     "zod": "^4.6.7"
   },
   "dependencies": {
+    "@fontsource-variable/dm-sans": "^5.3.1",
     "@whimsical-icons/lucide-svelte": "workspace:*"
   }
 }

@@ -1,0 +1,137 @@
+// Run the actual player and SVG painters against a deterministic layout. Timings
+// include DOM writes in linkedom. Layout, compositing and rasterization require a device.
+import assert from "node:assert/strict";
+import { parseHTML } from "linkedom";
+import * as drawings from "../packages/lucide-svelte/src/drawings.ts";
+import { attend, configure, part, pose, register, rest, zoom, type Pose } from "../packages/lucide-svelte/src/runtime.ts";
+
+const { window, document } = parseHTML("<!doctype html><html><body></body></html>");
+const entries: { target: Element; isIntersecting: boolean; boundingClientRect: DOMRect }[] = [];
+let intersect: (records: typeof entries) => void;
+let frame: FrameRequestCallback | undefined;
+let time = performance.now();
+let reads = 0, paints = 0, hiddenPaints = 0;
+const preference = Object.assign(new window.EventTarget(), { matches: false });
+Object.assign(globalThis, {
+  window, document, Element: window.Element, MutationObserver: window.MutationObserver,
+  matchMedia: () => preference,
+  IntersectionObserver: class {
+    constructor(callback: typeof intersect) { intersect = callback; }
+    observe() {} unobserve() {} disconnect() {}
+  },
+  ResizeObserver: class { observe() {} unobserve() {} disconnect() {} },
+  requestAnimationFrame(callback: FrameRequestCallback) {
+    assert(!frame, "At most one player frame may be pending");
+    frame = callback;
+    return 1;
+  },
+  cancelAnimationFrame() { frame = undefined; },
+});
+
+function advance() {
+  const update = frame;
+  frame = undefined;
+  time += 1000 / 60;
+  update?.(time);
+}
+function settle() {
+  for (let i = 0; i < 90 && frame; i++) advance();
+  assert(!frame, "The player must sleep after input settles");
+}
+
+const columns = 10;
+const pitch = 60;
+const gallery = document.body;
+const controls: HTMLButtonElement[] = [];
+const cleanup: (() => void)[] = [];
+const states: Readonly<Pose>[] = [];
+let hit = gallery;
+document.elementFromPoint = () => hit;
+const icons = Object.values(drawings);
+const visible = icons.length;
+const offscreen = 1000;
+for (let i = 0; i < visible + offscreen; i++) {
+  const button = document.createElement("button");
+  const node = document.createElementNS("http://www.w3.org/2000/svg", "svg");
+  node.setAttribute("data-icon", "");
+  button.append(node);
+  gallery.append(button);
+  controls.push(button);
+  const rect = { left: i % columns * pitch + 16, top: Math.floor(i / columns) * pitch + 16, width: 28, height: 28 } as DOMRect;
+  node.getBoundingClientRect = () => { reads++; return rect; };
+  button.getBoundingClientRect = () => rect;
+  entries.push({ target: node, isIntersecting: i < visible, boundingClientRect: rect });
+  const lens = part(node, "g");
+  const paint = icons[i % visible](part(lens, "g"));
+  cleanup.push(register(node, state => {
+    if (i < visible) paints++;
+    else hiddenPaints++;
+    states[i] = state;
+    pose(lens, { sx: zoom(state) });
+    paint(state);
+  }));
+}
+await Promise.resolve();
+intersect!(entries);
+settle();
+paints = reads = hiddenPaints = 0;
+
+function input(type: string, x: number, y: number, pointerType = "mouse") {
+  hit = controls[Math.floor(y / pitch) * columns + Math.floor(x / pitch)] ?? gallery;
+  hit.dispatchEvent(Object.assign(new window.Event(type, { bubbles: true }), {
+    clientX: x, clientY: y, isPrimary: true, pointerType, button: 0, detail: 1,
+  }));
+}
+
+input("pointermove", 30, 30);
+for (let i = 0; i < 60; i++) advance();
+assert.equal(states[0].over, 1);
+assert(states[1].near > 0 && states[1].near < 1);
+paints = reads = 0;
+for (let i = 0; i < 120; i++) advance();
+assert.equal(paints, 120, "A parked pointer should animate only its control");
+assert.equal(reads, 0, "Hover loops must never measure layout");
+
+const frames: number[] = [];
+paints = 0;
+for (let i = 0; i < 1200; i++) {
+  const start = performance.now();
+  // Three high-rate input samples are coalesced into one paint.
+  for (let j = 0; j < 3; j++) {
+    const t = i + j / 3;
+    input("pointermove", 300 + 285 * Math.sin(t / 51), 150 + 132 * Math.sin(t / 29));
+  }
+  advance();
+  frames.push(performance.now() - start);
+}
+assert.equal(reads, 0, "Moving within cached bounds should leave layout alone");
+assert.equal(hiddenPaints, 0, "Offscreen drawings must not repaint");
+assert(paints < frames.length * visible / 2, "Only nearby or settling icons should repaint");
+frames.sort((a,b) => a - b);
+const perFrame = paints / frames.length;
+input("pointerout", 30, 30);
+settle();
+assert(states.every(state => state.t === 0 && state.near === 0));
+
+attend(gallery, controls[0]);
+settle();
+assert.equal(hiddenPaints, 0);
+time = performance.now();
+input("pointerdown", 30, 30, "touch");
+for (let i = 0; i < 6; i++) advance();
+assert(states[0].hold > .9);
+input("pointercancel", 30, 30, "touch");
+settle();
+assert.deepEqual(states[0], rest);
+configure({ motion: "reduced" });
+input("pointermove", 30, 30);
+controls[0].setAttribute("aria-expanded", "true");
+await Promise.resolve();
+assert(!frame, "Reduced motion should show control states without a clock");
+assert.equal(states[0].open, 1);
+assert.equal(states[0].t, 0);
+for (const remove of cleanup) remove();
+assert(!frame);
+console.log(`${visible} visible, ${offscreen} offscreen. ${frames.length} simulated frames, ${perFrame.toFixed(1)} drawings updated per frame on average.`);
+console.log(`Player + linkedom DOM writes: median ${frames[600].toFixed(3)} ms, p95 ${frames[1140].toFixed(3)} ms. No browser rendering included.`);
+console.log("One pending frame at most. No new layout reads on a warm pointer sweep, offscreen repaints or idle frames.");

@@ -1,0 +1,6 @@
+<svg viewBox="0 0 40 40" xmlns="http://www.w3.org/2000/svg">
+  <g transform="rotate(-10 20 20)">
+    <path fill="#345afd" d="M20 6C24-3 36 2 32 12C43 10 43 26 34 26C40 36 26 43 20 34C14 43 0 36 6 26C-3 26-3 10 8 12C4 2 16-3 20 6Z"/>
+    <g fill="white"><ellipse cx="15.6" cy="20" rx="2.04" ry="4.25"/><ellipse cx="24.4" cy="20" rx="2.04" ry="4.25"/></g>
+  </g>
+</svg>

@@ -1,0 +1,125 @@
+import { mkdir } from "node:fs/promises";
+import { parseHTML } from "linkedom";
+import { Resvg } from "@resvg/resvg-js";
+import { names, slug, stories, type Name } from "../apps/web/src/lib/guide.ts";
+import { chapterAt, sample, sequence } from "../apps/web/src/lib/timeline.ts";
+import * as drawings from "../packages/lucide-svelte/dist/drawings.js";
+import { part, pose, releaseMs, rest, zoom, type Pose } from "../packages/lucide-svelte/dist/runtime.js";
+
+const { document } = parseHTML("<!doctype html><html><body></body></html>");
+const output = "out/review";
+const requested = process.argv.slice(2);
+for (const key of requested) {
+  if (!names.includes(key as Name)) throw new Error(`Unknown drawing ${key}. Use a gallery name, e.g. bun run audit Smile Paperclip.`);
+}
+const batch = requested.length ? names.filter(n => requested.includes(n)) : names;
+if (!batch.length) throw new Error("The review batch is empty.");
+if (names.length !== Object.keys(drawings).length || !names.every(name => name in drawings)) {
+  throw new Error("The gallery and package must include exactly the same drawings.");
+}
+await mkdir(output, { recursive: true });
+
+function group() {
+  return document.createElementNS("http://www.w3.org/2000/svg", "g") as SVGGElement;
+}
+function image(body: string, size: number) {
+  return `<svg xmlns="http://www.w3.org/2000/svg" width="${size}" height="${size}" viewBox="0 0 24 24"
+    fill="none" color="black" stroke="black" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">${body}</svg>`;
+}
+function raster(body: string) {
+  return new Resvg(image(body, 18), { font: { loadSystemFonts: false } }).render().pixels;
+}
+function difference(first: Uint8Array, second: Uint8Array) {
+  let mass = 0, delta = 0;
+  for (let i = 3; i < first.length; i += 4) {
+    mass += first[i];
+    delta += Math.abs(first[i] - second[i]);
+  }
+  if (!mass) throw new Error("Missing reference artwork.");
+  return delta / mass;
+}
+
+const hover = { near: 1, over: 1, x: .3, y: -.2 };
+const samples: [string, Partial<Pose>][] = [
+  ["Rest", {}], ["Approach", { near: .45, x: -.4, y: .2 }], ["Close", { near: .93, x: .8, y: -.4 }],
+  ["Hover .2s", { ...hover, t: .2 }], ["Hover .6s", { ...hover, t: .6 }], ["Hover 5s", { ...hover, t: 5 }],
+  ["Press", { ...hover, hold: 1 }], ["Click 120ms", { ...hover, click: 120 / releaseMs }],
+  ["Click 210ms", { ...hover, click: 210 / releaseMs }], ["Active", { ...hover, open: 1, t: .7 }],
+  ["Swap", { swap: .54 }], ["Disabled", { sleep: 1 }],
+];
+
+let seed = 7;
+const random = () => (seed = seed * 48271 % 2147483647) / 2147483647;
+let maxDifference = 0;
+let maxName = "";
+let stepCount = 0;
+let chapters = 0;
+const sheet: string[] = [];
+for (const [index, name] of batch.entries()) {
+  const story = stories[name];
+  if (!story || !story.character || !story.near || !story.hover || !story.press || !story.release) {
+    throw new Error(`${name} needs a complete interaction profile.`);
+  }
+  const { steps } = sequence(story);
+  for (const [i, step] of steps.entries()) {
+    if (!(step.duration > 0) || chapterAt(steps, step.start + step.pose * step.duration) !== step) {
+      throw new Error(`${name}: ${step.label} has no inspectable pose.`);
+    }
+    if (i) {
+      const last = sample(steps[i - 1], 1, "ease-out");
+      const next = sample(step, 0, "ease-out");
+      for (const key of Object.keys(rest) as (keyof Pose)[]) {
+        if (key === "click" && step.id === "release") continue;
+        if (Math.abs(last[key] - next[key]) > .001) throw new Error(`${name}: jump in ${key} at ${step.label}.`);
+      }
+    }
+    chapters++;
+  }
+  const lens = group();
+  const paint = drawings[name](part(lens, "g"));
+  function render(patch: Partial<Pose>) {
+    const frame = { ...rest, ...patch };
+    pose(lens, { sx: zoom(frame) });
+    paint(frame);
+    const result = lens.outerHTML;
+    if (/NaN|undefined|Infinity/.test(result)) throw new Error(`${name}: invalid geometry at ${JSON.stringify(frame)}`);
+    stepCount++;
+    return result;
+  }
+  const poses = samples.map(([, pose]) => render(pose));
+  const file = new URL(import.meta.resolve(`lucide-static/icons/${slug(name)}.svg`));
+  const upstream = (await Bun.file(file).text()).split(/<svg[^>]*>/)[1].split("</svg>")[0];
+  const drift = difference(raster(upstream), raster(poses[0]));
+  if (drift > maxDifference) { maxDifference = drift; maxName = name; }
+  if (drift > .055) throw new Error(`${name}: rest differs by ${(100*drift).toFixed(2)}% of Lucide's ink.`);
+  if (difference(raster(poses[0]), raster(poses[2])) < .1) throw new Error(`${name}: approach is not visible at 18px.`);
+  if (difference(raster(poses[6]), raster(poses[7])) < .1) throw new Error(`${name}: press and click are indistinguishable.`);
+
+  for (let i = 0; i < 1500; i++) {
+    const near = random(), angle = random() * Math.PI * 2;
+    render({ near, x: near * Math.cos(angle), y: near * Math.sin(angle), t: random() * 16,
+      open: random(), hold: random(), over: random(), click: random(), sleep: random(), swap: random() });
+  }
+  // A single page fits a batch of six. Keep a real-size strip below each enlarged row.
+  if (index % 6 === 0) {
+    sheet.push(...samples.map(([title], j) => `<text x="${205 + 92*j}" y="25" text-anchor="middle">${title}</text>`));
+  }
+  const y = 85 + (index % 6)*129;
+  sheet.push(`<rect x="0" width="1270" height="44" y="${y+32}" fill="#18202e"/><text x="14" y="${y}">${name}</text>`);
+  for (const [i, body] of poses.entries()) {
+    for (const size of [48, 18]) {
+      const color = size === 18 ? "white" : "#18202e";
+      sheet.push(`<g transform="translate(${205 + 92*i - size/2} ${y + (size === 18 ? 54 : -4) - size/2}) scale(${size/24})"
+        color="${color}" stroke="${color}" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">${body}</g>`);
+    }
+  }
+  if (index % 6 === 5 || index === batch.length - 1) {
+    const page = Math.floor(index / 6) + 1;
+    const svg = `<svg xmlns="http://www.w3.org/2000/svg" width="1270" height="${32 + 129*((index%6)+1)}" font-family="sans-serif" font-size="13">
+      <rect width="100%" height="100%" fill="white"/>${sheet.join("")}</svg>`;
+    const png = new Resvg(svg).render().asPng();
+    await Bun.write(`${output}/${String(page).padStart(2,"0")}-${batch[index - index%6]}.png`, png);
+    sheet.length = 0;
+  }
+}
+console.log(`${batch.length} icons, ${chapters} timeline chapters, ${stepCount.toLocaleString("en-US")} poses. Largest rest delta at 18px: ${(100*maxDifference).toFixed(2)}% ${maxName}. Sheets in ${output}.`);
