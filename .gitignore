@@ -21,3 +21,9 @@ build
 
 # other
 .DS_Store
+
+# Cloudflare
+.wrangler
+
+# Generated Svelte adapters
+packages/lucide-svelte/src/generated/

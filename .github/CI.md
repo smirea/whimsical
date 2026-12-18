@@ -13,3 +13,13 @@ Apps using env-manager never install or run it in CI: it is a global tool on the
 Swift jobs never boot a simulator. `package` runs `swift test` on the Mac, which compiles every target of the package for macOS and runs the `Core` tests; until a test target exists it runs `swift build`. `app` discovers the `.xcodeproj` and builds its shared Xcode scheme for a generic iOS simulator without signing. Both wait for the `changes` job, which reads the diff so that they take a macOS runner only when native inputs changed. Otherwise each reports success from a Linux runner, which keeps a required check green. Manual dispatches and initial pushes run them, and so do workflow changes. Documentation changes don't. Edit `scripts/changes.ts` when the layout changes. A failure in change detection fails the Swift jobs too. Native jobs run on GitHub's `xcode-27` image (preview; the `macos-*` images still default to older Xcode) with its installed Xcode and Swift, and cache only package dependencies with a key including both toolchain versions. Commit `Package.resolved` when adding dependencies.
 
 Configure branch protection to require the generated job names you need. After renaming the default branch, update the workflow's push branch.
+
+## Releases
+
+`workflows/release.yml` runs after CI passes on a push to the default branch. Its `scripts/release.ts` stops when the branch moved past the commit CI tested, turns pending changesets into a version and a `CHANGELOG.md` entry, publishes with `npm publish` unless npm already has that version, then commits the version as `github-actions[bot]`. Publishing comes before the push so a rerun converges. A push made with the workflow's token starts no CI run, so a release never triggers another. npm trusts this workflow by its file name through [trusted publishing](https://docs.npmjs.com/trusted-publishers), so the workflow needs no npm token. Renaming `release.yml` breaks publishing until the trusted publisher on npmjs.com names the new file. The publish step runs in `packages/lucide-svelte` for `@whimsical-icons/lucide-svelte`.
+
+On pull requests, the `changeset` job fails when `src` (tests aside) or `package.json` changed without a changeset. The `package` task packs the package and fails when the tarball holds anything beyond the library, manifest, docs and license.
+
+## Deploys
+
+After checks pass on a push to the default branch, the deploy job builds the package and static demo, then uploads `apps/web/build` to `https://whimsical.stf.lol`. Run `bun run secrets:github` to sync `CLOUDFLARE_API_TOKEN` and `CLOUDFLARE_ACCOUNT_ID` from env-manager `prod`.

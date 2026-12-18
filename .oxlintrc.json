@@ -22,6 +22,7 @@
     "**/generated",
     "**/*.generated.ts",
     "**/*.gen.ts",
-    "apps/web/env.ts"
+    "apps/web/env.ts",
+    ".wrangler"
   ]
 }

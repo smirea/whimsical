@@ -5,6 +5,7 @@
     "moduleResolution": "bundler",
     "verbatimModuleSyntax": true,
     "strict": true,
+    "types": ["bun"],
     "skipLibCheck": true
   },
   "include": ["src"]

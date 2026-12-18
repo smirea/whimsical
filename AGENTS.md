@@ -16,3 +16,15 @@
 # README
 
 - `README.md` starts as the scaffold's placeholder. Once the project takes shape, rewrite it for this project and keep it short.
+
+# Releases
+
+- `@whimsical-icons/lucide-svelte` in `packages/lucide-svelte` publishes the library files listed in its manifest, with the README, changelog and license. `bun run package` checks the tarball for missing exports, tests and unexpected files.
+- Within that package, a change to `src` (tests aside) or `package.json` adds a changeset in the same change: `.changeset/<short-name>.md`, with `'@whimsical-icons/lucide-svelte': patch`, `minor`, or `major` as its front matter and a sentence or two for the changelog, written for someone upgrading. The pull request check fails without one. A change that should not release takes `bunx changeset add --empty`.
+- Before you write a `major` changeset, ask the maintainer to confirm it.
+- Every push to the default branch whose CI passes runs `.github/workflows/release.yml`, which versions, publishes through npm trusted publishing and commits the version. `.github/CI.md` has the details.
+
+# Cloudflare
+
+- CI deploys the static demo in `apps/web/build` to `https://whimsical.stf.lol` after checks pass on the default branch. Use `bun run deploy` for a manual deploy.
+- Keep deploy credentials in env-manager `prod` under `targets: none`. `bun run secrets:github` sends only the keys in the schema's GitHub sync list.

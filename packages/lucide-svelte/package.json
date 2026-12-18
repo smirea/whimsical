@@ -1,24 +1,43 @@
 {
   "name": "@whimsical-icons/lucide-svelte",
-  "version": "0.0.0",
+  "version": "0.1.0",
+  "description": "Hand-animated Lucide icons for Svelte 5. Responds to proximity, hover, pressure, touch and keyboard input.",
+  "license": "MIT AND ISC",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/smirea/whimsical.git",
+    "directory": "packages/lucide-svelte"
+  },
+  "homepage": "https://whimsical.stf.lol",
   "files": [
     "dist",
     "!dist/**/*.test.*"
   ],
   "type": "module",
-  "sideEffects": false,
-  "types": "./dist/index.d.ts",
-  "svelte": "./dist/index.js",
   "exports": {
     ".": {
       "types": "./dist/index.d.ts",
       "svelte": "./dist/index.js",
       "default": "./dist/index.js"
     },
-    "./package.json": "./package.json"
+    "./package.json": "./package.json",
+    "./drawings": {
+      "types": "./dist/drawings.d.ts",
+      "default": "./dist/drawings.js"
+    },
+    "./runtime": {
+      "types": "./dist/runtime.d.ts",
+      "default": "./dist/runtime.js"
+    }
   },
+  "publishConfig": {
+    "access": "public"
+  },
+  "sideEffects": false,
+  "types": "./dist/index.d.ts",
+  "svelte": "./dist/index.js",
   "scripts": {
-    "build": "svelte-package --input src",
+    "build": "bun ../../scripts/generate.ts && svelte-package --input src",
     "dev": "svelte-package --input src --watch",
     "check": "svelte-check-native --tsconfig ./tsconfig.json",
     "prepack": "bun run build"
@@ -31,6 +50,14 @@
     "typescript": "^6.0.3"
   },
   "peerDependencies": {
-    "svelte": "^5.0.0"
-  }
+    "svelte": "^5.29.0"
+  },
+  "keywords": [
+    "lucide",
+    "svelte",
+    "animation",
+    "icons",
+    "svg",
+    "whimsical"
+  ]
 }

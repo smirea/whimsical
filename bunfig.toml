@@ -1,2 +1,3 @@
 [test]
+pathIgnorePatterns = ["**/dist/**"]
 preload = ["./scripts/test-timezone.ts", "./scripts/test-guard.ts"]
