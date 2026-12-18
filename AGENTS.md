@@ -1,4 +1,7 @@
-# Svelte library
+# Whimsical
+
+- Read `SPEC.md` for the interaction contract and `PROCESS.md` for the review process. Only add drawings requested for the current batch. Never fill gaps with generic transforms.
+- `bun run inventory` lists remaining work. `bun run audit Smile Paperclip` checks named drawings and creates review sheets. `bun run benchmark` exercises the shared player with a dense gallery.
 
 - Use Bun from the root. `packages/` owns the published Svelte 5 components. `apps/web` is a private, prerendered SvelteKit demo. Import the package by name so the demo tests the same exports as consumers.
 - Run `bun run dev` to watch the library and serve the demo. `bun run build` builds both. Keep generated `dist` and `build` out of Git.
@@ -15,7 +18,7 @@
 
 # README
 
-- `README.md` starts as the scaffold's placeholder. Once the project takes shape, rewrite it for this project and keep it short.
+- Keep the root README brief. Document the public API next to the package.
 
 # Releases
 

@@ -1,25 +1,29 @@
-# Continuous integration
+# Checks and deployment
 
-`workflows/ci.yml` runs on pull requests, default-branch pushes, and manual dispatches. Every check is its own job and the jobs run in parallel, so a run takes as long as its slowest check. A newer push to the same branch or pull request cancels the run in progress. All CI helpers run with Bun, pinned by `.bun-version`, including in Swift scaffolds.
+[CI](workflows/ci.yml) runs on pull requests, pushes to `master` and manual dispatches. Each job installs the pinned Bun version and uses the frozen lockfile.
 
-Actions are pinned to commit SHAs. Dependabot checks for action updates weekly.
+| Command | What it checks |
+| --- | --- |
+| `bun run lint:ci` | Read-only Oxlint |
+| `bun run typecheck` | Built library, Svelte components, demo and tooling |
+| `bun run test` | In-process tests beside their source modules |
+| `bun run audit` | Rest fidelity, visible states, gallery chapters and interrupted poses |
+| `bun run benchmark` | Frame scheduling, layout caching, visibility and settling |
+| `bun run build` | Production library and prerendered demo |
+| `bun run package` | Tarball contents and exported entry points |
 
-Bun jobs run the root `lint:ci`, `typecheck`, `test`, and `build` scripts, one job each. Each takes seconds, so they start at once and run on every change, with no change detection in front of them. Keep CI checks read-only. `test` passes until tests are added. `.bun-version` and `packageManager` pin Bun to the version used during scaffolding; update them together. Commit `bun.lock` after changing dependencies. CI caches package downloads, then always installs with `--frozen-lockfile`.
+Keep `.bun-version` and `packageManager` in sync. Commit `bun.lock` with dependency changes. The local hook runs lint fixes, type checks and tests. Actions are pinned by commit and Dependabot checks them weekly.
 
-The pre-commit hook already ran lint, typecheck, and the tests before the commit existed. CI repeats them to cover merges, machines without hooks, and the build. If CI catches a gap in the hook, fix it when relevant to the task. For unrelated gaps, limit fixes to quick, low-risk changes you can verify. Suggest larger unrelated improvements as follow-ups. Tests follow the `tests` skill: logic only, in-process, never in a browser or a simulator. A new check is a package script first. Add it to the hook if it finishes in seconds, and to the `task` matrix as its own job.
+## Site
 
-Apps using env-manager never install or run it in CI: it is a global tool on the developer's machine. The committed readers (`env.ts`) and, for an Xcode target, `Config/check-env.sh` validate the environment wherever the code runs. Bun loads the tracked `.env` defaults for scripts run from the repository root. Where targets live in subdirectories, the workflow's top-level `env:` repeats the required defaults, because subdirectory scripts and xcodebuild read the process environment, and `Config/Base.xcconfig` includes the generated xcconfig only when it exists. Push deploy credentials to the repository's secrets with `env-manager sync github <env> --only <NAMES>`. Keep defaults harmless and complete enough for CI. If a test needs a credential, supply it explicitly through GitHub Actions secrets. Never commit `.env.local` or native local secrets, and never cache environment outputs.
+After the checks pass on a push to `master`, the deploy job rebuilds the site and uploads `apps/web/build` to [whimsical.stf.lol](https://whimsical.stf.lol) using [Wrangler](../wrangler.jsonc).
 
-Swift jobs never boot a simulator. `package` runs `swift test` on the Mac, which compiles every target of the package for macOS and runs the `Core` tests; until a test target exists it runs `swift build`. `app` discovers the `.xcodeproj` and builds its shared Xcode scheme for a generic iOS simulator without signing. Both wait for the `changes` job, which reads the diff so that they take a macOS runner only when native inputs changed. Otherwise each reports success from a Linux runner, which keeps a required check green. Manual dispatches and initial pushes run them, and so do workflow changes. Documentation changes don't. Edit `scripts/changes.ts` when the layout changes. A failure in change detection fails the Swift jobs too. Native jobs run on GitHub's `xcode-27` image (preview; the `macos-*` images still default to older Xcode) with its installed Xcode and Swift, and cache only package dependencies with a key including both toolchain versions. Commit `Package.resolved` when adding dependencies.
+Keep development defaults in the tracked root schema. Run `bun run env:generate` after changing local values. Never edit the generated reader directly. CI gets the non-secret port from the workflow and deploy credentials from GitHub secrets. Maintainers use `bun run secrets:github` to sync the two deployment credentials from env-manager `prod`. The browser receives neither. For a manual deploy, run `bun run deploy`.
 
-Configure branch protection to require the generated job names you need. After renaming the default branch, update the workflow's push branch.
+## Package
 
-## Releases
+Include a changeset for release-worthy changes to the library or its generator. The pull request check uses `bunx changeset status`. Confirm major releases with the maintainer first.
 
-`workflows/release.yml` runs after CI passes on a push to the default branch. Its `scripts/release.ts` stops when the branch moved past the commit CI tested, turns pending changesets into a version and a `CHANGELOG.md` entry, publishes with `npm publish` unless npm already has that version, then commits the version as `github-actions[bot]`. Publishing comes before the push so a rerun converges. A push made with the workflow's token starts no CI run, so a release never triggers another. npm trusts this workflow by its file name through [trusted publishing](https://docs.npmjs.com/trusted-publishers), so the workflow needs no npm token. Renaming `release.yml` breaks publishing until the trusted publisher on npmjs.com names the new file. The publish step runs in `packages/lucide-svelte` for `@whimsical-icons/lucide-svelte`.
+[Release](workflows/release.yml) runs after a successful push build. [The release script](scripts/release.ts) verifies that the tested commit is still the branch head, applies pending changesets, updates the lockfile and publishes `@whimsical-icons/lucide-svelte` if that version is absent. It commits the version and changelog after publication. A rerun can finish recording a release already on npm.
 
-On pull requests, the `changeset` job fails when `src` (tests aside) or `package.json` changed without a changeset. The `package` task packs the package and fails when the tarball holds anything beyond the library, manifest, docs and license.
-
-## Deploys
-
-After checks pass on a push to the default branch, the deploy job builds the package and static demo, then uploads `apps/web/build` to `https://whimsical.stf.lol`. Run `bun run secrets:github` to sync `CLOUDFLARE_API_TOKEN` and `CLOUDFLARE_ACCOUNT_ID` from env-manager `prod`.
+The package trusts GitHub Actions via [npm trusted publishing](https://docs.npmjs.com/trusted-publishers). Keep `release.yml`, the repository owner and the package repository URL in sync with npm. Only the release job needs `id-token: write`. No long-lived npm token is stored in CI.
