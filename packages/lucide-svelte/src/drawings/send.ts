@@ -1,4 +1,4 @@
-import { energy, mix, part, path, pose, pulse, ramp, set, wave, type Drawing } from "../runtime/art.js";
+import { mix, part, path, pose, pulse, ramp, set, wave, type Drawing } from "../runtime/art.js";
 
 export const ArrowUp: Drawing = root => {
   // A local viewport crops the travelling arrow without clipping the button tooltip.
@@ -10,7 +10,7 @@ export const ArrowUp: Drawing = root => {
     // Open the wings before each downstroke. The second beat catches the
     // arrow in midair, then both wings spread to cushion the landing.
     const phase = t % 2.2;
-    const motion = over * energy(t) * (1 - pulse(click, .22, .7, .98));
+    const motion = over * (1 - pulse(click, .22, .7, .98));
     const open = motion * (pulse(phase, 0, .12, .28) + pulse(phase, .27, .43, .61));
     const beat = motion * (.85 * pulse(phase, .11, .27, .44) + pulse(phase, .43, .61, .9));
     const lift = motion * (.7 * pulse(phase, .12, .35, .66) + pulse(phase, .39, .68, 1));

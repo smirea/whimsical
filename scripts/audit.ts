@@ -95,6 +95,17 @@ for (const [index, name] of batch.entries()) {
   if (difference(raster(poses[0]), raster(poses[2])) < .1) throw new Error(`${name}: approach is not visible at 18px.`);
   if (difference(raster(poses[6]), raster(poses[7])) < .1) throw new Error(`${name}: press and click are indistinguishable.`);
 
+  // A running clock can still look frozen at button size. Park dead centre
+  // past the greeting and check each 600 ms window of a complete cycle.
+  const parked = Array.from({ length: Math.ceil(story.period * 10) + 7 }, (_, i) =>
+    raster(render({ near: 1, over: 1, t: 8 + i / 10 })));
+  for (let i = 0; i + 6 < parked.length; i++) {
+    const frames = parked.slice(i, i + 7);
+    if (!frames.some((a, j) => frames.some((b, k) => k > j && difference(a, b) >= .1))) {
+      throw new Error(`${name}: hover looks still at 18px from ${8 + i / 10}s to ${8 + (i + 6) / 10}s.`);
+    }
+  }
+
   for (let i = 0; i < 1500; i++) {
     const near = random(), angle = random() * Math.PI * 2;
     render({ near, x: near * Math.cos(angle), y: near * Math.sin(angle), t: random() * 16,

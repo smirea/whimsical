@@ -1,4 +1,4 @@
-import { energy, part, pose, pulse, ramp, set, wave, type Drawing } from "../runtime/art.js";
+import { part, pose, pulse, ramp, set, wave, type Drawing } from "../runtime/art.js";
 
 export const Smile: Drawing = root => {
   part(root, "circle", { cx: 12, cy: 12, r: 10 });
@@ -20,23 +20,24 @@ export const Smile: Drawing = root => {
     const surprise = ramp(near, .44, .84) * (free - grin) * (1 - over);
     const look = free - .68 * grin * (1 - open);
 
-    // Two laughs, then a rest. The eyes lead the jump and the jaw trails it.
+    // The eyes lead two quick laughs, then the cheeks draw in for another breath.
     const beat = t % 1.95;
     const first = pulse(beat, .05, .19, .35);
     const second = pulse(beat, .36, .51, .68);
-    const play = grin * energy(t) * (1 - .75 * open);
+    const play = grin * (1 - .75 * open);
     const lift = play * (first + .78 * second);
     const land = play * (pulse(beat, 0, .06, .13) + .85 * pulse(beat, .27, .35, .44) + .55 * pulse(beat, .6, .69, .84));
     const laugh = play * (pulse(beat, .09, .23, .38) + .85 * pulse(beat, .4, .55, .71));
+    const inhale = grin * (1 - .6 * open) * pulse(beat, .74, 1.32, 1.93);
     const blink = grin * open * ramp(pulse(t % 3.6, 1.55, 1.64, 1.76), .05, .88);
     const happy = grin * (1 - open) * ramp(first + second, .06, .74);
 
-    const breath = grin * wave(t, 1.4);
+    const breath = grin * wave(t, 1.95 / 2);
     const pop = wink * pulse(click, .03, .22, .52);
-    const squash = .13 * hold + .085 * land - .04 * lift - .04 * pop;
+    const squash = .13 * hold + .085 * land - .04 * lift - .04 * pop - .045 * inhale;
     pose(root, {
-      y: .7 * hold + .55 * land - 1.18 * lift - .48 * pop,
-      turn: 3 * x * look + 2.1 * breath + play * (-9 * first + 8 * second) - cheek * (7 * wink + 4 * pop),
+      y: .7 * hold + .55 * land - 1.18 * lift - .48 * pop - .73 * inhale,
+      turn: 3 * x * look + 2.1 * breath + play * (-9 * first + 8 * second) + 5 * inhale - cheek * (7 * wink + 4 * pop),
       sx: 1 + .65 * squash, sy: 1 - squash,
     });
 
@@ -46,7 +47,7 @@ export const Smile: Drawing = root => {
       const squint = side === cheek ? wink : 0;
       const shut = happy + blink + squint;
       const cx = 12 + 2.05 * x * look + side * (3 + .15 * (grin + wink));
-      const cy = 9.5 + 1.55 * y * look - .64 * curious - .55 * grin + .45 * hold - .5 * wink;
+      const cy = 9.5 + 1.55 * y * look - .64 * curious - .55 * grin + .45 * hold - .5 * wink - .36 * inhale;
       const width = 1.52 * shut + .27 * squint - .4 * blink;
       const height = .5 * (1 - hold) + .55 * curious + .3 * grin + .45 * wink - .2 * shut - .47 * blink;
       const pinch = side * hold * hold;
@@ -60,7 +61,7 @@ export const Smile: Drawing = root => {
     // as they part. The round O needs vertical tangents at the corners.
     const cx = 12 + x * look + .52 * wink * cheek;
     const cy = 15 + .95 * y * look + .4 * surprise - 1.5 * grin - .45 * hold - .72 * wink - .35 * laugh + .5 * land;
-    const width = 4.472 - .91 * curious - 1.3 * surprise + .15 * laugh - 1.36 * hold + .18 * wink;
+    const width = 4.472 - .91 * curious - 1.3 * surprise + .15 * laugh - 1.36 * hold + .18 * wink - .96 * inhale;
     const bend = width * (.467 + .533 * surprise + .19 * grin + .14 * wink);
     const left = `${cx - width} ${cy + 1.2 * wink * cheek}`;
     const right = `${cx + width} ${cy - 1.2 * wink * cheek}`;

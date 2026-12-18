@@ -23,7 +23,7 @@ For a supported icon, switch its named import from `@lucide/svelte` and keep the
 ## Styling and input
 
 - Each icon is a single SVG. It defaults to `size={24}`, `color="currentColor"` and `strokeWidth={2}`. Width, height, `absoluteStrokeWidth`, `nonScalingStroke`, CSS classes, SVG attributes, event handlers and children are supported. The static drawing renders on the server.
-- Put the accessible name and action on the button. Icons are decorative unless you provide a label, role or title. Keyboard focus, Enter and Space use the same states as hover, press and release. A cancelled gesture unwinds without firing.
+- Put the accessible name and action on the button. Icons are decorative unless you provide a label, role or title. The animation keeps looping while the pointer rests on the button or the button has visible keyboard focus. Enter and Space use the same press and release as a click. A cancelled gesture unwinds without firing.
 - A tap leaves a short afterglow. Nearby icons glance over and a touch scroll sends a gentle reaction along the reading line. System reduced motion preserves meaningful still poses.
 - Buttons, links, labels, summaries and common ARIA controls are detected automatically. Use `data-icon-control` for another host, `data-icon-menu` on a custom popover, or `data-icon-drop` around an active file drop target.
 - `aria-expanded` and `aria-pressed` keep the icon engaged. Set `active` for a live signal, `active="selected"` for a persistent still, `busy` on a progress indicator, or `animate={false}` for plain Lucide artwork. Keep the host mounted when swapping icons so the release carries across.

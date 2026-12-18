@@ -1,4 +1,4 @@
-import { energy, mix, path, pose, pulse, ramp, set, wave, type Drawing } from "../runtime/art.js";
+import { mix, path, pose, pulse, ramp, set, wave, type Drawing } from "../runtime/art.js";
 
 export const Paperclip: Drawing = root => {
   // Work down the wire with the origin at the centre of the top bend.
@@ -6,10 +6,9 @@ export const Paperclip: Drawing = root => {
 
   return ({ near, x, y, over, open, hold, t, click }) => {
     const beat = t % 2.4;
-    const live = over * energy(t);
-    const wind = live * pulse(beat, .09, .32, .48);
-    const dart = live * (ramp(beat, .32, .46) - ramp(beat, .72, .97));
-    const swing = live * wave(t, .8) * (1 - .62 * pulse(beat, .45, 1.6, 2.4));
+    const wind = over * pulse(beat, .09, .32, .48);
+    const dart = over * (ramp(beat, .32, .46) - ramp(beat, .72, .97));
+    const swing = over * wave(t, .8) * (1 - .62 * pulse(beat, .45, 1.6, 2.4));
 
     // Alternate the bite and rebound. A fresh press takes the tension back.
     const bite = pulse(click, .11, .23, .39) + .28 * pulse(click, .39, .53, .66) + .07 * pulse(click, .66, .78, .89);

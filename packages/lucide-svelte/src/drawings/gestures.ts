@@ -1,4 +1,4 @@
-import { energy, mix, part, path, pose, pulse, set, wave, type Drawing } from "../runtime/art.js";
+import { mix, part, path, pose, pulse, set, wave, type Drawing } from "../runtime/art.js";
 
 export const Plus: Drawing = root => {
   const arms = path(root, "");
@@ -13,7 +13,7 @@ export const Plus: Drawing = root => {
 
     // Alternate which pair reaches out as the hub winds up and clicks back.
     const beat = t % 1.95;
-    const play = free * over * energy(t);
+    const play = free * over;
     const wind = play * (pulse(beat, 0, .2, .35) + .65 * pulse(beat, .42, .58, .72));
     const tick = play * (pulse(beat, .2, .36, .58) + .7 * pulse(beat, .58, .73, 1.03));
     const turn = 12 * pop - 7 * recoil + 3 * echo - 10 * hold - 12 * wind + 8 * tick;
@@ -42,7 +42,7 @@ export const X: Drawing = root => {
     const spring = (1 - hold) * (pulse(click, .22, .42, .63) + .14 * pulse(click, .63, .78, .96));
     const free = (1 - hold) * (1 - pulse(click, 0, .23, .71));
     const look = free * (1 - .64 * over);
-    const play = over * free * energy(t);
+    const play = over * free;
     const beat = t % 2.1;
     const snip = play * (pulse(beat, .05, .22, .41) + .78 * pulse(beat, .44, .58, .82));
     const rock = play * wave(t, 1.05);
@@ -72,7 +72,7 @@ export const Ellipsis: Drawing = root => {
     const look = free * (1 - .56 * over);
     const along = mix(x, y, open) * look;
     const across = mix(y, -x, open) * look;
-    const play = over * energy(t) * free * (1 - .52 * open);
+    const play = over * free * (1 - .52 * open);
     pose(root, { turn: 90 * open });
 
     for (let i = 0; i < dots.length; i++) {
@@ -99,7 +99,7 @@ export const Menu: Drawing = root => {
   return ({ x, y, over, open, hold, t, click }) => {
     const free = (1 - hold) * (1 - pulse(click, 0, .3, .86));
     const look = free * (1 - .6 * over);
-    const play = over * energy(t) * free * (1 - .55 * open);
+    const play = over * free * (1 - .55 * open);
     const dx = x * look, dy = y * look;
 
     // The fold travels down the stack. Each strip straightens, then
@@ -132,7 +132,7 @@ export const Settings: Drawing = root => {
     const crank = (1 - hold) * pulse(click, 0, .31, .72);
     const lock = (1 - hold) * pulse(click, .36, .6, .85);
     const free = (1 - hold) * (1 - pulse(click, 0, .3, .85));
-    const play = over * energy(t) * free;
+    const play = over * free;
     const look = (1 - .8 * over) * free;
     const beat = t % 2.4;
     const wind = play * (pulse(beat, 0, .18, .34) + .68 * pulse(beat, .47, .68, .81));
@@ -156,7 +156,7 @@ export const Hash: Drawing = root => {
 
   return ({ x, y, over, hold, t, click }) => {
     const free = (1 - hold) * (1 - pulse(click, 0, .23, .92));
-    const play = over * energy(t) * free;
+    const play = over * free;
     const look = free * (1 - .76 * over);
 
     function pluck(time: number) {

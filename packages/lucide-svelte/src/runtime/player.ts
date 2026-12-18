@@ -461,7 +461,10 @@ function createPlayer() {
     update();
   }, options);
   document.addEventListener("keydown", e => {
-    if (pointer && (focus || e.key === "Tab" || (e.target instanceof Element && e.target.closest("input,textarea,[contenteditable]")))) {
+    // Typing puts nearby glances to rest, but a pointer parked on a control
+    // still owns its hover until the user moves away or navigates by keyboard.
+    if (pointer && (focus || e.key === "Tab" ||
+        (e.target instanceof Element && e.target.closest("input,textarea,[contenteditable]") && !ownerOf(pointer.target)))) {
       pointer = undefined;
       update();
     }

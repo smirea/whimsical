@@ -1,4 +1,4 @@
-import { clamp, energy, mix, path, pose, pulse, ramp, set, wave, type Drawing } from "../runtime/art.js";
+import { clamp, mix, path, pose, pulse, ramp, set, wave, type Drawing } from "../runtime/art.js";
 
 // Both arms meet the shaft at the point. Lean leads with one arm, while
 // bow bends the two elbows together without moving their ends.
@@ -23,7 +23,7 @@ export const ArrowRight: Drawing = root => {
 
     // Two quick strides. Each elbow comes forward as the tail kicks back.
     const beat = t % 1.92;
-    const play = over * free * energy(t);
+    const play = over * free;
     const first = play * pulse(beat, 0, .2, .42);
     const second = play * pulse(beat, .33, .56, .86);
     const stride = first + second;
@@ -57,9 +57,10 @@ export const ArrowLeft: Drawing = root => {
     const settle = (1 - hold) * pulse(click, .47, .68, .97);
     const free = (1 - hold) * (1 - ramp(click, 0, .23) + ramp(click, .41, .92));
     const beat = t % 2.35;
-    const play = free * over * energy(t);
+    const play = free * over;
     const glance = play * pulse(beat, 0, .27, .63);
     const retreat = play * pulse(beat, .28, .59, 1.08);
+    const tuck = play * pulse(beat, 1.18, 1.72, 2.28);
     const drift = play * wave(t, 2.35);
     const look = free * (1 - .64 * over);
 
@@ -72,8 +73,8 @@ export const ArrowLeft: Drawing = root => {
     const lean = 1.25 * y * look - 1.5 * curl + .4 * retreat + .65 * hold;
     pose(root, { turn: -14 * y * look + 5 * drift - 5 * slip });
     set(head, { d: chevron(tip, level, 7 - 1.25 * near * look + .9 * slip - 2.1 * hold - 1.45 * whip, span, lean, 1.7 * curl) });
-    const tail = 19 + 1.7 * x * look + glance - 2.1 * retreat - 2.7 * whip + .8 * drift;
-    const end = 12 + 3.25 * curl - y * look + .5 * hold;
+    const tail = 19 + 1.7 * x * look + glance - 2.1 * retreat - 2.7 * whip + .8 * drift - 1.4 * tuck;
+    const end = 12 + 3.25 * curl - y * look + .5 * hold - 1.55 * tuck;
     set(shaft, { d: `M${tip} ${level}C${tip + 6} ${level - 1.12 * hold} ${tail + 1.1 * Math.abs(curl)} ${level - 1.1 * curl - 4.2 * hold} ${tail} ${end}` });
   };
 };
@@ -89,7 +90,7 @@ export const ArrowLeftRight: Drawing = root => {
     const free = (1 - hold) * (1 - ramp(click, 0, .23) + ramp(click, .71, 1));
     const look = free * (1 - .6 * over);
     const beat = t % 2.15;
-    const play = free * over * energy(t) * (1 - .36 * open);
+    const play = free * over * (1 - .36 * open);
     const call = play * pulse(beat, 0, .21, .63);
     const reply = play * pulse(beat, .39, .67, 1.13);
     const drift = play * wave(t, 2.15, -.18);
@@ -120,7 +121,7 @@ export const ArrowDown: Drawing = root => {
     const rebound = (1 - hold) * pulse(click, .32, .48, .69);
     const free = (1 - hold) * (1 - ramp(click, 0, .19) + ramp(click, .54, .94));
     const beat = t % 2.2;
-    const play = over * free * energy(t);
+    const play = over * free;
     const swing = play * wave(t, 2.2);
     const tug = play * pulse(beat, 0, .24, .5);
     const bounce = play * pulse(beat, .32, .53, .94);
@@ -153,24 +154,27 @@ export const LogOut: Drawing = root => {
     const rebound = (1 - hold) * pulse(click, .34, .55, .87);
     const free = (1 - hold) * (1 - ramp(click, 0, .19) + ramp(click, .47, .91));
     const beat = t % 2.5;
-    const play = free * over * energy(t);
+    const play = free * over;
     const peek = play * pulse(beat, 0, .26, .73);
     const step = play * pulse(beat, .24, .57, 1.02);
     const swing = play * pulse(beat, .42, .84, 1.4);
+    // The door nudges the arrow out again. The tail is last to follow.
+    const nudge = play * pulse(beat, 1.17, 1.67, 2.28);
+    const follow = play * pulse(beat, 1.46, 1.97, 2.5);
     const sway = play * wave(t, 2.5);
     const look = free * (1 - .65 * over);
 
     // The arrow pulls into the opening on press. Close the two halves
     // of the leading edge only when the tail has cleared the doorway.
-    const fold = .38 * near * free - .28 * peek + .23 * swing + .16 * hold + shut + .095 * sway;
-    const edge = 9 + 1.15 * x * look - 2.55 * peek - .5 * swing - 1.35 * hold - 1.45 * exit + .7 * shut - 1.85 * rebound;
+    const fold = .38 * near * free - .28 * peek + .23 * swing + .16 * hold + shut + .095 * sway - .15 * nudge;
+    const edge = 9 + 1.15 * x * look - 2.55 * peek - .5 * swing + 1.5 * nudge - 1.35 * hold - 1.45 * exit + .7 * shut - 1.85 * rebound;
     const inset = -1.25 * near * free + 1.65 * peek + 2.7 * swing + 1.8 * shut + .5 * hold;
     const gap = (9 - inset) * (1 - clamp(fold));
     const hinge = 12 + 1.3 * y * look;
     set(door, { d: `M${edge} ${hinge + gap}V${hinge + 9 - inset}L5 21a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2L${edge} ${hinge - 9 + inset}V${hinge - gap}` });
-    const tip = 21 + 1.35 * x * look - 2.3 * peek + 1.5 * step - 3.6 * hold + 2.5 * exit - 1.5 * rebound;
+    const tip = 21 + 1.35 * x * look - 2.3 * peek + 1.5 * step + 1.3 * nudge - 3.6 * hold + 2.5 * exit - 1.5 * rebound;
     const level = 12 + 2.25 * y * look + .66 * sway;
-    const tail = 9 + 2.25 * near * free - 2.5 * peek + 1.9 * step + 2.1 * swing - 2.3 * hold + 2.85 * exit + 3.35 * shut - 1.6 * rebound;
+    const tail = 9 + 2.25 * near * free - 2.5 * peek + 1.9 * step + 2.1 * swing + 1.95 * follow - 2.3 * hold + 2.85 * exit + 3.35 * shut - 1.6 * rebound;
     const narrow = .65 * near * look + .55 * step - 1.35 * hold + .9 * exit - .7 * rebound;
     set(head, { d: chevron(tip, level, -5 - .74 * narrow, 5 - narrow, 1.05 * y * look, hold - .7 * exit) });
     set(shaft, { d: `M${tip} ${level}Q${(tail + tip) / 2} ${level + 1.7 * hold} ${tail} ${12 + .6 * y * look}` });
@@ -188,10 +192,10 @@ export const ExternalLink: Drawing = root => {
     const snap = (1 - hold) * pulse(click, .41, .6, .91);
     const free = (1 - hold) * (1 - ramp(click, 0, .23) + ramp(click, .47, .9));
     const beat = t % 2.1;
-    const play = over * free * energy(t);
-    const pull = play * pulse(beat, 0, .23, .44);
-    const toss = play * pulse(beat, .22, .46, .85);
-    const spring = play * pulse(beat, .45, .7, 1.05);
+    const play = over * free;
+    const pull = play * (pulse(beat, 0, .23, .44) + .55 * pulse(beat, 1, 1.32, 1.64));
+    const toss = play * (pulse(beat, .22, .46, .85) + .72 * pulse(beat, 1.35, 1.66, 2.06));
+    const spring = play * (pulse(beat, .45, .7, 1.05) + .44 * pulse(beat, 1.6, 1.85, 2.1));
     const drift = play * wave(t, 2.1);
     const look = free * (1 - .65 * over);
     const across = (x + y) * look;

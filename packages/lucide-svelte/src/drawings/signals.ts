@@ -1,4 +1,4 @@
-import { energy, mix, part, path, pose, pulse, ramp, set, wave, type Drawing } from "../runtime/art.js";
+import { mix, part, path, pose, pulse, ramp, set, wave, type Drawing } from "../runtime/art.js";
 
 function clapper(root: SVGGElement) {
   const tongue = path(root, "M10.268 21a2 2 0 0 0 3.464 0");
@@ -16,7 +16,7 @@ export const Bell: Drawing = root => {
     const peal = (1 - hold) * (ramp(click, 0, .16) - ramp(click, .54, .97));
     const free = 1 - hold - peal;
     const look = free * (1 - .74 * over);
-    const ring = free * over * energy(t);
+    const ring = free * over;
     const beat = t % 2.4;
     const strength = .25 + .75 * pulse(beat, 0, .18, 1.35);
     const swing = ring * strength * wave(t, .8);
@@ -58,7 +58,7 @@ export const BellOff: Drawing = root => {
     const free = 1 - hold - hush;
     const look = free * (1 - .65 * over);
     const beat = t % 2.15;
-    const live = over * free * energy(t);
+    const live = over * free;
     const catchBell = live * (pulse(beat, .01, .24, .58) + .5 * pulse(beat, .59, .71, .98));
     const drift = live * wave(t, 2.15);
     const stop = hush * (1 - 1.48 * ramp(click, .19, .44) + .72 * ramp(click, .46, .68));
@@ -70,7 +70,7 @@ export const BellOff: Drawing = root => {
 
     // The mute stroke pins the shoulder and the lip. Bow it between the two
     // contacts as it catches the bell, then let the free end flick back.
-    const pull = 1.65 * near * look + .55 * drift + 2.85 * hold + .85 * hush;
+    const pull = 1.65 * near * look + .55 * drift + 2.85 * hold + .85 * hush + 1.3 * live * pulse(beat, 1.04, 1.5, 1.95);
     const joint = rim - dent;
     const curve = dent ? `L6.258 6.258Q${11 - 1.8 * dent} 11 ${joint} ${rim}` : "";
     set(slash, { d: `M${2 + pull} ${2 + pull}${curve}L${22 - pull - .45 * dent} ${22 - pull + .5 * dent}` });
@@ -78,7 +78,7 @@ export const BellOff: Drawing = root => {
       d: `M${joint} ${rim}H${lip}a1 1 0 0 1-.74-1.673C4.59 ${rim - 3.044} 6 12.499 6 8a6 6 0 0 1 .258-1.742
         M8.668 3.01A6 6 0 0 1 18 8C18 10.687 ${18.77 + .6 * dent} ${12.653 + .4 * y * look} ${19.707 + .65 * dent} ${14.05 + y * look - 1.85 * hold - .6 * catchBell}`,
     });
-    const knock = live * pulse(beat, .14, .37, .74) + hush * pulse(click, .14, .33, .57);
+    const knock = live * (pulse(beat, .14, .37, .74) - .65 * pulse(beat, 1.26, 1.68, 2.14)) + hush * pulse(click, .14, .33, .57);
     const offset = (-1.65 * near - 1.65 * x + .78 * y) * look - .9 * drift - 3.5 * knock - 2 * hold - .9 * stop;
     strike(rim, offset, .14 * catchBell + .18 * hush);
   };
@@ -97,9 +97,10 @@ export const Camera: Drawing = root => {
     const kick = snap * (pulse(click, .09, .3, .51) - .68 * pulse(click, .51, .65, .9));
     const free = 1 - hold - snap;
     const aim = free * (1 - .45 * over);
-    const live = over * free * energy(t);
+    const live = over * free;
     const beat = t % 2.35;
-    const hunt = live * (pulse(beat, 0, .2, .44) - .66 * pulse(beat, .41, .53, .7) + .8 * pulse(beat, .67, .85, 1.21));
+    const hunt = live * (pulse(beat, 0, .2, .44) - .66 * pulse(beat, .41, .53, .7)
+      + .8 * pulse(beat, .67, .85, 1.21) - .78 * pulse(beat, 1.22, 1.74, 2.34));
     const pan = live * wave(t, 2.35);
     const dx = 2.55 * x * aim + 1.12 * pan;
     const dy = 1.55 * y * aim - .4 * near * free + .3 * hold - .22 * kick;
@@ -138,7 +139,7 @@ export const Sparkle: Drawing = root => {
     const sparks = (1 - hold) * pulse(click, .21, .47, .91);
     const free = 1 - hold - flash;
     const look = free * (1 - .48 * over);
-    const live = over * free * energy(t);
+    const live = over * free;
     const beat = t % 1.92;
     const tall = live * pulse(beat, 0, .17, .36);
     const wide = live * pulse(beat, .31, .51, .82);
@@ -192,7 +193,7 @@ export const Clock3: Drawing = root => {
     const tick = t - count * .56;
     const step = count + ramp(tick, .025, .205) + .085 * pulse(tick, .15, .22, .32);
     const follow = count + ramp(tick, .076, .245) + .06 * pulse(tick, .21, .28, .42);
-    const stretch = live * energy(t) * (pulse(tick, 0, .12, .24) - .52 * pulse(tick, .23, .32, .51));
+    const stretch = live * (pulse(tick, 0, .12, .24) - .52 * pulse(tick, .23, .32, .51));
     const wind = live * wave(t, 1.12);
     const hop = jump * pulse(click, 0, .26, .54);
     const squash = .135 * hold - .07 * stretch - .075 * hop + .12 * land;
@@ -227,7 +228,7 @@ export const History: Drawing = root => {
     const look = free * (1 - .8 * over);
     const live = free * over;
     const beat = t % 2.1;
-    const pull = live * energy(t) * (pulse(beat, 0, .33, .91) + .68 * pulse(beat, .91, 1.16, 1.66));
+    const pull = live * (pulse(beat, 0, .33, .91) + .68 * pulse(beat, .91, 1.16, 1.66));
     const drift = live * wave(t, 2.1);
     const kick = rewind * (1 - 1.35 * ramp(click, .26, .55) + .45 * ramp(click, .57, .81));
     const bend = near * look + 1.25 * pull - 1.4 * hold + 1.8 * kick;

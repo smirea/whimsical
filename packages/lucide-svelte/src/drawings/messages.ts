@@ -1,4 +1,4 @@
-import { energy, part, path, pose, pulse, ramp, set, wave, type Drawing } from "../runtime/art.js";
+import { part, path, pose, pulse, ramp, set, wave, type Drawing } from "../runtime/art.js";
 
 // The player's pressure lets go faster than some of these gestures unwind.
 // Carry that tension into the release so a playing loop can't flash between them.
@@ -19,17 +19,16 @@ export const Pencil: Drawing = root => {
     const beat = t % 2.15;
     const { hold, free, action: sign } = release(pressure, click, .14, .69);
     const live = free * over;
-    const power = energy(t);
     const dip = live * (ramp(beat, 0, .14) - ramp(beat, .68, 1.26)) + sign;
     const doodle = ramp(beat, .14, .65) - ramp(beat, .86, 1.27);
     const flourish = ramp(click, .055, .52) - ramp(click, .6, .93);
     const stroke = live * doodle + sign * flourish;
-    const lift = live * pulse(beat, .65, .93, 1.48) * power + sign * pulse(click, .52, .68, .98);
-    const float = live * power * wave(t, 1.075) * (1 - dip);
+    const lift = live * pulse(beat, .65, .93, 1.48) + sign * pulse(click, .52, .68, .98);
+    const float = live * wave(t, 1.075) * (1 - dip);
 
     // Split the S at each nib position before blending them, so taking
     // over mid-stroke doesn't retrace the curve.
-    const dx = (5.2 + 3 * power) * live * doodle + 9.9 * sign * flourish;
+    const dx = 8.2 * live * doodle + 9.9 * sign * flourish;
     const dy = live * curve(doodle) + sign * curve(flourish);
     set(ink, { d: `M1.6 20.5c${dx / 3} ${-5.4 * stroke} ${2 * dx / 3} ${stroke * (16.2 * stroke - 10.8)} ${dx} ${dy}` });
     pose(ink, { cx: 1.6, cy: 20.5, sx: ramp(stroke, 0, .11) });
@@ -66,7 +65,7 @@ export const Reply: Drawing = root => {
   return ({ near, x, y, over, t, hold: pressure, click }) => {
     const beat = t % 2.1;
     const { hold, free, action: whip } = release(pressure, click, .2, .54);
-    const live = over * free * energy(t);
+    const live = over * free;
     const wind = live * pulse(beat, 0, .28, .53);
     const dart = live * pulse(beat, .28, .51, .94) + whip * pulse(click, 0, .22, .56);
     const lash = whip * pulse(click, .09, .34, .61);
@@ -105,7 +104,7 @@ export const Trash2: Drawing = root => {
   return ({ near, x, y, over, t, hold: pressure, click, sleep }) => {
     const beat = t % 2.35;
     const { hold, free, action: eat } = release(pressure, click, .16, .66);
-    const live = free * over * energy(t);
+    const live = free * over;
     const snip = live * (pulse(beat, .06, .23, .37) + pulse(beat, .41, .55, .7));
     const pant = live * wave(t, 1.175);
     const gulp = eat * pulse(click, 0, .17, .4);
@@ -146,7 +145,7 @@ export const Copy: Drawing = root => {
   return ({ near, x, y, over, hold: pressure, t, click }) => {
     const beat = t % 2.25;
     const { hold, free, action: press } = release(pressure, click, .18, .69);
-    const live = free * over * energy(t);
+    const live = free * over;
     const fan = live * pulse(beat, .02, .27, .6);
     const slip = live * pulse(beat, .27, .59, 1.09);
     const flutter = live * wave(t, 1.125);
@@ -186,7 +185,7 @@ export const Mail: Drawing = root => {
   return ({ near, x, y, over, open, t, hold: pressure, click }) => {
     const beat = t % 2.52;
     const { hold, free, action: deliver } = release(pressure, click, .22, .68);
-    const live = free * over * energy(t);
+    const live = free * over;
     const peek = over * free * (ramp(beat, .08, .45) - ramp(beat, .91, 1.35));
     const tuck = live * (1 - open) * pulse(beat, .95, 1.52, 2.48);
     const bob = live * wave(t, 1.26);
@@ -228,7 +227,7 @@ export const Check: Drawing = root => {
     // The check often replaces Copy after activation. Lead with a short
     // downstroke even when this drawing never received the press.
     const { hold, free, action: write } = release(pressure, click, .14, .63);
-    const live = over * free * energy(t);
+    const live = over * free;
     const wind = hold + .61 * live * pulse(beat, 0, .17, .36) + write * pulse(click, 0, .14, .34) + .55 * sleep * free * (1 - near);
     const flick = live * pulse(beat, .17, .4, .78) + write * pulse(click, .12, .36, .61);
     const spring = live * pulse(beat, .44, .69, .99) + write * pulse(click, .37, .59, .88);

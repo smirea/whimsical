@@ -44,7 +44,7 @@ export function pulse(t: number, start: number, peak: number, end: number) {
   return t < peak ? ramp(t, start, peak) : 1 - ramp(t, peak, end);
 }
 
-/** Keep the loop alive at a quieter amplitude after the initial greeting. */
+/** Optional softening for ambient motion. Direct hover keeps its full range. */
 export function energy(t: number) {
   return 1 - .42 * ramp(t, 2.4, 4.2);
 }

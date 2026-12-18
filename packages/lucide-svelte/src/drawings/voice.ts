@@ -1,4 +1,4 @@
-import { energy, mix, part, path, pose, pulse, ramp, set, wave, type Drawing } from "../runtime/art.js";
+import { mix, part, path, pose, pulse, ramp, set, wave, type Drawing } from "../runtime/art.js";
 
 export const Headphones: Drawing = root => {
   const band = path(root, "");
@@ -14,7 +14,7 @@ export const Headphones: Drawing = root => {
     // Bass travels from one ear to the other. The centre of the band
     // follows a little later, even when the pointer has stopped moving.
     const beat = t % 1.64;
-    const live = free * over * mix(energy(t), .94, open);
+    const live = free * over * mix(1, .94, open);
     const together = open * (.5 - .5 * wave(t, .41, .25));
     const left = live * (together + (1 - open) * (pulse(beat, 0, .17, .38) + .55 * pulse(beat, .76, .9, 1.1)));
     const right = live * (together + (1 - open) * (pulse(beat, .32, .51, .76) + .6 * pulse(beat, .97, 1.12, 1.36)));
@@ -59,7 +59,7 @@ function microphone(muted: boolean): Drawing {
       const look = free * (1 - .72 * over);
       const listen = near * look;
       const beat = t % 1.74;
-      const live = over * free * mix(energy(t), 1, open);
+      const live = over * free;
       const breath = live * wave(t, 1.74);
       const voice = live * (pulse(beat, 0, .16, .4) + .68 * pulse(beat, .31, .44, .6)
         + .86 * pulse(beat, .62, .79, 1.12) + .45 * pulse(beat, 1.15, 1.27, 1.5));
@@ -130,7 +130,7 @@ export const PhoneOff: Drawing = root => {
     const look = free * (1 - .72 * over);
     const lift = near * look;
     const beat = t % 1.93;
-    const live = free * over * energy(t);
+    const live = free * over;
     const dip = live * (pulse(beat, .08, .42, .93) + .45 * pulse(beat, .86, 1.09, 1.54));
     const rock = live * wave(t, 1.93);
 
@@ -162,7 +162,7 @@ export const WifiOff: Drawing = root => {
     const look = free * (1 - .72 * over);
     const reach = near * look;
     const beat = t % 1.68;
-    const live = over * free * energy(t);
+    const live = over * free;
     const drift = live * wave(t, 1.68);
     const first = live * pulse(beat, 0, .17, .48) + send;
     const next = live * pulse(beat, .12, .33, .65) + .74 * send;
@@ -206,7 +206,7 @@ export const Square: Drawing = root => {
     const free = 1 - hold - strike - spring;
     const look = free * (1 - .72 * over);
     const beat = t % 1.78;
-    const live = over * free * energy(t);
+    const live = over * free;
     const rock = live * wave(t, 1.78);
     const lift = live * wave(t, 1.78, .25);
     const tap = live * (pulse(beat, 0, .2, .46) + .54 * pulse(beat, .49, .67, .9));

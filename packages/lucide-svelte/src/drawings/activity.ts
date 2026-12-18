@@ -1,4 +1,4 @@
-import { energy, mix, part, path, pose, pulse, ramp, set, wave, type Drawing } from "../runtime/art.js";
+import { mix, part, path, pose, pulse, ramp, set, wave, type Drawing } from "../runtime/art.js";
 
 export const CheckCircle2: Drawing = root => {
   const seal = path(root, "");
@@ -10,7 +10,7 @@ export const CheckCircle2: Drawing = root => {
     const echo = (1 - hold) * pulse(click, .43, .63, .93);
     const free = (1 - hold) * (1 - pulse(click, 0, .24, .86));
     const look = free * (1 - .74 * over);
-    const live = free * over * energy(t);
+    const live = free * over;
     const beat = t % 2.12;
     const dip = stamp + live * pulse(beat, 0, .19, .4);
     const flick = sign + live * pulse(beat, .17, .43, .76);
@@ -57,7 +57,7 @@ export const CirclePause: Drawing = root => {
     const free = (1 - hold) * (1 - pulse(click, 0, .3, .95));
     const look = free * (1 - .51 * over);
     const live = over * free;
-    const breath = live * energy(t) * wave(t, 1.22);
+    const breath = live * wave(t, 1.22);
     const beat = t % 2.44;
     const squash = hold - .56 * spring + .43 * nod + .26 * breath - .24 * near * free;
     set(rim, { rx: 10 + 1.09 * squash, ry: 10 - 1.72 * squash });
@@ -90,7 +90,7 @@ export const RefreshCw: Drawing = root => {
     const brake = (1 - hold) * pulse(click, .55, .75, 1);
     const free = (1 - hold) * (1 - pulse(click, 0, .3, .94));
     const look = free * (1 - .77 * over);
-    const live = free * over * energy(t);
+    const live = free * over;
     const beat = t % 2.18;
     const wind = live * (pulse(beat, 0, .24, .46) + open * pulse(beat, .93, 1.14, 1.36));
     const skip = live * (pulse(beat, .24, .53, 1.14) + open * pulse(beat, 1.14, 1.43, 2.04));
@@ -151,7 +151,7 @@ function transport(showBars: boolean): Drawing {
       const echo = (1 - fold) * pulse(click, .43, .65, .94);
       const free = (1 - fold) * (1 - pulse(click, .05, .35, .87));
       const look = free * (1 - .72 * over);
-      const live = free * over * energy(t);
+      const live = free * over;
       const ready = near * free;
       const dx = x * look, dy = y * look;
       pose(root, { y: .9 * hold - .6 * pop, sx: 1 - .1 * hold, sy: 1 - .21 * hold + .07 * pop });
@@ -222,7 +222,7 @@ export const LoaderCircle: Drawing = root => {
     const settle = (1 - hold) * pulse(click, .54, .75, 1);
     const free = (1 - hold) * (1 - pulse(click, 0, .31, .86));
     const look = free * (1 - .65 * over);
-    const live = free * over * energy(t);
+    const live = free * over;
     const skip = live * pulse(t % (2 * lap), .14, .39, .92);
     const aim = near * look;
     const sweep = mix(288 - 86 * chase, 304, hold * hold) - 16 * aim - 9 * skip + 7 * dart - 8 * tug + 9 * settle;

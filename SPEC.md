@@ -8,7 +8,7 @@ A good icon helps someone finish an action. A great one also rewards a second lo
 - **One idea per drawing.** Write its ordinary job and one sentence of personality. Find the part that can express that idea. The spring in Paperclip is the wire itself. The weight of the download arrow bends the tray.
 - **Meaning survives motion.** Resolve the gesture in the direction of the action. A plus must still read as add when pressed. A quiet microphone must never pretend to measure speech. Persistent state comes from the control.
 - **Let the next input win.** Approach, hover, pressure, release and application state can overlap. Blend from the current pose. A quick reversal, a cancelled tap or a slow network response must leave the right drawing behind.
-- **People own the pace.** Quiet at rest, curious nearby, most expressive on direct contact. A parked pointer gets a softer loop after the greeting. Let a selected item hold still. Use sustained motion for live controls and progress.
+- **People own the pace.** Quiet at rest, curious nearby, most expressive on direct contact. Keep the gesture alive while the pointer rests on the control. Let a selected item hold still. Use sustained motion for live controls and progress.
 - **Make the small size work first.** Test at 16–20 CSS pixels, at the smallest size in the product, and at 1× density. Enlargement is useful for seeing how a drawing works. It can also make a gesture look much more legible than it is.
 
 ## Interaction contract
@@ -17,7 +17,7 @@ A good icon helps someone finish an action. A great one also rewards a second lo
 | --- | --- |
 | Rest | Static SVG before JavaScript, then the live drawing in the same pose. No ambient loop. |
 | Approach | Measure from the centre. The outer radius is 69 CSS pixels plus the longer rendered dimension. At the icon edge the response reaches full strength. Follow direction as well as distance. |
-| Hover | The owning control is the target. Let the initial greeting flow into a seamless loop. Neighbours pay less attention once a specific control has the pointer. |
+| Hover | The owning control is the target. Keep looping at full strength without requiring pointer movement. Give the quieter beats a visible follow-through at button size. Neighbours pay less attention once a specific control has the pointer. |
 | Press | A distinct, sustainable pose. Pressure has a faster follower than hover and adds its own small zoom. |
 | Release | A 560 ms reply with an early payoff and a smaller settling beat. Keep the release on the owner through a glyph swap. A cancellation gets no reply. |
 | Active | An open picker or live signal remains engaged. A long-lived selection can use `active="selected"` to hold a still pose. Disabled controls ignore the pointer. |

@@ -1,4 +1,4 @@
-import { energy, mix, path, pose, pulse, ramp, set, wave, type Drawing } from "../runtime/art.js";
+import { mix, path, pose, pulse, ramp, set, wave, type Drawing } from "../runtime/art.js";
 
 // Both sheets have the same rounded diagonal crease. Its two ends stay
 // attached to the paper while the loose corner can curl independently.
@@ -22,7 +22,7 @@ export const File: Drawing = root => {
     const flutter = (1 - hold) * pulse(click, .53, .7, .97);
     const free = (1 - hold) * (1 - pulse(click, 0, .27, .78));
     const look = free * (1 - .68 * over);
-    const play = over * free * energy(t);
+    const play = over * free;
     const beat = t % 2.4;
     const flick = play * (pulse(beat, .16, .55, .86) + .55 * pulse(beat, .82, 1.02, 1.31));
     const ripple = play * wave(t, 1.2);
@@ -52,7 +52,7 @@ export const FileText: Drawing = root => {
     const stop = (1 - hold) * pulse(click, .28, .51, .8);
     const free = (1 - hold) * (1 - pulse(click, 0, .24, .9));
     const look = free * (1 - .7 * over);
-    const play = over * free * energy(t);
+    const play = over * free;
     const beat = t % 2.4;
     const returnKey = play * pulse(beat, .97, 1.14, 1.46);
     const roll = play * wave(t, 1.2);
@@ -76,7 +76,8 @@ export const FileText: Drawing = root => {
       const start = 8 + .4 * x * look + .3 * roll + .72 * i * hold - .5 * strike;
       const height = 9 + 4 * i + .86 * y * look + .45 * (1 - i) * hold - .72 * strike + .2 * settle;
       const delay = (1 - hold) * pulse(click, 0, .08, .14 + .1 * i);
-      const typed = length - (i ? 4.1 : 1.7) * type;
+      const revise = i === 2 ? 3.6 * play * pulse(beat, 1.36, 1.74, 2.29) : 0;
+      const typed = length - (i ? 4.1 : 1.7) * type - revise;
       const width = mix(typed, 1.5 + .54 * i, hold + .41 * i * delay) + (i ? 1.16 : 1.86) * strike - .72 * settle;
       return `M${start} ${height}h${width}`;
     }
@@ -96,7 +97,7 @@ export const CodeXml: Drawing = root => {
     const echo = (1 - hold) * pulse(click, .48, .68, .98);
     const free = (1 - hold) * (1 - pulse(click, 0, .23, .81));
     const look = free * (1 - .72 * over);
-    const play = over * free * energy(t);
+    const play = over * free;
     const beat = t % 2.1;
     const read = play * (pulse(beat, 0, .23, .49) - pulse(beat, .42, .66, .97));
     const scan = play * wave(t, 1.05);
@@ -154,7 +155,7 @@ export const Download: Drawing = root => {
     const land = (1 - hold) * pulse(click, .52, .69, .96);
     const free = (1 - hold) * (1 - pulse(click, 0, .28, .89));
     const look = free * (1 - .66 * over);
-    const play = over * free * energy(t);
+    const play = over * free;
     const beat = t % 2.4;
     const rise = play * (pulse(beat, 0, .22, .39) + .58 * pulse(beat, .52, .75, 1.09));
     const fall = play * pulse(beat, .25, .49, .72);
@@ -195,7 +196,7 @@ export const Share: Drawing = root => {
     const spring = (1 - hold) * pulse(click, .6, .78, 1);
     const free = (1 - hold) * (1 - pulse(click, 0, .29, .89));
     const look = free * (1 - .64 * over);
-    const play = over * free * energy(t);
+    const play = over * free;
     const beat = t % 2.25;
     const wind = play * pulse(beat, 0, .21, .4);
     const hop = play * pulse(beat, .21, .44, .77);

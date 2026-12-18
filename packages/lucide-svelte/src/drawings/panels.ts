@@ -1,4 +1,4 @@
-import { energy, mix, part, path, pose, pulse, ramp, set, wave, type Drawing } from "../runtime/art.js";
+import { mix, part, path, pose, pulse, ramp, set, wave, type Drawing } from "../runtime/art.js";
 
 // Carry the press through the first few frames as the player's pressure drops.
 // A second press can take the load back at any point during the stroke.
@@ -22,7 +22,7 @@ function panel(side: -1 | 1): Drawing {
       const idle = free * free;
       const look = idle * (1 - .7 * over);
       const beat = t % 2.25;
-      const play = idle * over * energy(t) * (1 - .18 * open);
+      const play = idle * over * (1 - .18 * open);
       const tug = play * (pulse(beat, 0, .19, .44) + .6 * pulse(beat, .52, .68, .91));
       const slide = play * (pulse(beat, .1, .32, .64) + .55 * pulse(beat, .6, .79, 1.14));
       const sway = play * wave(t, 1.125);
@@ -60,7 +60,7 @@ export const ChevronRight: Drawing = root => {
     const { load, stroke, free } = spring(hold, click, .22, .29, .64);
     const look = free * (1 - .72 * over);
     const beat = t % 1.98;
-    const play = over * free * energy(t) * (1 - .24 * open);
+    const play = over * free * (1 - .24 * open);
     const step = play * (pulse(beat, .04, .2, .43) + .66 * pulse(beat, .44, .58, .88));
     const sweep = play * (pulse(beat, .15, .31, .58) + .65 * pulse(beat, .54, .69, 1.03));
     const float = play * wave(t, .99);
@@ -84,7 +84,7 @@ export const ChevronDown: Drawing = root => {
     const { load, stroke, free } = spring(hold, click, .25, .32, .72);
     const look = free * (1 - .67 * over);
     const beat = t % 2.32;
-    const play = over * free * energy(t) * (1 - .42 * open);
+    const play = over * free * (1 - .42 * open);
     const nod = play * (pulse(beat, 0, .23, .52) + .6 * pulse(beat, .6, .78, 1.06));
     const follow = play * (pulse(beat, .11, .36, .69) + .6 * pulse(beat, .71, .91, 1.24));
     const drift = play * wave(t, 1.16);
@@ -113,7 +113,7 @@ export const ChevronsUpDown: Drawing = root => {
   return ({ near, x, y, over, open, t, hold, click }) => {
     const { load, stroke, free } = spring(hold, click, .26, .3, .67);
     const look = free * (1 - .63 * over);
-    const play = over * free * energy(t) * (1 - .32 * open);
+    const play = over * free * (1 - .32 * open);
     const beat = t % 2.26;
     const rock = play * wave(t, 1.13);
     const bounce = (1 - hold) * (pulse(click, .34, .54, .72) - .37 * pulse(click, .72, .82, .99));
@@ -148,7 +148,7 @@ function corners(side: -1 | 1): Drawing {
       const look = free * (1 - .64 * over);
       const along = (x - y) * .5 * look;
       const across = (x + y) * .5 * look;
-      const play = over * free * energy(t) * (1 - .32 * open);
+      const play = over * free * (1 - .32 * open);
       const beat = t % 2.28;
       const pull = near * look;
       const rebound = (1 - hold) * (pulse(click, .36, .54, .73) - .42 * pulse(click, .73, .83, .98));

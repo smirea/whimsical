@@ -1,4 +1,4 @@
-import { energy, mix, part, path, pose, pulse, ramp, set, wave, type Drawing, type Paint } from "../runtime/art.js";
+import { mix, part, path, pose, pulse, ramp, set, wave, type Drawing, type Paint } from "../runtime/art.js";
 
 // Bridge the player's pressure decay directly into the release. Otherwise a
 // frame of whatever the character was doing before the press can slip through.
@@ -19,7 +19,7 @@ export const Bot: Drawing = root => {
     const { hold, release: joy, free } = gesture(pressure, click, .21, .48, .88);
     const spring = (1 - hold) * (pulse(click, 0, .22, .43) - .5 * pulse(click, .43, .55, .7) + .2 * pulse(click, .7, .79, .95));
     const look = free * (1 - .65 * over);
-    const live = free * over * energy(t);
+    const live = free * over;
     const beat = t % 2.3;
     // Two quick fixations. The aerial takes a moment to catch up to the eyes.
     function scan(at: number) {
@@ -61,7 +61,7 @@ function portrait(root: SVGGElement, invite: boolean): Paint {
     const beat = t % 2.4;
     const { hold, release: reach, free } = gesture(pressure, click, .26, .43, .84);
     const hop = (1 - hold) * (pulse(click, 0, .22, .48) - .43 * pulse(click, .48, .61, .88));
-    const live = over * free * energy(t);
+    const live = over * free;
     const look = free * (1 - .65 * over);
     const sway = live * wave(t, 2.4);
     const nod = live * (pulse(beat, 0, .2, .41) + .66 * pulse(beat, .42, .59, .83));
@@ -128,7 +128,7 @@ export const MessageSquarePlus: Drawing = root => {
     const pop = (1 - hold) * (pulse(click, 0, .21, .46) - .48 * pulse(click, .46, .6, .9));
     const look = free * (1 - .65 * over);
     const beat = t % 2.15;
-    const live = free * over * energy(t);
+    const live = free * over;
     const dots = free * over * (ramp(beat, 0, .23) - ramp(beat, .89, 1.25));
     function sound(at: number) {
       return live * (pulse(at, .04, .22, .41) + .87 * pulse(at, .43, .61, .83));
@@ -177,11 +177,10 @@ export const SmilePlus: Drawing = root => {
     const beat = t % 2.15;
     const picker = open * free;
     const hover = over * free * (1 - open);
-    const play = hover * energy(t);
     const float = free * over * wave(t, 2.15 / 2);
     // Converge on the bouncing plus. Once the picker opens, track its choices.
-    const catchUp = play * (ramp(beat, .07, .26) - ramp(beat, .72, 1.07));
-    const bounce = play * (pulse(beat, 0, .18, .4) + .72 * pulse(beat, .4, .57, .84));
+    const catchUp = hover * (ramp(beat, .07, .26) - ramp(beat, .72, 1.07));
+    const bounce = hover * (pulse(beat, 0, .18, .4) + .72 * pulse(beat, .4, .57, .84));
     const stare = .36 * hover + .64 * catchUp;
     const look = free - .87 * hover;
     const blink = free * over * pulse(beat, 1.44, 1.54, 1.65);
@@ -227,28 +226,33 @@ export const Building2: Drawing = root => {
 
   return ({ near, x, y, over, hold: pressure, t, click }) => {
     const { hold, release: welcome, free } = gesture(pressure, click, .23, .52, .95);
-    const live = free * over * energy(t);
+    const live = free * over;
     const look = free * (1 - .68 * over);
     const beat = t % 2.55;
     function rise(at: number) {
       return (1 - hold) * (pulse(at, 0, .19, .41) - .42 * pulse(at, .41, .54, .76));
     }
     const sway = .65 * live * wave(t, 1.275);
-    const top = 3 + 1.92 * y * look + 2.75 * hold - 1.5 * rise(click) - 1.27 * live * pulse(beat, .24, .56, .91);
-    const left = 10 + (3.25 * x + 1.3 * y) * look + 2.82 * hold - 3.9 * rise(click - .09) - 3.45 * live * pulse(beat, 0, .23, .65) + sway;
-    const right = 7 + (-2.4 * x + 1.3 * y) * look + 3.56 * hold - 2.62 * rise(click - .2) - 2.62 * live * pulse(beat, .19, .43, .91) - sway;
+    // The roofs dip back in reverse order as the lights go out.
+    const top = 3 + 1.92 * y * look + 2.75 * hold - 1.5 * rise(click)
+      + live * (1.42 * pulse(beat, 1.26, 1.72, 2.18) - 1.27 * pulse(beat, .24, .56, .91));
+    const left = 10 + (3.25 * x + 1.3 * y) * look + 2.82 * hold - 3.9 * rise(click - .09) + sway
+      + live * (2.75 * pulse(beat, 1.68, 2.11, 2.55) - 3.45 * pulse(beat, 0, .23, .65));
+    const right = 7 + (-2.4 * x + 1.3 * y) * look + 3.56 * hold - 2.62 * rise(click - .2) - sway
+      + live * (2.45 * pulse(beat, .93, 1.37, 1.95) - 2.62 * pulse(beat, .19, .43, .91));
     set(tower, { d: `M6 21 V${top + 2} a2 2 0 0 1 2-2 h8 a2 2 0 0 1 2 2 V21` });
 
     // The slots divide into pairs of lit windows, one floor at a time.
     function floor(level: number, delay: number) {
-      const on = free * over * (ramp(beat, delay, delay + .2) - ramp(beat, 1.15 + delay, 1.49 + delay)) + welcome;
+      const nightOwl = level === 8 ? .82 * pulse(beat, 1.85, 2.15, 2.53) : 0;
+      const on = live * (ramp(beat, delay, delay + .2) - ramp(beat, 1.15 + delay, 1.49 + delay) + nightOwl) + welcome;
       const center = 12 + 1.16 * x * look;
       const row = level + (top - 3) * (level === 8 ? .75 : .5);
       return `M${center - 2} ${row} l${2 - 2 * on} ${-on} M${center + 2} ${row} l${2 * on - 2} ${-on}`;
     }
     set(windows, { d: floor(8, .32) + floor(12, .04) });
 
-    const enter = welcome + free * over * (ramp(beat, .54, .85) - ramp(beat, 1.68, 2.14));
+    const enter = welcome + live * (ramp(beat, .54, .85) - ramp(beat, 1.68, 2.14));
     const gap = 2.83 * enter;
     const width = 2 + .83 * enter + .33 * near * look - .52 * hold;
     const lintel = 18 + .28 * (top - 3) - .32 * enter;
