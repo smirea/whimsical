@@ -18,7 +18,7 @@ bun add @whimsical-icons/lucide-svelte
 {#if open}<div>👋 🥰 🌱</div>{/if}
 ```
 
-For a supported icon, switch its named import from `@lucide/svelte` and keep the surrounding control. The package exports the 57 drawings in the gallery, their current Lucide names, and the `SmileIcon` and `LucideSmile` naming forms. Import other icons from Lucide until their animations are ready.
+For a supported icon, switch its named import from `@lucide/svelte` and keep the surrounding control. The package exports the 57 drawings in the gallery, their Lucide aliases, and the `SmileIcon` and `LucideSmile` naming forms. For example, `Smile` and `FaceSlightlySmiling` point to the same component. Import other icons from Lucide until their animations are ready.
 
 ## Styling and input
 
@@ -27,6 +27,12 @@ For a supported icon, switch its named import from `@lucide/svelte` and keep the
 - A tap leaves a short afterglow. Nearby icons glance over and a touch scroll sends a gentle reaction along the reading line. System reduced motion preserves meaningful still poses.
 - Buttons, links, labels, summaries and common ARIA controls are detected automatically. Use `data-icon-control` for another host, `data-icon-menu` on a custom popover, or `data-icon-drop` around an active file drop target.
 - `aria-expanded` and `aria-pressed` keep the icon engaged. Set `active` for a live signal, `active="selected"` for a persistent still, `busy` on a progress indicator, or `animate={false}` for plain Lucide artwork. Keep the host mounted when swapping icons so the release carries across.
+
+```svelte
+<button aria-label={paused ? "Resume" : "Pause"} onclick={() => paused = !paused}>
+  {#if paused}<Play />{:else}<Pause />{/if}
+</button>
+```
 
 ## Tuning
 

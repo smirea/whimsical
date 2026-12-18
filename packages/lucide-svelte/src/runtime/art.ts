@@ -64,7 +64,7 @@ export function set(node: SVGElement, attrs: Attributes) {
 }
 
 export function part<K extends keyof SVGElementTagNameMap>(parent: SVGElement, tag: K, attrs?: Attributes) {
-  const node = document.createElementNS("http://www.w3.org/2000/svg", tag);
+  const node = parent.ownerDocument.createElementNS("http://www.w3.org/2000/svg", tag);
   if (attrs) set(node, attrs);
   parent.append(node);
   return node;

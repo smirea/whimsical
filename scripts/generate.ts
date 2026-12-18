@@ -1,16 +1,28 @@
 import { mkdir, readdir, unlink } from "node:fs/promises";
 import { join, resolve } from "node:path";
+import * as catalog from "lucide-static";
 
 const dir = resolve(import.meta.dir, "../packages/lucide-svelte/src");
 const generated = join(dir, "generated");
 const upstream = await Bun.file(new URL(import.meta.resolve("lucide-static/icon-nodes.json"))).json() as
   Record<string, [string, Record<string, string>][]>;
-const renamed: Record<string, string> = {
-  Building2: "BuildingComplex", CheckCircle2: "CircleCheck", History: "RotateCcwClock",
-  Smile: "FaceSlightlySmiling", SmilePlus: "FaceSlightlySmilingPlus", Trash2: "Trash",
-};
+// Lucide ships historical names pointing at the same canonical SVG. Resolve
+// those aliases once, at build time, so they never create duplicate drawings.
+const byName = new Map<string, string>();
+const byIcon = new Map<string, string[]>();
+for (const [name, svg] of Object.entries(catalog)) {
+  if (name === "default") continue;
+  const id = svg.match(/class="lucide lucide-([a-z0-9-]+)"/)?.[1];
+  if (!id || !upstream[id]) throw new Error(`Cannot match Lucide export ${name} to its SVG.`);
+  byName.set(name, id);
+  const aliases = byIcon.get(id) ?? [];
+  aliases.push(name);
+  byIcon.set(id, aliases);
+}
+if (byIcon.size !== Object.keys(upstream).length) throw new Error("Incomplete upstream Lucide index.");
 
-const kebab = (name: string) => name.replace(/([a-z])([A-Z0-9])/g, "$1-$2").toLowerCase();
+const kebab = (name: string) => name.replace(/([A-Z])([A-Z][a-z])/g, "$1-$2")
+  .replace(/([a-z])([A-Z0-9])/g, "$1-$2").replace(/(\d)([A-Z])/g, "$1-$2").toLowerCase();
 
 function markup(icon: string) {
   const nodes = upstream[icon];
@@ -32,6 +44,7 @@ function markup(icon: string) {
 const entries = new Map<string, string>();
 const exports: string[] = [];
 const drawings: string[] = [];
+const ready = new Map<string, string>();
 for (const file of (await readdir(join(dir, "drawings"))).sort()) {
   if (!/^[\w-]+\.ts$/.test(file)) continue;
   const family = file.slice(0, -3);
@@ -42,9 +55,11 @@ for (const file of (await readdir(join(dir, "drawings"))).sort()) {
     if (!/^[A-Z]\w*$/.test(name) || typeof parts[name] !== "function" || entries.has(name + ".svelte")) {
       throw new Error(`Invalid or duplicate drawing ${file}#${name}`);
     }
-    const aliases = [name, ...(renamed[name] ? [renamed[name]] : [])];
-    const classes = aliases.map(n => "lucide-" + kebab(n)).join(" ");
-    const icon = kebab(renamed[name] ?? name);
+    const icon = byName.get(name);
+    if (!icon || ready.has(icon)) throw new Error(`Unknown or repeated Lucide drawing ${file}#${name}`);
+    ready.set(icon, name);
+    const aliases = byIcon.get(icon)!;
+    const classes = [...new Set([icon, ...aliases.map(kebab)])].map(id => "lucide-" + id).join(" ");
     entries.set(name + ".svelte", `<script lang="ts">
   import Glyph from "../Glyph.svelte";
   import type { LucideProps } from "../types.js";
@@ -63,6 +78,18 @@ ${markup(icon)}
   }
 }
 
+if (process.argv.includes("--inventory")) {
+  const pending = Object.keys(upstream).sort().filter(id => !ready.has(id))
+    .map(id => ({ id, exports: byIcon.get(id) }));
+  if (process.argv.includes("--json")) {
+    console.log(JSON.stringify({ ready: Object.fromEntries(ready), pending }, null, 2));
+  } else {
+    console.log(`${ready.size} reviewed, ${pending.length} pending out of ${byIcon.size} Lucide drawings. Aliases count once.`);
+    console.log("Next unprocessed names:", pending.slice(0, 6).map(p => p.id).join(", "));
+    console.log("Use bun run inventory --json to inspect the whole queue. No files were changed.");
+  }
+  process.exit(0);
+}
 console.log(`Building ${entries.size} live icons from ${drawings.length} drawing modules.`);
 entries.set("index.ts", exports.sort().join("\n") + "\n");
 entries.set("drawings.ts", drawings.join("\n") + "\n");
