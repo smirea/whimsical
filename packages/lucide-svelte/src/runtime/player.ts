@@ -273,7 +273,8 @@ function createPlayer() {
         const within = Math.abs(dx) < reach && Math.abs(dy) < reach;
         const distance = within || over ? Math.hypot(dx, dy) : Infinity;
         let near = hit && within ? proximity(distance, size, settings.reach, settings.curve) : 0;
-        if (!over && (hovered || touching)) near *= touching ? .6 : .42;
+        // Mouse and pen proximity must stay continuous across control edges.
+        if (touching && !over) near *= .6;
         if (passing && reach > 0) {
           // A finger lifts when kinetic scrolling starts. Let passing icons
           // glance up along a narrow band through that same reading position.

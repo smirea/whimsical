@@ -44,7 +44,7 @@ import { configure } from "@whimsical-icons/lucide-svelte";
 configure({ reach: 69, curve: "ease-out", tempo: 1, motion: "system" });
 ```
 
-The reaction starts at a center distance of `reach + max(width, height)` in CSS pixels. It reaches full strength at the icon edge. The default curve is `3p / (1 + 2p)`. Alternatives are `"linear"`, `"smooth"` or a cubic Bézier tuple `[x1, y1, x2, y2]` with each coordinate between 0 and 1. Tempo ranges from 0.25 to 3. Set `motion: "reduced"` for still poses.
+The reaction starts at a center distance of `reach + max(width, height)` in CSS pixels. It reaches full strength at the icon edge. Nearby icons keep following the same curve when the pointer hovers over another button. The default curve is `3p / (1 + 2p)`. Alternatives are `"linear"`, `"smooth"` or a cubic Bézier tuple `[x1, y1, x2, y2]` with each coordinate between 0 and 1. Tempo ranges from 0.25 to 3. Set `motion: "reduced"` for still poses.
 
 For a send triggered by the keyboard outside the button, import `celebrate` from `@whimsical-icons/lucide-svelte/runtime` and call `celebrate(button)` once. Ordinary clicks already do this. The same entry point exposes the shared player and drawing helpers for custom artwork. Raw drawing functions are available by name from `@whimsical-icons/lucide-svelte/drawings`.
 

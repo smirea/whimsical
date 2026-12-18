@@ -3,7 +3,7 @@
 import assert from "node:assert/strict";
 import { parseHTML } from "linkedom";
 import * as drawings from "../packages/lucide-svelte/src/drawings.ts";
-import { attend, configure, part, pose, register, rest, zoom, type Pose } from "../packages/lucide-svelte/src/runtime.ts";
+import { attend, configure, part, pose, proximity, register, rest, zoom, type Pose } from "../packages/lucide-svelte/src/runtime.ts";
 
 const { window, document } = parseHTML("<!doctype html><html><body></body></html>");
 const entries: { target: Element; isIntersecting: boolean; boundingClientRect: DOMRect }[] = [];
@@ -41,6 +41,8 @@ function settle() {
 
 const columns = 10;
 const pitch = 60;
+const size = 28;
+const inset = (pitch - size) / 2;
 const gallery = document.body;
 const controls: HTMLButtonElement[] = [];
 const cleanup: (() => void)[] = [];
@@ -57,7 +59,7 @@ for (let i = 0; i < visible + offscreen; i++) {
   button.append(node);
   gallery.append(button);
   controls.push(button);
-  const rect = { left: i % columns * pitch + 16, top: Math.floor(i / columns) * pitch + 16, width: 28, height: 28 } as DOMRect;
+  const rect = { left: i % columns * pitch + inset, top: Math.floor(i / columns) * pitch + inset, width: size, height: size } as DOMRect;
   node.getBoundingClientRect = () => { reads++; return rect; };
   button.getBoundingClientRect = () => rect;
   entries.push({ target: node, isIntersecting: i < visible, boundingClientRect: rect });
@@ -87,6 +89,10 @@ input("pointermove", 30, 30);
 for (let i = 0; i < 60; i++) advance();
 assert.equal(states[0].over, 1);
 assert(states[1].near > 0 && states[1].near < 1);
+assert.equal(states[1].near, proximity(pitch, size), "Hovering a control must preserve its neighbour's full proximity response");
+assert.equal(states[1].x, -states[1].near, "The neighbour should look toward the pointer");
+assert.equal(states[columns + 1].near, proximity(Math.hypot(pitch, pitch), size), "Diagonal neighbours use the same curve");
+assert.equal(states[1].over, 0, "Proximity alone must not start a hover loop");
 paints = reads = 0;
 const hoverStart = states[0].t;
 const parkedFrames = 12 * 60;

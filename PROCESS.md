@@ -28,7 +28,7 @@ Start a new family with three contrasting trials. The original pilots were [Smil
 ## Review each result
 
 - Compare rest directly with the pinned Lucide SVG. Look at 12, 16, 18, 24, 32 and 64 px, thin and thick strokes, and both themes. Check the negative space between strokes.
-- Move in slowly from four directions. Look for a readable early reaction, a stronger close pose, smooth exits and no jump when hover takes over. Fly across a crowded row and park for twelve seconds. Watch the whole cycle at button size. The final beats should be as legible as the first. Select Hover in the inspector to study the loop in isolation.
+- Move in slowly from four directions. Look for a readable early reaction, a stronger close pose, smooth exits and no jump when hover takes over. Cross a button edge slowly and watch the surrounding icons for a sudden change in gaze or expression. Fly across a crowded row and park for twelve seconds. Watch the whole cycle at button size. The final beats should be as legible as the first. Select Hover in the inspector to study the loop in isolation.
 - Compare press with release. Try a brief tap, a long hold, five quick clicks, drag away, cancel, switch tabs and return. Confirm that a glyph never becomes another command.
 - Test a real button with its actual accessible name, focus, Enter, Space and reduced motion. Try touch contact, a nearby tap and a scroll that cancels the press. Check the control after it has been disabled, replaced or removed. For asynchronous changes test both immediate and delayed replies.
 - Record the verdict, specific frames to change, fixes and anything still unverified. Automated checks can catch invalid geometry and indistinguishable silhouettes. They cannot tell whether the motion feels right.

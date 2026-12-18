@@ -17,7 +17,7 @@ A good icon helps someone finish an action. A great one also rewards a second lo
 | --- | --- |
 | Rest | Static SVG before JavaScript, then the live drawing in the same pose. No ambient loop. |
 | Approach | Measure from the centre. The outer radius is 69 CSS pixels plus the longer rendered dimension. At the icon edge the response reaches full strength. Follow direction as well as distance. |
-| Hover | The owning control is the target. Keep looping at full strength without requiring pointer movement. Give the quieter beats a visible follow-through at button size. Neighbours pay less attention once a specific control has the pointer. |
+| Hover | The owning control is the target. Keep looping at full strength without requiring pointer movement. Give the quieter beats a visible follow-through at button size. Nearby icons keep tracking the pointer on the same proximity curve across button edges and gaps. |
 | Press | A distinct, sustainable pose. Pressure has a faster follower than hover and adds its own small zoom. |
 | Release | A 560 ms reply with an early payoff and a smaller settling beat. Keep the release on the owner through a glyph swap. A cancellation gets no reply. |
 | Active | An open picker or live signal remains engaged. A long-lived selection can use `active="selected"` to hold a still pose. Disabled controls ignore the pointer. |
