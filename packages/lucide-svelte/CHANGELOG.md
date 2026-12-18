@@ -1,5 +1,11 @@
 # @whimsical-icons/lucide-svelte
 
+## 0.1.2
+
+### Patch Changes
+
+- c5ae377: Nearby icons keep following the mouse or pen at full proximity strength while another control is hovered. Crossing between buttons and gaps no longer causes a jump in expression.
+
 ## 0.1.1
 
 ### Patch Changes
