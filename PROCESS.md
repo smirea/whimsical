@@ -18,6 +18,13 @@ The cast works the night shift at a little message office. Someone approaches th
 4. Stage the same encounter for everyone. Approach gives away the want. Hover plays the private habit, including a quieter beat with a detail still moving. Press stores effort. Release does the job early, then lets the habit slip back in. Persistent states tell the truth about the control.
 5. Start with the original ink. Make a second take with roughly 25% more contrast at the most expressive moment of a quiet object. Change the relationship between parts, never the shared player speed or zoom to favour one drawing. Try removing each accent at actual size. Keep at most one or two if the intention really disappears without them.
 
+### Lessons from the five trials
+
+- **Find the indispensable line.** Cover parts of the rest drawing at its smallest size. The outer arc across the diagonal in WifiOff carries most of the fan. Taking it away leaves a comb. Bend or foreshorten that arc and keep the slash intact. Bell, on the other hand, can lose the sound marks and still ring.
+- **Give the quiet beat a visible detail.** Hold a pose long enough for the joke to land, then let a part give it away. Check roughly 0.75–1 px of travel in that detail at 1× density. At 11 px even two viewBox units barely clear that threshold. Partial opacity on very short strokes can look like a smudge.
+- **Scrub in both directions.** Use the pose and local clock directly. Remembering a time from the previous paint made Mail show two different pictures at the same scrub position. Check the same frame after a seek and after skipped samples. Keep directional input available during hover where the character is still paying attention.
+- **Test the way back.** Compare activation and deactivation under the same pressure. Sample the real change in `open`, `sleep` or `swap` during release. Test close without a click on the trigger as well. The user may close a panel with Escape or get a reply on another device.
+
 ## Calibrate before expanding
 
 Use five contrasting trials. WifiOff tests a broken signal at 11 px, Bell tests weight and delayed response, Ellipsis has only three dots, Mail has to open and close cleanly, and Smile sets the bar for facial acting. Preserve the beats that already work.

@@ -152,48 +152,71 @@ export const PhoneOff: Drawing = root => {
 
 export const WifiOff: Drawing = root => {
   const signal = path(root, "");
-  const bar = path(root, "");
+  const far = [path(root, ""), path(root, "")];
+  const bar = path(root, "M2 2L22 22");
 
   return ({ near, x, y, over, t, hold, click }) => {
-    const send = (1 - hold) * pulse(click, 0, .2, .44);
-    const cut = (1 - hold) * pulse(click, .17, .4, .75);
-    const echo = (1 - hold) * pulse(click, .42, .63, .93);
-    const free = (1 - hold) * (1 - ramp(click, 0, .2) + ramp(click, .4, .87));
-    const look = free * (1 - .72 * over);
-    const reach = near * look;
     const beat = t % 1.68;
+    const released = (1 - hold) * (ramp(click, 0, .16) - ramp(click, .71, 1));
+    const free = 1 - hold - released;
     const live = over * free;
-    const drift = live * wave(t, 1.68);
-    const first = live * pulse(beat, 0, .17, .48) + send;
-    const next = live * pulse(beat, .12, .33, .65) + .74 * send;
-    const last = live * pulse(beat, .26, .52, .88) + send;
-    const lost = live * pulse(beat, .51, .76, 1.23) + cut;
-    pose(root, { turn: 9 * x * look + 3 * drift + 4 * cut - 2 * echo, y: 1.45 * y * look + .78 * hold });
+    const look = free * (1 - .8 * over);
+    const reach = near * look;
+    const wind = live * pulse(beat, 0, .21, .39);
+    const shout = released * pulse(click, 0, .18, .39);
+    const hit = live * pulse(beat, .46, .55, .71) + released * pulse(click, .17, .33, .5);
+    const peek = live * (ramp(beat, .57, .76) - ramp(beat, 1.02, 1.29));
+    const sag = live * pulse(beat, 1.02, 1.34, 1.68);
+    const echo = released * pulse(click, .44, .59, .74);
 
-    // All three wave fronts radiate from the dot. Intersect the outer
-    // two with the diagonal so the break travels with the signal.
-    function arc(r: number, from: number, to: number) {
-      const point = (angle: number) => `${12 + r * Math.sin(angle)} ${20 - r * Math.cos(angle)}`;
-      return `M${point(from)}A${r} ${r} 0 0 1 ${point(to)}`;
+    // The dot digs in first. On a tap all three rings leave together.
+    const heel = live * pulse(beat, 0, .13, .3);
+    const first = live * pulse(beat, .18, .31, .47) + shout;
+    const next = live * pulse(beat, .26, .39, .55) + shout;
+    const last = live * pulse(beat, .34, .47, .64) + shout;
+    const crane = live * pulse(beat, .72, .91, 1.1);
+    const gather = wind + hold;
+    const lean = .32 * x * look - .14 * wind + .25 * peek - .14 * sag;
+    const cx = 12 - 3 * x * look - 2.65 * peek + 1.25 * wind + .75 * sag - .9 * echo;
+    const cy = 20 + .65 * reach + 1.45 * y * look + .85 * heel - 1.25 * peek - .35 * first + 1.2 * sag + .6 * hold;
+    const shake = live * wave(beat - .46, .125) + released * wave(click - .17, .16);
+    const shift = .6 * Math.max(0, x - y) * look + hit * (.6 + .6 * shake) - .55 * hold;
+    pose(bar, { x: shift, y: -shift });
+
+    // The near ends run into the branch as it recoils.
+    const distance = (cy - cx + 2 * shift) / Math.SQRT2;
+    const gap = 1.1 * (reach + live + released) + 2 * hold;
+    function ring(r: number, half: number) {
+      // Ease through tangency so the inner tip doesn't snap past the slash.
+      const cut = (distance - gap) / r;
+      const edge = Math.asin(Math.min(.95, cut)) - Math.PI / 4 + .32 * ramp(cut, .95, 1.06);
+      const end = Math.min(lean + half, edge);
+      const limit = Math.asin(Math.max(-1, (1.1 - cx) / r));
+      const start = Math.max(limit, Math.min(lean - half, end - 3.5 / r));
+      const point = (angle: number) => `${cx + r * Math.sin(angle)} ${cy - r * Math.cos(angle)}`;
+      return `M${point(start)}A${r} ${r} 0 0 1 ${point(end)}`;
     }
-    function broken(r: number, width: number) {
-      const gap = 4 * Math.SQRT2;
-      const left = Math.PI / 4 - Math.acos(gap / r);
-      const right = Math.PI / 4 - Math.acos(Math.min(.965, (gap + 4) / r));
-      const half = Math.asin(width / r);
-      return arc(r, -half, left) + arc(r, right, mix(half, right + .19, lost));
-    }
-    const span = 10 - 1.85 * reach - 2.6 * hold - .5 * cut - .66 * echo - 1.2 * last;
-    const inner = Math.asin(.7) + .32 * reach + .39 * first - .13 * hold + .24 * echo;
-    const middle = 10 + 1.25 * reach + 1.5 * next - .9 * hold - .6 * lost + .45 * drift;
-    const outer = 15 + 2 * reach + 2.5 * last - 1.8 * hold - .74 * lost + 1.2 * echo + .72 * drift;
     set(signal, {
-      d: `M12 20h.01v${1.35 * first + .95 * reach + 1.1 * cut}`
-        + arc(5 + .55 * first - .38 * hold - .25 * lost, -inner, inner)
-        + broken(middle, 7 + 1.2 * reach + 1.15 * next - .85 * hold + .66 * echo)
-        + broken(outer, 10 + 1.1 * reach + 1.52 * last - 2 * hold - .74 * lost),
+      d: `M${cx} ${cy}h.01v${1.3 * heel + .9 * reach + 1.9 * peek + hit}`
+        + ring(5 + .8 * first - .5 * gather, Math.asin(.7) + .26 * reach + .38 * first - .13 * hold)
+        + ring(10 + 1.45 * reach + 1.75 * next - gather - .85 * sag, Math.asin(.7) + .18 * next + .13 * live)
+        + ring(15 + 1.35 * reach + 1.65 * last - 2 * gather - 1.6 * hit - 1.65 * sag + echo,
+          Math.asin(2 / 3) + .12 * last + .1 * live),
     });
-    set(bar, { d: `M${12 - span} ${12 - span}l${2 * span} ${2 * span}` });
+
+    // The far ends hinge at the cut. The crown lifts again to listen.
+    const tip = (2.6 * y - 2.65 * x) * look;
+    const lift = tip - 1.75 * peek - 1.85 * crane + 3.2 * sag;
+    function farArc(i: number, r: number, start: number, height: number, width: number, fall: number) {
+      const left = Math.max(start + shift, height + 3.5 + 2 * shift);
+      const restSquared = i === 0 ? 2.008 ** 2 + 1.524 ** 2 : 11.288 ** 2 + 3.765 ** 2;
+      const span = Math.min(width, 22.9 - left, Math.sqrt(restSquared - fall * fall));
+      set(far[i], { d: `M${left} ${height}a${r} ${r} 0 0 1 ${span} ${fall}` });
+    }
+    farArc(0, 10, 16.992, 11.335 + .6 * lift + gather - 1.65 * next - echo,
+      2.008 - 1.6 * hit - hold, 1.524 - hit - .6 * hold);
+    farArc(1, 15, 10.712, 5.055 + .45 * lift + 2 * gather - 1.7 * last + 2 * hit - echo,
+      11.288 - 2 * gather - 2.4 * hit, 3.765 + .55 * lift - 1.75 * hit - echo);
   };
 };
 

@@ -10,41 +10,39 @@ function clapper(root: SVGGElement) {
 export const Bell: Drawing = root => {
   const shell = part(root, "path");
   const strike = clapper(root);
-  const echo = part(root, "path");
 
   return ({ near, x, y, over, hold, t, click }) => {
-    const peal = (1 - hold) * (ramp(click, 0, .16) - ramp(click, .54, .97));
+    const peal = (1 - hold) * (ramp(click, 0, .16) - ramp(click, .87, 1));
     const free = 1 - hold - peal;
-    const look = free * (1 - .74 * over);
+    const look = free * (1 - .78 * over);
     const ring = free * over;
     const beat = t % 2.4;
-    const strength = .25 + .75 * pulse(beat, 0, .18, 1.35);
-    const swing = ring * strength * wave(t, .8);
-    const lag = ring * strength * wave(t, .8, -.18);
+    const swing = (b: number) => -8 * pulse(b, 0, .14, .26)
+      + 19 * pulse(b, .14, .36, .54) - 16 * pulse(b, .54, .72, .96);
+    const pride = ramp(beat, .76, 1) - ramp(beat, 1.7, 1.97);
+    const hitch = pulse(beat, 1.64, 1.81, 2.01);
+    const breath = 1 - ramp(beat, 0, .35) + ramp(beat, 2, 2.4);
+    const tick = 5 * pulse(beat, 1, 1.17, 1.36) - 4.25 * pulse(beat, 1.34, 1.53, 1.74);
 
-    // The crown stays hung. The clapper is still travelling when the skirt reverses.
-    const throwBell = peal * (1 - 1.76 * ramp(click, .18, .46) + 1.24 * ramp(click, .47, .73));
-    const trail = peal * (-1 + 1.8 * ramp(click, .15, .36) - 1.32 * ramp(click, .39, .63));
-    const tilt = 10 * x * look + 12 * swing - 13 * hold + 16 * throwBell;
-    const offset = -2.6 * x * look + 3.6 * (lag - swing) + 3.4 * hold + 3.95 * trail;
-    const flare = near * look - .56 * y * look + .72 * Math.abs(swing) - 1.65 * hold + .85 * peal;
-    const rim = 17 - 1.25 * near * look + .82 * y * look - 2.4 * hold - .65 * peal;
-    const bow = 1.7 * near * look + .85 * ring - 2.2 * hold + 1.5 * peal;
-    pose(root, { cy: 2, y: .84 * y * look + 1.5 * hold - .45 * peal, turn: -tilt });
+    // The shell has already stopped when the clapper gives it away.
+    const toss = 20 - 34 * ramp(click, .17, .39) + 22 * ramp(click, .39, .57) - 8 * ramp(click, .57, .72);
+    const trail = -4 + 8 * ramp(click, .17, .32) - 7 * ramp(click, .39, .52)
+      + 3 * ramp(click, .58, .71) + 5.4 * (ramp(click, .71, .815) - ramp(click, .89, 1));
+    const tilt = 15 * x * look + ring * (swing(beat) + 6 * pride) - 13 * hold + peal * toss;
+    const offset = -3.6 * x * look + ring * (.23 * (swing(beat - .11) - swing(beat)) + tick)
+      + 3.7 * hold + peal * trail;
+    const flare = (.65 * near + 1.35 * y) * look + ring * (pride + .06 * Math.abs(swing(beat - .07)))
+      - 1.65 * hold + peal * pulse(click, .13, .29, .67);
+    const rim = 17 - (1.35 * near + .65 * y) * look - ring * (1.25 * hitch + 1.8 * breath)
+      - 2.4 * hold - .85 * peal;
+    const bow = 1.5 * near * look + .85 * ring - 2.2 * hold + peal;
+    pose(root, { cy: 2, y: -.7 * y * look + 1.5 * hold + ring * (.25 * pride - 1.55 * hitch), turn: -tilt });
     set(shell, {
       d: `M${3.262 - flare} ${rim - 1.674}a1 1 0 0 0 .738 1.674Q12 ${rim + bow} ${20 + flare} ${rim}
         a1 1 0 0 0 .74-1.673C${19.41 + flare} ${rim - 3.044} 18 12.499 18 8A6 6 0 0 0 6 8
         C6 12.499 ${4.589 - flare} ${rim - 3.044} ${3.262 - flare} ${rim - 1.674}Z`,
     });
-    strike(rim + .5 * bow, offset, -.65 * hold - .3 * swing);
-
-    // Each knock sends a short arc out from the side that was struck.
-    const sound = ring * (pulse(beat, .19, .34, .55) - .8 * pulse(beat, .59, .74, .95))
-      + peal * (pulse(click, .16, .32, .48) - .8 * pulse(click, .48, .63, .82));
-    const side = Math.sign(sound);
-    const reach = Math.abs(sound);
-    const edge = 12 + side * (9 + .7 * reach);
-    set(echo, { d: `M${edge} ${8 - 2.8 * reach}q${1.9 * sound} ${2.8 * reach} 0 ${5.6 * reach}`, "stroke-width": 1.8 * reach });
+    strike(rim + .5 * bow, offset, -.4 * y * look - .55 * hold - .09 * Math.abs(offset));
   };
 };
 

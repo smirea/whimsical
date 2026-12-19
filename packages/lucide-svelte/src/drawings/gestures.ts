@@ -65,30 +65,46 @@ export const X: Drawing = root => {
 export const Ellipsis: Drawing = root => {
   const dots = [5, 12, 19].map(cx => part(root, "circle", { cx, cy: 12, r: 1 }));
 
-  return ({ x, y, over, open, hold, t, click }) => {
-    // Rotate the row into a stack without letting the dots pass through
-    // one another. Project the gaze onto the stack as it stands up.
-    const free = (1 - hold) * (1 - pulse(click, 0, .28, .9));
-    const look = free * (1 - .56 * over);
-    const along = mix(x, y, open) * look;
-    const across = mix(y, -x, open) * look;
-    const play = over * free * (1 - .52 * open);
+  return ({ near, x, y, over, open, hold, t, click }) => {
+    const beat = t % 2.05;
+    const reply = (1 - hold) * pulse(click, 0, .28, .94);
+    const free = 1 - hold - reply;
+    const look = free * (1 - .72 * over) * (1 - open);
+    const play = free * over * (1 - open);
+    const balance = free * open;
+    const sway = 2 * x + over * 1.45 * wave(t, 2.05);
     pose(root, { turn: 90 * open });
 
     for (let i = 0; i < dots.length; i++) {
       const side = i - 1;
       const edge = Math.abs(side);
-      const beat = t % 2.05 - .16 * i;
-      const hop = play * pulse(beat, .03, .22, .44);
-      const bob = play * wave(t, 1.14, -.18 * i);
-      const release = click - .11 * edge;
-      const leap = (1 - hold) * (pulse(release, 0, .25, .52) + .26 * pulse(release, .55, .7, .87));
-      const land = play * pulse(beat, .35, .46, .61) + (1 - hold) * pulse(release, .42, .54, .68);
-      const squash = .18 * hold + .22 * land - .16 * hop - .19 * leap;
-      const gap = .82 * Math.abs(along) - .94 * hold + 1.16 * leap - .56 * land;
-      const lift = (2.58 - edge) * across - 1.36 * side * along * (1 - Math.abs(across)) + (2.1 - edge) * hold
-        + .77 * bob - 3.8 * hop - (5.2 - 2 * edge) * leap + 1.1 * land;
-      pose(dots[i], { cx: 5 + i * 7, x: 1.32 * along + side * gap, y: lift, sx: 1 + .74 * squash, sy: 1 - squash });
+      // The middle sister tries to hush the first. The last misses her cue.
+      const hop = play * (i === 0 ? pulse(beat, .04, .19, .35)
+        : i === 1 ? pulse(beat, .23, .36, .5) : pulse(beat, .64, .82, 1.04));
+      const land = play * (i === 0 ? pulse(beat, .29, .36, .46)
+        : i === 1 ? pulse(beat, .44, .51, .59) : pulse(beat, .97, 1.06, 1.18));
+      const fidget = play * pulse(beat, 1.44, 1.72, 2.05);
+      const lean = i === 1 ? -1.35 * play * pulse(beat, .07, .2, .34) : 0;
+      const crouch = i === 2 ? hold * hold : hold;
+
+      // In the rotating frame the middle stays put. The youngest swings
+      // past vertical and squashes against the floor after the others.
+      const phase = click - .09 * i;
+      const vault = (1 - open * (1 - edge)) * (1 - hold) * pulse(phase, 0, .24, .55);
+      const thump = (1 - open * (1 - edge)) * (1 - hold) * pulse(phase, .43, .54, .72);
+      const stretch = (side * x - .5 * near * (1 - edge)) * look;
+      const squash = .17 * crouch + .27 * land - .17 * hop - .15 * stretch
+        + (1 - 2 * open) * (.22 * thump - .13 * vault);
+      const along = ((1.95 - .48 * edge) * x + .88 * side * Math.abs(x)) * look
+        + lean + (i === 0 ? -1.64 : i === 1 ? .96 : 0) * fidget
+        + side * (.95 * vault - .67 * crouch - .42 * thump) + (2 - i) * .48 * y * balance;
+      const across = ((1.45 + .96 * edge) * Math.min(0, y) - (2.3 - edge) * Math.max(0, y)
+        - 2.35 * Math.max(0, side * x) - .85 * Math.max(0, -side * x)) * look
+        + (2.5 - edge) * crouch + .96 * land - (i === 0 ? 3.8 : i === 1 ? 3.15 : 5.35) * hop
+        - (i === 0 ? 1.7 * play * pulse(beat, 1.55, 1.83, 2.05) : 0)
+        - .5 * (2 - i) * sway * balance
+        + mix(-3.4 * vault + 1.12 * thump, side * (1.65 * vault - .6 * thump), open);
+      pose(dots[i], { cx: 5 + i * 7, x: along, y: across, sx: 1 + .74 * squash, sy: 1 - squash });
     }
   };
 };

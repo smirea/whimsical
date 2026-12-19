@@ -184,37 +184,45 @@ export const Mail: Drawing = root => {
 
   return ({ near, x, y, over, open, t, hold: pressure, click }) => {
     const beat = t % 2.52;
-    const { hold, free, action: deliver } = release(pressure, click, .22, .68);
-    const live = free * over;
-    const peek = over * free * (ramp(beat, .08, .45) - ramp(beat, .91, 1.35));
-    const tuck = live * (1 - open) * pulse(beat, .95, 1.52, 2.48);
-    const bob = live * wave(t, 1.26);
-    const pop = deliver * pulse(click, 0, .27, .63);
-    const seal = deliver * (1 - open) * pulse(click, .39, .65, .93);
-    const look = free * (1 - .68 * over);
-    const lift = open * (1 - .5 * hold) + (1 - open) * (free * (.78 * near + .22 * over) + pop) - tuck;
-    const paper = open * (1 - .5 * hold) + (1 - open) * peek;
+    const { hold, free, action: deliver } = release(pressure, click, .16, .74);
+    // Rejoin the current hover beat only as the seal settles.
+    const live = free * over * ramp(1 - open, .85, 1) * ramp(click, .76, 1);
+    const peek = live * (ramp(beat, .08, .45) - ramp(beat, .96, 1.17));
+    const tuck = live * (ramp(beat, 1.03, 1.26) - ramp(beat, 1.82, 2.52));
+    const snap = live * pulse(beat, 1.13, 1.27, 1.43);
+    const corner = live * pulse(beat, 1.43, 1.94, 2.42);
+    const pop = deliver * open * pulse(click, .22, .39, .76);
+    const seal = deliver * (1 - open) * pulse(click, .36, .68, .92);
+    const look = free * (1 - .65 * over) * (1 - .28 * open);
+    // An open letter holds still until the reader leans in for another look.
+    const offer = free * over * open * wave(t, 1.26);
+    const lift = open * (1 - .5 * hold) + (1 - open) * free * near - tuck;
+    // Let the paper trail the player's fast exponential close.
+    const paper = Math.sqrt(open) * (.5 * hold + free + deliver * (.5 + .5 * ramp(open, .3, .8) * ramp(click, .04, .27))) + .87 * peek;
+    const text = ramp(open, .32, .98) * (.38 * hold + free + deliver * ramp(click, .15, .34))
+      + live * (ramp(beat, .32, .51) - ramp(beat, .87, 1.01)) * (.8 + .1 * wave(beat, .55));
 
-    // The upper edge first tents into the raised flap, then straightens
-    // into the top of the letter as it slides up behind the pocket.
-    const seam = 7 + 3.45 * lift + 1.9 * hold + 1.65 * seal;
+    // The flap leads the paper out and snaps shut just after it disappears.
+    const seam = 7 + 3.45 * lift + 1.9 * hold + 1.25 * snap;
     const join = seam - 1 - 2.3 * paper;
-    const top = seam - 3 - 5.8 * paper - 1.16 * pop - .65 * bob;
-    const peak = top - 5.65 * (lift - paper) + 1.42 * y * look * (1 - paper);
+    const top = seam - 3 - 5.8 * paper - pop - .96 * offer;
+    const peak = top - 2.15 * (lift - paper) + .85 * y * look * (1 - paper)
+      + 1.3 * snap - seal - 3.25 * corner;
     const left = 2 + (3.1 + x * look) * paper;
     const right = 22 - (3.1 - x * look) * paper;
-    const cx = 12 + 2.25 * x * look + .54 * bob;
-    const point = 13 + 2.15 * lift + 1.44 * y * look + 3.05 * hold + 2.8 * seal - .48 * bob;
-    const bottom = 20 + 1.92 * lift - .78 * pop;
+    const cx = 12 + 2.25 * x * look;
+    const ridge = cx + 5.5 * corner + 1.4 * x * look * (1 - paper);
+    const point = 13 + 2.15 * lift + 1.65 * y * look + 3.05 * hold + 1.7 * snap;
+    const bottom = 20 + 1.92 * lift - .85 * tuck;
     const slope = (point - seam) / 10;
-    pose(root, { turn: 3.8 * x * look - 3 * bob + 5 * pop, y: -.5 * pop });
+    pose(root, { turn: 4 * x * look - 4 * peek + 5 * tuck - 4 * corner + 3 * pop + 2.15 * offer });
     set(envelope, {
       d: `M2 ${seam}V${bottom - 2}a2 2 0 0 0 2 2H20a2 2 0 0 0 2-2V${seam}
           L${cx + 1} ${point - .27}a2 2 0 0 1-2 0L2 ${seam}v-1L${left} ${join}
-          M${left} ${seam + (left - 2) * slope}V${top + 2}a2 2 0 0 1 2-2L${cx} ${peak}L${right - 2} ${top}
+          M${left} ${seam + (left - 2) * slope}V${top + 2}a2 2 0 0 1 2-2L${ridge} ${peak}L${right - 2} ${top - 2.5 * corner}
           a2 2 0 0 1 2 2V${seam + (22 - right) * slope}M${right} ${join}L22 ${seam - 1}v1`,
     });
-    pose(line, { cx: 12, cy: 6, sx: paper, x: .8 * x * look, y: top - 1.6 });
+    pose(line, { cx: 12, cy: 6, sx: text, x: .8 * x * look, y: top - 1.6 });
   };
 };
 
