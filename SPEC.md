@@ -5,7 +5,9 @@ A good icon helps someone finish an action. A great one also rewards a second lo
 ## What stays consistent
 
 - **Recognisable at rest.** Start with the Lucide silhouette at its real size. Preserve the viewBox, round joins, stroke weight, colour inheritance and accessible host. Keep the same layout and hit area throughout the gesture.
-- **One idea per drawing.** Write its ordinary job and one sentence of personality. Find the part that can express that idea. The spring in Paperclip is the wire itself. The weight of the download arrow bends the tray.
+- **One character per drawing.** Write a short backstory that explains why this particular tool reacts this way. Its work, its private wish and the habit that gives it away should all be legible in the motion. Give each character one gesture you could recognise in silhouette.
+- **Use the lines you have.** Let an existing stroke take the lead. A second part follows a little late, or resists it. Try the gesture without any extra ink. Spend one or two short strokes only when removing them loses an essential part of the action. Preserve the negative space at button size.
+- **Push the telling pose.** On a quiet object, try about a quarter more contrast in the characteristic bend, reach, hesitation or recoil. Compare at the smallest size and keep the strongest readable version. Faces can carry the same emotion with a change of gaze. Keep the shared zoom, timing and hit area consistent.
 - **Meaning survives motion.** Resolve the gesture in the direction of the action. A plus must still read as add when pressed. A quiet microphone must never pretend to measure speech. Persistent state comes from the control.
 - **Let the next input win.** Approach, hover, pressure, release and application state can overlap. Blend from the current pose. A quick reversal, a cancelled tap or a slow network response must leave the right drawing behind.
 - **People own the pace.** Quiet at rest, curious nearby, most expressive on direct contact. Keep the gesture alive while the pointer rests on the control. Let a selected item hold still. Use sustained motion for live controls and progress.

@@ -2,20 +2,29 @@
 
 [Design contract](SPEC.md) · [Gallery](https://whimsical.stf.lol) · [Package API](packages/lucide-svelte/README.md)
 
-## Before the next collection
+## Choose the cast
 
-Revisit the original 57 animations with fresh eyes. Watch them at their real sizes, note where the first reaction, loop or payoff feels weak, and redraw the ones that need it. Keep that review separate from expanding the collection. The current checkpoint preserves the original artwork.
+Work through the released set separately from expanding the collection. Save the current package as a reference before editing. Run the reference and the revision on the same input clock, at the same stroke and size. Watch the start of the approach, the quiet half of the loop and what actually happens to the control on release.
 
 `bun run inventory` compares the pinned Lucide catalog to the released drawing names. `bun run inventory --json` emits the full list of ready and pending IDs and export names. Both are read-only. Aliases count once. Pick a small group with a shared use case or anatomy. Leave every other pending drawing alone.
 
-## Establish the standard
+## Give each icon a part
 
-Start a new family with three contrasting trials. The original pilots were [Smile](packages/lucide-svelte/src/drawings/smile.ts), [Paperclip](packages/lucide-svelte/src/drawings/paperclip.ts) and [ArrowUp](packages/lucide-svelte/src/drawings/send.ts). A face, a continuous wire and a launching arrow exposed different problems with expression, silhouette and timing.
+The cast works the night shift at a little message office. Someone approaches the counter. Every member of staff wants to help and each has a particular way of getting carried away. Use this setting to find actions in the glyph itself. The room and its props stay offstage.
 
-1. Write the real action, one sentence of personality and a short description of what visibly changes in each state. Sketch the approach from several directions. Decide what happens after the click if the control opens, disappears, swaps, waits or fails.
-2. Ask for a second design perspective before drawing. For the pilots we brainstormed with Fable, built them independently, then compared the actual-size sheets with Fable and Opus. Use criticism of specific frames to adjust the gesture and the shared player separately.
-3. Refine the three until they read clearly on their own, stay recognisable at small sizes, and transition smoothly under repeated input. Only then split the remaining work into small groups. Give each group ownership of its own drawing file.
-4. Get an independent verdict on **every** drawing. The initial review used Opus. Include the source, rendered frames, real controls and actual post-click state. Fix problems, regenerate the evidence and check affected neighbours and swaps.
+1. Study one drawing at a time. Find its actual job, smallest use, neighbours and destination. Record whether it stays put, opens, disappears, switches icons, waits or fails. A connection badge must stay visibly offline even at the peak of its effort.
+2. Write a paragraph or two of backstory for the gallery. Give the character a specific memory, a want and a habit that slips out under pressure. Pick a moment in that story you can see without reading it. If another icon could play the whole scene unchanged, try again.
+3. Pick a lead stroke, an anchor and a part that responds late. Try a brief movement in the opposite direction before a big action. On the return, let the heavier part take its time. A gap of 60–90 ms between parts is a useful first sketch. Vary the rhythm with the character.
+4. Stage the same encounter for everyone. Approach gives away the want. Hover plays the private habit, including a quieter beat with a detail still moving. Press stores effort. Release does the job early, then lets the habit slip back in. Persistent states tell the truth about the control.
+5. Start with the original ink. Make a second take with roughly 25% more contrast at the most expressive moment of a quiet object. Change the relationship between parts, never the shared player speed or zoom to favour one drawing. Try removing each accent at actual size. Keep at most one or two if the intention really disappears without them.
+
+## Calibrate before expanding
+
+Use five contrasting trials. WifiOff tests a broken signal at 11 px, Bell tests weight and delayed response, Ellipsis has only three dots, Mail has to open and close cleanly, and Smile sets the bar for facial acting. Preserve the beats that already work.
+
+For this pass Fable writes the individual character studies. Astra at medium effort draws the pilots. Neon and Opus independently review the rendered results. Repeat with revised directions and new frames before splitting the remaining drawings by source file. For the rest of the cast, Opus draws and both GPT-6.3 at medium effort and Neon at medium effort review every result.
+
+Give each reviewer the baseline, the new drawing, the smallest real use and the state after activation. Ask which part leads, where the intent reads most clearly and which exact frame loses it. Compare the answers against the rendered motion. Record the decision, revise the instructions where a lesson transfers, and repeat the affected checks.
 
 ## Build one drawing
 
