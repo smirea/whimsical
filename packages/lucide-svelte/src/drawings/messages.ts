@@ -195,17 +195,17 @@ export const Mail: Drawing = root => {
     const seal = deliver * (1 - open) * pulse(click, .36, .68, .92);
     const look = free * (1 - .65 * over) * (1 - .28 * open);
     // An open letter holds still until the reader leans in for another look.
-    const offer = free * over * open * wave(t, 1.26);
+    const offer = free * over * open * (.5 - .5 * wave(t, 1.26, .25));
     const lift = open * (1 - .5 * hold) + (1 - open) * free * near - tuck;
     // Let the paper trail the player's fast exponential close.
-    const paper = Math.sqrt(open) * (.5 * hold + free + deliver * (.5 + .5 * ramp(open, .3, .8) * ramp(click, .04, .27))) + .87 * peek;
-    const text = ramp(open, .32, .98) * (.38 * hold + free + deliver * ramp(click, .15, .34))
+    const paper = Math.sqrt(open) * (.5 * hold + free + deliver * (.5 + .5 * ramp(open, .3, .75) * ramp(click, 0, .22))) + .87 * peek;
+    const text = ramp(open, .32, .98) * (.38 * hold + free + deliver * ramp(click, .09, .285))
       + live * (ramp(beat, .32, .51) - ramp(beat, .87, 1.01)) * (.8 + .1 * wave(beat, .55));
 
     // The flap leads the paper out and snaps shut just after it disappears.
     const seam = 7 + 3.45 * lift + 1.9 * hold + 1.25 * snap;
     const join = seam - 1 - 2.3 * paper;
-    const top = seam - 3 - 5.8 * paper - pop - .96 * offer;
+    const top = seam - 3 - 5.8 * paper - pop - 1.55 * offer;
     const peak = top - 2.15 * (lift - paper) + .85 * y * look * (1 - paper)
       + 1.3 * snap - seal - 3.25 * corner;
     const left = 2 + (3.1 + x * look) * paper;
@@ -215,7 +215,7 @@ export const Mail: Drawing = root => {
     const point = 13 + 2.15 * lift + 1.65 * y * look + 3.05 * hold + 1.7 * snap;
     const bottom = 20 + 1.92 * lift - .85 * tuck;
     const slope = (point - seam) / 10;
-    pose(root, { turn: 4 * x * look - 4 * peek + 5 * tuck - 4 * corner + 3 * pop + 2.15 * offer });
+    pose(root, { turn: 4 * x * look - 4 * peek + 5 * tuck - 4 * corner + 3 * pop + 3 * offer });
     set(envelope, {
       d: `M2 ${seam}V${bottom - 2}a2 2 0 0 0 2 2H20a2 2 0 0 0 2-2V${seam}
           L${cx + 1} ${point - .27}a2 2 0 0 1-2 0L2 ${seam}v-1L${left} ${join}

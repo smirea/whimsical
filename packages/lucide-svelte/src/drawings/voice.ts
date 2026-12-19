@@ -210,7 +210,7 @@ export const WifiOff: Drawing = root => {
     function farArc(i: number, r: number, start: number, height: number, width: number, fall: number) {
       const left = Math.max(start + shift, height + 3.5 + 2 * shift);
       const restSquared = i === 0 ? 2.008 ** 2 + 1.524 ** 2 : 11.288 ** 2 + 3.765 ** 2;
-      const span = Math.min(width, 22.9 - left, Math.sqrt(restSquared - fall * fall));
+      const span = Math.min(width, 22.9 - left, Math.sqrt(Math.max(0, restSquared - fall * fall)));
       set(far[i], { d: `M${left} ${height}a${r} ${r} 0 0 1 ${span} ${fall}` });
     }
     farArc(0, 10, 16.992, 11.335 + .6 * lift + gather - 1.65 * next - echo,
