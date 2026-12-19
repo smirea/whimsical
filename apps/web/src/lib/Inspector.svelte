@@ -3,9 +3,10 @@
   import { fade } from "svelte/transition";
   import * as icons from "@whimsical-icons/lucide-svelte";
   import * as drawings from "@whimsical-icons/lucide-svelte/drawings";
-  import { ArrowLeft, ArrowRight, Pause, Play, X, type Curve } from "@whimsical-icons/lucide-svelte";
+  import { ArrowLeft, ArrowRight, ChevronDown, Pause, Play, X, type Curve } from "@whimsical-icons/lucide-svelte";
   import { clamp, rest } from "@whimsical-icons/lucide-svelte/runtime";
   import { stories, names, type Name } from "./guide.ts";
+  import { cast } from "./cast.ts";
   import { chapterAt, sample, sequence, type Chapter } from "./timeline.ts";
   import { componentCode } from "./options.ts";
   import Frame from "./Frame.svelte";
@@ -210,6 +211,14 @@
     <div class="details">
       <p>{#if step && (single || !playing)}<b>{step.label}.</b> {step.note}{:else if pinned}{story.active ?? story.selected}{:else}<b>{story.use}.</b> {story.release}{/if}</p>
     </div>
+    {#key name}
+      {#if cast[name]}
+        <details>
+          <summary>Meet {name} <ChevronDown size={14}/></summary>
+          {#each cast[name] as paragraph}<p>{paragraph}</p>{/each}
+        </details>
+      {/if}
+    {/key}
   </div>
 </section>
 
@@ -256,6 +265,11 @@
   .details { padding-top: 16px; min-height: 64px; }
   .details p { color: var(--muted); margin: 0; font-size: 14px; letter-spacing: -.01em; line-height: 1.55; }
   .details b { font-weight: 600; color: var(--ink); }
+  details { border-top: 1px solid var(--line); margin-top: 8px; }
+  summary { display: flex; align-items: center; gap: 6px; width: fit-content; min-height: 44px;
+    list-style: none; cursor: pointer; color: var(--blue); font-size: 14px; font-weight: 580; }
+  summary::-webkit-details-marker { display: none; }
+  details p { margin: 0 0 .8em; color: var(--ink); font-size: 15px; line-height: 1.6; text-wrap: pretty; }
   @media(max-width: 1100px) { .hint { top:1%; left: calc(50% + 69px); } .hint svg { width: 81px; } }
   @media(max-width: 860px) {
     .plate { border-radius: 21px; }
