@@ -5711,4 +5711,124 @@ export const cast: Record<Name, string[]> = {
     "Two letters travelling together since the sorting room. The back one hides behind the front one and whispers the address it has forgotten.",
     "Mails rustles in pairs. The front flap flutters while the back letter edges out to whisper, sways with its partner and tucks itself away again.",
   ],
+  Mango: [
+    "A fruit ripening on the windowsill who blushes when praised. Every afternoon it rolls onto its plump side to show off the cheek that faced the sun, and it never quite rolls back.",
+    "Mango rolls right over and its belly swells as it lands, while the little stem flicks a moment late like a curl tossed over a shoulder.",
+  ],
+  Mars: [
+    "A shield and spear left over from a forgotten parade. The spear keeps saluting toward the northeast, sure the general will return by morning.",
+    "The spear thrusts out smartly and comes back past attention, and the round shield rolls after it a beat late, a soldier hurrying to keep in line.",
+  ],
+  Martini: [
+    "A cocktail glass who dreams of being a ballerina. It balances on one thin stem and pirouettes carefully so that nothing imaginary spills.",
+    "The bowl swirls from side to side and narrows twice a loop as if turning on its toe, while the stem twists behind it and the foot slides the other way.",
+  ],
+  Medal: [
+    "Won third place in an egg race forty years ago. It swings on its ribbon whenever someone walks by, hoping to be asked about it.",
+    "The disc pendulums under its ribbons, which cross and uncross as it goes, and at the end of each swing the little numeral glints for attention.",
+  ],
+  Merge: [
+    "Twin lanes who quarrelled all the way from the suburbs. At the junction they make up and march north in step, slightly embarrassed about it.",
+    "The left lane zips in first and the right one follows, then the stem climbs together and the arrowhead gives a sheepish little nod.",
+  ],
+  Microscope: [
+    "A lab instrument who believes there is a tiny city on every slide. It bows over the stage to peer at the rooftops, then twists its eyepiece to wave hello.",
+    "The tube leans down to the slide as the arm swells behind it, the stage slides along, and the eyepiece waggles a greeting before it straightens up.",
+  ],
+  Microwave: [
+    "A kitchen box that hums show tunes while it works. It watches the plate through its window and drums one side waiting for the ping.",
+    "The window glows in warm pulses while the side bar drums the beat and the little feet tap one after the other, the box tipping onto each.",
+  ],
+  Milestone: [
+    "A signpost at a crossroads nobody uses. It swings its arrow board to point at passing moths, announcing distances to places it invented.",
+    "The board swings round on the post and narrows as it swivels, the point wagging after each moth, while the lower post leans back to keep balance.",
+  ],
+  Milk: [
+    "A bottle left on the step at dawn, proud of its cream line. It sloshes gently to keep the line level and stands straighter whenever it is admired.",
+    "The milk line rocks and the bottle sways the opposite way to steady it, while the cap tilts a moment behind like a hat being minded.",
+  ],
+  Mop: [
+    "A janitor's mop who waltzes when the corridors empty. Its handle leads, its shaggy head trails behind, drawing wet circles nobody ever sees.",
+    "The handle traces a little circle in three time and the head follows a beat behind, its lowest strands swishing out on their own.",
+  ],
+  Moped: [
+    "A delivery runabout with a basketful of ambition. It putters in place by the kerb, front wheel twitching, convinced the next order is for the mayor.",
+    "Moped can't sit still. The frame putts up in uneven little hops, the front wheel twitches on the loud ones, the back one squats on the soft ones and the handlebar keeps checking the street.",
+  ],
+  Motorbike: [
+    "A touring machine that crossed a desert once and mentions it constantly. It leans into bends remembered from that road, rear wheel digging in.",
+    "Motorbike rides the memory twice per loop, a long sweeper and then a tighter one. The whole bike banks low until the wheels go oval, and as it rises out the back tyre digs and the fork reaches for the straight.",
+  ],
+  Mountain: [
+    "An old peak who wants to be taller than the cloud that teases it. Each night it shrugs its ridge a little higher and checks if anyone noticed.",
+    "Mountain stretches from the base so the whole summit cranes up, while the notch beside it shrugs twice like a shoulder and the slopes sway under the effort.",
+  ],
+  Numbers: [
+    "Three digits from a queue ticket machine, arguing about who goes first. One stands on the shoulders of the others and refuses to come down.",
+    "One teeters up there, tipping and catching itself, while two leans away to the left in protest and three bobs along late, always a sentence behind the argument.",
+  ],
+  Nut: [
+    "A hazelnut hidden by a squirrel who forgot. It rattles its shell and waggles its leafy cap, practising the sprout it plans for spring.",
+    "Nut rocks as if something heavy rolls inside. The cap waggles a beat behind the shell and the stem keeps tugging out along the diagonal, curling its little hook.",
+  ],
+  Octagon: [
+    "A stop sign's younger sibling who hates saying no. It turns its flat sides round one at a time, looking for a politer angle.",
+    "Octagon hesitates back a little, then clicks one side round, overshoots and lets its corners poke out and settle. Twice a loop it tries the next side.",
+  ],
+  Orbit: [
+    "A dusty model of two moons who have waved across the same gap for years. Tonight the small one plans to swap places.",
+    "The moons swing toward each other on one side and apart on the other, the arcs trailing behind them, while the centre pulses each time they pass their usual spots.",
+  ],
+  Origami: [
+    "A paper crane folded from a rejected love letter. It creases and uncreases its wing, trying to read the words hidden inside.",
+    "Origami swings its wing open from the root to peek inside, the head fold slides up the crease a beat later and the tail point trembles like paper in a draught.",
+  ],
+  Panda: [
+    "A bear who took the night desk for the quiet. It chews slowly on nothing, ears swivelling, and one eye droops before the other.",
+    "Panda chews in steady bites while each ear twitches in turn. The right eye sags first and snaps awake, then the left one goes.",
+  ],
+  Parasol: [
+    "A beach umbrella blown inland by one great storm. It tilts its canopy toward any lamp, pretending the bulb is a noon sun.",
+    "Parasol twirls slowly so a ripple runs round its dome, the pole sways a moment behind and the sand under it rolls in little waves.",
+  ],
+  Park: [
+    "A tree and a picnic bench who have shared one patch of grass forever. The tree leans over to shade crumbs nobody has dropped, and the bench pretends it doesn't need the help.",
+    "So the tree bends toward the bench whenever anyone comes near. Its crown sways a beat behind the trunk, the bench rocks from leg to leg, and the sun idles along overhead as if it has nowhere else to be.",
+  ],
+  Pentagon: [
+    "A house drawn by a child who forgot the door. It keeps lifting its roof point, hoping someone will climb in through the top.",
+    "Each time the point stretches up the walls pull in to help, then spread wide at the bottom as if making room for a guest. When nobody comes, the roof leans to see where they went.",
+  ],
+  Person: [
+    "A commuter who missed the last tram and decided to walk the long way home. It swings both arms to a marching song only it can hear.",
+    "The feet lift in turn on the spot, each arm swinging against its leg, and the head bobs twice a bar. Ask it to stop and it crouches, then throws both arms up like the song just hit the chorus.",
+  ],
+  Pill: [
+    "A capsule half courage and half sleep, unsure which end goes first. It rolls from side to side, letting the two halves argue.",
+    "One end puffs up to make its point and the other answers by swelling back, while the seam slides toward whoever is winning. Squeeze it and they finally agree to split up and twist apart.",
+  ],
+  Pipette: [
+    "A dropper who once tinted an entire fountain pink by accident. It squeezes its bulb very cautiously now and counts every drop aloud.",
+    "The bulb narrows slowly, the barrel eases out a fraction, and a drop gathers at the trembling tip. Then it lets go and starts again, never more than two a breath.",
+  ],
+  Pizza: [
+    "The last slice in the box at three in the morning. It wiggles its crust and shuffles its toppings, auditioning for whoever is hungriest.",
+    "The tip lifts eagerly toward anyone nearby, the crust ripples, and the toppings circle like they are rearranging for a better photo. When no hand arrives the tip sags in a sad little droop.",
+  ],
+  Podium: [
+    "Three steps that have held champions and now hold dust. The middle one still rises a little at any applause, remembered or real.",
+    "The centre block goes first, as it always did, and the side steps follow in turn like runners up who know their place. The numeral on top bounces as though somebody is still waving it.",
+  ],
+  Pointer: [
+    "A gloved hand from a magician's poster, retired but restless. It drums its fingers and stabs its index at anything resembling a volunteer.",
+    "The index taps the air twice a bar while the two curled fingers drum behind it and the thumb wags along. Press it and the whole glove clenches, saving the jab for the moment of release.",
+  ],
+  Popcorn: [
+    "A striped tub from the closed cinema next door. Its kernels keep bursting one after another, applauding films only it can still remember.",
+    "The pops travel round the crown from right to left like a slow ovation, the rim tilts with the rhythm and the stripes sway underneath.",
+  ],
+  Popsicle: [
+    "A summer treat stranded in December. It leans away from the radiator, slumping slightly at one corner, and waves its stick for rescue.",
+    "The whole body sags and pulls itself back up while one corner droops a little lower each time. Underneath, the stick wags like a tiny flag.",
+  ],
 };
