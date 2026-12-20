@@ -2231,4 +2231,84 @@ export const cast: Record<Name, string[]> = {
     "The duty log, spiral bound and vain about its handwriting. It makes the pencil warm up with three loops in the margin before any entry, a ritual inherited from a ship's purser.",
     "So the pen loops three times as it travels across the page, then glides back. The rings jiggle one after another with every loop and the cover corner lifts to watch.",
   ],
+  PackagePen: [
+    "A crate that insists on being addressed by hand. It was once mislabelled by machine and spent a winter in the wrong hemisphere, so now it holds perfectly still for the nib.",
+    "The pen writes its loops up the open edge and back. The lid seam gives a little under each line and the tape slides along the top after it, just to be sure nothing smudges.",
+  ],
+  PenOff: [
+    "Retired after signing the peace between two feuding postmasters, this old quill wears its ribbon across the chest with dignity. Its nib still twitches whenever a blank form passes within reach.",
+    "The two halves keep leaning back toward each other as if one more signature would do no harm. The ribbon bows and shoves them apart, and the tail wags as though it was all a joke.",
+  ],
+  PrinterX: [
+    "Jammed on the night of the big election bulletin and never quite forgave itself. It hums the old feed rhythm under its breath, then remembers and coughs the small mark out instead.",
+    "The sheet keeps heaving out of the slot to the old rhythm. Each time the cross swats it back in, the body rattles, and the paper on top flops forward in defeat.",
+  ],
+  ScanSearch: [
+    "The lost parcel detective paces a chalked square on the floor every evening with a hand lens. She found a missing wedding ring inside a seed catalogue once and has been insufferable since.",
+    "The lens makes its round of the square without hurrying. Each corner bracket flinches out of the way as it passes, and the handle trails behind the glass like a coat tail on the turn.",
+  ],
+  SearchX: [
+    "He looked through every drawer, both attics and the cat's basket. The answer was nowhere, and he has made a small art of delivering that verdict gently, with a shake of the head.",
+    "The glass shakes slowly from side to side while the cross swivels inside it a beat later. The handle stays planted and drags behind, as if the whole head is too sorry to move quickly.",
+  ],
+  ShieldEllipsis: [
+    "A doorman deciding. He drums three fingers on his chest plate while he studies your papers, because his grandmother taught him that a rushed yes is how the raccoons got into the vault.",
+    "The dots drum in a quick rolling wave, left to right, over and over. Meanwhile the shield tips slowly from side to side, weighing it all up and refusing to be hurried.",
+  ],
+  SquareFunction: [
+    "The office arithmetician lives in a tidy box and bends like a reed when a sum pleases her. She crosses each answer through the waist, an old schoolroom habit she never shook.",
+    "The curve sways from its rooted tail, bending most at the hook. The crossbar rides up and down her waist as she goes, and the box tips gently along with every sway.",
+  ],
+  SquareOff: [
+    "There used to be a window here. A draught inspector boarded it with a single plank years back, and the frame keeps testing the corners to learn whether the plank has loosened.",
+    "First the lower piece pulls away from the plank, then the upper one tries its luck. The plank flexes and stiffens between tugs, and the gaps at the broken ends wink open and shut.",
+  ],
+  SquarePadding: [
+    "Four cushions pinned inside a shipping case by a packer who once heard a teacup arrive in pieces. She pats each side in turn every hour, measuring the gap with her thumb.",
+    "The dashes press inward one at a time, top, right, bottom, left, and each wall bulges out a little behind its own cushion. The pats overlap, so the case is always being checked somewhere.",
+  ],
+  SquarePause: [
+    "A doorkeeper of the tea break, standing in his booth with both arms straight at his sides. He counts the kettle's whistle to ten before letting anybody back to the benches.",
+    "The two bars march on the spot, one lifting as the other plants, and lean together from side to side. The booth tilts the other way under them, like a sentry box on soft ground.",
+  ],
+  SquarePi: [
+    "An endless number lives in this booth and recites itself to anyone waiting for a stamp. It lost its place once at the nine hundredth digit and started over without complaint.",
+    "It keeps time with its feet. Each leg lifts in turn, the curled one flicks forward like a page corner, and the roof bar rocks a step behind like a hat on a busy head.",
+  ],
+  SquareStop: [
+    "The smallest bouncer in the district sits cross legged in the middle of his room. A runaway mail cart rolled to a halt against his knee years ago and the story grew.",
+    "He can't sit still for long. The little square paces to one wall, then the other, squashing a touch on arrival, and the whole room leans away from him every time he gets there.",
+  ],
+  StarMinus: [
+    "A constellation keeper who dims one lamp whenever a customer withdraws their compliment. She files the little dash in her apron pocket and polishes the remaining points so no one feels the loss.",
+    "She can't bear to watch it go. As the dash wanders off to the right her star tilts after it and wilts, perks up brightly when it comes home, then sags a little anyway.",
+  ],
+  StarOff: [
+    "Once the brightest thing on the commendations board, he was unpinned after a quarrel about overtime. He hides behind a curtain rod now and practises twinkling in case of a pardon.",
+    "Both halves of him push away from the rod in turn, each giving a hopeful little twinkle, while the rod slides along itself as if someone keeps fiddling with the curtain.",
+  ],
+  StarPlus: [
+    "She collects favourites the way other folk collect buttons. Each time a telegram makes her laugh she sews another onto her sleeve, and her sleeve is getting heavy.",
+    "Every plus gets shown around first. It loops up toward the open notch, the star rocks forward to say hello, then the plus stretches one arm and the other and gives two proud pulses.",
+  ],
+  StarX: [
+    "A judge at the village talent night with a single buzzer and a soft heart. Voting someone off costs her a point of sleep, so she does it quickly, eyes half closed.",
+    "The cross works like shears. Three quick snips, and with every one the star flinches up and away, then leans back toward the blades as if to apologise.",
+  ],
+  WalletMinimal: [
+    "The petty cash purse keeps exactly one coin for emergencies, a button really, but nobody checks. It pats that pocket every few minutes the way travellers pat for their passport.",
+    "The top flap lifts on its curled hinge for a peek, the clasp dot rolls left and right inside like the button being counted, and the flap comes down with two quick pats.",
+  ],
+  WifiLock: [
+    "An aerial who whispers. After the gossip scandal of the spring bulletin she fitted a padlock to her own collar and now passes messages only to those who know the knock.",
+    "She lets the rings out one at a time, smallest first, and each time the shackle lifts, then clicks back down with a rattle. Then the lock knocks twice and the whole fan leans in to listen.",
+  ],
+  WrenchOff: [
+    "The fitter was told to down tools during the great pipe dispute and has stood with arms folded ever since. His jaw still opens a little at the sight of a loose nut.",
+    "He can't help working the air. The jaw rocks back and forth as if on a nut, the handle tugs the other way, and the slash seesaws between them like a foreman keeping them apart.",
+  ],
+  CircleChevronsDown: [
+    "A dumbwaiter operator in a round cage, sending trays to the cellar two at a time. She calls each floor in a sing song even when nobody is listening below.",
+    "The lower hatch dips first. The upper one lifts to make way and a tray slips between them. Three floors on the way down, three little nods of the cage.",
+  ],
 };
