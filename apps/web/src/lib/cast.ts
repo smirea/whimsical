@@ -1108,7 +1108,7 @@ export const cast: Record<Name, string[]> = {
     "It turns them a little way to the lamp and back so every edge gets a turn. The tick in the middle stays level throughout, like the cocoa.",
   ],
   Trophy: [
-    "Trophy was won at the district sorting trials by a margin of one postcard. The engraver spelled the office name wrong and nobody has had the heart to send it back.",
+    "They missed first place at the district sorting trials by one postcard. The engraver put an extra letter in the office name, so it takes up more room on the cup than the winner’s.",
     "It lifts its two handles like someone about to be carried round the room. Then it remembers the spelling, and the cup rocks on its stem while the handles come slowly down.",
   ],
   BellRing: [
@@ -1468,8 +1468,8 @@ export const cast: Record<Name, string[]> = {
     "The three on the left always start. The three on the right answer a beat later, and the tallest one, who has the lowest voice, comes in behind everyone and holds the note a little too long.",
   ],
   CloudUpload: [
-    "A brass tube runs from the counter to the room upstairs where the ledgers are kept. Messages go up it with a thump and somebody above shouts thank you.",
-    "The arrow has ridden it a thousand times and still crouches first. Down, then up into the soft underside, and the whole cloud puffs out round the bump like a pillow taking a head.",
+    "The ledger room upstairs has a feather pillow nailed to the ceiling. Every time an urgent message arrives, a white feather drifts down to the counter.",
+    "The arrow crouches for a good run at it. Up into the stuffing, one glorious puff and down again. The clerk who catches the feathers has nearly enough for a pillow of his own.",
   ],
   FolderX: [
     "Cancelled orders go in the grey folder, and each one is struck out with two ruled lines before it is filed. The folder has opinions about lines that wobble.",
@@ -1512,8 +1512,8 @@ export const cast: Record<Name, string[]> = {
     "It keeps trying to pull itself together. The top puffs up, the pieces slide a hair along the stripe in opposite directions, and then both let go with a sigh. The stripe stays clear.",
   ],
   FolderCode: [
-    "During the war the office kept a cipher book, and after the war nobody came for it. It sits in a plain folder between the tariffs and the lost dog notices.",
-    "The folder is terrible at secrets. Its two brackets ease apart like cupped hands opening for a peek, clap shut again, and the tab pops up to see whether anyone was looking.",
+    "Somewhere among the lost dog notices is a coded message from the terrier behind the post office. The folder has sworn to keep it safe.",
+    "The brackets part just far enough for a look at the first word. They clap shut. A moment later the little tab pricks up like an ear. The word is walk.",
   ],
   PackageOpen: [
     "It came addressed to the office with nothing inside but a curl of wood shaving. A mistake at the factory, most likely. Nobody had the heart to flatten it.",
@@ -2212,8 +2212,8 @@ export const cast: Record<Name, string[]> = {
     "Holding still is tiring work. The two bars breathe apart and together, the right one a beat behind the left, the glass blinks once when it nearly nods off, and the stand sways on its foot.",
   ],
   MonitorPlay: [
-    "A lobby screen that has shown the same welcome film nine hundred times and still gets butterflies before the opening shot. It clears its throat by rocking once on its foot.",
-    "The triangle thumps forward on every beat and the glass bulges a moment after it. Between beats the screen rocks and the foot taps its toe, ready for a curtain that is already up.",
+    "A lobby screen with a secret ambition to conduct the band. The welcome film opens with eight bars of marching music. Every morning it gets eight bars of practice.",
+    "The little triangle gives the downbeat. The glass swells with the brass section and the stand rocks gently along. By the time the mayor appears, one foot is still tapping.",
   ],
   MonitorSpeaker: [
     "The tall one sings and the short one mouths the words. They have announced closing time together since the flood year, and the short one still hopes to get a solo.",
@@ -2376,8 +2376,8 @@ export const cast: Record<Name, string[]> = {
     "He cannot stop checking. The minute hand sweeps a whole lap while he glances down at it twice, and each glance ends in a hunched little shrug as if the watch were slow.",
   ],
   UserRoundExclamationPoint: [
-    "She is the one who notices the smoke. A watchful courier with a whistle on a string, who would rather be wrong ten times than quiet once.",
-    "Her mark hops beside her shoulder like a whistle blast, and her head snaps toward it on every bounce. Her shoulders draw up tight and stay that way until the alarm has passed.",
+    "At the last mail train a courier keeps watch for stragglers. She once stopped the whole express for a postcard still wet with ink.",
+    "She blows three short blasts. Up jumps the whistle beside her shoulder and round goes her head each time to see if the guard has heard. Only when he waves does she let her shoulders drop.",
   ],
   UserRoundMinus: [
     "The temp who came for the harvest rush is handing in his badge. He folds his apron slowly and lingers by the hatch, lifting his cap twice before he actually goes.",
@@ -2756,7 +2756,7 @@ export const cast: Record<Name, string[]> = {
     "HeartX keeps its arms folded tight. They clamp, open a crack to check the slot is quiet, and clamp again while the heart turns its shoulder and a lobe gives a nervous twitch.",
   ],
   HouseHeart: [
-    "The caretaker's cottage behind the office, where a kettle is always on. Its heart is the lit window, and the roof lifts a little with every warm breath from inside.",
+    "There’s a cottage at the end of the round where a cup of tea always seems to be ready. Its one bright window warms the walk home.",
     "HouseHeart breathes slowly. The window swells, the roof peak rises on the same breath, and the walls widen a moment later as if the whole cottage were settling into a chair.",
   ],
   HousePlus: [
@@ -3184,12 +3184,12 @@ export const cast: Record<Name, string[]> = {
     "First one reader edges in, then the other. She ducks over the page to keep the last line to herself. The shoulders just keep coming.",
   ],
   UserRoundKey: [
-    "The night caretaker wears the cellar key on a cord and twirls it round one finger while he walks. He dropped it down a drain once and still checks.",
+    "On his first shift the night caretaker was issued a ring of twelve cellar keys. Eleven locks have since gone. He still does the full roll call.",
     "He rolls the ring, lets the tooth fly out and dips a shoulder to count it on the way back. The slightest tug brings it close against his coat.",
   ],
   UserRoundStethoscope: [
-    "The office nurse listens to the boiler pipes when no one is ill. She warms the little bell on her sleeve first and frowns at whatever she hears.",
-    "The tubes swing from her shoulders as she bends an ear to the pipes. Up comes the bell for a second opinion. She presses it down to make quite sure.",
+    "The office nurse has a patient who won’t sit still. Somewhere in the third radiator a field mouse has made a nest out of shredded envelopes.",
+    "She warms the bell on her sleeve and leans in. The tubes swing together. Up comes the bell, then down against the iron again. Today she can hear four tiny heartbeats.",
   ],
   XLineTop: [
     "A pair of crossed oars hangs beneath the lintel of the boathouse post room. On windy nights they knock against the beam and argue about who rowed harder.",
@@ -3496,8 +3496,8 @@ export const cast: Record<Name, string[]> = {
     "One corner hitches up. A sliver of sunshine and a hillside edge into view together before the bar can put a stop to it.",
   ],
   ImagePlay: [
-    "The lantern slide operator shows the same seaside picture every night and still gasps at the wave. Her finger hovers over the little triangle long before anyone asks.",
-    "The wave rolls in from the left. Up goes the sun and out darts the triangle, so eager to get to the splash that the edge of the slide flickers.",
+    "The postmaster sent home a picture of himself paddling in his best hat. The girl who sorts the slides found the very next picture stuck to the back.",
+    "The triangle tugs the two apart. There goes a wave, up bobs the sun and the whole edge of the picture quivers. She puts them back together for the next person.",
   ],
   ImageSparkles: [
     "The retoucher cannot leave a dull sky alone. He dabs two glints above every landscape that crosses his desk, steps back, squints and adds a touch more to the larger one.",
@@ -3940,8 +3940,8 @@ export const cast: Record<Name, string[]> = {
     "He can keep one arm round the book while he opens the other a crack. Sometimes both get away from him and even the corner of the page jumps.",
   ],
   FileChartColumn: [
-    "Three brothers are measured against the door frame every birthday. The middle one shot up over one summer, and the youngest stands on tiptoe when anyone holds the pencil.",
-    "The pencil has barely touched the frame when the little one starts to stretch. Up goes the middle brother, then the one on the right demands another turn.",
+    "Three brothers deliver the match reports to the evening paper. There’s a low stretch of fence behind the goal where they can catch the last ten minutes.",
+    "The shortest goes up on tiptoe at the first roar. Up shoots the middle brother, then the one on the right. All three duck together when the steward looks round.",
   ],
   FileChartLine: [
     "The barometer chart on the wall dipped the afternoon of the great hailstorm and everyone remembers where they stood. The pen still flinches at that spot before climbing to fair.",
@@ -4204,7 +4204,7 @@ export const cast: Record<Name, string[]> = {
     "He knows the way out perfectly well. His arm points it out, his head follows and his coat takes a moment to catch up. The quicker the exit, the deeper the apology.",
   ],
   UserRoundQuestionMark: [
-    "The new girl cannot find the stationery cupboard and is far too proud to ask. She scratches one ear and drifts hopefully toward doors.",
+    "The new night clerk can hear a kitten somewhere in the building. At every door she holds her breath and waits for it to ask again.",
     "One curl has worked loose in the search. It bobs over a solitary dot as she leans to listen. Every time the curl changes its mind her shoulder gives a little shrug.",
   ],
   UserRoundShield: [
@@ -5012,16 +5012,16 @@ export const cast: Record<Name, string[]> = {
     "The office fan reaches this corner on every second sweep. A billow runs the full length of the flag, the mast bends and somewhere down below a rather rumpled imitation gets under way.",
   ],
   SquareLetterG: [
-    "A garden snail carrying a small shelf inside her shell. She draws the shelf in when startled and offers it out slowly.",
-    "The first stamp she carried took three nights to deliver. These days she lets customers collect their own. She slides the shelf across the opening and the shell curls up behind it.",
+    "An old stamp machine at the end of the platform has grown rather fond of being thanked. Inside its square case a clock spring waits for a penny.",
+    "The little shelf inches out of the brass shell, then darts back to wind the coil. Say please and out it comes again, so fast the whole case rocks.",
   ],
   SquareLetterI: [
     "A candle in a lantern. Its flame end leans from every draught while the foot stays planted and the glass hums.",
     "One drop of wax stuck it to the counter last winter. Now a letter slipping under the door can bend it nearly double at the wick and still the base never budges.",
   ],
   SquareLetterK: [
-    "A karate student in a practice booth. One arm blocks high, one leg kicks low and the walls flinch at each shout.",
-    "The night porter built the booth to keep the noise in. Now he can tell which exercise comes next from the way the right wall jumps after the low kick.",
+    "The understudy in the station puppet booth knows both parts of the duel. On quiet nights he takes the stage alone and fights his own shadow.",
+    "He kicks low, braces against the post and throws one arm up to block the reply. The whole booth flinches. From the seats it looks as though the shadow is winning.",
   ],
   SquareLetterL: [
     "A lounge chair folded into a closet. It stretches its foot rest out whenever nobody is looking and sighs against the wall.",
@@ -5272,8 +5272,8 @@ export const cast: Record<Name, string[]> = {
     "It can hear a gale in the rustle of a paper bag. The topmost tuft rises to meet it, the curls toss one after another and the little trunk braces for winter.",
   ],
   Broom: [
-    "Sweeps the sorting floor at midnight and secretly waltzes. Every third stroke she lifts her skirt of bristles to twirl around a dropped stamp.",
-    "Her handle inclines at the first footstep. Two broad sweeps and up comes the hem on the third count. Even when somebody plants a boot on the straw, the stick keeps a little music in it.",
+    "She keeps the floor spotless except for one corner. That’s where she found a Penny Black with a perfect margin. She’s waiting for someone with clean fingers.",
+    "Two broad sweeps to clear a space. Up comes the hem of straw to step over the stamp. Put a boot anywhere near it and she’ll throw her whole skirt across the corner.",
   ],
   Bubbles: [
     "Three sighs the kettle let out in March. The littlest keeps chasing the biggest upward, hoping to see over the cabinet before popping.",
