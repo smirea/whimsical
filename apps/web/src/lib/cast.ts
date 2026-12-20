@@ -7031,4 +7031,84 @@ export const cast: Record<Name, string[]> = {
     "The office cat curled in the out tray, apparently asleep, though her tail gives away every dream about the pigeon post.",
     "She breathes so steadily you could set the office clock by her. Look down at the corner of the tray, though. That's a long stalk through the grass and two very quick pounces.",
   ],
+  LetterR: [
+    "A one-legged pirate turned parcel clerk who struts between desks and insists the limp is simply how gentlemen walk.",
+    "A gentleman puts his best foot forward. His other foot, being a perfectly good piece of mahogany, can catch up in its own sweet time. Even his coat pocket gets a bounce.",
+  ],
+  LetterSpacing: [
+    "A small letter squeezed between two tall ushers who once crushed her at a parade, so now she politely asks for room.",
+    "She knows the drill now. One shoulder to the left, one to the right. By the time the band comes round again she has a lovely clear view of the tubas.",
+  ],
+  LetterU: [
+    "A horseshoe hung above the sorting room door who swings to collect luck and tips a little out for the newest clerk.",
+    "Nobody has the heart to hang her up straight. Watch the two ends of the shoe as she swings. One always dips just far enough to spill a drop down somebody’s collar.",
+  ],
+  LetterW: [
+    "A pair of gulls who followed a mail boat inland and stayed, still flapping whenever the radiator hisses like surf.",
+    "They have yet to agree on which stretch of pipe sounds most like the open sea. One takes off a fraction too soon and the other has to haul him back.",
+  ],
+  LetterX: [
+    "Two crossed knitting needles left by the switchboard operator, clicking through an endless scarf for a nephew away at sea.",
+    "The boy went away quite short. Nobody wrote down whether those six feet meant the boy or the scarf. The needles have agreed to carry on until they hear otherwise.",
+  ],
+  LetterZ: [
+    "The office snorer naps between deliveries, sliding lower in his chair with each breath until the bell jolts him awake.",
+    "He keeps one heel planted on the floor. That way when the bell goes he can sit bolt upright and claim he was just about to get the door.",
+  ],
+  MirrorRectangular: [
+    "A hallway mirror who checks every clerk's collar before the inspector arrives and saves her brightest gleam for the shy ones.",
+    "The inspection starts at one shoulder and works its way across. If you see her dip a corner and give two little flashes, you can go straight in.",
+  ],
+  MirrorRound: [
+    "A vain shaving mirror on a wobbly stand who swivels to follow anyone handsome and pretends he was only stretching.",
+    "His foot gives him away. Long after the handsome visitor has passed, it still seesaws on the washstand while he tries to catch one last glimpse down the hall.",
+  ],
+  MouseLeft: [
+    "A field mouse who carries notes under the floorboards, always turning his left ear first because the cat sleeps on that side.",
+    "Halfway to the skirting board he heard two scratches and stopped. The third turned out to be his own pencil. He made the return trip in record time.",
+  ],
+  MouseOff: [
+    "A dormouse asleep in the dead letter drawer who has ignored every summons since the night of the long frost.",
+    "The night clerk once tried to pull the blanket back. A small shrug sent it right up over both ears and the clerk had to deliver the summons himself.",
+  ],
+  MouseRight: [
+    "The field mouse's cousin who checks the right-hand corridor and performs a quick shimmy whenever the coast is finally clear.",
+    "First a whisker goes round the corner. Three little tests with the right paw, then the whole mouse goes scooting out into the passage. Getting back takes just one hop.",
+  ],
+  MouthOff: [
+    "A switchboard gossip who once repeated the wrong secret now holds a finger across her lips and hums instead.",
+    "The finger knows just where to rest. Even when a particularly good morsel comes down the wire and her mouth puckers up to tell it, the finger stays on duty.",
+  ],
+  Move3d: [
+    "A stage carpenter who builds tiny sets in the parcel room and measures every box in three directions before trusting it.",
+    "The upright goes up first. Then comes a reach into the far corner and two little jabs at the side wall. He always allows an extra inch for the scenery.",
+  ],
+  MoveDown: [
+    "A plumb bob who dreams of the deep cellar where the oldest telegrams sleep, and lowers herself one notch nightly.",
+    "The line slips through the pulley in three small instalments. At the end of the third she hangs there swinging, trying to make out the names on the envelopes.",
+  ],
+  MoveLeft: [
+    "A crab from the harbour office who sidles toward the stove by instinct and pretends he was heading that way anyway.",
+    "His front claw is halfway across the rug before the back legs get the message. When somebody looks up he makes a little hop back, quite as if the floor had moved.",
+  ],
+  MoveRight: [
+    "A sleepwalker in a nightcap who drifts toward the biscuit cupboard every night with her arm stretched out ahead.",
+    "Her hand describes a little loop in the air wherever she expects to find the knob. The rest of her floats along a moment later, still fast asleep.",
+  ],
+  MoveUp: [
+    "A bean sprout in the windowsill pot who grows a little toward the skylight whenever the clerks stop watching.",
+    "One spurt gets him level with the sill. A second puts his leaves in a patch of sun. He opens them as wide as they'll go before anyone can turn around.",
+  ],
+  NotepadText: [
+    "The stenographer's pad who remembers every dictation and rereads the kindest lines to herself when the room goes quiet.",
+    "She runs down the page a line at a time. Each sentence gets a nod and a tick from a wire ring. The last is short enough to learn by heart.",
+  ],
+  OctagonMinus: [
+    "A doorman built like a stop sign who has turned away exactly one visitor and still wonders if it was the mayor.",
+    "He puts out a very firm arm. Then he looks up the street and down it, shaking his head at the thought that he might have to do it again.",
+  ],
+  PcCase: [
+    "A tower cabinet who hums the night away and guards a single drawer of peppermints for the youngest messenger.",
+    "The top drawer slips out just far enough for a small hand. A little light gives two conspiratorial pulses and the whole cabinet goes back to humming to itself.",
+  ],
 };
