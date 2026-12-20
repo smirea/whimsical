@@ -1751,4 +1751,84 @@ export const cast: Record<Name, string[]> = {
     "The staff register holds one portrait on its cover, a clerk who left for the harbour forty winters ago. The book straightens his collar every night in case he walks back in asking for mail.",
     "A crack of daylight gets in under the cover. He peers around the edge and lifts both shoulders. The register shuts with a start, leaving him an inch taller.",
   ],
+  BookmarkMinus: [
+    "A thrifty ribbon who trims the reading list each midnight, convinced a short shelf is a kind one. She once cut her own favourite page by mistake and still sighs before every removal.",
+    "So every trim starts with that sigh. Her shoulders sink, the dash edges out sideways as if it hopes nobody will notice, and her tails droop before they swish along behind it.",
+  ],
+  BookmarkPlus: [
+    "An eager young ribbon collects pages the way magpies collect spoons. He marked forty places in one almanac during his first week, and the plus on his chest is a medal he awarded himself.",
+    "He shows the medal off twice a loop. The upright bar swells tall like a puffed chest, the crossbar widens a moment later, and one tail and then the other kicks up for joy.",
+  ],
+  BookmarkX: [
+    "A stern old ribbon served as doorkeeper at the archive and turned away every dog eared page. Her crossed arms have not unfolded since a tea stain got past her in the wet spring.",
+    "She keeps the door like a turnstile. The strokes ease open as if to let something through, then slam shut, and each slam stamps her notch down hard, first to the left and then to the right.",
+  ],
+  ChartGantt: [
+    "The night foreman keeps three planks on a wall rack, one for each courier still out in the rain. He nudges each plank along as lantern after lantern comes back up the lane.",
+    "He works the rack top to bottom. Each plank's front end slides out before its tail follows, and when the last one lands the corner of the rack gives a little under the weight.",
+  ],
+  ChartRadar: [
+    "A spider who gave up flies for forecasting, she spins one web each dusk and plucks its spokes to feel which way the gossip is blowing. A lopsided web means a busy night.",
+    "She plucks the web all the way round. One corner at a time stretches out along its spoke, and the spoke under it keeps humming after she has moved on to the next.",
+  ],
+  CircleEuro: [
+    "A ferry token minted for a crossing that closed, he was kept as the lucky piece in the till. He rolls himself along the counter edge whenever the drawer opens, hoping somebody will finally spend him.",
+    "He rocks back and forth as if rolling, never quite going anywhere. The euro face swings a beat behind the rim, and the crossbar keeps its own little wobble.",
+  ],
+  CloudSync: [
+    "Two swallows nest under a rain cloud above the office chimney and take turns flying the ledgers out and back. Neither will land until the other has left, so the cloud never sleeps.",
+    "The swallows chase each other's tails. The top arrow lunges round the loop while the lower one darts ahead, then they swap, and the cloud puffs and tips toward each one as it goes by.",
+  ],
+  FileDown: [
+    "A heavy sleeper of a page, he dreads the chute to the basement files and loves it once he is falling. Every evening he tests the drop with one toe before letting go.",
+    "So the arrow dips first and pulls back up. Then it drops all the way and bounces off the bottom edge, the corner fold flaps, and the page sinks under the landing a moment later.",
+  ],
+  FileHeadphone: [
+    "The transcription page wears the earmuffs her grandmother left her and types what the wax cylinders say. She nods along to every voice, and when a speaker mumbles she presses the cups tighter and frowns at nothing.",
+    "She keeps time on two beats. The headband nods, one cup lifts to catch a word and then the other, and the corner fold taps along between the nods.",
+  ],
+  FileMusic: [
+    "A page torn from a hymn book, he was filed by accident under invoices. He hums his one surviving note over and over at closing time, swinging it about as if conducting a choir.",
+    "The note becomes his baton. It swings from its head in wide strokes, the flag trails and flutters behind the stroke, and the page leans the other way as if stepping back from the choir.",
+  ],
+  FileSignal: [
+    "One stormy night the operator read a page aloud over the office wireless because the wires were down. That page was File Signal. It heard its own words go out across the hills.",
+    "It still keeps one small dot tuned and two curved ears cupped beside it. Come near and the ears open wider, the far one a beat behind, hoping for an answer.",
+  ],
+  FileVolume: [
+    "File Volume holds the recording of the manager's retirement speech, all nineteen minutes of it. It knows where every cough lands.",
+    "Before each performance the little horn puffs itself up and the page leans back out of the way. One curved wave goes out. Then the horn waits to hear if anyone laughed at the joke about the stapler.",
+  ],
+  FolderBookmark: [
+    "The folder for the harbour accounts was lost for a whole winter behind the stove. When it turned up, the clerk tied a ribbon through it so it could never go missing again.",
+    "Folder Bookmark is still a little vain about that. The ribbon's two tails swish when someone passes, and the folder lifts its tab like a chin.",
+  ],
+  FolderCog: [
+    "Folder Cog keeps the rules for who files what and where. It was fitted with a little wheel from the old date stamp, and the wheel only knows how to move one notch at a time.",
+    "So it thinks in clicks. Each click lifts the folder's tab a hair, like a lid over a pot. After the last click it always tries one more, just to be sure.",
+  ],
+  GitGraph: [
+    "Behind the sorting table hangs a string of beads that records every route the office ever opened. The straight string is the old coast road. The bead that swings out on its own wire is the hill route, opened by a carrier who simply refused to go the long way.",
+    "Git Graph is proud of that bead and worried about it too.",
+  ],
+  GlobeOff: [
+    "Globe Off is the map of every place the office can reach, on the one night the line is down. A firm bar has been laid across it until morning.",
+    "It keeps trying anyway. The curved lines lean and bunch up against the bar like passengers at a closed gate, then slide back. The bar does not move. It gives a small tap when they push too hard.",
+  ],
+  HandCoins: [
+    "The night porter is paid two coins for carrying the late bag up from the station. Hand Coins is the hand that holds them out, palm up, every single night.",
+    "It likes to weigh them first. One coin hops, then the other, and the fingers curl to catch each one. Once it dropped a coin down the grating. It has cupped its palm a little deeper ever since.",
+  ],
+  HouseCog: [
+    "House Cog is the caretaker's cottage behind the office, where the stove damper, the door latch and the porch lamp all run off one small wheel by the step.",
+    "The caretaker can never leave it alone. A turn of the wheel and the doorway shifts on its frame. Another turn and the roof peak lifts as if to let out the heat. Nothing is ever quite finished.",
+  ],
+  ListClock: [
+    "List Clock runs the queue at the late counter. Three lines wait their turn, and a small round clock stands at the end of the rope.",
+    "The clock is strict and kind. Each time its hand ticks on, the nearest line shuffles forward a step and the ones behind close up. When someone tries to jump the queue the hand stops and simply looks at them.",
+  ],
+  ListMusic: [
+    "Somebody left a list of dance tunes pinned by the switchboard, with a single note drawn beside it for luck. List Music took the note seriously.",
+    "The note taps its round foot on the floor and its tall stem leans into the beat. The three lines sway after it like a row of people who do not quite know the words. The longest one always comes in late.",
+  ],
 };
