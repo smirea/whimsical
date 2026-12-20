@@ -7591,4 +7591,124 @@ export const cast: Record<Name, string[]> = {
     "Two bookends squeeze the dotted spine of the overnight ledger, convinced pages will scatter if either one ever blinks.",
     "They set their elbows wide and squeeze in two short pulses, the second for luck. The spine shortens obediently until someone lifts a finger. Then the whole index springs loose at both ends.",
   ],
+  ChocolateBar: [
+    "The night clerks' shared chocolate bar peels its wrapper a little further each hour, hoping somebody takes the hint.",
+    "First the torn corner turns down. Then a ripple runs the length of the silver paper and the chocolate eases up another finger’s width. A hand comes down and the whole bar ducks, all innocence.",
+  ],
+  CigaretteOff: [
+    "He quit the night the filing room nearly burned, and now waves away his last wisps with a firm stroke.",
+    "The cigarette sinks under his hand. He holds it there until the room is quiet, then gives the air a brisk sweep. The last two curls go their separate ways.",
+  ],
+  CircleArrowDownLeftExit: [
+    "This arrow slips out of the porthole down the fire escape to feed the alley cat at every tea break.",
+    "A corner pokes out to see if the coast is clear. Two furtive steps, a look over the shoulder and the tip is clear of the sill. At the sound of paws it takes the last few stairs in one bound.",
+  ],
+  CircleArrowDownRightExit: [
+    "Clocking off is her favourite ritual, one long banister slide out of the round lobby toward the bakery's first loaves.",
+    "The opening stretches wide in anticipation. She gathers herself into a curve, lets go and rides the whole length of the rail in one go. Behind her the lobby swings on its foundations.",
+  ],
+  CircleArrowUpRightExit: [
+    "A trainee homing pigeon launches through the skylight ring each night and has not yet learned how to come back.",
+    "The two tips of its arrowhead are just big enough to serve as wings. Three quick beats get it level with the roof. It folds up small for the jump and clears the skylight in a single stretch.",
+  ],
+  CircuitBoard: [
+    "Two junction boxes on the switchboard pass gossip along their wires and look busy whenever the supervisor walks past.",
+    "The top one has a tell. Its eye narrows just before a message goes out. The other end winks in reply. Footsteps stop both of them cold, but as soon as the shoes turn away the wires are busy again.",
+  ],
+  ConciergeBell: [
+    "The front desk bell has waited forty years for a customer at three each morning and rehearses its ding anyway.",
+    "At the least suggestion of a coat in the doorway its little brass button goes crooked with excitement. The dome rocks on its plinth. One proper push and the whole thing rings clear down to the feet.",
+  ],
+  CookingPot: [
+    "The night cook's stew pot keeps lifting its own lid to check whether the telegraph boys have come back hungry.",
+    "It cocks the lid for a better view down the passage. Steam rattles the handle along its runners and a slow simmer heaves up the rim. One distant footstep is enough to send the lid flying.",
+  ],
+  CopyCheck: [
+    "The duplicate sheet proofreads itself against the original every night and awards itself a proud tick when no comma wandered.",
+    "Out slides the original for another look. The short arm of the tick stays on the paper while the long one goes over the line again. Both sheets square up for the grand final stroke.",
+  ],
+  CopySlash: [
+    "A carbon copy was once caught forging signatures and now wears a stripe across its front, sulking behind the original.",
+    "The stripe slips down the page whenever anyone comes to look. The copy gives a long shrug, the original inches away and the stripe tips back and forth as if weighing up an excuse.",
+  ],
+  CupSoda: [
+    "The switchboard girl's fizzy drink slurps itself when she looks away and always blames the straw for the missing inch.",
+    "The straw ducks below the switchboard and the lid goes crooked. By the time she turns round the fizz has climbed both walls in a desperate attempt to look full again.",
+  ],
+  DiamondPercent: [
+    "A discount stamp spins on its corner like a ballerina and has promised half price telegrams to everyone since Tuesday.",
+    "It balances on the very point that leaves a smudge on the receipt. The dots take a turn around the slash and fly out to the margins when the clerk stamps the bill.",
+  ],
+  DnaOff: [
+    "The office twins were separated by a strict filing rule and wave to each other across the slash every hour.",
+    "Each has worked out exactly how far a finger can stick out of a folder. One curls a wrist and fans the little rungs. From the far side comes the same greeting a beat later.",
+  ],
+  DoorClosed: [
+    "The door to the manager's room has kept one secret since winter and jiggles its knob when tempted to tell.",
+    "A twitch gets out, then another. By the time the tremor reaches the floorboards the whole office knows there's news. The knob goes round in a flurry and the secret stays inside.",
+  ],
+  DoorOpen: [
+    "This door was left ajar for a clerk who went out for matches and still swings hopefully at every footstep.",
+    "It leans out to listen. A long swing, a short one, and the knob still bobbing after the footfall has faded. Even when pushed nearly shut it saves him a crack of light.",
+  ],
+  DoorStairwell: [
+    "Behind the back door a staircase practises its scales every night, each step a note the janitor might hum.",
+    "The bottom tread stretches out for a shoe. Up goes the tune, one tread at a time, with the doorway keeping time like a conductor. Coming down is the janitor's favourite bit.",
+  ],
+  DraftingCompass: [
+    "The compass in the map room is a retired dancer who still draws her grand circle on one pointed toe.",
+    "She points her free leg at the next port of call. The little brass joint travels over her planted foot and the curve of the coastline follows her sweep.",
+  ],
+  DropletOff: [
+    "The roof leak over desk nine was fixed, and its last drop keeps trying to fall past the plumber's bar.",
+    "The tip tries first. Then the heavy end pulls down until the whole thing looks ready to slip through. The bar holds fast and sends a shiver back up the drop.",
+  ],
+  EggCrack: [
+    "Somebody inside the breakfast egg keeps tapping in dots and dashes all night, and the clerks think it spells hello.",
+    "The first two taps tip the shell one way and then the other. The third lasts long enough to draw a crooked line halfway down the egg. Somebody ought to tap back.",
+  ],
+  EggFried: [
+    "The fried egg on the hot plate slides about its pan like a figure skater, yolk leading and white trailing.",
+    "The yolk sets off for the rim. A soft fold follows, takes the corner late and almost overtakes it. Even a firm landing leaves the edges skating for another beat.",
+  ],
+  EggOff: [
+    "This egg was struck from the breakfast order by a nervous new cook and rocks indignantly against the cancelling line.",
+    "The top puts its case first. The round end rocks the other way in vigorous agreement. One last concerted shove and even that dreadfully straight line has something to say.",
+  ],
+  EvCharger: [
+    "The charging post by the loading bay hums lullabies to the vans and swings its hose like a skipping rope.",
+    "Each verse goes round in a big loop of cable. The little lightning bolt keeps very strict time inside the post, right up to the great bright note that wakes the driver.",
+  ],
+  FaceExpressionless: [
+    "The poker champion of the night shift never flinched since the great bluff, though her left eye longs to wink.",
+    "Watch the little bar on the left. It inches up while she checks the other players. By the time the dealer turns to look, she has already swallowed the beginnings of a smile.",
+  ],
+  FerrisWheel: [
+    "From the office window the fairground wheel turns all night, and its smallest gondola writes down every star it passes.",
+    "The cars have to hang quite level or the pencil skips. Even when the operator gives the wheel a mighty push, the little passenger manages a full stop.",
+  ],
+  FireExtinguisher: [
+    "The extinguisher by the stove has never been used and practises his heroic stance whenever the kettle even steams.",
+    "He raises his handle for silence and tries the swing of his hose. The red band rides up his chest as he draws breath. At the first hint of danger he points straight at it.",
+  ],
+  FishOff: [
+    "The canteen cat was promised a herring crossed off the menu, and the herring swims smugly behind the line.",
+    "The cat can see an eye, a fin and a maddening flourish of tail. The eye closes for one luxurious instant. When it opens again the tail is already winding up for a slap.",
+  ],
+  FishSymbol: [
+    "A single looping scribble on the fishmonger's order form came alive and now swims laps around the margin every midnight.",
+    "The nib left two loose ends sticking out of the page margin. They make splendid scissors. One snip sets the whole ribbon rolling and sends its pointed nose dipping into the next line.",
+  ],
+  FishingHook: [
+    "The caretaker's lucky hook dangles from his desk drawer, dreaming of the pike that straightened him out in his youth.",
+    "At the slightest knock he swings out on his little ring. Every other tug feels just like that afternoon on the bank, especially the sudden loss of weight at the end.",
+  ],
+  FishingRod: [
+    "Every lunch hour at midnight the rod casts from the third floor window into the canal and reels in boots.",
+    "The tip bows under the weight of a very promising catch. Round goes the reel. The tip springs clear of the water and another perfectly good right boot lands on the sill.",
+  ],
+  FlameKindling: [
+    "The stove fire in the corner tells ghost stories to the crossed logs, growing taller at every frightening part.",
+    "One log edges closer while the other sidles away. The storyteller sinks almost out of sight for the quiet bit. Both logs know the ending and both jump anyway.",
+  ],
 };
