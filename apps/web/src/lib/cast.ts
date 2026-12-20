@@ -2071,4 +2071,84 @@ export const cast: Record<Name, string[]> = {
     "The closed season calendar hangs with a strip of tape across it while the river is frozen. The ferryman who owns it leans on the wall and dozes behind the tape.",
     "CalendarOff lets its ring sag behind the slash and lets the header pieces drift apart. The slash rocks like a barrier nudged by a sleeper, then the pieces shuffle back together.",
   ],
+  CalendarPlus: [
+    "A wall planner kept by the relief clerk who volunteers for every vacant shift. She pins new slips on so eagerly that the hooks swing for a minute afterwards.",
+    "The vertical climbs clear and drops onto its bar with a thump. The page corner reaches out to take it, and the rings keep swinging long after.",
+  ],
+  CalendarSearch: [
+    "The archivist hunts for the date a parcel of bees was posted, some time in a wet June. He runs his glass down each week and hums when he gets warm.",
+    "His lens goes round and round over the corner with the handle dragging after it. A swelling slides along the header under the glass, and the rings bend down one at a time to look.",
+  ],
+  CalendarX: [
+    "The day of the cancelled picnic, struck out by a cook who had already boiled forty eggs. She crossed it with two firm strokes and ate eggs until Michaelmas.",
+    "Her first stroke streaks past its end, and the second goes further still. The header jumps at the blow, the rings rattle one after the other, and the cross gives a slow shake of the head.",
+  ],
+  CardSim: [
+    "A tiny token clipped from a larger card by a porter who collects exactly one of everything. It carries a single phone number and recites it when nervous.",
+    "So it pulls its lines out like drawers, right, down, left and a quick tug down again, and the chip thumps a little each time one shuts. The clipped corner flexes in as it frets.",
+  ],
+  ChartQuadrant: [
+    "Four pips on the supervisor's wall chart stand for the four night clerks, sorted by speed and cheer. They swap corners whenever she steps out for cocoa.",
+    "The top right pip goes first, hopping the axis into the next corner, and each one it lands on hops on in turn before they all creep back. The axes tip like scales under every landing and the corner of the frame flexes.",
+  ],
+  ClipboardMinus: [
+    "The stocktaker's board, on which she subtracts each candle as it burns down. She learned thrift from an aunt who rationed matches and counts in a whisper.",
+    "The dash slides left and pares itself short, the clip nods twice in approval and the board draws in its sides. Then the dash creeps back in two careful steps.",
+  ],
+  ClipboardPen: [
+    "A petition board carried by the junior who wants a second stove. He holds the pencil out before anyone has agreed and has gathered eleven signatures this way.",
+    "His pen thrusts out and wags at you, the clip perks up hopefully and the open edge of the board leans after the pen. Then he scribbles little loops in the air to show how easy it is.",
+  ],
+  ClipboardPlus: [
+    "The provisions list held by the cook's boy, who adds treacle every time he passes it. The cook pretends not to notice and buys the treacle anyway.",
+    "The vertical sneaks up and slips down onto the dash while the clip turns pointedly away and back. The dash widens to make room, and the vertical ducks low as if it was never there.",
+  ],
+  ClockPlus: [
+    "A station clock that was granted five more minutes on the night the bridge flooded, so the last train could wait. It asks for the same favour at every departure.",
+    "The minute hand leans back against the hour while the hour hand tugs it forward. The plus keeps ticking up and down, and the rim parts its gap to let a little more time in.",
+  ],
+  ClockX: [
+    "The timekeeper for chess by post, who stopped the clock when a move went missing in a snowdrift. Both players are still waiting and he will not budge.",
+    "His hands strain forward for the next move and drop back every time. The cross scissors its blades open and shut, and the end of the rim shivers toward it without ever crossing over.",
+  ],
+  CloudBackup: [
+    "A storm cloud that copies down every letter leaving town in case the mail coach overturns. It rereads its own notes by winding back to the first page each midnight.",
+    "The arrow reels back against the clock in one quick haul, its tip pulling ahead, and the cloud swells after it, the small lobe first and the big one a breath later.",
+  ],
+  FileClock: [
+    "A summons with a deadline, delivered by a clerk who was late once and paid for the whole office's supper. He checks the little dial at the corner constantly.",
+    "So the minute hand ticks four smart steps and sweeps home, the dial swells a little with each tick, and the dog-ear flicks like a clerk glancing up from his ledger.",
+  ],
+  FileHeart: [
+    "A love note misfiled under freight for nine years and delivered at last to a widow who laughed until she wept. It still blushes at its own corner.",
+    "Its heart still beats in two parts, one lobe and then the other, and between beats the page quietly reaches its open edges toward it while the dog-ear curls away.",
+  ],
+  FileLock: [
+    "The sealed will of the old postmaster, kept by a notary who tests the padlock with his teeth. Nobody knows who gets the brass scales.",
+    "The shackle yanks up out of the body and thuds back, the lock shakes its head three times, and the page pulls its open ends tight while the dog-ear leans down to look.",
+  ],
+  FileMinus: [
+    "A draft that the stationmaster trims by one sentence each time he reads it. It began as four pages of complaint and is now a rather gracious note.",
+    "He reads slowly and rubs the line away from its far end, the sheet thins with it, and then a shorter dash pops back and slowly finds its old length.",
+  ],
+  FilePlay: [
+    "The reel of a recorded greeting sent by a sailor who could not write. His mother has the clerk run it every Sunday and mouths along with the cough.",
+    "So the triangle pushes forward twice like a reel catching, each push sends a ripple down the right edge, the dog-ear taps the beat, and the reel spins back to start again.",
+  ],
+  FileScan: [
+    "A customs officer's lens frame, laid over suspicious parcels of cheese. She squints through the four corners and closes in until the label confesses.",
+    "Her brackets step in one at a time, top left first and round the clock, give one hard squint together, and then all open wide while the page shies back.",
+  ],
+  FileSymlink: [
+    "A forwarding slip for a family that moved three times in one year. The postman follows each redirect on foot and points down the lane before he sets off.",
+    "The chevron backs up half a step, then the tail runs out of the page and carries it right, where it points and bobs while the dog-ear leans after it.",
+  ],
+  FileType: [
+    "The sign painter's specimen sheet, showing one capital letter in his best hand. He adjusts the crossbar by eye every evening and steps back to squint.",
+    "The crossbar rocks like a balance beam with each serif dipping on its low side, the stem draws itself up tall at the level moments, and the foot shuffles against the tilt.",
+  ],
+  FileUp: [
+    "A dispatch that insists on travelling by the pneumatic tube. It was sucked up to the fourth floor in two seconds as a memo and has refused the stairs since.",
+    "The arrow dips as if the tube is opening, then its stem stretches up and the tail follows, the head flares and slims, and the sheet and dog-ear shiver in the draught.",
+  ],
 };
