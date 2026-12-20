@@ -1191,4 +1191,84 @@ export const cast: Record<Name, string[]> = {
     "OctagonExclamationPoint stands at the top of the cellar steps, where the ninth stair is missing. It has stopped a great many people and feels dreadful about its tone each time.",
     "The stroke jumps up tall to get your attention and the dot drops like a foot coming down. Then the eight sides give a little shrug of apology.",
   ],
+  ScanLine: [
+    "ScanLine once read a seven as a one and a crate of marmalade spent the winter at the lighthouse. The keeper sent a thank you card. ScanLine keeps it pinned where it can see it.",
+    "Now every label gets two passes. The bar goes down slowly, comes back up to be sure, and the four corners hold the parcel very still.",
+  ],
+  SquareArrowUpRightExit: [
+    "SquareArrowUpRightExit has worked the side door for years and has never once taken its coat off. It likes the draught. It likes knowing which way the street is.",
+    "When somebody comes over it leans out through the gap to check the weather, pulls back in, then leans again a little further. The doorframe has learned to bend with it.",
+  ],
+  SquareTerminal: [
+    "The telegraph booth at the back has a door that sticks and a key that nobody else is allowed to touch. SquareTerminal waits in there for the three o'clock wire from the coast, which has not come since the storm.",
+    "It practises anyway. The little dash paces two steps along the desk and the pointer sharpens, ready to take down every word.",
+  ],
+  FileSearch: [
+    "FileSearch lost a postcode on page one in the spring and has been reading that same page ever since. The glass goes down the left margin, across the bottom and back up the middle.",
+    "Whenever it thinks it has found something the corner of the page lifts in hope. Then the handle gives a small disappointed wag and the search begins again.",
+  ],
+  FileCheck: [
+    "FileCheck carries the only inspector's stamp the office ever owned, a worn tick that has to be pressed hard and rocked from heel to toe to leave a mark at all.",
+    "So that is how it ticks. Down on the short stroke, roll through onto the long one, and the whole page gives under the weight. The corner pops up afterwards like a small salute.",
+  ],
+  FileQuestionMark: [
+    "FileQuestionMark turned up in the morning sack with no name, no stamp and no string. It has sat in the unsorted tray for a month, trying to remember what it says.",
+    "It looks over one shoulder and then the other, as if the answer might be written on its back. The dot underneath hurries to keep up and always arrives a moment late.",
+  ],
+  Files: [
+    "Files is a letter and its carbon copy, filed together since the day they were typed. The copy is a shade fainter and half a step behind in everything.",
+    "The front sheet tips its corner and the back sheet tips where its corner would be. Once in a while the copy tries going first. It gets it slightly wrong and they both pretend otherwise.",
+  ],
+  FileX: [
+    "FileX was an application for a week's leave by the sea. It came back crossed through in red before the ink of the signature was dry.",
+    "It has not accepted the decision. Every so often the page draws itself up and the cross slips an inch down toward the bottom edge. Then the corner droops, and the cross climbs back to the middle and lands with a thump.",
+  ],
+  FolderClosed: [
+    "FolderClosed holds the whole of last year's lost property ledger, which is a good deal thicker than anyone planned for. A length of tape goes round the middle to keep it honest.",
+    "When it breathes in the tape strains upward in the centre and the tab rides up with it. When it breathes out everything snaps flat, and a small shudder runs along the bottom edge.",
+  ],
+  FolderSearch: [
+    "FolderSearch is the one they send for when a parcel slip has gone missing. It never looks in the obvious place first. It goes in at the corner and works along the bottom.",
+    "The glass slides up inside, the folder's loose edges pull apart to let it through, and the little handle sticks out behind, wagging while it rummages.",
+  ],
+  MonitorUp: [
+    "MonitorUp gave the lantern talk at the staff social, eleven slides about sorting by district. Slide four went in upside down and nobody has let it forget.",
+    "Before every showing now it stands on tiptoe to check the picture reaches the top of the sheet. The arrow goes up first, the screen stretches after it, and the little foot underneath shuffles to keep its balance.",
+  ],
+  FolderGit: [
+    "FolderGit keeps the tally of everything that has ever been changed, on a single wire with a single bead. The bead belonged to an abacus that was thrown out when the adding machine arrived.",
+    "It slides the bead along to the left and back to the right, checking nothing has been lost. The tab on top clicks up each time the bead reaches an end.",
+  ],
+  ChevronsDownUp: [
+    "ChevronsDownUp folds the big district maps, the ones that never go back the way they came out. It has the knack. Top to middle, bottom to middle, press.",
+    "You can watch it rehearse. The two points come together until they nearly kiss, flatten a little with the effort, then spring apart with their arms still quivering.",
+  ],
+  FlaskConical: [
+    "FlaskConical came from the chemist next door as a loan and was used once to warm milk on the stove. Something has lived in the bottom ever since.",
+    "It leans over to look at its own contents. The line inside tilts and slops against one wall, then the other, and the rim on top rattles the way a lid does when something would like to get out.",
+  ],
+  CircleSlash: [
+    "CircleSlash guards the empty pigeonhole at the end of the row, the one kept for a clerk who was hired and never came. Thirty years of nothing delivered.",
+    "It takes the job seriously. The little bar paces its diagonal from one wall to the other, checking both ends, and the ring bulges politely wherever it gets bumped.",
+  ],
+  LinkHorizontal: [
+    "The night the stove pipe caught, the whole shift stood in a line and passed buckets from the yard pump to the sorting room. LinkHorizontal was two of those hands and has kept the rhythm.",
+    "The bar goes left and the left side swells to take it. Then right, and the right side swells. Nothing is ever dropped.",
+  ],
+  ScrollText: [
+    "ScrollText is the night log, one long strip begun the day the office opened and never cut. It has the coal deliveries, the weather and who left the door unbolted.",
+    "Ask for anything and it starts from the top. The bottom curl lets out a little more, the lines climb up the page, and the top curl tucks them away as read.",
+  ],
+  Eraser: [
+    "Eraser has taken out wrong addresses, a rude remark about the postmaster and one whole love letter that was thought better of. It kept them all. There is nowhere else for them to go.",
+    "It works in short strokes, rocking onto its corner and scrubbing. The line underneath gets shorter as it goes. Then it sits back, and the line comes creeping out again.",
+  ],
+  Brain: [
+    "Brain knows where every parcel went in the flood year, though it could not tell you what it had for supper. Things come back to it one side at a time.",
+    "The left half swells first, working at it. The right half catches up. Then the little fork in the middle lifts like a pair of eyebrows, which means it has remembered and is about to tell you at length.",
+  ],
+  Paintbrush: [
+    "Paintbrush did the front counter green in a single afternoon and has been touching it up for six years. There is a spot by the scales that never looks quite right.",
+    "The handle leads the stroke and the bristles drag behind, bent over. At the end of the pull they flick straight. Then back the other way, a little slower, to feather the edge.",
+  ],
 };
