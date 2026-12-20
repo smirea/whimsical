@@ -8071,4 +8071,124 @@ export const cast: Record<Name, string[]> = {
     "A chimney sweep's brush bursting out of the top corner, proud of every sooty star it knocks loose.",
     "A good chimney takes three stout strokes. The handle goes up first, the bristles fan at the mouth and the whole flue gives a little shiver that brings down the last star.",
   ],
+  SquaresExclude: [
+    "Two neighbours who share a garden fence and stubbornly refuse to share the overlap where the roses grow.",
+    "Each backs up to the very edge of the lawn. A corner ventures into the roses and its neighbour promptly pushes back. Even with both gates locked there's a little daylight between the fences.",
+  ],
+  SquaresIntersect: [
+    "Two shy ghosts practising a handshake in the stairwell, solid only in the place where their dotted sleeves finally touch.",
+    "The first two steps are quite brisk. Then comes the awkward business of deciding who goes first. Both sleeves grow pale with the effort of getting just one warm little square between them.",
+  ],
+  SquaresSubtract: [
+    "A cookie cutter and the biscuit it bit, the dotted ghost still hovering where the corner went missing.",
+    "One crumb lets go and the cutter is back for seconds. The bite creeps up on the biscuit, which flinches a moment too late, shrugs its shoulders and tries to look quite as square as before.",
+  ],
+  SquaresUnite: [
+    "Two puddles of sealing wax that melted into one on a warm radiator and never once looked back.",
+    "On cold nights they remember the radiator in turns. First one long diagonal goes soft, then the two little steps in the sides start to run. A squeeze brings them even closer together under one round skin.",
+  ],
+  SteeringWheel: [
+    "A bus driver's wheel retired with honours, still taking the sharp left by the bakery in its dreams.",
+    "The rim heads for the shop before the passengers have even rung the bell. The spokes catch up in a hurry, the hub leans against the bend and a firm grip brings the bus round for another pass.",
+  ],
+  StretchHorizontal: [
+    "Two bunk beds for tired envelopes in the back room, the upper mattress sighing whenever the lower one turns over.",
+    "One envelope needs another inch for its stamp. The top bunk obliges with a long flat yawn. A sleepy roll travels through the bottom bunk just in time to send the top one bouncing up again.",
+  ],
+  StretchVertical: [
+    "Twin organ pipes hoping for a hymn before morning, taking turns to inhale tall and hold the note.",
+    "They keep their feet together on the same floorboard. One pipe stands on tiptoe for the high note while the other gathers breath, and for an instant both are quite sure the organist has come back.",
+  ],
+  SwatchBook: [
+    "A decorator's fan of paint cards arguing about the hallway, each chip swinging out to plead its shade.",
+    "The first card gets the floor before anyone has even asked. Another slips out from underneath to disagree. The little pin rolls between the speakers and a show of hands ends in a glorious split vote.",
+  ],
+  SwitchCamera: [
+    "A vain little camera who keeps turning round to photograph its better side, then cannot decide which that is.",
+    "Round go the arrows for another sitting. The lens leans one way and the case obligingly tips after it. One long blink later the arrows backtrack to try the very first pose again.",
+  ],
+  TennisBall: [
+    "A ball lost on the roof since summer, rolling its seams around looking for the racquet's friendly face.",
+    "A footstep below sets it rolling along the gutter. The curved seams trade places to look over the edge. At the sound of a bounce they squeeze together, then tumble over each other for a better view.",
+  ],
+  TentTree: [
+    "A scout tent pitched beside the coat stand pine, flapping its door to invite the moths in for cocoa.",
+    "There's a tin cup for every pair of wings. Even the little round star has come down low to shine on the guy ropes. The pine waves the next party through.",
+  ],
+  TestTube: [
+    "An apprentice alchemist's vial certain tonight's ink will turn to gold, swirling itself and checking the line again.",
+    "It has a theory about the last drop. Give the glass one good turn and that drop will float to the top. Best stand quite still to see it.",
+  ],
+  TestTubes: [
+    "Two vials gossiping in the rack after closing, clinking rims and comparing whose potion has the prettier fizz.",
+    "The one on the left always has news. The other has to rise on tiptoe to catch the last word. Both go bolt upright when the caretaker passes.",
+  ],
+  ThermometerSnowflake: [
+    "A thermometer who adores the draught under the door, catching one snowflake and flatly refusing to let it melt.",
+    "It keeps a pocket of cold air by the bulb. Every time a fork of the flake shivers, the silver column draws down a little further to make room.",
+  ],
+  ThermometerSun: [
+    "A thermometer sunbathing under the desk lamp, stretching its mercury like a cat toward the nice warm bulb.",
+    "It turns one cheek to the light, then the other. A ripple goes round the rays and by the time it reaches the last one the glass is quite plump with heat.",
+  ],
+  TicketCheck: [
+    "A raffle stub who finally won the fruit basket, ticking itself again and again just to be sure.",
+    "The number was read out twice. It remembers both times with a proud lift of one corner and a little wriggle in the places where the attendant held it.",
+  ],
+  TicketPercent: [
+    "A bargain coupon haggling with itself behind the till, juggling two dots over a slash to shave another penny.",
+    "Every offer goes on one end of the scale. The dots take turns being the heavier penny, and the bites in the paper pinch in to hear the price.",
+  ],
+  TicketsPlane: [
+    "Two boarding passes for a honeymoon never taken, the top one still rehearsing takeoff from the lower one's shoulder.",
+    "They know the route by heart. A short run along the perforations, a bank into the clouds, and just enough time for the other pass to peek out at the sea.",
+  ],
+  ToggleLeft: [
+    "A sleepy night light who prefers the dark side of the bed and yawns whenever somebody nudges it awake.",
+    "It makes a brave attempt to roll toward the middle. Then the pillow gives a little under its weight and back it sinks into the warm spot on the left.",
+  ],
+  ToggleRight: [
+    "A cuckoo eager for dawn, perched at the bright end of its branch and bobbing to announce it early.",
+    "It looks left for the first sliver of daylight. One quick hop home and two sharp pecks on the right are usually enough to wake the entire office.",
+  ],
+  ToothbrushSparkles: [
+    "A brush who polishes the brass letterbox teeth each midnight, stepping back to admire every gleam it leaves behind.",
+    "The handle saws back and forth until the bristles start to dance. Then it stands quite still to take the credit as the biggest gleam opens up like a little brass flower.",
+  ],
+  TouchpadOff: [
+    "A sulking dance floor closed after too much tapping, quietly drumming one corner beneath the rope all the same.",
+    "The rope across the middle keeps a very straight face. Underneath it one foot keeps finding the beat, even when the rest of the floor has agreed to go home.",
+  ],
+  TowelRack: [
+    "A towel airing on its rail by the boiler, swaying dry and dreaming of the seaside clothesline it once knew.",
+    "Both ends of the rail remember the wind coming in off the water. They start seesawing and a long slow billow works its way down to the last damp inch of hem.",
+  ],
+  TowerControl: [
+    "An air traffic tower guiding paper aeroplanes down the corridor, swivelling its cab toward each wobbly final approach.",
+    "The windows slide round for a better look. Two feet plant themselves wide on the carpet and the aerial waves the pilot in, with a special salute for a landing on both wings.",
+  ],
+  ToyBrick: [
+    "A lost brick from a castle set, wiggling its two studs in hope of snapping onto something grand.",
+    "It tries the left stud first, then the right. When neither finds a ceiling it starts shuffling along on its bottom edge in search of a room with lower beams.",
+  ],
+  TrafficCone: [
+    "A cone who directs ants around the spilled sugar each night, tipping its hat to every orderly column.",
+    "The stripe round its middle keeps slipping as it bows. Even the heavy rubber foot rocks from side to side. For the last ant it takes its whole hat off, almost.",
+  ],
+  TramFront: [
+    "The last tram to the depot, blinking both lamps and humming along its wire toward a warm dry shed.",
+    "One lamp knows the way and the other keeps nodding off. Over the last rattling stretch the windscreen lurches from side to side until the sight of home wakes both lamps at once.",
+  ],
+  TriangleDashed: [
+    "A constellation of fireflies holding a triangle formation over the inkwell, each dash drifting off and hurrying back.",
+    "The three at the corners have promised to stay put. The six in between keep starting little races and sooner or later even the captain at the top gives chase.",
+  ],
+  TruckElectric: [
+    "A milk float creeping silently past the letterboxes before dawn, sipping from its cable and very proud of spilling nothing.",
+    "The cab noses a little way ahead of the bottles while the tyres take the bumps. Every few doors the lightning bolt bends in for another sip and the roof gives a grateful bob.",
+  ],
+  TubeLotion: [
+    "A tube of hand cream squeezed by a thousand paper cuts, rolling its tail up tight to give more.",
+    "Every turn of the crimp sends a wave down the tube. The last dab of cream goes rolling from side to side above the cap until the poor thing can barely hang on.",
+  ],
 };

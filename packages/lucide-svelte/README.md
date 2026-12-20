@@ -1,6 +1,6 @@
 # @whimsical-icons/lucide-svelte
 
-2017 hand-animated [Lucide](https://lucide.dev) icons for Svelte 5. [Try every interaction](https://whimsical.stf.lol).
+2047 hand-animated [Lucide](https://lucide.dev) icons for Svelte 5. [Try every interaction](https://whimsical.stf.lol).
 
 ```sh
 bun add @whimsical-icons/lucide-svelte
@@ -18,7 +18,7 @@ bun add @whimsical-icons/lucide-svelte
 {#if open}<div>👋 🥰 🌱</div>{/if}
 ```
 
-For a supported icon, switch its named import from `@lucide/svelte` and keep the surrounding control. The package exports the 2017 drawings in the gallery, their Lucide aliases, and the `SmileIcon` and `LucideSmile` naming forms. For example, `Smile` and `FaceSlightlySmiling` point to the same component. Import other icons from Lucide until their animations are ready.
+For a supported icon, switch its named import from `@lucide/svelte` and keep the surrounding control. The package exports the 2047 drawings in the gallery, their Lucide aliases, and the `SmileIcon` and `LucideSmile` naming forms. For example, `Smile` and `FaceSlightlySmiling` point to the same component. Import other icons from Lucide until their animations are ready.
 
 ## Styling and input
 
