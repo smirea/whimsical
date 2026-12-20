@@ -5191,4 +5191,84 @@ export const cast: Record<Name, string[]> = {
     "A cooper's proudest daughter holding the office rainwater. She breathes out her staves and tightens her hoops again, sloshing softly on the turn.",
     "She can feel the water climbing one side. Out goes her belly to make room, then up jumps the top hoop and the lower one follows with a clunk.",
   ],
+  Baseball: [
+    "A scuffed home run souvenir on the foreman's shelf. It rolls its seams round to show off the stitches from its one famous night.",
+    "There's a particular pair just under the thumb of the man who caught it. Round they come for inspection, and round they come again in case you missed them.",
+  ],
+  Basketball: [
+    "A restless show off confiscated in nineteen eighty. It spins on an imaginary fingertip all night, ribs wobbling whenever the balance nearly goes.",
+    "Every few turns there's a terrible lean. One long rib pulls tight, the other goes slack and the ball winds back the other way. Still up.",
+  ],
+  Bath: [
+    "The cleaner's tub sings in the basement after hours. It swishes its water line side to side and shakes the shower head dry.",
+    "The feet have learnt the bass part by heart. They can keep it going even through the long high note that makes the little shower rose shiver on its stalk.",
+  ],
+  Beaker: [
+    "An amateur chemist brewing stronger tea for the dawn shift. It swirls its level round, watching for the exact amber shade of success.",
+    "There's a window of about two seconds between perfect and hopeless. The glass leans over for a better look just as the tea climbs the opposite wall.",
+  ],
+  Bean: [
+    "A jumping bean smuggled in a parcel from the south. Something inside kicks at odd moments and it pretends that was entirely intentional.",
+    "It can usually pass off the first jolt as a stretch. The little kick straight after is harder to explain, especially with one end still wagging.",
+  ],
+  Bed: [
+    "The night clerk's cot folds out behind the counter. Its headboard nods off first, then the mattress sighs, then the pillow slides away.",
+    "There's a shallow dip worn in the middle by a thousand short naps. The pillow edges towards it whenever the headboard shuts its eyes.",
+  ],
+  Beef: [
+    "A proud butcher's cut waiting for the foreman's birthday. It flexes its marbled edge and rolls its round bone like a monocle.",
+    "At the first suggestion of a toast it draws itself up to its full height. The thin strip underneath goes on straightening its creases long after the speech has begun.",
+  ],
+  Beer: [
+    "The Friday mug that waits all week. Its foam hat rises with anticipation and the handle cocks outward like an elbow on a bar.",
+    "By Thursday the brim is already hanging over both ears. Come closing time on Friday even the little streaks in the glass start bobbing up to meet it.",
+  ],
+  Biohazard: [
+    "The cleaner's warning about a forgotten lunchbox. Its three horns flex in turn like slow claws and the core pulses as a reminder.",
+    "The box has started to tick. At each tick something tightens round the middle, and a little shudder passes from one curved point to the next.",
+  ],
+  Bird: [
+    "A sparrow who replaced the retired carrier pigeons. She cocks her head at each rustle, flicks her tail twice and pecks invisible crumbs.",
+    "The pigeons left very precise instructions about the route. They forgot to mention the bakery window, where a quick dip of the beak often pays for the whole trip.",
+  ],
+  Birdhouse: [
+    "A landlord for one tenant who never came. It keeps the round door polished and tips its roof to every single passing wing.",
+    "Even a feather will do. Up goes the hat in welcome, the little post crooks like a knee and the door gets quite round with hope.",
+  ],
+  Blend: [
+    "Two soap bubbles who met during the washing up. They drift apart, then lean back together, each afraid the other will pop first.",
+    "They've worked out a safe dance for the draining board. Turn around each other, press cheek to cheek, spring apart. Neither one ever quite lets go.",
+  ],
+  Blender: [
+    "The canteen's noisy breakfast cook dreams of smoothies. Its liquid whirls into a steep tilt and the jug shimmies on its nervous base.",
+    "Breakfast starts with one sloping wave. Soon the handle is rattling, the switch is winking and every rubber foot on the counter is dancing to a different tune.",
+  ],
+  Bluetooth: [
+    "A bow tie knotted by an invisible waiter. He straightens it constantly and flutters both wings whenever a guest nods across the room.",
+    "The knot never sits quite square. One wing stands to attention, its partner tries to match it and the loose ends make a terrible fuss behind his back.",
+  ],
+  Bomb: [
+    "A cartoon prankster who only ever hid confetti. Its fuse fidgets like a tail and the round belly gulps before every surprise.",
+    "There are paper stars packed all the way up to the little brass cap. The tail gives a warning twitch, then the whole belly draws a tremendous breath.",
+  ],
+  Bone: [
+    "The watchdog's treasure buried under the parcel shelf. It twirls slowly like a baton and wiggles one knuckle just to tease him.",
+    "One end peeks out of the earth and does a tiny dance. The other takes that for a challenge. Soon the whole treasure is rocking from tip to tip.",
+  ],
+  Bowling: [
+    "A nervous pin and the ball who adores it. The ball creeps closer with three wide eyes while the pin teeters, pretending calm.",
+    "The ball practises its approach in very small rolls. All three eyes look up. The stripe round the pin's neck is the first thing to betray a wobble.",
+  ],
+  Boxes: [
+    "Three crates of unclaimed parcels stacked like acrobats. The top one shifts its weight and the two beneath shrug to keep the pyramid standing.",
+    "The top parcel insists there's nothing moving inside. Every time it shifts, one of its partners has to lift a shoulder while the other lets a corner drop.",
+  ],
+  Bridge: [
+    "A ferryman's rival spanning the canal outside. It bounces its cable whenever footsteps cross and counts every traveller with its two tall towers.",
+    "The ferry used to keep a ledger. The bridge keeps time instead. A dip travels between the towers, pulls at the hanging wires and sets the boards dancing underfoot.",
+  ],
+  Broccoli: [
+    "A little tree that believes it is an oak. It shakes its curly crown in imagined storms and plants its stalk more firmly.",
+    "It can hear a gale in the rustle of a paper bag. The topmost tuft rises to meet it, the curls toss one after another and the little trunk braces for winter.",
+  ],
 };
