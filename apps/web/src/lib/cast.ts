@@ -7831,4 +7831,124 @@ export const cast: Record<Name, string[]> = {
     "The lifebuoy on the canal wall has saved one hat and two sandwiches and spins hopefully at every splash.",
     "The outer hoop is always halfway to the water before the inner one has made up its mind. Between the two, the four ties pull slantwise like little arms braced for a catch.",
   ],
+  LineSquiggle: [
+    "A signature escaped from a love letter before the ink dried and has danced along the skirting boards ever since.",
+    "Every few yards the top hook tries to write the rest of the name. The middle gets a fit of the wriggles and the last flourish goes skipping off again.",
+  ],
+  LineStyle: [
+    "Three tightrope walkers rehearse over the ledger, where the dotted one tiptoes, the dashed strides and the solid one naps.",
+    "The top two pass each other going opposite ways. Below them a long back sags comfortably. One sharp pull on all three ropes sends the little ones flying.",
+  ],
+  MarsStroke: [
+    "The little warrior crosses his spear with a tally mark for every envelope he has licked without a paper cut.",
+    "He tests each new mark by running it up the shaft and giving the air two brisk jabs. A loose one will give itself away with a flick.",
+  ],
+  MilkOff: [
+    "The tea trolley's milk bottle went sour on Monday, and now it stands behind a line sloshing its apologies.",
+    "The milk tries to bow from inside the bottle. The neck goes one way, the bottom slips the other and the cap nearly comes off with the effort.",
+  ],
+  MopSparkles: [
+    "The cleaner's mop waltzes across the telegraph hall at dawn and leaves two stars wherever her partner once stood.",
+    "One long sweep takes three little dips. The soft bundle of yarn swings round under the handle, and a light comes on at either end of the floor in turn.",
+  ],
+  MoundShovel: [
+    "Under the yard the gardener's shovel digs for a time capsule the first clerks buried, tossing soil over its shoulder.",
+    "The blade feels for the lid, then levers up a whole hill of dirt. Something rattles underneath. Even after the handle stops the smaller heap keeps jiggling.",
+  ],
+  MountainSnow: [
+    "The mountain on the office calendar shrugs off a little snow each night so the postman's mule can pass.",
+    "The high peak gives a warning shiver before the white fringe slips downhill. By the time the mule comes back with the evening post, the snow has crept all the way up again.",
+  ],
+  MousePointer: [
+    "The pointer is a nosy inspector who taps every envelope twice and drags his tail stroke like a walking cane.",
+    "His point noses along the flap while the cane swings behind him. Catch him leaning on it and he springs back with an indignant wag.",
+  ],
+  MoveDiagonal: [
+    "Two window cleaners on one slanted rope haul in opposite directions and wave their elbows at each other in greeting.",
+    "Each takes a long pull while the other waves back. Sometimes they both tuck their elbows in at once. When they lean out again you can hear the rope sing.",
+  ],
+  MoveHorizontal: [
+    "The corridor draught blows east and west by turns, and this weathervane politely points at whichever door is slamming.",
+    "The left end hears it first and opens wide. Then the whole shaft slides along the corridor, passing the news from one end to the other with a snap.",
+  ],
+  MoveVertical: [
+    "A stargazing clerk's neck, forever tilting between the skylight comet and the pencil dropped under the sorting desk.",
+    "Up goes one pointed collar, down goes the other. Catch both between your fingers and the clerk can hold still for a moment. Let go and there's that comet again.",
+  ],
+  NonBinary: [
+    "A dandelion clock grown in the inkwell, hoping one good draught will carry its crossed seeds to the mailroom window.",
+    "Even the smallest breeze sets the whole round clock rocking. The seeds gather close for the journey, then open into a great soft puff, every ray still catching the light.",
+  ],
+  NutOff: [
+    "An acorn banned from the snack drawer after the squirrel incident, still rehearsing innocent faces behind the red tape.",
+    "The cap goes up a fraction, just enough to peek. Each half tries its own idea of a perfectly ordinary walk. Only the strip of tape keeps a straight face.",
+  ],
+  PackageArrowBendUpLeft: [
+    "A homesick parcel that keeps writing return addresses on itself, convinced the sender's kitchen smelled better than anywhere else.",
+    "One corner of the label has already curled into a little hook. It catches hold and pulls for home. The parcel comes lumbering along, its lid hardly keeping up.",
+  ],
+  PaintbrushVertical: [
+    "A sign painter's brush that drips only at midnight, saving one perfect bead for the door numeral it loves.",
+    "The painter steadies the brush by its silver band. Two restless locks keep testing the air above it. Below, a glossy drop grows heavier by the second until the clock strikes.",
+  ],
+  PaperBag: [
+    "A lunch sack folded by a grandmother's thumbs, still guarding one imaginary plum for the clerk who forgets supper.",
+    "The thumbs left a crease all the way to the bottom. Each time the top folds over, that crease works sideways to make a little more room for supper.",
+  ],
+  ParkingMeter: [
+    "A meter who collects minutes like stamps, licking each one and pressing it into the dial for rainy mornings.",
+    "A minute goes under the curved rim for inspection. The slot gives a blink of approval and the whole heavy head dips to lick it. Even the post wants a turn.",
+  ],
+  PawPrint: [
+    "The office cat's muddy signature, each toe remembering a different windowsill and tapping out which one was the warmest.",
+    "One toe votes for the sunny ledge, the next for the bakery window. The third has barely spoken when the big pad stamps the ballot and they start all over again.",
+  ],
+  PerfumeBottle: [
+    "A bottle of lilac water keeps spritzing the love letters, certain every envelope deserves to arrive smelling like spring.",
+    "Someone once opened a letter here in February and looked around for the garden. Ever since, the rubber bulb has been practising a particularly generous squeeze for the winter post.",
+  ],
+  PersonHeight: [
+    "A boy marked against the doorframe each birthday, standing on tiptoe tonight because the top notch looks so close.",
+    "Last year the pencil tickled his ear. This year he's determined to feel it in his hair. Up he goes, both heels high, stealing a glance at each mark on the way.",
+  ],
+  PersonRunning: [
+    "A telegram boy who once beat the rain home, now sprinting on the spot to keep his record warm.",
+    "He keeps the envelope tucked in tight against his ribs. Up comes one knee, out goes the other heel and his nose is already halfway down the street.",
+  ],
+  PersonSitting: [
+    "A waiting room regular who has perfected the knee jiggle, humming along to the radiator until his number comes.",
+    "He can get quite a tune out of the loose seat back. His chin keeps the slow part while his shin takes all the tricky little notes.",
+  ],
+  PersonSwimming: [
+    "A channel swimmer crossing the spilled ink each night, counting strokes aloud and waving at the distant blotter lighthouse.",
+    "One long reach buys two quick breaths. He lets the second ripple go past before he puts his hand back in, just in case the lighthouse waves back.",
+  ],
+  PersonWalking: [
+    "A night postman strolling his old round by memory, pausing at every gate where a dog used to bark.",
+    "He still slows down there so the old fellow can catch up. One boot brushes the gravel. He listens for a moment and carries on with a longer step.",
+  ],
+  PersonWheelchair: [
+    "A wheelchair racer polishing her rims between deliveries, popping tiny wheelies whenever the corridor floor has been freshly waxed.",
+    "She feels for a good patch with the flat of her hand. Two quick pushes and she can lean back and read the ceiling numbers all the way to dispatch.",
+  ],
+  PillBottle: [
+    "A chemist's jar that rattles its last two mints like maracas, secretly rehearsing for the stationery cupboard carnival.",
+    "The lid screws round to keep the music in. A corner of the paper label keeps slipping sideways in time with the rattle, giving the whole rehearsal away.",
+  ],
+  PlantPot: [
+    "A windowsill seedling stretching toward the green desk lamp all night, convinced the glow is a very small punctual sun.",
+    "The broad leaf opens first to catch the light. The little one waves until the roots get excited too and the whole pot jumps off its saucer.",
+  ],
+  PlayingCard: [
+    "The lone diamond who sat out every game, flipping herself over at night to practise one truly dramatic reveal.",
+    "She turns almost sideways to make you wait. The diamond wheels round, she takes a deep bow and just when you think it's over she winks.",
+  ],
+  PlayingCards: [
+    "Two cardsharps retired to the lost property shelf, still fanning out and cutting each other for the top spot.",
+    "There's an old agreement about who goes first. The diamond always slides over at the last moment, and a corner comes shooting out from underneath in protest.",
+  ],
+  PlugZap: [
+    "A plug who tasted lightning once and now sidles toward any socket it sees, prongs trembling with remembered fizz.",
+    "The two pins get there first. A little shiver runs between them and the lightning, and the loose end of the cord can't help wagging along.",
+  ],
 };
