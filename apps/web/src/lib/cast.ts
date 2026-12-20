@@ -5831,4 +5831,124 @@ export const cast: Record<Name, string[]> = {
     "A summer treat stranded in December. It leans away from the radiator, slumping slightly at one corner, and waves its stick for rescue.",
     "The whole body sags and pulls itself back up while one corner droops a little lower each time. Underneath, the stick wags like a tiny flag.",
   ],
+  Projector: [
+    "A film machine who misses the dark room. It throws three rays at the ceiling and turns its lens, replaying a wedding from memory, the bit where the cake leans and an uncle catches it.",
+    "Projector warms up the old way. Each ray flickers in its turn, the lens rolls over as if threading the next reel, and the little dash on the side blinks to say the show is running.",
+  ],
+  Puzzle: [
+    "The last piece of a lighthouse jigsaw, lost under the cabinet. It wriggles its knobs at every gap, sure one of them is home. It still has a sliver of the lamp printed on one corner.",
+    "Puzzle tries each fit with the whole of itself. One knob wags, then the other, the sockets breathe in and out to make room, and the body shimmies as though it could slide into place.",
+  ],
+  Pyramid: [
+    "An ancient tomb shrunk to a paperweight. It guards one paperclip as treasure and swings its middle edge like a door for imagined thieves, peering out each time to check the clip is still there.",
+    "Pyramid keeps watch by turning on the spot. The centre edge swings round like a heavy door, the faces stretch to follow it and the base shuffles to keep its footing.",
+  ],
+  Rabbit: [
+    "A hutch escapee who sleeps in the out tray. Its ears take turns listening, and its tail twitches whenever a drawer sounds like lettuce.",
+    "Rabbit never lets both ears rest at once. The tall one folds forward as the long one lifts, they swap, the nose bobs over the edge of the tray and the tail gives two quick flicks.",
+  ],
+  Radar: [
+    "A lonely scanner on the roof who names every blip. Its sweep goes round and round, pausing fondly at the one called Gerald, who has not moved in three years.",
+    "Radar keeps its rounds steady. The arm carries its gaps through the rings, slows by Gerald's dot so the dot can swell hello, and the rings ripple out once the sweep has gone by.",
+  ],
+  Radiation: [
+    "A warning trefoil who secretly wants to be a pinwheel at a seaside stall. Its three blades step round shyly when nobody official is looking.",
+    "Radiation keeps its warning straight even while it plays. The blades take one careful third of a turn together, puff outward like a pinwheel catching wind, and the hub throbs as they come back.",
+  ],
+  Radical: [
+    "A square root sign who shelters small numbers from the rain. It stretches its roof bar a little longer whenever a big figure looks lost.",
+    "Radical makes room by reaching. The roof bar stretches out and springs back short, the little tick at the start hooks down like a beckoning finger, and the long slope bows under the effort.",
+  ],
+  Radius: [
+    "A compass arm pinned to the middle of a pond. It sweeps its far point along the bank, measuring how far ripples dare go.",
+    "Radius patrols the edge in long arcs. The spoke carries the end dot round the rim, the gap in the bank travels with it, and the centre gets tugged a little each time the arm turns back.",
+  ],
+  Rainbow: [
+    "Three arches who appear only after the cleaner's bucket spills. They rise one behind another, the smallest always late and out of breath.",
+    "Rainbow comes up in order. The big arch lifts first, the middle follows, and the little one hurries after with an extra puff. Their feet spread wider as each one stretches tall.",
+  ],
+  Rat: [
+    "A cellar clerk who files crumbs by size. It sniffs each new parcel with a trembling nose and curls its tail around the favourites.",
+    "Rat works nose first. The snout quivers in quick little sniffs, the front ear swivels to listen for whoever is coming, and the tail curls in close and then lets go.",
+  ],
+  Refrigerator: [
+    "A tall cold cupboard who hums lullabies to the butter. It cracks its door open at night to check the little light still works, and it always does, and it checks again anyway.",
+    "So the door side swings out a finger's width while the motor hum lifts its top in small beats. The shelf line drifts after the door, and the handle never quite sits still.",
+  ],
+  Ribbon: [
+    "A looped keepsake pinned to the noticeboard for a cause everyone forgot. It crosses and uncrosses its tails like someone waiting to be asked.",
+    "The left tail steps in first and the right one follows, a shuffle of feet under a loop that tilts hopefully toward whoever walks by. Ask, and the tails kick apart.",
+  ],
+  Rocket: [
+    "A tin toy who believes the ceiling is the moon. It wiggles its fins, counts down from three and gets distracted at two, every single time.",
+    "Three hops along its own axis grow smaller, then the nose wanders off looking at the plaster. The fins keep waggling and the flame curl never stops flickering, just in case.",
+  ],
+  Ruler: [
+    "A wooden rule who measured a growing child against a doorframe for years. It still slides up a notch every birthday out of habit.",
+    "The body jumps one notch toward its top end, then slides slowly back as if nobody saw. The ticks count along it one after another, reaching in from the edge.",
+  ],
+  Sailboat: [
+    "A bath toy promoted to paperweight on the harbourmaster's desk. It fills its sail from the draught under the door and heels bravely into a sea of forms.",
+    "The sail edge bellies out first, the mast leans into the gust, and the hull rocks along a little behind, keeping the mast stepped where it belongs.",
+  ],
+  Salad: [
+    "A bowl of greens who thinks it is a hedge. It fluffs its leaves at passers-by and rustles importantly whenever a fork goes missing.",
+    "The big bunch of leaves tosses first and the lone leaf on the left answers, both bending from the rim. Underneath, the bowl rocks while the foot line slides the other way.",
+  ],
+  Sandwich: [
+    "A packed lunch forgotten on the cabinet since Tuesday. It lifts its top slice to air the filling and count the cheese again.",
+    "The top crust hinges up from its left corner while the filling below slides one way and back, counting. The base rocks gently, then the lid settles down for another day.",
+  ],
+  Satellite: [
+    "A relay circling low over the copier, homesick for the dish that launched it. It fans its panels and pings downward every lap.",
+    "The panels flap one after the other like slow wings while the body turns on its axis. Once a lap the signal arc in the corner swells, the closest it gets to home.",
+  ],
+  Scaling: [
+    "A window frame with dreams of being a ballroom. Its arrow tugs at the far corner while the frame leans along, almost believing.",
+    "The arrow head reaches out and widens, the shaft stretching behind it, and a moment later the frame's open ends lean after it. Then everyone eases back into an ordinary window.",
+  ],
+  Scissors: [
+    "A tailor's pair who cut one wedding dress and never got over it. They snip at the air in waltz time, handles circling politely.",
+    "A full snip on the downbeat, two lighter ones after, the pivot swaying with the count. The finger rings roll a little each beat, as if a hand were still in them.",
+  ],
+  Scooter: [
+    "A kick scooter abandoned by a child who grew up overnight. It pushes itself along the skirting board, practising for the day she returns, and counts the seams in the floorboards out loud.",
+    "Scooter kicks off and coasts back, front wheel then back wheel clicking over each seam while the bar leans into the ride. Click it and the front wheel pops up in a proud little wheelie.",
+  ],
+  Screw: [
+    "A stubborn fastener who holds up the whole shelf and knows it. It turns one quarter thread each night just to stay sharp, and it never once turns back.",
+    "Screw works in deliberate quarter turns. The head ratchets round, the threads wind toward the tip one after another and the point bites a little deeper. Click it and the threads unwind as the head pops out to show off.",
+  ],
+  Screwdriver: [
+    "An apprentice tool who tightened the wrong hinge once. It twirls its handle nervously between jobs and checks its tip against everything nearby, just in case.",
+    "Screwdriver can't keep still. The handle twirls in quick fidgety rolls while the tip dips to test one spot and lifts to test another. A click sets the whole handle spinning back the other way.",
+  ],
+  Sheet: [
+    "A ledger grid who wants every cell full by dawn. Its lines slide aside politely to make room for one more late number, then tidy up before anyone notices.",
+    "Sheet shuffles its rules like a clerk making space. The header line dips, the rows slide one after the other and the columns shift a beat behind them while the frame flexes to fit.",
+  ],
+  Shell: [
+    "A spiral home washed far from the tide. It winds itself tighter when the radiator hisses, mistaking the sound for a returning wave.",
+    "Shell breathes like the sea is near. The outer coil swells first and the inner turns follow late, so a slow wave rolls into the spiral while the mouth flares to listen.",
+  ],
+  Ship: [
+    "A harbour ferry who knows each commuter by their shoes. It rides the swell patiently, dipping its bow to greet the regular gulls.",
+    "Ship pitches on a steady swell and the cabin nods a moment later, as polite as a conductor. The wave rolls underneath and the mast tips toward whoever comes aboard.",
+  ],
+  Shovel: [
+    "A garden spade who buried a time capsule and forgot where. It digs small test holes everywhere, tossing dirt over its own shoulder.",
+    "Shovel digs in a steady rhythm. The blade dips and scoops, the shaft pumps behind it and the whole spade tosses back over its shoulder while the grip twists to aim the throw.",
+  ],
+  Shrimp: [
+    "A tiny crustacean from the cafeteria tank who escaped during a fire drill. It curls and snaps its tail to scoot backwards from everything.",
+    "Shrimp keeps its eye on you while its tail does the talking. The tail curls under and snaps out, the legs paddle a beat behind and the back flexes with every stroke.",
+  ],
+  Shrink: [
+    "Four arrows who love a secret. They lean toward the middle to whisper it, then draw back one by one when anyone looks.",
+    "Shrink passes the secret around the corners. One arrow darts in, the next answers, and each head nods as it arrives. The arrow nearest you always gets there first.",
+  ],
+  Shrub: [
+    "A hedge clipped into a ball by a gardener it adored. It puffs its leaves back out a little whenever she is away, then sucks them in when the gate creaks.",
+    "Shrub swells one lobe at a time, right, then top, then left, as the trunk sways under it and the little branch fork wiggles. A click bursts it bushy before it remembers to tidy up.",
+  ],
 };
