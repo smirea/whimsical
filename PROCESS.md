@@ -26,6 +26,7 @@ The cast works the night shift at a little message office. Someone approaches th
 - **Watch a complete performance.** Compare several loops at normal speed, then step through the weaker passages. A single beautiful frame can hide a long lull. Check what moves during the quietest third of each loop, how the ending feeds the start, and whether an accent or a response went missing. A faster clock or a higher pixel difference alone cannot answer those questions.
 - **Scrub in both directions.** Use the pose and local clock directly. Remembering a time from the previous paint made Mail show two different pictures at the same scrub position. Check the same frame after a seek and after skipped samples. Keep directional input available during hover where the character is still paying attention.
 - **Test the way back.** Compare activation and deactivation under the same pressure. Sample the real change in `open`, `sleep` or `swap` during release. Test close without a click on the trigger as well. The user may close a panel with Escape or get a reply on another device.
+- **Keep a status legible through interruptions.** Sample several points in the loop when closing with Escape, both over the control and away from it. History once reversed course by half a turn as the pointer left. Try rapid presses and watch the strokes that carry meaning. A mute bar can flex on impact and still span the whole mic.
 
 ## Calibrate before expanding
 

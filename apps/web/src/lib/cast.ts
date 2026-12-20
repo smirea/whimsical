@@ -45,7 +45,7 @@ export const cast: Record<Name, string[]> = {
   ],
   Bot: [
     "On its first night somebody told Bot to look both ways before crossing the sorting floor, where the trolleys come through fast. It was a joke.",
-    "Bot has looked both ways before every task since, including the ones done sitting down. Left, right, a blink to file the result. Then it turns to you, bright as a lamp, with the little aerial still catching up from the second look.",
+    "Bot has looked both ways before every task since, including the ones done sitting down. Right, left, right again, a blink to file the result. Then it turns to you, bright as a lamp, with the little aerial still catching up.",
   ],
   UserRound: [
     "The photograph on the staff board was taken on a Tuesday, without warning, and shows mostly the top of a head. Every night since has been practice for the retake.",
@@ -61,7 +61,7 @@ export const cast: Record<Name, string[]> = {
   ],
   MessageSquarePlus: [
     "The blank pad by the door has started more letters than anyone in the building and finished none of them. It always knows exactly how the first word should go.",
-    "You’ll see it draw a big breath and put one finger up, ready. Then the finger comes down, slowly, and the little tail tucks under. Give it a moment. Here comes the finger again.",
+    "You’ll see it draw a big breath and put one finger up, ready. Three little dots are as far as it gets. The tail tucks under. Give it a moment. Here comes the finger again.",
   ],
   Building2: [
     "The room under the roof was let years ago to a man who mends clocks. He works when the place is quiet, which is to say now.",
