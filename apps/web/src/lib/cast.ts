@@ -7111,4 +7111,124 @@ export const cast: Record<Name, string[]> = {
     "A tower cabinet who hums the night away and guards a single drawer of peppermints for the youngest messenger.",
     "The top drawer slips out just far enough for a small hand. A little light gives two conspiratorial pulses and the whole cabinet goes back to humming to itself.",
   ],
+  PiggyBank: [
+    "A pink saver who collects the pennies clerks drop and plans to buy the whole office a gramophone one day soon.",
+    "He hears a penny land three desks away. Up goes one ear, then the nose takes two little samples of the air. Press him low and the moment he's free those trotters are off in search of it.",
+  ],
+  PilcrowLeft: [
+    "A proofreader who walks backwards through every paragraph each night, convinced the mistakes hide wherever she has just been.",
+    "Her arrow takes three steps left. The bowl cranes over it to catch a letter out of place. Hold the page still and she'll lean so far over the line that the arrow has to scoot out from under her.",
+  ],
+  PilcrowRight: [
+    "A town crier turned typesetter who clears his throat, stamps twice and marches each fresh paragraph to the margin.",
+    "His feet still know the steps from the market square. First one comes down, then the other. The arrow takes its cue on the second stamp and marches two paces to the right.",
+  ],
+  ReceiptText: [
+    "A long till roll who itemises everything, including the three sighs the cashier let out during last winter's stocktake.",
+    "Each sigh gets a line of its own. The little teeth along the bottom flutter as the figures come through. Roll the paper up and all three sighs come rattling out again together.",
+  ],
+  RectangleHorizontal: [
+    "An empty picture frame on the supervisor's wall who patiently holds the shape of a seaside holiday nobody has taken yet.",
+    "On quiet nights a breeze catches the top rail. The sides fill out, the corners go soft and the horizon rocks from side to side. Squeeze the rails together and a great swell lifts them level again.",
+  ],
+  RepeatOff: [
+    "A carousel operator who shut the ride after one dizzy night and now firmly holds the brake whenever music starts.",
+    "The first two bars of a waltz still get those arrows going. They push against the bar until it bows, stall and slide back. One good tug on the brake sets both ends trembling.",
+  ],
+  ReplaceAll: [
+    "A scene shifter who swaps every chair in the office overnight and enjoys watching the clerks hunt for theirs.",
+    "He starts with the chair nearest the door. Up it goes, then the backs shuffle along the row and the far corners dance. Catch him in the act and he'll slip a chair straight past you.",
+  ],
+  ReplyAll: [
+    "A lighthouse keeper's echo who answers every ship at once and loves the way her voice doubles across the water.",
+    "One point dips toward the first whistle. It calls out over the water and the second point chases its voice a little way behind. Even the far end of the line curls up to listen.",
+  ],
+  SatelliteDish: [
+    "An ear trumpet on the roof who listens for one particular voice from a relay station far beyond the hills.",
+    "Every night she tips her rim up over the chimneys and sweeps the ridge. Her little mast twists to catch the faintest syllable. When she recognises it, two great rings carry the news back over the rooftops.",
+  ],
+  SaveCheck: [
+    "A careful archivist who files each cable in the tin drawer and taps it twice to be certain it stayed.",
+    "The check always gets a long upstroke in the ledger. Then the shutter slides across and the label takes two smart taps. He keeps a thumb on the drawer until the last possible moment.",
+  ],
+  ServerPlus: [
+    "A boarding house matron stacking bunks for late couriers who always finds room for one more by the stove.",
+    "She waves a little plus at the last wet coat in the doorway. Out slides the spare bunk, the lamps wink goodnight in turn and the plus skips up to tuck the newcomer in.",
+  ],
+  ShelvingUnit: [
+    "A stockroom shelf who rearranges her boxes at midnight so the heaviest parcel never feels left on the bottom.",
+    "She slides the little one over first, then gives the big one a whole length of shelf to skate along. On the stroke of twelve even the big one gets a moment in the air.",
+  ],
+  ShieldArrowRightEnter: [
+    "A castle porter who checks invitations at the gate and ushers each proper guest inside with a tiny bow.",
+    "The point of the invitation taps twice before he'll stoop to read the name. Then the rim draws back and the whole arrow slips through, with a courteous little dip from the porter.",
+  ],
+  SignalHigh: [
+    "A choir of four on the rooftop who sing loudest on clear nights when the far station finally sings back.",
+    "The smallest takes the first breath. Up goes the tune from voice to voice until the tallest is alone on a wavering high note. The answer lifts all four clean off the roof.",
+  ],
+  SignalLow: [
+    "Two shy fiddlers at the back of the hall who play quietly and hope the tune still reaches the door.",
+    "One hums the pitch under his breath. The other sneaks a look over the music, ducks and tries a longer note. An unexpected squeak makes his friend blink.",
+  ],
+  SignalMedium: [
+    "Three stepping stones across the mill stream where the messenger boy skips each evening and never wets his socks.",
+    "You can tell which way he's going with your eyes shut. Two little splashes, then a hollow knock as the last stone kicks back up. Coming home he takes the stones in reverse.",
+  ],
+  SignalZero: [
+    "A single ember in the grate who keeps a faint glow all night, waiting for someone to bring more coal.",
+    "A draught from your side of the room coaxes a little red heart out of the ash. It dwindles, skitters sideways and gathers heat again. One good puff and there's the morning fire.",
+  ],
+  SirenOff: [
+    "A retired fire bell who sleeps through alarms now with a scarf tied across, dreaming of his one glorious blaze.",
+    "Once in a while the old dome rises on a great breath and the tips of the rays twitch. The scarf pulls snug across his chest and down he goes for another forty winks.",
+  ],
+  SkipBack: [
+    "A librarian who flips to the first page whenever she loses her place, pressing a firm finger to the spine.",
+    "The pointed corner of the page butts up against the binding. The spine bends under her finger and flips the page back with a softer little bump. She checks that it's still page one.",
+  ],
+  SkipForward: [
+    "A hurdler from the telegram boys' league who charges the last gate with a flourish and lands looking around for applause.",
+    "He folds low for the run up and pitches his nose into the air. Even the gate jumps. He lands on his toes and takes a couple of very grand steps for the gallery.",
+  ],
+  SolarPanel: [
+    "A sunflower in a tin frame who saves noon in her pockets and spends it warming the night clerks' tea.",
+    "By closing time the last bright patch has worked its way across all four panes. She folds herself flat to keep it in. One touch and out comes the whole afternoon.",
+  ],
+  SquareArrowDownLeftEnter: [
+    "A coal chute deliveryman who slides in from the roof corner whistling and always lands on the same floorboard.",
+    "He puts a shoulder into the turn, lets gravity do the long bit and sticks out one boot. The floorboard knows its cue. Down it goes and off he skids, whistling a little higher.",
+  ],
+  SquareArrowDownRightEnter: [
+    "A cat burglar gone honest who still enters every room by the fanlight, tiptoeing in on three careful paws.",
+    "One paw tests the sill. Two more take him well inside. Then comes the dangerous part, a very long sniff at the supper tray. Even the door holds its breath.",
+  ],
+  SquareArrowUpLeftEnter: [
+    "A swallow returning to the eaves nest she built last spring, swooping up under the gutter in one glad curve.",
+    "She can tell the place by the give of the eaves. She banks low, turns up in a single sweep and tucks in her wings. The corner goes on fluttering long after she lands.",
+  ],
+  SquareArrowUpRightEnter: [
+    "A cork eager to return to its bottle after the party, bobbing up from the floor and squeaking into place.",
+    "The first hop gets him level with the neck. On the second he pulls his elbows in and squeaks through. For a moment the bottle has to let out its sides.",
+  ],
+  SquareAxisDashedHorizontal: [
+    "A tightrope walker's net stretched across the sorting hall, each knot trembling as she remembers the night it caught her.",
+    "The knot at the left end always feels her footfall first. The shiver runs clear across the hall before the middle gives way. Then up she goes, safe as ever.",
+  ],
+  SquareAxisDashedVertical: [
+    "A beaded curtain in the doorway to the old back room who clatters softly whenever a secret walks through.",
+    "The bead at the top leans over to listen. By the time the last bead has heard it, the doorway is wide enough to let the whole rumour through.",
+  ],
+  SquareBottomDashedScissors: [
+    "A coupon clipper who saves every voucher from the evening paper and has never once cut inside the dotted line.",
+    "He holds the paper out to the light and works across in little bites. Each scrap waits for the blades to pass before it falls. Two quick snips finish the job for luck.",
+  ],
+  SquareTextAlignBottomCenter: [
+    "A stage magician's assistant who stands dead centre on the trapdoor and takes her bow before the trick is done.",
+    "Her feet find the centre mark as if by magic. First her arms sweep wide, then her skirts follow. Even when the boards give way, she comes up exactly on her mark.",
+  ],
+  SquareTextAlignBottomLeft: [
+    "A stowaway asleep in the corner of a crate who rolls with the ship and always ends against the same wall.",
+    "A long swell sends his bunk sliding to starboard. His blanket takes a moment to catch up. They arrive back at the wall together, and the blanket keeps rolling for a bit.",
+  ],
 };
