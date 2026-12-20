@@ -6071,4 +6071,164 @@ export const cast: Record<Name, string[]> = {
     "Velvet curtains from a closed playhouse, now framing the counter window. They sweep open with a flourish for anyone, even the cleaner.",
     "Theater can't stop performing. The left curtain sweeps open while the right swings in, then they trade places. The tiebacks swing after them and the two seats lean in to watch. A press closes the curtains together, and letting go whisks them open.",
   ],
+  Thermometer: [
+    "He takes the temperature of the stove room every hour and exaggerates every reading. His bulb swells with gossip before the column shoots up to tell it.",
+    "Watch the bulb fatten first, holding the news in. Then the tube jumps tall, sways at the top of the story, and slumps back a little shorter than it started.",
+  ],
+  Tickets: [
+    "Two raffle stubs for a draw held in 1962. The front one still fans itself with hope while the back one quietly sulks behind it.",
+    "The front stub rocks from its corner like a paper fan and its perforations flicker in turn. The back stub drags along its top edge a beat late, never quite keen.",
+  ],
+  Timeline: [
+    "The duty roster hangs three bars of shifts on a dotted cord. Each bar slides out to volunteer, and the middle one always does it reluctantly.",
+    "The top bar goes first, then the bottom one. The middle bar edges out halfway, backs off, then commits, while a pulse runs down the dots.",
+  ],
+  Toilet: [
+    "The staff washroom's only fixture is vain about his porcelain. He lifts his lid in greeting and gargles a flush when he thinks nobody is looking.",
+    "The lid flaps twice, then lifts high, and the tank rocks back after each greeting. Underneath, the bowl keeps a small private swirl going.",
+  ],
+  Tombstone: [
+    "She marks the grave of undeliverable mail and stays cheerful about it. Her inscription shrugs, and she leans one way, then the other, to hear the earth settle.",
+    "The stone tips its round top to listen while a slow heave rolls along the ground under her feet. The inscription slides sideways like a shrug, the little dash going farthest.",
+  ],
+  Toolbox: [
+    "The handyman's case has rattled ever since a hammer moved in. He hefts himself by the handle and his latches clack like teeth.",
+    "The handle rises first and the heavy box follows a beat behind, swinging underneath. Both latch tabs snap open and shut in turn, chattering.",
+  ],
+  Toothbrush: [
+    "The night clerk's brush is obsessed with shine. She scrubs imaginary molars in short fast strokes, pauses to inspect, then goes again twice as hard.",
+    "The head saws quickly along its length while the handle wags the other way. Then she tips her bristles up for a look, and the second round comes harder.",
+  ],
+  Tornado: [
+    "A dust devil born in the sorting room's draught. She whirls her five hoops out of step and tiptoes on the smallest one.",
+    "A sway runs down from the wide top hoop to the tiny tip, each line a little later and farther out, so the funnel snakes. The tip skips and lifts like a dancer's foot.",
+  ],
+  Torus: [
+    "The canteen's last doughnut has been saved since Tuesday. His hole rolls around like an eye, watching for anyone hungry, and he flattens himself to hide.",
+    "The hole circles inside the ring like a nervous glance, and the outer ring tilts after it a moment late. When pressed he goes flat and squints.",
+  ],
+  Touchpad: [
+    "A dance floor for one fingertip. He remembers a champion typist and still braces his two buttons, left then right, for her double tap.",
+    "The left button dips, the right answers, and both repeat more lightly. Above them the panel slides under an imagined finger while the frame leans along.",
+  ],
+  Tractor: [
+    "Grandfather of the delivery fleet, he hauls sacks from the far depot. His big wheel churns mud while his exhaust coughs in fours, the way it has since the winter the depot flooded and he towed everyone out.",
+    "Up close his pipe stretches and coughs four times, the last one loudest, and the cab roof jumps a beat after each. A lug on the big wheel keeps churning round. Lean on him and the cab settles low on its wheel.",
+  ],
+  Trailer: [
+    "A holiday caravan pressed into mail duty. She rocks on her single wheel, dreaming of seaside car parks and tugging her tow bar toward a car that left years ago.",
+    "She rocks on her one wheel and her little curtains slide along after her, one behind the other. Her tow bar reaches out and bobs at the hitch. Push down and her roof sags low.",
+  ],
+  Transgender: [
+    "The office weathervane has three arms for three winds. They turn each arm to greet arrivals and the ring hums at the centre, a little louder whenever the door swings open.",
+    "The arm nearest you leans your way and reaches. On hover the arms stretch one after another while the crossbars waggle and the ring swells once for each. Pressed, every arm draws in toward the ring.",
+  ],
+  Trees: [
+    "A round oak and a pointed fir who grew up beside the post road. The oak rustles first and the fir bows afterward, always a little late, as if checking it was meant for him too.",
+    "The oak crown swings wide on its trunk with a shiver in its leaves. A beat later the fir bows from its tip while its base stays planted. Press and both duck low together.",
+  ],
+  Trowel: [
+    "The window box gardener digs between deliveries. He scoops, flicks soil over his shoulder and pats twice, the way his mother taught him in the yard behind the bakery.",
+    "His blade dips and the handle levers up for the scoop, then the whole trowel flicks back over his shoulder. Two quick pats follow with the blade flapping on its neck. Press and he digs deep.",
+  ],
+  Truck: [
+    "The long haul driver arrives at four each morning. His cab nods off over the bonnet while his cargo box keeps rumbling behind, as though the engine never got the message.",
+    "The cab nose droops slowly forward, then jerks awake. Behind it the cargo box shivers on its roof and leans, and the whole truck idles back and forth. Press down and the box squashes the wheels.",
+  ],
+  Turtle: [
+    "She delivers registered mail and trusts nobody. Her head goes out by inches, her legs paddle air and everything vanishes at a cough, including the parcel if you're not careful.",
+    "On hover her head comes out one inch, then another, then a third before she thinks better of it. Her legs paddle little ovals in turn and the shell rocks along. Press and head and legs tuck away.",
+  ],
+  Umbrella: [
+    "The doorman's brolly opened in the lobby once and still regrets the bad luck. He shakes off rain like a dog, handle swinging, and never once opens indoors again.",
+    "His canopy shakes in a fast burst, then the shaft swings a moment later and its hook narrows as it twists. Press and the canopy folds narrow and low, then it snaps wide open on release.",
+  ],
+  University: [
+    "The correspondence school across the square. Her door swallows essays, her windows light up one after another and her roof lifts with pride whenever a diploma goes out.",
+    "Her roof peak rises and leans your way. On hover the windows brighten in turn around the hall, the round window glows and the door stretches tall. Press and the whole building squats.",
+  ],
+  Utensils: [
+    "A fork and knife married forty years, eating supper at three in the morning. He taps impatiently and she leans in to carve, slow and certain, the way she did on their first night shift.",
+    "The fork taps down three times and then leans back to wait. The knife rocks a slow carve and slides along its own length the whole time. Press and they lean in toward each other.",
+  ],
+  Van: [
+    "The town courier takes corners too fast. His windscreen leans into every bend, the rear wheel always arrives a moment after the front, and the parcels in the back have learnt to hold on.",
+    "Van rolls his whole body out and back as if the road keeps turning. The front wheel hops each bump first and the rear one answers late, so you can almost hear the cobbles.",
+  ],
+  Vault: [
+    "She keeps the money orders and adores a dramatic entrance. Her wheel turns three clicks, stops, listens with the whole door, then spins back with a clunk that rattles the bolts.",
+    "Vault turns her spokes a notch at a time and leans in during the pause as if a tumbler might whisper. The unwinding overshoots and the door shivers on its hinges.",
+  ],
+  Venus: [
+    "A hand mirror left behind by a soprano who posted fan mail every night. She still tilts to catch the lamp and curtsies on her cross before each envelope goes in the slot.",
+    "Venus sways on a bending stem, turning her face narrow toward the light. Then the crossbar slides down the stem and dips while the ring bows after it.",
+  ],
+  Videotape: [
+    "He recorded the office party of 1989 and replays it privately after hours. His reels turn at different speeds because the left one always hogs the tape.",
+    "The left reel spins steadily with its notch flashing round. The right one stalls and lurches to catch up, and the tape between them slackens and snaps taut each time.",
+  ],
+  View: [
+    "The night inspector watches from inside her frame. Her pupil roams the corners reading labels and her lids lower whenever the spelling is poor.",
+    "View reads the room clockwise, pausing at each corner. Her lids narrow at one bad label and the frame leans along a moment behind her gaze.",
+  ],
+  Virus: [
+    "The office cold, passed on with every licked envelope. He bristles his spikes in a ripple and sneezes himself sideways with glee.",
+    "Virus sends a ripple round his spikes twice a breath while the core dots circle and swap. Then a little inhale, and the sneeze jolts him sideways with his trailing spikes flared.",
+  ],
+  Volcano: [
+    "A retired kettle of a mountain who boils over at misfiled mail. Her crater grumbles, her slopes heave and three sparks leap out one after another.",
+    "Volcano's rim rocks side to side as the slopes swell. The sparks take turns hopping, left, middle, right, like three hiccups she cannot hold in.",
+  ],
+  Volleyball: [
+    "The lunchtime team's ball misses the beach terribly. He rolls his seams like waves and floats up as if set by invisible fingers.",
+    "Volleyball rises and hangs at the top while his seams swirl back and forth. Then he drops, squashes on landing and lets the seams roll on.",
+  ],
+  Vote: [
+    "The staff ballot box counts suggestions for a better kettle. Her tick wriggles in through the slot, she gulps it down, and the lid hops with approval.",
+    "Vote's tick hops up, wriggles and drops deep into the box. The box gulps wide at the top and the base line bounces underneath as it lands.",
+  ],
+  Wardrobe: [
+    "The uniform cupboard hides a moth he considers a friend. His doors breathe open a crack, each knob peering out in turn to check the coast is clear.",
+    "Wardrobe opens the left door a sliver, then the right, and each knob lifts to peek as its door swings. His feet shuffle underneath like someone guarding a secret.",
+  ],
+  Warehouse: [
+    "The parcel depot at the edge of town yawns his shutter up slat by slat and hates being woken before the milk cart. He has heard every knock on that door since the war.",
+    "Warehouse wakes in stages. The top slat rolls up first, the bottom one drags after it, the roof gives one grudging shrug, and then the whole shutter drops shut with a clatter.",
+  ],
+  Webcam: [
+    "The lobby lens believes she is a film star. She swivels to her good side, dilates dramatically and steadies herself on her stand as if a photographer were waiting.",
+    "Webcam turns her whole face to one side and holds it while the pupil blooms wide. Her stand leans the other way for balance, then she sneaks a quick glance back.",
+  ],
+  Weight: [
+    "The parcel scale's brass kilo boasts about lifting himself. He strains up by his ring, trembles at the top and thuds down, every single time.",
+    "Weight hauls on his own ring first. The heavy body stretches up after it, shivers at the top of the effort, then drops with a squat thud and crouches for another go.",
+  ],
+  Wheat: [
+    "A stalk from the miller's envelope, homesick for wind. Her grains sway as a wave from root to tip, then again, as if the field were still there.",
+    "Wheat makes her own breeze. The stalk bows, the grain pairs fan and fold one after another up toward the tip, and the top grain nods last.",
+  ],
+  Wine: [
+    "The postmaster's retirement glass, filled once a year. She swirls herself without spilling, tilts for a toast and rings when tapped.",
+    "Wine rocks her bowl on the stem while the wine line stays nearly level and lags behind the swirl. The stem leans along with her and the foot holds still.",
+  ],
+  Worm: [
+    "He lives in the potted fern and reads over shoulders. He travels by hump, bunching his middle before his head dares move.",
+    "Worm gathers his tail, swells the upper hump and then the lower one, and only then lets his head stretch forward, sniff lines and all.",
+  ],
+  CalendarMinus2: [
+    "The leave clerk crosses off holidays she never took. Her dash slides out like a drawer, long and slow, then shuts fast.",
+    "CalendarMinus2 pulls the dash out to the left and lengthens it as it goes. It slams back to the middle and both rings wince, then it nudges once before the next pull.",
+  ],
+  CalendarPlus2: [
+    "He books extra shifts for everyone and loves it. His plus knocks twice like knuckles on a door, then his rings clap.",
+    "CalendarPlus2 raps upward twice in quick succession. The two rings swing together and apart in reply and the header line bounces under the noise.",
+  ],
+  CalendarX2: [
+    "She cancels picnics by rain forecast and feels dreadful. Her cross escapes over the bottom corner and scissors nervously, legs crossing and uncrossing.",
+    "CalendarX2 swings one leg of the cross in, then the other, four times a loop. The open page corner flinches back after each one and the rings rock together.",
+  ],
+  FolderSearch2: [
+    "The archivist keeps a magnifier inside her own pocket. It circles the file in widening rounds and its handle taps when something turns up.",
+    "FolderSearch2 sends the lens round twice, each round wider, with the handle swinging behind it. As the rounds open up, the folder tab lifts for a peek.",
+  ],
 };
