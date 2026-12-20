@@ -18,12 +18,13 @@
   const github = "https://github.com/smirea/whimsical";
   const byComponent = new Map<unknown, Name>(names.map(name => [icons[name], name]));
   const bySlug = new Map<string, Name>();
-  const terms = new Map(names.map(name => [name, stories[name].use.toLowerCase()]));
+  const normalize = (value: string) => value.toLowerCase().replace(/[^0-9a-z]/g, "");
+  const terms = new Map(names.map(name => [name, normalize(stories[name].use)]));
   for (const [alias, icon] of Object.entries(icons)) {
     const name = byComponent.get(icon);
     if (!name || alias.endsWith("Icon") || alias.startsWith("Lucide")) continue;
     bySlug.set(slug(alias), name);
-    terms.set(name, terms.get(name) + " " + alias.toLowerCase());
+    terms.set(name, terms.get(name)! + normalize(alias));
   }
   let options = $state<Options>({ ...base });
   let current = $state<Name>("Smile");
@@ -45,9 +46,10 @@
   let share = $state("");
   const reduced = $derived(systemReduced || options.motion === "reduced");
   const filtered = $derived.by(() => {
-    const term = filter.toLowerCase().replace(/[^0-9a-z]/g, "");
-    return !term ? names : names.filter(name => terms.get(name)!.replace(/[^0-9a-z]/g, "").includes(term));
+    const term = normalize(filter);
+    return !term ? names : names.filter(name => terms.get(name)!.includes(term));
   });
+  const tabStop = $derived(filtered.includes(focused) ? focused : filtered[0]);
 
   onMount(() => {
     const screen = matchMedia("(max-width: 860px)");
@@ -204,7 +206,7 @@
           {#each filtered as name, index (name)}
             {@const Glyph = icons[name]}
             <button type="button" class="cell" class:chosen={!compact && name === current}
-              tabindex={name === (filtered.includes(focused) ? focused : filtered[0]) ? 0 : -1}
+              tabindex={name === tabStop ? 0 : -1}
               aria-label={name} aria-current={!compact && name === current ? "true" : undefined}
               onpointerenter={e => { if (e.pointerType !== "touch") pointing = name; }}
               onpointerleave={() => pointing = undefined}
