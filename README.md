@@ -2,7 +2,7 @@
 
 [Try the gallery](https://whimsical.stf.lol) · [Svelte API](packages/lucide-svelte/README.md) · [Design principles](SPEC.md) · [Making an icon](PROCESS.md)
 
-157 hand-animated Lucide icons for Svelte 5. Get close to Smile and its eyes follow you. Hover to make it laugh, hold to make it scrunch up, then release for a wink.
+177 hand-animated Lucide icons for Svelte 5. Get close to Smile and its eyes follow you. Hover to make it laugh, hold to make it scrunch up, then release for a wink.
 
 ```sh
 bun add @whimsical-icons/lucide-svelte

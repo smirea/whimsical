@@ -631,4 +631,84 @@ export const cast: Record<Name, string[]> = {
     "Gauge came off the boiler in the cellar, where it spent thirty winters reading just under the red. It misses the warmth and it misses the worry.",
     "Up here there is nothing to measure but visitors. So the needle creeps round for each one, shaking a little as it nears the top, and the ends of the dial spread as if something might burst. Nothing does. The needle drops back and bounces.",
   ],
+  MessagesSquare: [
+    "The two of them shared a pigeonhole for eleven years before anyone noticed they were answering each other's post. The front one starts a thought. The back one has the ending ready before the middle arrives.",
+    "Watch the back one lean out past its partner's shoulder with the answer. The front one bumps it home with a hip and carries on, a little flustered.",
+  ],
+  Quote: [
+    "Quote worked the lost letters shelf and learned every good line it knows by reading other people's. It has never claimed one.",
+    "Before repeating anything it lifts both hands and bends two fingers, left first, right a beat behind, so the whole room knows the words are on loan. Then it hands them over with the tails still curled, like a waiter with a hot plate.",
+  ],
+  TextWrap: [
+    "TextWrap once addressed an envelope so long that the last word of the street fell off the side and was never delivered.",
+    "Now it walks every long line to the margin itself, takes the corner wide and trots back to tuck the tail end in underneath. The little arrow is how it looks over its shoulder to make sure the short line kept up.",
+  ],
+  Type: [
+    "Type was the first letter cut for the office hand press and has stood at the front of the case ever since. It thinks of the top bar as a pair of shoulders and the two little drops as cuffs.",
+    "Before any job it squares up, shoots both cuffs and plants its foot so the serif rings on the bed of the press.",
+  ],
+  LetterB: [
+    "LetterB did two seasons carrying parcels before it was promoted to the alphabet and it has never let its figure go.",
+    "It takes a breath into the top of its chest, lets it roll down to the belly, and holds there just long enough for you to admire the difference. The straight back never moves an inch. The waist in the middle does all the worrying.",
+  ],
+  Italic: [
+    "Italic was hired as a runner and has been leaning into a headwind ever since, even indoors. The top of it always arrives a moment before the bottom.",
+    "When it stops the feet skid, the head overshoots and the rest has to be reeled back by the ankles. It waits like that, tipped forward on its toes, for the next errand.",
+  ],
+  Underline: [
+    "Underline was a clerk who could not let a word go unstressed. Important, it would say, and draw a rule under the thing with one sweep of the sleeve.",
+    "The rule is sprung now from years of it. Set the letter down and the line dips under the weight, then tosses it up a little, which Underline counts as agreement.",
+  ],
+  ListOrdered: [
+    "ListOrdered ran the queue at the counter with a brass ticket machine and still calls the numbers.",
+    "One steps up smartly and its line stands to attention. Two takes a moment to uncurl. The third line has no ticket at all and comes forward anyway, a beat late, hoping nobody checks. ListOrdered checks every time and lets it through.",
+  ],
+  ListTodo: [
+    "ListTodo keeps the night's jobs on a slate by the kettle. It loves the tick more than the job.",
+    "The finished one gets a proud flick every time it passes. The empty box above has been waiting since Tuesday and leans in whenever the tick moves, quite sure that tonight is its turn. It goes back to its place empty and very upright.",
+  ],
+  LetterH: [
+    "LetterH is two porters and the plank they have carried between them since their first day. Neither has ever let go first.",
+    "They walk in step, left then right, and the plank rides level out of pure stubbornness. Over a threshold they lift it high together and each one checks that the other noticed.",
+  ],
+  Settings2: [
+    "Settings2 tuned the office wireless for a living and never once left it where it found it. A touch more here means a touch less there.",
+    "So the top knob creeps along its rail, the bottom one slides the other way to make up for it, and both stop with a tiny shiver when the hum sounds right. It never sounds right for long.",
+  ],
+  Palette: [
+    "Palette mixed the inks for the stamp pads and still tests every batch with a fingertip. Four dabs, always in the same order, each one pressed and let spring back.",
+    "The fourth it presses twice. Nobody has been told why, and the thumb hole curls in a little whenever someone asks.",
+  ],
+  Laptop: [
+    "Laptop takes the shift after midnight and swears it has never slept on it.",
+    "The lid sinks a little, then a little more. Somewhere near the keys it catches itself and snaps up straight, bright as anything, and the hinge line gives a guilty shimmy as if it had only been stretching. Then the lid starts to sink again.",
+  ],
+  PanelRight: [
+    "PanelRight was a ticket window once and still has the shutter. It keeps it a certain width open out of professional pride.",
+    "When someone comes by it slides the shutter nearly closed to see who it is, then draws it back wider than before, which is as close as a window gets to a welcome.",
+  ],
+  FolderTree: [
+    "FolderTree kept the staff records and drew every new clerk onto the wall chart as a little folder on a twig. It checks the twigs nightly.",
+    "A tug on the top one, a tug on the bottom one, and each folder swings out and comes back with its tab flapping. Nobody has fallen off yet.",
+  ],
+  ListTree: [
+    "ListTree walked the junior clerks to the canteen each night in a line, biggest in front. It still counts them over its shoulder.",
+    "The long one sets off, the hooked arm reels the next along, and the last comes skipping after on the longest tether, always a step behind and never once lost.",
+  ],
+  FileDiff: [
+    "FileDiff proofread telegrams, where every word cost money. It still weighs each change before allowing it.",
+    "The plus rises with the pride of a new word. The dash below sinks with the grief of a lost one. Then it swaps their moods to see if the page reads any better, and the folded corner twitches while it thinks.",
+  ],
+  FileCodeCorner: [
+    "FileCodeCorner was the cipher clerk and kept the code book under the corner of the blotter. It still lifts that corner to check a word.",
+    "The two little brackets open like cupped hands, hold a moment over whatever is inside, and clap shut again before the page above has finished leaning over to look.",
+  ],
+  Hammer: [
+    "Hammer hung every shelf in the office and each one is level. Its secret is the little taps.",
+    "Two soft ones to find the spot, head up, listening. Then the proper swing, all the way from the shoulder, and the handle hums for a second afterwards while Hammer pretends that was the easy part.",
+  ],
+  Plug: [
+    "Plug spent a year in the drawer with the odd keys before anyone found the lamp it belonged to. It has not forgotten the drawer.",
+    "Its two prongs feel the air like a snail's horns, one then the other, and when they find something the whole body leans into it and the cord gives a happy wag below.",
+  ],
 };
