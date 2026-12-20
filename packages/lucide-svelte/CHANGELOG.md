@@ -1,5 +1,11 @@
 # @whimsical-icons/lucide-svelte
 
+## 0.1.3
+
+### Patch Changes
+
+- d5f45b9: All 57 icons have new gestures. Watch the ripple travel back through WifiOff, the rim of Bell quiver after each peal and Pencil flip over to erase its work. The public API, resting shapes and interaction settings stay the same.
+
 ## 0.1.2
 
 ### Patch Changes
