@@ -190,7 +190,7 @@ export const Cog: Drawing = root => {
   const count = (u: number) => 30 * (ramp(u, 0, .16) + ramp(u, .46, .62) + ramp(u, .92, 1.08)) - 90 * ramp(u, 1.36, 1.8);
   return state => {
     const { near, x, y, hold, click } = state;
-    const { free, play, beat, tap, time } = cue(state, period);
+    const { free, beat, tap, time } = cue(state, period);
     const tick = beat(.04, .12, .3) + beat(.5, .58, .76) + beat(.96, 1.04, 1.22);
     const catchUp = beat(.14, .24, .42) + beat(.6, .7, .88) + beat(1.06, 1.16, 1.34) - 1.6 * beat(1.62, 1.84, 2.04);
     // A released press lurches the rim forward and back. It is zero at both
@@ -199,9 +199,9 @@ export const Cog: Drawing = root => {
     const crank = free * (18 * pulse(click, 0, .2, .46) - 6 * pulse(click, .4, .56, .78) + 2 * pulse(click, .7, .82, .96));
     const whip = tap(.12, .3, .6) - .45 * tap(.5, .66, .9);
     const gx = free * x, gy = free * y, n = near * free;
-    // Brake the ratchet before the thumb bottoms out. Otherwise a second
-    // tap can expose the previous tooth for one frame during the wind-up.
-    const roll = play * (1 - hold * hold);
+    // Only sustained pressure stalls the ratchet. A tap adds one notch
+    // without winding the spokes back to the start of their count.
+    const roll = state.over * (1 - hold * hold);
     const rimTurn = 9 * n + 5 * gx + roll * count(time) - 4 * hold + crank;
     pose(rim, { turn: rimTurn, sx: 1 - .05 * hold + .03 * tick });
     const lag = roll * count((time - .13 + period) % period) + 6 * catchUp + 3 * gx + 34 * whip;

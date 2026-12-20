@@ -72,7 +72,7 @@ Run `bun run lint:ci`, `bun run typecheck`, `bun run test`, `bun run audit`, `bu
 
 Look at the full hover cycle after eight seconds and the quietest 600 ms at 100 ms intervals. Check that something still carries the action there. The direction strip starts on the right and goes clockwise through eight directions. Approach leaves out the shared zoom so a blind spot stands out. Pressure and release combine those directions with different parts of the hover loop. Inspect small gaps here, where several gestures can add up.
 
-The last strip shows the first 67 ms of release after a tap, a short press and a full hold. Look for a hidden hover gesture briefly resurfacing between pressure and release. A held Bell once flashed an extra sound arc before its clapper struck. Also check a consuming application with a packed archive.
+The last strip shows the first 67 ms of release after a tap, a short press and a full hold. Look for a hidden hover gesture briefly resurfacing between pressure and release. A held Bell once flashed an extra sound arc before its clapper struck. Tap during the widest turn as well. FolderClock once rewound four ticks in one frame. Let a turning part keep its place in the loop while the other parts react to the tap. Also check a consuming application with a packed archive.
 
 Check the handoff from static to live at both ends of the stroke slider. A hard-coded two-unit pen made Grip's dots swell the instant the drawing came into view. Scale a dot about its center or use `weightedLine` to change the weight of a segment while keeping its ends in place. The audit compares both the thin and heavy resting poses with Lucide at 64 px.
 

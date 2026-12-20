@@ -272,7 +272,8 @@ export const ListCollapse: Drawing = root => {
     const swing = (s: number) => ramp(beat, s, s + .26) * (1 - ramp(beat, s + .58, s + .88));
     const flourish = (s: number) => cyc(beat, P, s + .18, s + .28, s + .48);
     const tip = (s: number) => { const a = (s - .35 + P) % P; return cyc(beat, P, a, a + .25, a + .4) - .4 * cyc(beat, P, a + .3, a + .4, a + .55); };
-    const opens = [.05, 1.25].map(s => live * (80 * swing(s) + 14 * flourish(s) + 22 * tip(s) - 16 * cyc(beat, P, s + .82, s + .92, s + 1.12)));
+    const opens = [.05, 1.25].map(s => 80 * p.over * swing(s) * (1 - .22 * hold)
+      + live * (14 * flourish(s) + 22 * tip(s) - 16 * cyc(beat, P, s + .82, s + .92, s + 1.12)));
     const slides = [.2, 1.4].map(s => live * (ramp(beat, s, s + .25) * (1 - ramp(beat, s + .4, s + .7)) - .5 * cyc(beat, P, s + .62, s + .76, s + .98)));
     const flick = tap(go, click, 0, .14, .4) - .35 * tap(go, click, .32, .5, .76);
     pulls.forEach((pull, i) => {
@@ -282,7 +283,7 @@ export const ListCollapse: Drawing = root => {
     shelves.forEach((shelf, i) => {
       const out = 1.1 * (i < 2 ? slides[0] : 0) + 1.1 * (i > 0 ? slides[1] : 0) * (i === 1 ? .8 : 1);
       const extend = tap(go, click, .06 + .06 * i, .2 + .06 * i, .5 + .06 * i) - .3 * tap(go, click, .45 + .05 * i, .62 + .05 * i, .88);
-      const dx = out + .3 * x * look + .25 * lean;
+      const dx = out + .3 * x * look + .25 * lean + .45 * Math.abs(flick);
       const yy = [5, 12, 19][i] + .25 * y * look;
       set(shelf, { d: `M${f(10 + dx + .5 * hold)} ${f(yy)}H${f(21 + dx - 3 * hold + 1.1 * extend)}` });
     });

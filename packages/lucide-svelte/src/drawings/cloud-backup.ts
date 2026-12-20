@@ -47,14 +47,16 @@ export const CloudBackup: Drawing = root => {
     const { live, time, lean, gx, gy, beat, swing, tap } = cue(p, 2.4);
     // Three quick notches back to the first page, then one long spring forward past home and a settle.
     const notches = [0, .3, .6];
-    const wind = live * (notches.reduce((n, s) => n + ramp(time, s, s + .13), 0) / 3 - ramp(time, .95, 1.4) - .15 * pulse(time, 1.3, 1.5, 1.85));
+    const reel = notches.reduce((n, s) => n + ramp(time, s, s + .13), 0) / 3 - ramp(time, .95, 1.4) - .15 * pulse(time, 1.3, 1.5, 1.85);
+    const wind = live * reel;
     const lead = notches.reduce((n, s) => n + beat(s - .06, s + .04, s + .2), 0) - .7 * beat(.9, 1.05, 1.3);
     const puffR = beat(.1, .22, .45) + beat(.4, .52, .75) + beat(1.35, 1.55, 1.85) + .6 * beat(1.85, 2.05, 2.35);
     const puffL = beat(.22, .36, .6) + beat(.52, .66, .9) + beat(1.55, 1.78, 2.1) + beat(2, 2.2, 2.5);
     const unwind = tap(0, .2, .55) - .25 * tap(.5, .7, .92);
     const billowR = tap(.06, .24, .55), billowL = tap(.16, .36, .7);
     pose(arrow, { cx: 12.5, cy: 16, x: .6 * gx, y: .35 * Math.min(0, gy) + .6 * Math.max(0, gy) + .3 * lean,
-      turn: -80 * wind - 5 * lean - 28 * hold + 26 * unwind, sx: 1 - .16 * Math.min(1, 3 * wind) - .2 * hold + .04 * unwind });
+      turn: -80 * p.over * reel * (1 - .55 * hold - .7 * unwind) - 5 * lean - 28 * hold + 26 * unwind,
+      sx: 1 - .16 * Math.min(1, 3 * wind) - .2 * hold + .04 * unwind });
     // The arrowhead tugs back about its hinge on the arc end and stretches ahead before each notch, so it never leaves the curve.
     pose(corner, { cx: 7, cy: 15, turn: 12 * lean + 10 * lead + 14 * hold + 10 * unwind, sx: 1 + .22 * lead - .1 * lean });
     pose(right, { cx: 17.5, cy: 12.5, x: .35 * gx, y: .3 * gy, sx: 1 + .1 * puffR + .1 * billowR - .04 * hold });

@@ -224,7 +224,8 @@ export const ClockArrowLeft: Drawing = root => {
     const yank = kick(hold, click);
     const skip = kick(hold, click, .098);
     const drag = 1.52 * reach + 1.32 * pull + .47 * recoil - 1.1 * hold + 2.67 * yank;
-    const back = 25 * reach + 28 * (wind + pull) + 9 * tick + 65 * skip;
+    const ratchet = over * (1 - hold) * (1 - pulse(click, 0, .26, .8));
+    const back = 25 * reach + 28 * ratchet * (1 + wave(t, 1.1)) + 9 * tick + 65 * skip;
     pose(root, { x: .49 * x, y: .49 * y });
     rim(.07 * near + .115 * drag + .13 * hold, .13 * near - .065 * drag + .13 * hold);
     pose(arrow, { x: -drag, y: .22 * y - .27 * recoil + .33 * yank, cx: 15, cy: 18, sy: 1 - .19 * hold });
@@ -246,7 +247,9 @@ export const ClockArrowRight: Drawing = root => {
     const dash = kick(hold, click);
     const lurch = kick(hold, click, .088);
     const thrust = 1.46 * reach + 1.29 * stride + .38 * bounce - 1.37 * hold + 2.05 * dash;
-    const forward = 28 * reach + 26 * (run + hurry) + 9 * bounce + 61 * lurch;
+    // Let the dash take over from the running hand before it can hit the arrow.
+    const strideTurn = over * (1 - hold) * (1 - pulse(click, 0, .26, .8));
+    const forward = 28 * reach + 26 * strideTurn * (1 + wave(t, .8, -.13)) + 9 * bounce + 61 * lurch;
     pose(root, { x: .48 * x, y: .48 * y });
     rim(.09 * near - .04 * thrust + .13 * hold, .09 * near + .105 * thrust + .1 * hold);
     pose(arrow, { x: thrust, y: .26 * y - .47 * bounce, cx: 21, cy: 18, sy: 1 - .15 * hold });

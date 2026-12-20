@@ -159,8 +159,9 @@ export const TimerReset: Drawing = root => {
     const move = .32 * near + .35 * y + .54 * bob - .03 * hold - .12 * flick;
     pose(dial, { cy: 14, turn: 9 * near - 5 * x + 14 * wind + 17 * flick - 16 * hold,
       sx: 1 - .09 * near - .12 * hold - .08 * flick, y: -move });
-    pose(needle, { cy: 14, y: -move, sx: 1, sy: 1 - .25 * hold, turn: (56 * near + 24 * x + 13 * y) * (1 - reset) +
-      61 * h * wave(t, 1.7, .33) - 23 * flick + 22 * hold });
+    const sweep = 61 * over * (1 - hold) * wave(t, 1.7, .33);
+    pose(needle, { cy: 14, y: -move, sx: 1, sy: 1 - .25 * hold,
+      turn: (56 * near + 24 * x + 13 * y + sweep) * (1 - reset) - 23 * flick + 22 * hold });
     pose(crown, { x: 1.2 * x - wind, y: .8 * near - .53 * bob + .99 * hold + .88 * flick - .15 * y,
       cy: 2, turn: 8 * x - 11 * wind + 9 * flick });
   };
@@ -232,8 +233,8 @@ export const WifiSync: Drawing = root => {
     const arm = 4 - .8 * near - .35 * ping;
     set(upper, { d: `M11.965 ${14.105 - arm}v${arm}L13.5 12.5a5 5 0 0 1 8 1.5M11.965 14.105h${arm}` });
     set(lower, { d: `M${21.965 - arm} 18.105h${arm}L20.43 19.71a5 5 0 0 1-8-1.5M21.965 ${18.105 + arm}v${-arm}` });
-    pose(pair, { cx: 16.965, cy: 16.105, x: -draw + .2 * x, y: -.32 * draw + .3 * y - (1 - near) * ping,
-      turn: 21 * near + 12 * x + 83 * chase - 48 * hold + 144 * pass - 14 * ping,
+    pose(pair, { cx: 16.965, cy: 16.105, x: -draw + .2 * x, y: -.32 * draw + .3 * y - (1 - near) * ping + .34 * hold,
+      turn: 21 * near + 12 * x + 83 * over * wave(t, 1.95) - 48 * hold + 144 * pass - 14 * ping,
       sx: 1 - .145 * draw - .07 * hold });
     pose(upper, { y: -.4 * tick - .22 * ping });
     pose(lower, { y: .4 * tick + .22 * ping });

@@ -54,7 +54,7 @@ export const Basketball: Drawing = root => {
     const flex = 2.15 * play * wave(t, 1.7, .22);
     const squeeze = .042 * wobble + .103 * hold - .053 * twang;
     pose(root, { x: .55 * x + .65 * balance, y: .55 * y + .86 * hold, sx: 1 + .45 * squeeze, sy: 1 - squeeze });
-    pose(spin, { turn: 13 * near + 6 * x + 68 * balance + 21 * spring(click, hold, .055) });
+    pose(spin, { turn: 13 * near + 6 * x + 68 * over * wave(t, 1.7) + 21 * spring(click, hold, .055) });
     set(cross, { d: `M19 4.9Q${12 + bow} ${12 + bow} 5 19.1M5 4.9Q${12 - bow} ${12 + bow} 19 19.1` });
     set(ribs, { d: `M2 12A${radius + flex} ${radius + flex} 0 0 0 12 2M22 12A${radius - flex} ${radius - flex} 0 0 0 12 22` });
   };

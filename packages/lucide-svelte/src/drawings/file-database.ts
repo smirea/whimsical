@@ -66,8 +66,8 @@ export const FileDigit: Drawing = root => {
   const zero = part(root, "rect", { x: 2, y: 16, width: 4, height: 6, rx: 2 });
   return state => {
     const { hold } = state;
-    const { live, time, beat, swing, tap, gx, gy, shy } = cue(state, 2.4);
-    const roll = live * (ramp(time, 0, .42) - ramp(time, 1.05, 1.5));
+    const { time, beat, swing, tap, gx, gy, shy } = cue(state, 2.4);
+    const roll = state.over * (1 - .26 * hold) * (ramp(time, 0, .42) - ramp(time, 1.05, 1.5));
     const land = beat(.34, .48, .68) + beat(1.4, 1.55, 1.75);
     const reply = beat(.45, .68, .95) + .75 * beat(1.55, 1.78, 2.05);
     const bounce = beat(1.9, 2.1, 2.42);
@@ -233,7 +233,10 @@ export const FolderClock: Drawing = root => {
     const { hold, over, click } = state;
     const { live, time, beat, rise, tap, gx, gy, shy, free } = cue(state, 2.4);
     // Four hard ticks, a rattle, then the hand springs back for the next round.
-    const ticks = rise(0, .06) + rise(.3, .36) + rise(.6, .66) + rise(.9, .96) - 4 * rise(1.55, 2.2);
+    // The hand keeps time while the alarm rings. Cutting it back with the
+    // tab's motion would rewind all four ticks on the first frame of a tap.
+    const ticks = over * (ramp(time, 0, .06) + ramp(time, .3, .36) + ramp(time, .6, .66)
+      + ramp(time, .9, .96) - 4 * ramp(time, 1.55, 2.2));
     const jerk = free * ramp(state.near, .35, .7) * (1 - .6 * over);
     pose(minute, { cx: 17, cy: 17.2, turn: 30 * ticks + 30 * jerk + 6 * gx });
     pose(hour, { cx: 17, cy: 17.2, turn: 8 * beat(1, 1.2, 1.6) - 4 * gy });

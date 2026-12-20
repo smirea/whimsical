@@ -73,11 +73,12 @@ export const RotateCwClock: Drawing = root => {
     const rush = free * (pulse(click, .045, .28, .65) - .21 * pulse(click, .56, .71, .96));
     const draw = (15 * near + 4 * x + 5 * y) * free;
     const key = h * wave(t, .65, .07);
-    const turn = draw + h * (31 * wind(u) - 27) + 7 * key - 34 * hold + 54 * whip;
+    const winding = over * (1 - .32 * hold);
+    const turn = draw + winding * (31 * wind(u) - 27) + 7 * key - 34 * hold + 54 * whip;
     pose(ring, { turn });
     pose(catchHead, { cx: 21, cy: 8, turn: 8 * tick + 6 * near - 13 * hold + 22 * rush, sx: 1 + .095 * tick - .15 * rush });
-    pose(minute, { turn: .6 * draw + h * (42 * wind(u - .085) - 38) - 23 * hold + 68 * rush });
-    pose(hour, { turn: h * (17 * wind(u - .195) - 12) - 10 * hold + 30 * free * pulse(click, .11, .39, .84) });
+    pose(minute, { turn: .6 * draw + winding * (42 * wind(u - .085) - 38) - 23 * hold + 68 * rush });
+    pose(hour, { turn: winding * (17 * wind(u - .195) - 12) - 10 * hold + 30 * free * pulse(click, .11, .39, .84) });
     pose(root, { x: .58 * x, y: .58 * y });
   };
 };
