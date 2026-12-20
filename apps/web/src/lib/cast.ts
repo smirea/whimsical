@@ -1511,4 +1511,84 @@ export const cast: Record<Name, string[]> = {
     "It set out for work heavy with messages and met a hill. By the time it reached the office it was in two pieces with a clear stripe of sky between.",
     "It keeps trying to pull itself together. The top puffs up, the pieces slide a hair along the stripe in opposite directions, and then both let go with a sigh. The stripe stays clear.",
   ],
+  FolderCode: [
+    "During the war the office kept a cipher book, and after the war nobody came for it. It sits in a plain folder between the tariffs and the lost dog notices.",
+    "The folder is terrible at secrets. Its two brackets ease apart like cupped hands opening for a peek, clap shut again, and the tab pops up to see whether anyone was looking.",
+  ],
+  PackageOpen: [
+    "It came addressed to the office with nothing inside but a curl of wood shaving. A mistake at the factory, most likely. Nobody had the heart to flatten it.",
+    "So it waits by the scales with its flaps out, hoping to be filled. One flap lifts to wave you over, the other follows, and the bottom drops a little like someone holding out an apron.",
+  ],
+  PanelBottom: [
+    "Every desk in the building has a deep bottom drawer, and by tradition it is never opened in front of a customer. That is where the good biscuits live.",
+    "This one cannot quite keep it shut. The line slides up for a peek, hurries back down past where it started, and the floor of the frame bulges as if a knee had caught it.",
+  ],
+  PanelsTopLeft: [
+    "The floor plan pinned in the back office has been redrawn so often the paper is soft. Somebody always believes the counter would work better by the window.",
+    "That somebody is still at it. The top rail drops a notch to try a deeper shelf, the side rail steps right to match, and then both go back with a little bounce and the look of a thing well considered.",
+  ],
+  ShieldOff: [
+    "The night watchman hangs his badge on the hook at two and goes to see about soup. There is a note. Nothing has ever happened between two and six.",
+    "The badge worries all the same. Its two halves straighten up as if to stand guard, cannot manage it with the strap across, and sag again with the point drooping lowest of all.",
+  ],
+  CircleDotDashed: [
+    "A child chalked a ring on the floor for marbles and was called home with one marble still inside. The cleaner mops round it every week, so the ring has worn to dashes.",
+    "The marble is still playing. The dashes draw in by pairs like a purse string, and the dot rolls toward whichever gap looks widest and thinks better of it.",
+  ],
+  GitBranchPlus: [
+    "The geranium on the telegraph desk has been in the office longer than anyone. Each spring the cleaner snips a piece for a jam jar and each piece becomes another geranium.",
+    "There are fourteen now. You can see the fifteenth coming. The side stem bends as if weighted, the top bud nods, and down in the corner a new shoot puts up one line and then the other.",
+  ],
+  Film: [
+    "When the picture house closed, the projectionist took a job at the parcel desk and kept a single frame in a breast pocket. A woman on a pier, turning round.",
+    "The frame still expects the lamp. The notches down one side step along as the others step back, and the line through the middle gives a jitter, the way a picture catches before it runs.",
+  ],
+  Hourglass: [
+    "It timed the postmaster's breakfast egg for twenty two years and was retired to the counter when he took up porridge. It has a great deal of patience and nothing to spend it on.",
+    "So it offers. The whole glass tips over to the very brink of a turn, the waist pinches, the two caps slide a little out of true, and then it rights itself and waits to be asked.",
+  ],
+  Shuffle: [
+    "On the break before dawn the sorters play cards on an upturned mail crate. One of them deals so fast the cards seem to change places in the air.",
+    "Shuffle is those hands. The two lines weave in tight where they cross, the heads take turns edging ahead, and the loose stubs on the left riffle like a deck being squared.",
+  ],
+  Target: [
+    "The dartboard in the tea room has been missed more often than any board in the county. The wall around it is a lace of small holes.",
+    "It would love to be hit, just once, right in the middle. It cannot help itself though. The middle ducks away from whatever is coming, the rings slide off after it, and they shuffle back into line from the outside in.",
+  ],
+  CornerLeftUp: [
+    "The stairs to the sorting loft turn sharp at the bottom, and for a month the new runner took the corner too fast with a full tray. The dent in the post is still there.",
+    "The corner is a point of pride now. A quick run in, a swing that goes wide and tucks tight, and then a hop up the stairs with both elbows out.",
+  ],
+  FlaskConicalOff: [
+    "One summer the stamp ink ran out and a clerk brewed more from elderberries on the stove. The ceiling above the stove is still violet.",
+    "The flask was put on the high shelf with a strap across it. It behaves. The level inside tips one way and slops back, the neck leans as if sniffing for berries, and the strap does not give at all.",
+  ],
+  FolderDot: [
+    "A folder came back from the district office with a dried pea inside. No note. It has been filed four times and the pea has come along each time.",
+    "The folder has grown fond of it. It tips a little to hear the pea roll to one side, tips the other way for the tap against the far edge, and holds level when it wants company.",
+  ],
+  GlobeCheck: [
+    "The globe on the postmaster's desk has a pencil mark on every country a letter has safely reached. Some have been rubbed out and proudly put back.",
+    "A new mark is an occasion. The globe turns a little to bring the place round to the front, the lines across it swaying, and the tick goes on in two strokes with a flourish on the long one.",
+  ],
+  MailDot: [
+    "Whoever is on the late desk props a letter against the lamp when its owner is expected. The lamp has a red shade about the size of a button.",
+    "This letter has been propped a while. The red button hops on its corner to catch your eye, the fold underneath flutters up as if to open by itself, and the two wait together for you to say oh.",
+  ],
+  MonitorActivity: [
+    "The night nurse from the cottage hospital took the desk by the boiler when she retired, and she still listens to the pipes the way she listened to chests.",
+    "She has the screen doing it too. A bump travels along the line from one side to the other, the frame gives a small swell as it passes the middle, and the stand shifts its weight like someone leaning in.",
+  ],
+  MonitorCog: [
+    "The office has one television, bought for a coronation, and one clerk who has never been happy with the picture. There is a knob on the corner worn smooth.",
+    "Click goes the knob, one tooth round, and the screen tips a hair the other way to be judged. Click again. The stand is always a moment behind, like a head following an argument.",
+  ],
+  SquareText: [
+    "A postcard has been half written on the blotter since the spring. Two good lines about the weather and a third that stops in the middle of a thought.",
+    "The writer comes back to it nightly. The first line goes down again from the left, the second after it, and the third stutters, runs on further than it should and is drawn back to where it always ends.",
+  ],
+  UserCog: [
+    "The tailor next door lent the office a dressmaker's form for the uniform fittings, with a brass wheel at the hip to raise the shoulders. Nobody gave it back.",
+    "It adjusts itself to each visitor out of politeness. The wheel clicks round a tooth, the shoulders come up with it, the head gives a small nod a moment after, and then everything is let down again to start fresh.",
+  ],
 };
