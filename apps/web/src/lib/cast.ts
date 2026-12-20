@@ -4631,4 +4631,164 @@ export const cast: Record<Name, string[]> = {
     "A crescent moon nibbled a biscuit once and kept her mouth open for more. She turns toward any rustling packet in the office.",
     "She's learned the difference between a letter being opened and a wrapper coming undone. Even so she swings round twice to be certain, taking a hopeful little bite of air on the way.",
   ],
+  CircleLetterD: [
+    "A drum major's belly leads the parade. He marches in place inside his hoop and thumps his round front on every fourth step.",
+    "His left side keeps beautiful time. The right gets a whole beat to itself, enough to send a tremor all the way round the hoop.",
+  ],
+  CircleLetterE: [
+    "A comb with three teeth who lost her fourth in a beard. She runs herself through the air each night searching for it.",
+    "She always leaves room for it between strokes. The little tooth in the middle thinks it feels something and gives an excited flick that spreads the other two apart.",
+  ],
+  CircleLetterF: [
+    "A flagpole with two pennants from a regatta nobody remembers. The lower one is shorter and flaps hardest to make up for it.",
+    "The pole remembers a breeze out on the lake. It takes one long wave to travel along the upper flag and several little snaps to get past the lower one.",
+  ],
+  CircleLetterG: [
+    "A snail who carries a small shelf inside his shell for the post. He curls tighter when it rains and peeks out shelf first.",
+    "One drop on the roof and in he goes. Even at his most tightly wound he keeps that shelf level enough to take a letter.",
+  ],
+  CircleLetterI: [
+    "A tightrope walker's balancing pole stood on end. It has never fallen over and spends each night proving it by leaning dangerously.",
+    "One end goes miles out over the stalls. The hoop throws its weight the other way and somehow the pole comes up taller on the return.",
+  ],
+  CircleLetterK: [
+    "A karate student kicks at the same doorpost every evening. One leg up and one leg down, he yells very quietly.",
+    "His first jab is a polite knock. Then the lower leg swings through with such conviction that the post itself takes a small step back.",
+  ],
+  CircleLetterL: [
+    "An old armchair with its footrest out. It reclines a notch whenever somebody sighs nearby and creaks back up at dawn.",
+    "A little tap of the footrest is an invitation to sit. Once you do, the back goes down in stages and the footrest wriggles to get your slippers quite level.",
+  ],
+  CircleLetterM: [
+    "Twin mountain peaks who share one valley and a single goat. They pass her back and forth by shrugging each shoulder.",
+    "The hooves never quite touch the bottom. Just as the little valley dips, one summit shrugs and sends the bell jingling up the opposite slope.",
+  ],
+  CircleLetterN: [
+    "A ski instructor frozen mid zigzag. She demonstrates the same slalom between two poles all night and still shouts bend your knees.",
+    "The poles have heard it so often they lean into each turn a little ahead of her. She catches up in one long sweep across the snow.",
+  ],
+  CircleLetterO: [
+    "A goldfish bowl inside a porthole. The fish left years ago, and the bowl still swirls its water round in case she returns.",
+    "Round goes the bowl, taking a great gulp of water on the way. The porthole rocks against the tide and sends back a smaller wave.",
+  ],
+  CircleLetterPOff: [
+    "A parking attendant on strike. He chalked a line through his own sign and now waves every cart away with great satisfaction.",
+    "He keeps a stub of chalk in each pocket. Down goes the line again, so fiercely that the two halves of the sign rattle and the P ducks for cover.",
+  ],
+  CircleLetterQ: [
+    "A queen cat sits curled in her basket. Only her tail tip moves, flicking once for yes and twice for absolutely not.",
+    "Her basket hangs just above the radiator. Rock it gently and a purr runs round her whole back. Try to move it and see which answer you get.",
+  ],
+  CircleLetterR: [
+    "A racing rooster with one leg kicked out behind. He struts the corridor before dawn practising the crow he is not allowed.",
+    "At the mail room door he takes a very deep breath. The night clerk looks up. Out goes one splendid leg and all the noise comes from his claws on the lino.",
+  ],
+  CircleLetterU: [
+    "A horseshoe magnet who collects paperclips by accident. She swings her arms toward anything shiny and apologises warmly while keeping it all.",
+    "She knows a paperclip by the glint of its elbow. Both arms reach in for a hug and the weight of her collection swings underneath long after she lets go.",
+  ],
+  CircleLetterW: [
+    "A pair of swallows share one wing in the middle. They flap in turns over the sorting table and bicker about direction.",
+    "The left bird has seen a crumb. The right bird has spotted a second one. Their shared wingtip works twice as hard to keep them over the same envelope.",
+  ],
+  CircleLetterX: [
+    "Two fencers cross blades at midnight over the last stamp. Neither will yield, so they scrape and circle until the kettle boils.",
+    "The whole duel fits inside the lip of a teacup. Round they go, pushing the crossing from side to side until the blades catch and the china gives a little ping.",
+  ],
+  CircleLetterZ: [
+    "The office snorer naps folded in three. His top line rises with each breath and the bottom one slides out like a slipper.",
+    "His chair has a very slow spring. Up floats his top half, down droops the long middle fold, and one foot slips a little farther out with each snore.",
+  ],
+  CircleSmallOff: [
+    "A candle snuffer who put out his own flame by mistake. He stands in the dark holding the stick and whistles casually.",
+    "He gives the stick a jaunty twirl to suggest this was the plan all along. The two halves of the snuffer part for a furtive peek at the wick.",
+  ],
+  ClockArrowLeft: [
+    "A grandfather who tells time by what happened before lunch. He winds himself backwards each night to find where he left his spectacles.",
+    "Every tug to the left takes him back another mouthful. The case follows reluctantly, the hands catch on a crumb, and back he goes for one more look.",
+  ],
+  ClockArrowRight: [
+    "A commuter who sets her watch five minutes fast and still runs. She leans into tomorrow with one shoe already through the door.",
+    "She hears the platform whistle through the office window. The arrow darts ahead of the dial, the hands rush to catch up and the whole case tips after her.",
+  ],
+  DatabaseArrowDown: [
+    "A cellar keeper lowers each sealed jar on a rope at midnight. She counts the creaks and hums whenever one lands softly.",
+    "She pays out a little rope, listens, then pays out the rest. A soft landing sends a shiver up the shelves and tips the lid just enough to let the tune out.",
+  ],
+  DatabaseArrowUp: [
+    "He hauls old ledgers up the dumbwaiter for readers upstairs. Once a whole shelf rose at once and he still brags about it.",
+    "He takes the slack out in one tremendous yank. The lid comes sailing up late, just as he gets his elbows down for another go.",
+  ],
+  DisplayPort: [
+    "A ticket window with one clipped corner from a careless trolley. It keeps its blind half drawn and listens for the right knock.",
+    "At the first sound the chipped sill draws itself up smartly. The blind slips from side to side while the window takes a breath to call the next passenger.",
+  ],
+  EarbudsOff: [
+    "Twin night singers were shushed by the supervisor after one loud chorus. They now mime every song behind a strict velvet rope.",
+    "The rope pulls tight at the first hint of a tune. They take turns leaning into the silent high notes, little stems kicking out behind them. Even their curtain call is silent.",
+  ],
+  EarthLock: [
+    "A globe trotter who came home and bolted the door. She polishes her little padlock nightly and recites every harbour she once visited.",
+    "Her hand tests the bow of the lock twice on each trip round the coast. Both ends stay firmly in their sockets, even when the whole thing rattles.",
+  ],
+  EmiratiDirham: [
+    "A date merchant with a round belly and two belts. He tightens both before bargaining and loosens one after every good sale.",
+    "The top belt slips first. Then the two ends trade places in the lead as he rocks across the counter, his great round middle keeping a quicker time of its own.",
+  ],
+  FileAxis3d: [
+    "An architect's apprentice folded from drafting paper. It keeps three pencils crossed in its pocket and measures every room it enters, even in dreams.",
+    "The shortest pencil sticks out first. It tries one angle, then another while its companions spread out from the same point. The paper corner keeps catching on an imaginary draught.",
+  ],
+  FileChartColumnIncreasing: [
+    "An ambitious memo that climbed three stairs during its first week. It rehearses the ascent nightly, always saving the tallest step for last.",
+    "One foot tries the first stair before the sheet commits. Then up it goes with a little lean on each stride. The corner nods at the summit and down it comes to practise again.",
+  ],
+  FileCheckCorner: [
+    "A form that waited forty years for approval. Tonight the stamp finally came and it keeps glancing at its corner to be sure.",
+    "It practises the two strokes from memory, a careful dip followed by a sweep right up into the air. The top corner bends down for a better look at the real thing.",
+  ],
+  Flower2: [
+    "A gardener's daisy smuggled in inside a lunch pail. She turns her face to the desk lamp and fans herself with both leaves.",
+    "She can make a whole afternoon of sunshine out of a single bulb. Her stem bends to carry her round the pool of light while the leaves take turns keeping her cool.",
+  ],
+  FolderPlusCorner: [
+    "A collector of spare pockets. Every evening she sews one more onto her coat and pats it twice so nothing falls out.",
+    "She makes room at the hem with a little pull. Two quick pats on the new pocket send a ripple all the way up to her collar.",
+  ],
+  GeorgianLari: [
+    "A mountain bell with two iron ears, hung above a river crossing. It rings for travellers and rocks on its sill long afterward.",
+    "The ears prick up at the first footfall. By the time the traveller reaches the far bank the bell is in full swing, tipping up one end of the sill at a time.",
+  ],
+  GitCommitVertical: [
+    "A bead threaded on a plumb line by a careful mason. It stays exactly put and shivers proudly whenever the string is plucked.",
+    "Well, almost exactly. A little slack creeps into the top of the string and the bead starts bobbing. The lower half has to pull it back into line.",
+  ],
+  GitCompareArrows: [
+    "Two neighbours on opposite balconies trading recipes by pulley. Each insists the other's soup is better and sends the basket straight back.",
+    "Watch the pulleys lean over the rail. The baskets whisk past each other and each gets a little extra shove at the end of its run.",
+  ],
+  GitMergeConflict: [
+    "Two stubborn goats met on one plank bridge. Horns locked, neither will back down while the ferryman below waits with crossed arms.",
+    "One pair of horns slides up, then the other. The whole bridge shoves sideways with the effort. Down below, the ferryman is tapping a foot.",
+  ],
+  GitPullRequestCreate: [
+    "A shy inventor stands at the workshop gate holding a brand new gear. She raises it a little higher each time someone passes.",
+    "At first she barely lifts it off her apron. Then her elbow reaches out, her head tilts round the gate and there it is, right under your nose.",
+  ],
+  GraphPath: [
+    "Four stepping stones across a night pond. A firefly hops them in order and the last stone always glows a moment longer.",
+    "Each stone lifts a little as the light reaches it, tugging at the threads of its reflection. The last one is still bright when the first starts to rise again.",
+  ],
+  Grid2X2Check: [
+    "A quilter who finished her fourth square at dawn. She smooths each patch with her thumb and ties off the final thread.",
+    "You can follow her thumb from the top left by the way the seams roll under it. A little tug on the loose end draws the last corner snug.",
+  ],
+  GridLinesHorizontal: [
+    "Two clotheslines strung across an alley. They carry no washing tonight and hum to each other whenever a breeze slips through.",
+    "A gust catches the high line in the middle. The low one answers from the other side of the alley. Long after the gust dies, one wire is still singing.",
+  ],
+  GridLinesVertical: [
+    "Twin reeds at the edge of a canal. One always leans first to gossip and the other pretends not to listen.",
+    "The left reed curls its tip around a particularly good secret. A moment later the right one bends exactly the same way. Try pressing them and see which one gives itself away.",
+  ],
 };
