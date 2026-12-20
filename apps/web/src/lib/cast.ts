@@ -6231,4 +6231,84 @@ export const cast: Record<Name, string[]> = {
     "The archivist keeps a magnifier inside her own pocket. It circles the file in widening rounds and its handle taps when something turns up.",
     "FolderSearch2 sends the lens round twice, each round wider, with the handle swinging behind it. As the rounds open up, the folder tab lifts for a peek.",
   ],
+  Rows2PlusBottom: [
+    "A baker adding one more tray beneath the oven shelf. He counts the trays twice before dawn and always finds room for one more under the last.",
+    "His plus drops into the gap, bounces once and knocks the divider up like a shelf rattling, while the open ends of the frame make room and grip it.",
+  ],
+  Rows2PlusTop: [
+    "A hat stacker in the cloakroom adds one on top. She has never once dropped a bowler, and she likes everyone to notice.",
+    "Her plus floats up like a balloon on its string and sways there, and the divider below sighs lower a moment after, as if the whole rack felt the weight leave.",
+  ],
+  AlarmSmoke: [
+    "The ceiling sentinel smelled burnt toast once and never recovered. Every morning he sniffs the air at half past seven and braces.",
+    "He draws up his three wisps one by one, left to right, and the later in the loop it gets the harder his body trembles against the mount, working up to a shriek he never lets out.",
+  ],
+  AlignCenterHorizontal: [
+    "A weightlifter's barbell with mismatched plates. Nobody remembers who took the other big one, and he refuses to lift light.",
+    "He hoists the bar through the middle in one heave. The big plate wobbles on the bar while the small plate arrives a moment late, and the bar ends flex up under the strain.",
+  ],
+  AlignCenterVertical: [
+    "A kebab skewer from the night market. It has been turned over the coals so many times it turns on its own now.",
+    "It twirls a quarter turn each way, the morsels swapping width as they come round, and the two blocks slide up and down along it in opposite directions, sizzling a little at the turn.",
+  ],
+  AlignEndHorizontal: [
+    "Two bottles on a pub shelf at closing time. The tall one has been leaning since the lights went down.",
+    "He teeters tick, tock, wobble on alternate corners, and each time he tips the short one leans in to prop him up. The shelf sags under both, but their bases never leave the same line.",
+  ],
+  AlignEndVertical: [
+    "Two drawers that slam against the same cabinet wall. The long one does all the slamming. The short one has never made a sound in its life.",
+    "The long drawer eases out and slams home with a bang that sets the wall shivering, while the short one creeps out and back on its own quiet schedule.",
+  ],
+  AlignStartHorizontal: [
+    "Two bats hanging from a rafter. The big one sleeps like a stone. The little one is always just waking up.",
+    "They swing like pendulums out of step under the tilting rafter, and at the far end of each swing the little one stretches down long in a yawn.",
+  ],
+  AlignStartVertical: [
+    "Two flags nailed to one pole in a sea wind. They have flown through every storm the harbour has had and the nails have not moved.",
+    "The long flag streams out and ripples with every gust, and the short one snaps taut a moment after, both still nailed to the same pole.",
+  ],
+  ArrowBigLeftDash: [
+    "An old porter who walks backward out of every room. He learned it at the grand hotel and never unlearned it.",
+    "He shuffles left in two short steps, his head leading each one, while his dash scuffs along behind like a heel and catches up when he stops.",
+  ],
+  ArrowBigRightDash: [
+    "A stout courier who once left his lunchbox on the platform now glances back at it before every single eastbound sprint.",
+    "So the broad arrow tips its nose back toward the dash, then bolts east with its tail stretched long while the dash trots after. Press and he crouches into the dash. Let go and the dash rear-ends him into a sprint.",
+  ],
+  ArrowLeftFromLine: [
+    "She pushes off the pool wall each lap of the mailroom, counting strokes aloud, still chasing her grandmother's county record.",
+    "The chevron opens and closes like a breaststroke as it glides west, the shaft drawn long behind it. The wall quivers after every push. Hold her and she coils up against it, ready.",
+  ],
+  ArrowLeftToLine: [
+    "A shy doorbell ringer who rehearses his knock all night, then taps the frame so softly that nobody ever comes.",
+    "His chevron creeps up to the bar, taps it twice and backs off to try again, arms folding shyly. The bar only shivers. Press and he finally leans in hard, and on release the whole frame rings.",
+  ],
+  ArrowRightFromLine: [
+    "The office diving board. Every departing letter bounces him once and he keeps a tally of the highest fliers underneath.",
+    "The bar on the left bows and springs, flinging the arrow up and right with a wobbling shaft. The second bounce always goes higher. Press and the board bends deep, then the arrow soars.",
+  ],
+  ArrowUpFromDot: [
+    "A seed that mailed itself upstairs in spring. The dot still remembers soil and hums whenever the shoot stretches for the skylight.",
+    "The shaft sprouts taller from the dot and the head unfurls its arms wide and flat as the seed swells. Then it dips back toward the soil, arms folded. Press tucks it in, and release pops it open.",
+  ],
+  BookOpenCheck: [
+    "The ledger marks its own homework at midnight, ticking the right page proudly while the left page tries to peek.",
+    "The check pulls in and redraws itself with a flourish. Meanwhile the left page lifts its outer edge and leans over the spine for a look, twice. Press and both pages clamp shut on the secret.",
+  ],
+  BoomBox: [
+    "He recorded the last night bus years ago and replays it through both speakers whenever the sorting room goes too quiet.",
+    "The speakers thump left then right like wheels on a seam, the three buttons hop in turn and the handle sways on top. Press and the whole box squats with its speakers bulging. On release the handle jumps.",
+  ],
+  BotMinus: [
+    "A clerk robot who returns one borrowed paperclip every shift, lowering its antenna in apology as the minus slides away.",
+    "Its eyes follow the minus as it slides off to the lower right, and the antenna flag sinks while the head bows after it. Press and it tucks down small. On release the minus drops and the antenna springs back up.",
+  ],
+  BotPlus: [
+    "She adopts stray staples as cousins. Each new arrival gets a welcoming ear wiggle and a seat beside her on the shelf.",
+    "The plus hops up toward her twice, and her head scoots over to make room with eyes going wide. The ear and antenna flag never stop wiggling. Press and the plus snuggles in. Release pops it bigger.",
+  ],
+  BotX: [
+    "After blowing a fuse over a misfiled postcard he now crosses his own name off the rota and sulks, eyes shut.",
+    "The x scissors open and shut while his head slumps lower and the antenna sags. His eyes stay shut, flickering open only to check if anyone noticed. Press and he hunches. Release snaps the x and zaps the antenna.",
+  ],
 };
