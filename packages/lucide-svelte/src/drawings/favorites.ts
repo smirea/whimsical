@@ -247,12 +247,12 @@ export const Users: Drawing = root => {
     const peek = live * (pulse(beat, 0, .45, 1.6) + .4 * pulse(beat, 1.5, 1.9, 2.4));
     const cover = live * (pulse(beat, .3, .7, 1.4) - .4 * pulse(beat, 1.3, 1.65, 2.1));
     const step = (1 - pressure) * pulse(click, .04, .22, .64);
-    const backX = 1.8 * x * near * look + 1.8 * peek - 1.3 * hold + 2 * step - .5 * settle;
-    const backY = .8 * y * near * look - .7 * peek + .5 * hold - .4 * step;
+    const backX = (1.8 * x + .5 * near * (1 - over)) * look + 1.8 * peek - 1.3 * hold + 2 * step - .5 * settle;
+    const backY = .8 * y * look - .7 * peek + .5 * hold - .4 * step;
     set(backHead, { d: `M${16 + backX} ${3.128 + backY}a4 4 0 0 1 0 7.744` });
     set(backBody, { d: `M${22 + .6 * backX} 21V${19 + backY}a4 4 0 0 0-3-3.87` });
-    const lean = .9 * x * near * look + 1.3 * cover - 1.2 * pop + .3 * settle;
-    set(head, { cx: 9 + lean, cy: 7 + .6 * y * near * look + .9 * hold - .4 * peek });
+    const lean = .9 * x * look + 1.3 * cover - 1.2 * pop + .3 * settle;
+    set(head, { cx: 9 + lean, cy: 7 + .6 * y * look + .9 * hold - .4 * peek });
     // The shoulders lean with the head, feet stay planted on the stool.
     set(front, {
       d: `M16 21L${16 + .5 * lean} ${19 - .6 * hold}A4 4 0 0 0 ${12 + .5 * lean} ${15 - .6 * hold}H${6 + .5 * lean}`
@@ -322,7 +322,9 @@ export const EyeOff: Drawing = root => {
     // The next peek starts while the lids are still recovering from the last.
     const creep = live * across(beat, period, 1.75, 3.1, 3.75);
     const duck = live * pulse(beat, .95, 1.25, 1.75);
-    const droop = live * (pulse(beat, 1.15, 1.6, 2.4) + .3 * pulse(beat, 0, .4, .9));
+    // Lift the top lid cautiously on the way out, then blink a second
+    // time as the pupil makes another attempt along the bar.
+    const droop = live * (pulse(beat, 1.15, 1.52, 2.04) + .7 * across(beat, period, 1.99, 2.21, 2.55) - .75 * pulse(beat, .08, .54, 1.14));
     const bounce = (1 - pressure) * pulse(click, .05, .22, .6);
     // From the far side of the bar it cannot follow, so it slides up the slash
     // looking for a gap while the top lid lifts toward the pointer.
@@ -335,8 +337,8 @@ export const EyeOff: Drawing = root => {
     set(pupil, { d: `M${cx + 2.084 * size} ${cy + 2.158 * size}A${3 * size} ${3 * size} 0 0 1 ${cx - 2.158 * size} ${cy - 2.084 * size}` });
 
     const pinch = 1.3 * hold - 1.2 * bounce + .3 * settle;
-    pose(upper, { x: -.707 * pinch + .9 * beyond, y: .707 * pinch + 1.2 * droop + .5 * near * look - .9 * beyond });
-    pose(lower, { x: .707 * pinch - .4 * droop, y: -.707 * pinch + .7 * droop });
+    pose(upper, { x: -.707 * pinch + .9 * beyond, y: .707 * pinch + 1.55 * droop + .5 * near * look - .9 * beyond });
+    pose(lower, { x: .707 * pinch - .6 * droop, y: -.707 * pinch + .9 * droop });
     // One twang along the bar, fading in two swings.
     const twang = (1 - pressure) * Math.sin(click * Math.PI * 5) * (1 - ramp(click, .05, .8)) * ramp(click, 0, .04);
     const bow = 2.2 * twang;

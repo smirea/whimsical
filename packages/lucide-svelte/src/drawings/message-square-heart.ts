@@ -285,7 +285,8 @@ export const UserRoundMinus: Drawing = root => {
     const right = 22 + .45 * lean + .5 * x * look + .5 * away + .3 * rebound;
     set(minus, { d: `M${f(right)} ${f(my)}H${f(left)}` });
     const hx = .5 * x * look + .6 * nod + .15 * slump - .45 * tip - .35 * straighten + .3 * linger;
-    const hy = .45 * y * look + 1.05 * nod + .6 * slump - .9 * straighten + .25 * hold - .8 * tip;
+    const lift = live * pulse(t, 0, .17, .35);
+    const hy = .45 * y * look - .8 * lift + 1.05 * nod + .6 * slump - .9 * straighten + .25 * hold - .8 * tip;
     set(head, { cx: 10 + hx, cy: 8 + hy });
     // The nod tips the head a little past the shoulders. The slump settles both.
     seat(shoulder, 10, hx, hy - .3 * nod, .05 * slump - .02 * straighten);

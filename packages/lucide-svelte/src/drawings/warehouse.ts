@@ -103,17 +103,19 @@ export const Weight: Drawing = root => {
     const P = 2.2, ph = phase(t, P);
     // He hauls himself up by the ring, the body stretches after, trembles at the top and thuds down.
     const haul = ramp(ph, .02, .3) * (1 - ramp(ph, .58, .64));
-    const follow = ramp(ph, .06, .33) * (1 - ramp(ph, .6, .66));
+    const rise = ramp(ph, .06, .33), follow = rise * (1 - ramp(ph, .6, .66));
     const shake = Math.sin(2 * Math.PI * 13 * ph) * pulse(ph, .3, .45, .6);
-    const thud = pulse(ph, .62, .67, .86), crouch = bump(ph, .93, 6), bounce = pulse(ph, .7, .77, .86);
-    const lift = 1.7 * h * haul + .8 * near - .4 * y - 1.1 * hold - .9 * h * thud + .9 * h * bounce - 1.1 * h * crouch + .9 * free * late(click, .1);
-    const s = 1.6 * h * follow + .5 * near - 1.1 * hold - .8 * h * thud - .9 * h * crouch + .6 * free * pop(click);
-    const w = 1.1 * hold + .7 * h * thud + .6 * h * crouch - .4 * free * pop(click);
+    const thud = pulse(ph, .62, .67, .86), crouch = pulse(ph, .78, .91, 1), bounce = pulse(ph, .7, .77, .86);
+    // Keep tension in the shoulders until the body catches up with the ring.
+    const strain = near * free * (1 - over * rise * (1 - ramp(ph, .91, 1))) * (1 - pulse(click, 0, .13, .7));
+    const lift = .55 * strain + 1.7 * h * haul + .8 * near - .4 * y - 1.1 * hold - .9 * h * thud + .9 * h * bounce - 1.1 * h * crouch + .9 * free * late(click, .1);
+    const s = .65 * strain + 1.6 * h * follow + .5 * near - 1.1 * hold - .8 * h * thud - .9 * h * crouch + .6 * free * pop(click);
+    const w = -.5 * strain + 1.1 * hold + .7 * h * thud + .6 * h * crouch - .4 * free * pop(click);
     const tx = .5 * x + .25 * h * shake;
     set(body, { d: `M${pt(6.5 - w + tx, 8 - s)}a2 2 0 0 0-1.905 1.46L2.1 18.5A2 2 0 0 0 4 21h16a2 2 0 0 0 1.925-2.54L${pt(19.4 + w + tx, 9.5 - s)}A2 2 0 0 0 ${pt(17.48 + w + tx, 8 - s)}Z` });
     // The ring jingles on its own a little after the body.
     const jingle = .7 * free * ring(click, 3), lead = .3 * Math.tanh((lift - s) / .3);
-    set(loopRing, { cx: r3(12 + .8 * x + .4 * h * shake + jingle), cy: r3(5 - s - lead) });
+    set(loopRing, { cx: r3(12 + (.8 + 1.2 * strain) * x + .4 * h * shake + jingle), cy: r3(5 - s - lead) });
     pose(all, { x: .3 * x, y: .3 * y - 1.6 * free * pop(click) });
   };
 };
@@ -262,22 +264,29 @@ export const CalendarMinus2: Drawing = root => {
     const h = loop(over, hold, click), free = 1 - hold;
     const P = 2.6, ph = phase(t, P);
     // A drawer pulled out slow and long, slammed shut, then a tiny nudge before the next pull.
-    const pull = h * (.5 * ramp(ph, .04, .64) + .5 * clamp((ph - .04) / .62)) * (1 - ramp(ph, .66, .72));
-    const slam = h * (pulse(ph, .68, .73, .86) - .5 * pulse(ph, .84, .9, .98)), nudge = h * bump(ph, .97, 4);
-    const cx = 12 + .6 * x - 2.8 * pull + .5 * slam + 1.1 * nudge;
+    const drag = .38 * ramp(ph, 0, .17) + .34 * ramp(ph, .22, .39) + .28 * ramp(ph, .46, .64);
+    // The page takes the strain at two sticky spots, then the drawer slips free.
+    const catchPull = h * (pulse(ph, .12, .22, .28) + pulse(ph, .36, .46, .52));
+    const pull = h * drag * (1 - ramp(ph, .66, .72));
+    const slam = h * (pulse(ph, .68, .73, .86) - .5 * pulse(ph, .84, .9, .98)), nudge = h * pulse(ph, .87, .96, 1);
+    const reach = free * (1 - over * drag * (1 - ramp(ph, .74, 1))) * (1 - pulse(click, 0, .13, .7));
+    const cx = 12 + (.6 + 1.65 * reach) * x - 2.8 * pull + .8 * slam + 1.35 * nudge;
     // The dash shrinks under pressure but never closes into a dot.
     const half = Math.max(1.25, 2 - .3 * near + 1.3 * pull - .3 * nudge - .6 * hold + 3 * free * pop(click) + .4 * free * ring(click, 2));
     // A stiff drawer: the pulled end sags and the runner judders as it comes out.
-    const dy = .8 * y + .6 * hold + .3 * pull * Math.sin(12 * Math.PI * ph), sag = .7 * pull - .3 * nudge;
+    const dy = (.8 + 1.15 * reach) * y + .6 * hold + .3 * pull * Math.sin(12 * Math.PI * ph), sag = .7 * pull + .55 * catchPull - .3 * nudge;
     set(dash, { d: `M${pt(cx - half, 15 + dy + sag)}L${pt(cx + half, 15 + dy - .3 * sag)}` });
     // The rings wince at the slam and at the stretch.
     const wince = slam + .6 * free * late(click, .1);
     // They strain after the drawer while it is pulled.
-    hang(r1, 8, .5 * wince + .4 * hold, 14 * wince + 4 * x - 20 * pull);
-    hang(r2, 16, .5 * wince + .4 * hold, -14 * wince + 4 * x - 20 * pull);
-    set(header, { d: `M3 ${r3(9 + .5 * slam + .3 * hold)}h18` });
+    const strain = (4 + 20 * reach) * x - 20 * pull - 15 * catchPull + 12 * nudge;
+    hang(r1, 8, .5 * wince + .4 * hold, 14 * wince + strain);
+    hang(r2, 16, .5 * wince + .4 * hold, -14 * wince + strain);
+    const rail = 9 + .5 * slam + .3 * hold + 1.15 * reach * y;
+    const tilt = .8 * reach * x;
+    set(header, { d: `M3 ${r3(rail + tilt)}L21 ${r3(rail - tilt)}` });
     // The page braces against the pull and rocks back when the drawer slams.
-    pose(all, { x: .3 * x, y: .3 * y, turn: 6 * pull - 4 * slam, cx: 12, cy: 21 });
+    pose(all, { x: .3 * x, y: .3 * y, turn: 6 * pull + 2.5 * catchPull - 4 * slam - 2 * nudge, cx: 12, cy: 21 });
   };
 };
 

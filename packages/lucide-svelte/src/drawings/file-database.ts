@@ -35,11 +35,11 @@ export const FileDatabase: Drawing = root => {
   return state => {
     const { hold, over } = state;
     const { beat, swing, tap, gx, gy, shy } = cue(state, 2.2);
-    const slosh = swing(1) + .3 * swing(2, .2);
+    const slosh = swing(1) + .47 * swing(2, .2);
     const pop = tap(0, .14, .4) - .35 * tap(.34, .52, .78), settle = tap(.12, .3, .52) - .55 * tap(.42, .6, .82) + .25 * tap(.7, .84, .98);
     // Lid rises on the side you come from and rocks a beat behind the liquid.
     const rock = -11 * gx * (1 - .72 * over) + 9 * swing(1, .32) + 4 * beat(.9, 1.05, 1.3) + 9 * settle;
-    const lidY = 12 + .35 * gy - .5 * pop - .85 * (shy - Math.abs(gx)) * (1 - over);
+    const lidY = 12 + .35 * gy - .5 * pop - 1.33 * (shy - Math.abs(gx)) * (1 - over);
     const lift = 10 * Math.sin(rock * Math.PI / 180);
     const leftY = lidY - Math.max(0, lift), rightY = lidY + Math.min(0, lift);
     set(sides, { d: `M12 ${f(rightY)}V20a5 2 0 0 1-10 0V${f(leftY)}` });
@@ -47,11 +47,12 @@ export const FileDatabase: Drawing = root => {
     set(lid, { cy: f(lidY) });
     pose(lid, { cx: rock > 0 ? 12 : 2, cy: lidY, turn: rock });
     const by = ceil(floor(16 + .5 * gy + 1.1 * slosh - 1.7 * pop, lidY + 3.3, .5), 16.9, .4);
-    const lean = .5 * swing(1, .12) + .2 * gx;
+    const lean = .89 * swing(1, .12) + .2 * gx;
     set(band, { d: `M12 ${f(by - lean)}A5 2 0 0 1 2 ${f(by + lean)}` });
-    pose(keg, { cy: 22, x: .4 * gx, sy: 1 - .13 * hold + .03 * pop, sx: 1 + .05 * hold });
+    // The bottom rocks under the slosh before the page bends down to listen.
+    pose(keg, { cx: 7, cy: 22, turn: 4.2 * swing(2, -.1), x: .4 * gx, sy: 1 - .13 * hold + .03 * pop, sx: 1 + .05 * hold });
     set(corner, { d: fold(.5 * beat(1.05, 1.2, 1.45) + .4 * shy * (1 - over) + .5 * tap(.2, .36, .6)) });
-    pose(page, { cx: 18, cy: 22, turn: -1.8 * swing(1, .45) - 1.2 * beat(.95, 1.15, 1.5) - 1.2 * hold + 1.5 * pop, x: .2 * gx });
+    pose(page, { cx: 18, cy: 22, turn: -3 * swing(1, .45) - 1.2 * beat(.95, 1.15, 1.5) - 1.2 * hold + 1.5 * pop, x: .2 * gx });
   };
 };
 
@@ -77,12 +78,13 @@ export const FileDigit: Drawing = root => {
     const lift = .55 * Math.sin(Math.PI * roll);
     pose(zero, { cx: 4, cy: 19, turn: 90 * roll + 14 * wobble + 5 * swing(1, .1), x: .15 * roll + .35 * gx + .7 * hold,
       y: roll - lift - .5 * land - .9 * bounce + .3 * gy, sx: 1 - .06 * hold, sy: 1 - .12 * hold });
-    const tall = 1.2 * shy + .5 * reply;
+    const count = shy * (1 - state.over);
+    const tall = 1.2 * shy + 1.7 * count + .5 * reply;
     set(flag, { d: `M10 ${f(16 - tall)}h2v${f(6 + tall)}` });
     pose(one, { cx: 12, cy: 22, x: .45 * gx + .5 * roll - .6 * hold, y: ceil(.4 * gy, .4, .3) - 1.3 * reply - 2.2 * jump,
-      turn: 4 * swing(1, .35) - 6 * land, sy: 1 - .12 * hold + .06 * reply, sx: 1 + .05 * hold });
+      turn: -8 * count + 4 * swing(1, .35) - 6 * land, sy: 1 - .12 * hold + .06 * reply, sx: 1 + .05 * hold });
     const knock = beat(.6, .7, .86) + beat(1.68, 1.78, 1.94);
-    set(corner, { d: fold(.45 * knock + .3 * tap(.1, .26, .5)) });
+    set(corner, { d: fold(.95 * count + .45 * knock + .3 * tap(.1, .26, .5)) });
     pose(page, { cx: 4, cy: 12, y: .3 * knock + .4 * hold - .5 * jump, turn: .6 * knock });
   };
 };
@@ -102,15 +104,16 @@ export const FileInput: Drawing = root => {
     const dart = tap(0, .12, .36), burp = tap(.18, .34, .6) - .3 * tap(.52, .68, .9);
     // Carry the lodged depth as pressure falls so the first release frames also move inward.
     const lodged = (1 - hold - carryHover(hold, state.click)) * (1 - ramp(state.click, .12, .36));
-    const gaze = (.9 * shy * (1 - .4 * over) + .5 * gx) * (1 - lodged);
+    const offer = shy * (1 - over);
+    const gaze = (.54 * shy + 1.05 * offer + .5 * gx) * (1 - lodged);
     const s = gaze + 2.6 * slide - 1.8 * back + 2.7 * (hold + lodged) + 2.1 * dart;
     const tip = 12 + s, tail = floor(4 + .7 * s - .2 * swing(1, .2), 2.2, .5), y = 15 + .5 * gy + .25 * swing(1, .4) - .8 * back + .4 * smack;
     set(shaft, { d: `M${f(tail)} ${f(y)}H${f(tip)}` });
     const reach = 3 - .5 * hold + .4 * slide - .5 * back;
     set(head, { d: `M${f(tip - reach)} ${f(y + 3)}L${f(tip)} ${f(y)}L${f(tip - reach)} ${f(y - 3)}` });
     // The gap's lips flare outward when it gapes and press together when it swallows.
-    const gape = .55 * open - .45 * swallow + .5 * smack - .4 * hold + .55 * burp + .2 * shy, lip = .8 * Math.max(0, gape) + .5 * burp;
-    set(wall, { d: `M${f(4 - lip)} ${f(11 - gape)}L4 9V4a2 2 0 0 1 2-2h8a2.4 2.4 0 0 1 1.706.706l3.588 3.588A2.4 2.4 0 0 1 20 8v12a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2L${f(4 - lip)} ${f(19 + gape)}` });
+    const gape = .55 * open - .45 * swallow + .5 * smack - .4 * hold + .55 * burp + .2 * shy + .45 * offer, lip = .8 * Math.max(0, gape) + .5 * burp + .4 * offer;
+    set(wall, { d: `M${f(4 - lip)} ${f(11 - gape)}L${f(4 - .65 * offer)} 9V4a2 2 0 0 1 2-2H14a2.4 2.4 0 0 1 1.706.706l3.588 3.588A2.4 2.4 0 0 1 20 8v12a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2L${f(4 - lip)} ${f(19 + gape)}` });
     pose(page, { cx: 20, cy: 15, sx: 1 + .03 * swallow + .04 * burp - .03 * smack, sy: 1 - .02 * swallow + .03 * burp + .03 * smack, x: .2 * gx });
   };
 };
@@ -130,17 +133,18 @@ export const FileKey: Drawing = root => {
     const bounce = tap(0, .14, .4) - .25 * tap(.36, .55, .8);
     const click = tap(.1, .2, .32) - .55 * tap(.28, .4, .56) + .2 * tap(.5, .62, .76);
     // Bow travel, rightward into the page. The outward side has less room before the frame.
-    const out = ceil(floor(.6 * live + 1.5 * swing(1) - .6 * shy * (1 - .5 * over) + .5 * gx, -1.1, .5), 1.6, .5) * (1 - hold);
+    const dangle = shy * (1 - over);
+    const out = ceil(floor(.6 * live + 1.5 * swing(1) - .3 * shy - 1.15 * dangle + .5 * gx, -1.1, .5), 1.6, .5) * (1 - hold);
     const turn = -out / 8.5 * 57.3;
     const taut = 1.2 * hold;
     set(stem, { d: `M4 ${f(12 - taut)}v${f(6 + taut)}` });
-    pose(tooth, { cx: 4, cy: 14, turn: -34 * swing(1, -.19) - 32 * click + 12 * (beat(1.35, 1.52, 1.72) - beat(.35, .52, .72)) - 10 * shy * (1 - over) - (14 - 8 * over) * gx });
+    pose(tooth, { cx: 4, cy: 14, turn: -34 * swing(1, -.19) - 32 * click + 12 * (beat(1.35, 1.52, 1.72) - beat(.35, .52, .72)) - 25 * dangle - (14 - 8 * over) * gx });
     const lift = beat(.24, .5, .72) + beat(1.24, 1.5, 1.72);
     pose(key, { cx: 4, cy: 11.5, turn, y: -.8 * lift + .45 * gy + .35 * hold - 1.5 * bounce, sy: 1 + .02 * hold });
     // The page pivots about its foot. Its top keeps travelling as the bow turns.
     const counter = -4 * swing(1, -.16) + 1.35 * swing(3, -.1);
     set(sheet, { d: `M${f(9.65 + .55 * Math.max(0, out))} 22H18a2 2 0 0 0 2-2V8a2.4 2.4 0 0 0-.706-1.706l-3.588-3.588A2.4 2.4 0 0 0 14 2H6a2 2 0 0 0-2 2V${f(8 - 1.1 * bounce - .7 * lift)}` });
-    pose(page, { cx: 10, cy: 22, turn: counter - .8 * hold + 1.2 * bounce - 1.4 * gx, x: .1 * gx });
+    pose(page, { cx: 10, cy: 22, turn: counter + 2.55 * dangle - .8 * hold + 1.2 * bounce - 1.4 * gx, x: .1 * gx });
   };
 };
 
@@ -152,19 +156,24 @@ export const FileOutput: Drawing = root => {
   const upper = path(root, "");
   const lower = path(root, "");
   return state => {
-    const { hold, over } = state;
-    const { beat, swing, tap, gx, gy, shy } = cue(state, 2.2);
+    const { hold, near, over, t } = state;
+    const { live, beat, swing, tap, gx, gy, shy } = cue(state, 2.2);
     const slip = beat(0, .55, 1.25), peek = beat(.85, 1.2, 1.7), drift = beat(1.5, 1.85, 2.3);
     const shoot = tap(0, .12, .36) - .2 * tap(.32, .5, .74), recoil = tap(.04, .18, .45) - .35 * tap(.38, .56, .82);
-    const tip = floor(4 - .8 * shy * (1 - .3 * over) - .6 * gx - 2.4 * slip + .7 * peek - .4 * drift + 2.6 * hold - 2.4 * shoot, 1.7, .6);
+    const approach = shy * (1 - over);
+    const sneak = approach + near * live * (1 - ramp(t, 0, .55));
+    // Let the page lean after the arrow before picking up the return swing.
+    const lean = approach + near * live * (1 - ramp(t, .32, .75));
+    const sway = (1.6 * swing(1, .3) + 2 * beat(1.55, 1.95, 2.4)) * ramp(t, .3, .65);
+    const tip = floor(4 - .56 * shy - 1.1 * sneak - .6 * gx - 2.4 * slip + .7 * peek - .4 * drift + 2.6 * hold - 2.4 * shoot, 1.7, .6);
     const tail = 12 - .4 * shy - .4 * gx - 1.7 * slip + .4 * peek + 2.2 * hold - 1.4 * tap(.06, .2, .46);
     // Peeking back turns the head on its tip: one wing swings forward, the other back.
-    const look = .8 * peek - .3 * drift, wing = 3 - .5 * hold + .4 * shoot;
+    const look = .8 * peek - .3 * drift, wing = 3 + .45 * sneak - .5 * hold + .4 * shoot;
     // It hops a little on the walk home.
     const y = 15 + .3 * gy - .5 * drift;
     set(upper, { d: `M${f(tip + wing - look)} ${f(y - 3 + look)}L${f(tip)} ${f(y)}` });
     set(lower, { d: `M${f(tip + wing + look)} ${f(y + 3 + look)}L${f(tip)} ${f(y)}H${f(tail)}` });
-    pose(page, { cx: 12, cy: 22, turn: -2.4 * beat(.25, .75, 1.45) + 1.6 * swing(1, .3) + 2 * beat(1.55, 1.95, 2.4) + 2 * recoil - .8 * hold,
+    pose(page, { cx: 12, cy: 22, turn: -1.8 * lean - 2.4 * beat(.25, .75, 1.45) + sway + 2 * recoil - .8 * hold,
       x: .2 * gx + .7 * recoil, sx: 1 - .02 * hold });
   };
 };
@@ -208,15 +217,17 @@ export const FileTerminal: Drawing = root => {
     const stretch = beat(-.05, .28, .6), blink = beat(.55, .68, .86) + beat(1.42, 1.54, 1.72);
     const taps = beat(.88, .97, 1.1) + beat(1.1, 1.19, 1.34) + .5 * beat(1.62, 1.72, 1.86);
     const shot = tap(0, .12, .4) - .2 * tap(.35, .5, .75), nod = tap(.08, .22, .42) - .4 * tap(.36, .52, .75);
-    const lean = .9 * shy * (1 - .3 * over) + .8 * taps + .5 * swing(1, .2);
+    // Give the nod room above the wire even if the pointer leaves during release.
+    const ready = shy * (1 - over) * (1 - Math.max(0, nod, shot));
+    const lean = .63 * shy + 1.35 * ready + .8 * taps + .5 * swing(1, .2);
     const wx = .55 * gx + .2 * shy + 1 * taps, wy = .6 * gy;
     // Squash and nod act on the wedge's back so the tip keeps pointing at the line.
-    pose(wedge, { cx: 8, cy: 14 + wy, x: wx, turn: 18 * nod - 3 * taps - 14 * stretch + 8 * blink, sy: 1 - .45 * hold + .1 * stretch });
+    pose(wedge, { cx: 8, cy: 14 + wy, x: wx, turn: 7 * ready + 18 * nod - 3 * taps - 14 * stretch + 8 * blink, sy: 1 - .45 * hold + .1 * stretch });
     set(wedge, { d: `M8 ${f(16 + wy)}L${f(10 + lean)} ${f(14 + wy)}L8 ${f(12 + wy)}` });
     const len = Math.max(0, Math.min(6.4, 4 + 1.5 * stretch - 3.8 * blink - 1.4 * hold + 2.6 * shot + .3 * swing(1, .7)));
-    const lx = 12 + .6 * gx + .3 * taps;
-    set(line, { d: `M${f(lx)} ${f(18 + .6 * gy - .5 * shy * (1 - .5 * over) + .25 * hold - .5 * stretch)}h${f(Math.min(len, 17 - lx))}` });
-    set(corner, { d: fold(.4 * shy * (1 - over) + .9 * beat(.95, 1.03, 1.2) + .9 * beat(1.17, 1.25, 1.42) + .5 * beat(1.7, 1.78, 1.95) + .4 * tap(.15, .3, .55)) });
+    const lx = 12 + 1.45 * ready + .6 * gx + .3 * taps;
+    set(line, { d: `M${f(lx)} ${f(18 + .6 * gy - .25 * shy - .65 * ready + .25 * hold - .5 * stretch)}h${f(Math.min(len, 17 - lx))}` });
+    set(corner, { d: fold(1.1 * ready + .9 * beat(.95, 1.03, 1.2) + .9 * beat(1.17, 1.25, 1.42) + .5 * beat(1.7, 1.78, 1.95) + .4 * tap(.15, .3, .55)) });
     // Each rap jolts the pad on its bottom edge. The stretch lets it rock back.
     pose(page, { cx: 12, cy: 22, turn: 1.8 * gx + 1.6 * swing(1, .1) - 1.4 * taps, x: .25 * gx, sy: 1 - .025 * taps });
   };
@@ -237,7 +248,7 @@ export const FolderClock: Drawing = root => {
     // tab's motion would rewind all four ticks on the first frame of a tap.
     const ticks = over * (ramp(time, 0, .06) + ramp(time, .3, .36) + ramp(time, .6, .66)
       + ramp(time, .9, .96) - 4 * ramp(time, 1.55, 2.2));
-    const jerk = free * ramp(state.near, .35, .7) * (1 - .6 * over);
+    const jerk = free * ((1 - over) * ramp(state.near, .12, .56) + .4 * over * ramp(state.near, .35, .7));
     pose(minute, { cx: 17, cy: 17.2, turn: 30 * ticks + 30 * jerk + 6 * gx });
     pose(hour, { cx: 17, cy: 17.2, turn: 8 * beat(1, 1.2, 1.6) - 4 * gy });
     const knock = beat(0, .03, .14) + beat(.3, .33, .44) + beat(.6, .63, .74) + beat(.9, .93, 1.04);
@@ -246,13 +257,14 @@ export const FolderClock: Drawing = root => {
     pose(clock, { cx: 17, cy: 17, turn: 8 * alarm - 5 * knock, x: .35 * alarm + .4 * gx, y: .35 * gy,
       sx: 1 + .03 * knock - .2 * hold + .08 * ring, sy: 1 + .03 * knock - .2 * hold + .08 * ring });
     // The tab shies left as the alarm goes off. The folder jumps when it finally rings.
-    const shrink = 1.3 * beat(1, 1.35, 2.05) + .6 * shy * (1 - .5 * over) + .5 * hold;
+    const shyAway = shy * (1 - over);
+    const shrink = 1.3 * beat(1, 1.35, 2.05) + .3 * shy + 1.2 * shyAway + .5 * hold;
     set(cover, { d: `M8.512 20H4a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h${f(3.9 - shrink)}a2 2 0 0 1 1.69.9l.81 1.2a2 2 0 0 0 1.67.9H20a2 2 0 0 1 2 2v1.516` });
     const jump = tap(.04, .18, .42) - .3 * tap(.38, .55, .8);
     // Every tick nudges the folder one small step further away. It drifts back once the hand resets.
     const edge = rise(.04, .2) + rise(.34, .5) + rise(.64, .8) + rise(.94, 1.1) - 4 * rise(1.75, 2.45);
     pose(cover, { cx: 2, cy: 20, x: -.22 * edge - .2 * gx * live, y: -1.3 * jump + .2 * hold - .25 * knock,
-      turn: -1.5 * beat(1.1, 1.4, 1.9) + 1.2 * knock });
+      turn: -1.45 * shyAway - 1.5 * beat(1.1, 1.4, 1.9) + 1.2 * knock });
   };
 };
 
@@ -262,22 +274,28 @@ export const FolderDown: Drawing = root => {
   const shaft = path(root, "");
   const head = path(root, "");
   return state => {
-    const { hold } = state;
+    const { hold, near, over, t } = state;
     const { live, beat, rise, swing, tap, gx, gy, shy } = cue(state, 2.3);
     const stages = .5 * (rise(0, .18) + rise(.32, .5) + rise(.64, .82)) - 1.5 * rise(1.25, 2.15);
     const catchIt = beat(.72, .95, 1.45), lift = beat(.85, 1.12, 1.65) + .4 * beat(1.6, 1.85, 2.2);
     const drop = tap(0, .12, .34), cushion = tap(.06, .22, .5) - .4 * tap(.42, .6, .85);
     const rising = beat(1.45, 1.95, 2.45), spring = beat(1.75, 2.05, 2.45);
-    const sag = .8 * catchIt - .45 * spring + .5 * hold + 1.1 * cushion;
-    const d = ceil(.4 * shy + .3 * gy + stages + 1.3 * hold + 1 * drop, 17.4 + sag - 16, .5);
+    // Spend the initial descent across the three stops, keeping the floor bowed until the catch.
+    const approach = shy * (1 - over);
+    const step = approach + near * (live - stages / 1.5) * (1 - ramp(t, .82, 1.25));
+    const bend = approach + near * live * (1 - ramp(t, .1, .2));
+    const sink = approach + near * live * (1 - ramp(t, .72, .95));
+    const tab = approach + near * live * (1 - .45 * ramp(t, .1, .34) - .55 * ramp(t, .85, 1.12));
+    const sag = .6 * sink * near + .8 * catchIt - .45 * spring + .5 * hold + 1.1 * cushion;
+    const d = ceil(.8 * step + .4 * shy + .3 * gy + stages + 1.3 * hold + 1 * drop, 17.4 + sag - 16, .5);
     const ax = 12 + .5 * gx + .15 * swing(1, .3) * live;
     // The arrow bends its knees too: the head widens and flattens on landing.
     // Each floor stop jolts the head like a lift settling.
     const stops = beat(.1, .2, .34) + beat(.42, .52, .66);
-    const knees = .5 * catchIt + .7 * stops - .6 * rising + .5 * hold + .4 * drop;
+    const knees = .55 * bend + .5 * catchIt + .7 * stops - .6 * rising + .5 * hold + .4 * drop;
     set(shaft, { d: `M${f(ax)} ${f(10 + d + .6 * hold)}V${f(16 + d)}` });
     set(head, { d: `M${f(ax + 3 + knees)} ${f(13 + d + .7 * knees)}L${f(ax)} ${f(16 + d)}L${f(ax - 3 - knees)} ${f(13 + d + .7 * knees)}` });
-    const l = .8 * lift + .35 * stops + .3 * shy * (1 - state.over) - .6 * gy + .9 * tap(.18, .36, .62);
+    const l = .8 * lift + .35 * stops + .9 * tab - .6 * gy + .9 * tap(.18, .36, .62);
     set(cover, { d: `M20 20a2 2 0 0 0 2-2V8a2 2 0 0 0-2-2h-7.9a2 2 0 0 1-1.69-.9L9.6 ${f(3.9 - l)}A2 2 0 0 0 7.93 ${f(3 - l)}H4a2 2 0 0 0-2 2v${f(13 + l)}a2 2 0 0 0 2 2Q12 ${f(20 + 2 * sag)} 20 20Z` });
   };
 };
@@ -296,11 +314,12 @@ export const FolderHeart: Drawing = root => {
     const flutter = beat(.42, .58, .8) - .5 * beat(.72, .84, 1) + beat(1.42, 1.58, 1.8) - .5 * beat(1.72, 1.84, 2);
     const out = tap(0, .14, .4) - .2 * tap(.36, .52, .75);
     const sway = tap(.1, .28, .5) - .65 * tap(.4, .58, .78) + .25 * tap(.66, .8, .95);
+    const skip = shy * (1 - over);
     pose(heart, { cx: 18, cy: 17.5, x: .5 * side + .3 * Math.max(0, gx) - .2 * hold - .3 * out, // The right wall's end sits just above the heart, so its lift is softly capped.
-      y: floor(-.2 * shy * (1 - .4 * over) - .9 * hopL - .6 * hopR + .5 * gy - 1 * out, -1.1, .4) - 1.2 * hold,
-      turn: 5 * gx + 13 * hopL - 8 * hopR + 4 * swing(1, .1) - 8 * hold + 12 * sway,
+      y: floor(-.12 * shy - .92 * skip - .9 * hopL - .6 * hopR + .5 * gy - 1 * out, -1.1, .4) - 1.2 * hold,
+      turn: -12 * skip + 5 * gx + 13 * hopL - 8 * hopR + 4 * swing(1, .1) - 8 * hold + 12 * sway,
       sx: 1 + .07 * shy + .08 * thud - .2 * hold + .06 * out, sy: 1 + .07 * shy - .1 * thud - .2 * hold + .06 * out });
-    const l = .8 * flutter + .3 * shy * (1 - over) + .6 * tap(.2, .36, .6) - .3 * hold;
-    set(cover, { d: `M10.638 20H4a2 2 0 0 1-2-2V${f(5 - l)}a2 2 0 0 1 2-2h3.9a2 2 0 0 1 1.69.9l.81 ${f(1.2 + l)}a2 2 0 0 0 1.67.9H20a2 2 0 0 1 2 2v3.417` });
+    const l = .8 * flutter + 1.05 * skip + .6 * tap(.2, .36, .6) - .3 * hold;
+    set(cover, { d: `M10.638 20H4a2 2 0 0 1-2-2V${f(5 - l)}a2 2 0 0 1 2-2h3.9a2 2 0 0 1 1.69.9l.81 ${f(1.2 + l)}a2 2 0 0 0 1.67.9H20a2 2 0 0 1 2 2v${f(3.417 - 1.15 * skip)}` });
   };
 };

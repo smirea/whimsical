@@ -310,10 +310,11 @@ export const BookBookmark: Drawing = root => {
     const bounce = go * (pulse(click, .12, .26, .5) - .35 * pulse(click, .44, .58, .76));
     const swing = go * (1.2 * pulse(click, .34, .5, .66) - .8 * pulse(click, .58, .72, .86) + .35 * pulse(click, .8, .9, 1));
 
-    const top = 2 + 1.3 * hold - .5 * bounce + .3 * play * pulse(beat, .74, .9, 1.1);
+    const hunch = near * look * (1 - over);
+    const top = 2 + .95 * hunch + 1.3 * hold - .5 * bounce + .3 * play * pulse(beat, .74, .9, 1.1);
     const tug = play * (pulse(beat, .1, .3, .52) - pulse(beat, .44, .65, .88) + pulse(beat, 1.54, 1.82, 2.1));
-    const length = 7.751 + 1.32 * tug - 3 * hold + 1.8 * drop + 1.2 * open + .5 * near * look + 1.1 * clamp(y) * look - 1.8 * clamp(-y) * look;
-    const spread = .9 * splay + .8 * open - .3 * hold + .25 * near * look + .6 * clamp(-y) * look + .5 * play * flare;
+    const length = 7.751 + 1.32 * tug - 3 * hold + 1.8 * drop + 1.2 * open + .5 * near * look + 1.1 * clamp(y) * look - (1.8 + 1.2 * (1 - over)) * clamp(-y) * look;
+    const spread = .9 * splay + .8 * open - .3 * hold + .25 * near * look + .42 * hunch + .6 * clamp(-y) * look + .5 * play * flare;
     // Sway only as far as the tails' spread leaves room inside the cover.
     const sway = cap(play * kick + 1.4 * x * look + 1.2 * swing, spread - 3.4, 1.5 - spread);
     const depth = Math.max(.45, 1.834 * (1 - .8 * play * snip - .35 * near * look) + .3 * splay + .2 * open);

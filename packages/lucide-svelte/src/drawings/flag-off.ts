@@ -178,8 +178,9 @@ export const ImageDown: Drawing = root => {
     set(picture, { d: `M10.3 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2v10L17.9 ${f(11.9 - s)}a2 2 0 0 0-2.814.014L6 21` });
     pose(sun, { cx: 9, cy: 9, x: .45 * x * look + .5 * dusk, y: .45 * y * look + 1.7 * dusk - 1.15 * rise - 1.1 * dawn, sy: 1 - .18 * dusk + .1 * rise, sx: 1 + .05 * dusk });
     // The frame swings on its nail as the rope pays out and jolts at each knot.
+    const tension = live * (1 - ramp(t, .07, .26));
     pose(frame, { cx: 12, cy: 21, sy: 1 - .1 * hold + .04 * bounce - .03 * live * jolt, sx: 1 + .03 * hold,
-      turn: live * (2.4 * wave(t, P, .2) + 1.2 * wave(t, P / 2, .55)) + 1.5 * live * jolt - 2 * lean });
+      turn: live * (2.4 * wave(t, P, .2) + 1.2 * wave(t, P / 2, .55)) + 1.5 * live * jolt - 2 * lean - 4.2 * tension });
   };
 };
 

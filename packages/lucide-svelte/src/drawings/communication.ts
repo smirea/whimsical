@@ -236,14 +236,16 @@ export const Calendar: Drawing = root => {
     // The impact bounces the page back up into the next lift.
     const rebound = play * pulse(beat, 1.4, 1.62, 2);
     const sway = play * wave(t, 1);
-    const tilt = x;
+    const peek = free * (1 - over) * (1 - flip);
+    const tilt = x * (1 + .35 * peek);
     const ring = (node: SVGPathElement, fidget: number, jump: number, side: number) => pose(node, {
-      x: 1.3 * tilt + .6 * sway, y: -1.2 * fidget - 1.8 * jump + 1.6 * hold + .5 * drop - .8 * rebound + .9 * y - .5 * near,
+      x: 1.3 * x + 1.2 * side * Math.abs(y) * peek + .6 * sway,
+      y: -1.2 * fidget - 1.8 * jump + 1.6 * hold + .5 * drop - .8 * rebound + .9 * y * (1 - jump) - .5 * near - .55 * Math.max(0, y) * peek,
       turn: 18 * tilt + 22 * side * fidget, cx: side < 0 ? 8 : 16, cy: 5,
     });
     ring(left, fidgetL, ringL, -1);
     ring(right, fidgetR, ringR, 1);
-    const sink = 1.6 * hold - .6 * settle + .9 * y;
+    const sink = 1.6 * hold - .6 * settle + (.9 + peek) * y;
     const thumb = 4.2 * lift + 3.6 * flip + 1.6 * rebound + .8 * near;
     // The thumb sits under the right-hand edge, so the page peels from there
     // while the held left edge droops under the weight.

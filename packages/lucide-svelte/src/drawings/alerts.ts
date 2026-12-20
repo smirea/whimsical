@@ -295,8 +295,9 @@ export const CircleCheckBig: Drawing = root => {
     const swing = (1 - hold) * pulse(click, .12, .34, .85);
 
     // The ring's end chases the tail through the gap, or opens wider for it.
+    const windup = near * (1 - over) * (1 - hold) * (1 - flick);
     const r = 10 + .4 * ready;
-    const drop = 1.3 * dip + 1.1 * hold + .5 * ready;
+    const drop = 1.3 * windup + 1.3 * dip + 1.1 * hold + .5 * ready;
     const tailX = 22 + 1.4 * x + 1.2 * sweep - 3 * hold + 1.2 * flick;
     const tailY = 4 + 1.2 * y - 1.4 * sweep + 2.8 * hold - 1.6 * flick;
 
@@ -307,11 +308,12 @@ export const CircleCheckBig: Drawing = root => {
     const cross = Math.atan2(oy + s * dy, s * dx) * 180 / Math.PI + 360;
     // Release takes over the hover curl rather than adding to it.
     const chase = 26 * curl * (1 - swing) + 30 * swing;
-    const end = cap(300 - 16 * near + chase - 10 * hold, cross - 15, 8) * Math.PI / 180;
+    const end = cap(300 - 16 * near + chase - 10 * hold, cross - 15 - 3 * near, 8) * Math.PI / 180;
     const ex = 12 + r * Math.cos(end), ey = 12 + r * Math.sin(end);
-    const sx = 12 + r * Math.cos(start), sy = 12 + r * Math.sin(start);
+    const lip = start + .24 * windup;
+    const sx = 12 + r * Math.cos(lip), sy = 12 + r * Math.sin(lip);
     set(ring, { d: `M${sx} ${sy}A${r} ${r} 0 1 1 ${ex} ${ey}` });
-    set(tick, { d: `M${9 - .3 * dip} ${11 + .7 * dip + .9 * hold}L${12} ${14 + drop}L${tailX} ${tailY}` });
+    set(tick, { d: `M${9 - 1.3 * windup - .3 * dip} ${11 + .7 * dip + .9 * hold}L${12} ${14 + drop}L${tailX} ${tailY}` });
   };
 };
 
@@ -361,10 +363,11 @@ export const ShieldCheck: Drawing = root => {
     const pop = payoff(click, hold, .13, .6);
     const strike = (1 - hold) * pulse(click, .12, .32, .8);
 
-    // Half width, shoulder lift, side bow and tip lift reshape the outline.
+    // The approaching shoulders stay open until the chest takes their weight.
+    const face = (1 - .65 * over * pulse(beat, .05, .45, 2.3)) * (1 - hold) * (1 - pop);
     const half = 8 + .7 * chest - .3 * tuck - 1.1 * hold + 1 * pop + breath - .6 * near * Math.abs(x);
-    const shoulder = -.7 * chest - .5 * hold;
-    const bow = 1.4 * chest + .8 * pop - .6 * hold;
+    const shoulder = .55 * y * face - .7 * chest - .5 * hold;
+    const bow = near * face * (1 - tuck) + 1.1 * chest + .8 * pop - .6 * hold;
     const tip = -1.3 * tuck + .4 * hold;
     const turnX = 1.2 * x;
     const px = (u: number) => 12 + turnX + (u - 12) * half / 8;
@@ -378,6 +381,8 @@ export const ShieldCheck: Drawing = root => {
     });
 
     const size = 1 + .18 * medal - .3 * hold + .4 * strike;
-    pose(check, { sx: size, sy: size, x: 1.8 * x + turnX, y: .8 * y - 1.4 * medal + .4 * tuck, cx: 12, cy: 12 });
+    // Draw the medal in as the sides tuck or the check spreads.
+    const slide = x * Math.min(1.8, Math.max(0, half - 4 * size - 2));
+    pose(check, { sx: size, x: slide + turnX, y: (.8 + face) * y - 1.4 * medal + .4 * tuck });
   };
 };

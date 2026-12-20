@@ -248,14 +248,16 @@ export const ListTree: Drawing = root => {
     const out2 = go * (2 * pulse(click, .18, .36, .62) - .8 * pulse(click, .55, .72, .9) + .3 * pulse(click, .84, .93, 1));
     const swing2 = go * (.9 * pulse(click, .3, .48, .7) - .4 * pulse(click, .65, .8, .96));
 
-    const gaze = 1.2 * x * look, rise = .6 * y * look;
+    const gaze = 1.2 * x * look, rise = (1 - .4 * over) * y * look;
+    // The leader starts up on tiptoe while the long tether still hangs slack.
+    const start = near * look * (1 - over);
     const x0 = mix(lead + gaze, .6, hold) + snap;
     const x1 = mix(follow + .8 * gaze, -2, hold) + out1, x2 = mix(trail + .65 * gaze, -2, hold) + out2;
-    const y1 = mix(skip1 + play * hop(.12) + .8 * rise, -2, hold), y2 = mix(skip2 + play * hop(.24) + rise, -4, hold) + swing2;
+    const y1 = mix(skip1 + play * hop(.12) + .8 * rise - .5 * start, -2, hold), y2 = mix(skip2 + play * hop(.24) + rise + .35 * start, -4, hold) + swing2;
     const c1 = mix(stretch1 + .7 * gaze + .35 * near * look, -1.5, hold) + .7 * out1;
     const c2 = mix(stretch2 + .6 * gaze + .35 * near * look, -1.5, hold) + .7 * out2;
-    const y0 = play * hop(0);
-    set(parent, { d: `M${pt(8 + x0, 5 + y0 + .5 * rise + 1.4 * glance)}L${pt(21 + x0, 5 + y0 + rise)}` });
+    const y0 = play * hop(0) - .35 * start;
+    set(parent, { d: `M${pt(8 + x0, 5 + y0 + .5 * rise + 1.4 * glance)}L${pt(21 + x0, 5 + y0 + rise - .8 * start)}` });
     set(first, { d: `M${pt(13 + x1, 12 + y1)}h8` });
     set(last, { d: `M${pt(13 + x2, 19 + y2)}h8` });
     set(hook, { d: `M${pt(3, 10 + y1)}A2 2 0 0 0 ${pt(5, 12 + y1)}H${f(8 + c1)}` });

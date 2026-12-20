@@ -87,8 +87,10 @@ export const Columns3Cog: Drawing = root => {
     const widen = live * (ramp(time, .08, .28) + ramp(time, .64, .84) - 2 * ramp(time, 1.32, 1.62));
     const kick = beat(.06, .16, .42) + beat(.62, .72, .98);
     const strain = beat(.82, 1.04, 1.34), slam = beat(1.48, 1.66, 1.95);
-    const a = -.6 * widen - .45 * kick - .25 * strain + .6 * slam - 1.5 * hold + 1.1 * tap(0, .14, .4) - .35 * tap(.34, .52, .8);
-    const b = .75 * widen + .5 * kick + .35 * strain - .75 * slam - 2.3 * hold + 1.4 * tap(.03, .17, .44) - .45 * tap(.38, .56, .86);
+    // Pinch the middle before the wheel kicks the dividers apart.
+    const pinch = shy * (1 - state.over) * (1 - ramp(click, 0, .08) + ramp(click, .4, 1));
+    const a = .8 * pinch * state.near - .6 * widen - .45 * kick - .25 * strain + .6 * slam - 1.5 * hold + 1.1 * tap(0, .14, .4) - .35 * tap(.34, .52, .8);
+    const b = -pinch + .75 * widen + .5 * kick + .35 * strain - .75 * slam - 2.3 * hold + 1.4 * tap(.03, .17, .44) - .45 * tap(.38, .56, .86);
     // The tops lead toward your side and the feet follow.
     set(left, { d: `M${f(9 + a + .5 * gx)} 3L${f(9 + a)} 21` });
     set(mid, { d: `M${f(15 + b + .6 * gx)} 3L${f(15 + b + .2 * gx)} ${f(10.6 + .5 * gy + .6 * strain)}` });
@@ -127,7 +129,7 @@ export const DatabaseMinus: Drawing = root => {
   const barrel = drum(root, 15, [[3, 12, 21, 12]], [13.318, 21.968]);
   const minus = path(root, "");
   return state => {
-    const { hold } = state;
+    const { hold, near, over, t } = state;
     const { live, time, beat, tap, gx, gy, shy } = cue(state, 2);
     const tug = beat(0, .12, .36) + beat(.8, .92, 1.16);
     const brace = beat(.36, .56, .76) + beat(1.62, 1.84, 2.02);
@@ -136,13 +138,18 @@ export const DatabaseMinus: Drawing = root => {
     // The lid settles with a small rock after every notch.
     const rock = beat(.36, .52, .74) + beat(1.16, 1.32, 1.54);
     const sigh = tap(.1, .3, .6) - .35 * tap(.5, .7, .95);
+    // The first two losses take up the slack already in the lid and band.
+    const approach = shy * (1 - over);
+    const sag = approach + near * (live - .2 * dip) * (1 - ramp(t, 1.5, 2));
+    const slack = approach + near * (live - .5 * notch) * (1 - ramp(t, 1.1, 1.4));
+    const reach = approach + near * live * (1 - ramp(t, 0, .12));
     barrel({
-      lift: -.55 * dip + .35 * shy - .45 * gy - 1.5 * hold + .8 * sigh,
+      lift: -.55 * dip + .35 * shy - 1.25 * sag - .45 * gy - 1.5 * hold + .8 * sigh,
       tilt: -2.5 * gx + 1.5 * tug - 2.5 * rock,
-      sink: .45 * notch + .8 * hold - .4 * sigh, wall: .4 * notch + .5 * hold,
+      sink: .45 * notch + .45 * slack * near + .8 * hold - .4 * sigh, wall: .4 * notch + .5 * hold,
       flat: .25 * hold - .3 * tap(.1, .3, .6),
     });
-    const dx = 1.1 * tug - .7 * brace + .6 * shy + .5 * gx - .6 * hold + 1.1 * tap(0, .1, .32) - .3 * tap(.3, .48, .75);
+    const dx = 1.1 * tug - .7 * brace + .6 * shy + .75 * reach + .5 * gx - .6 * hold + 1.1 * tap(0, .1, .32) - .3 * tap(.3, .48, .75);
     const end = ceil(22 + dx, 22.9), y = 19 + .6 * gy + .35 * notch + .25 * hold;
     set(minus, { d: `M${f(end)} ${f(y)}h-6` });
   };
@@ -162,15 +169,16 @@ export const DatabasePlus: Drawing = root => {
     const rim = amp * pulse(v, .32, .42, .6), fill = amp * pulse(v, .34, .47, .6);
     const jump = tap(.06, .2, .45) - .3 * tap(.4, .58, .85);
     const pop = tap(0, .1, .32) - .25 * tap(.3, .45, .7);
-    const rise = 1.3 * hop - .4 * land - .6 * gy + .4 * shy + hold + tap(0, .12, .36);
+    const ready = shy * (1 - state.over);
+    const rise = 1.3 * hop - .4 * land - .6 * gy + .4 * shy + .65 * ready + hold + tap(0, .12, .36);
     barrel({
-      lift: .9 * rim + .35 * shy - .3 * gy - .4 * hold + 1.5 * jump,
+      lift: .9 * rim + .35 * shy + .55 * ready - .3 * gy - .4 * hold + 1.5 * jump,
       tilt: -2.5 * gx + 4 * jump,
-      sink: -.6 * fill + .2 * hold, swell: .5 * fill + .3 * hold,
+      sink: -.6 * fill - .35 * ready * state.near + .2 * hold, swell: .5 * fill + .3 * hold,
       trim: 1.35 * Math.max(0, rise - .55) + 1.25 * pop + .4 * hold,
       wall: -.85 * rise - 1.1 * pop,
     });
-    pose(plus, { cx: 19, cy: 19, x: .5 * gx - .4 * shy - hold, y: -rise,
+    pose(plus, { cx: 19, cy: 19, x: .5 * gx - .4 * shy - .4 * ready - hold, y: -rise,
       sx: 1 + .25 * pop - .15 * hold + .08 * land });
   };
 };
@@ -191,15 +199,16 @@ export const DatabaseSearch: Drawing = root => {
     const sweep = beat(1.55, 1.84, 2.09) - .8 * beat(1.95, 2.14, 2.38);
     const swoop = tap(0, .14, .42);
     const tip = tap(.12, .3, .6) - .35 * tap(.5, .7, .95);
+    const peek = shy * (1 - state.over);
     barrel({
       lift: .4 * shy - .3 * gy + .6 * tip, tilt: -2.5 * gx + 6 * tip + 1.5 * peer,
-      sway: -5 * bob + 2 * peer + 3 * hold + 4 * sweep, sink: -.4 * bob + .3 * hold,
-      wall: -1.6 * bob - .5 * shy - 2.3 * swoop - .45 * gx + .65 * settle,
+      sway: -5 * bob + 2 * peer + 3 * hold + 4 * sweep, sink: -.4 * bob - .85 * peek + .3 * hold,
+      wall: -1.6 * bob - .5 * shy - .65 * peek - 2.3 * swoop - .45 * gx + .65 * settle,
       trim: 1.45 * bob + Math.max(0, peer) + .65 * (shy - gx) + 1.2 * swoop,
     });
-    const cy = floor(18 - 2.1 * bob + .5 * settle - .4 * shy + .6 * gy - 2.2 * hold - 2.6 * swoop + .5 * tap(.36, .55, .85), 14.4);
+    const cy = floor(18 - 2.1 * bob + .5 * settle - .4 * shy - .9 * peek + .6 * gy - 2.2 * hold - 2.6 * swoop + .5 * tap(.36, .55, .85), 14.4);
     pose(lens, { cx: 18, cy: 18, x: -.5 * bob - .9 * peer + .6 * gx - 1.4 * hold - .8 * tap(0, .18, .5), y: cy - 18,
-      turn: 16 * peer + 24 * sweep + 8 * gx + 25 * tap(0, .2, .5), sx: 1 + .06 * shy - .1 * hold });
+      turn: 16 * peer + 24 * sweep + 8 * gx + 15 * peek * state.near + 25 * tap(0, .2, .5), sx: 1 + .06 * shy - .1 * hold });
   };
 };
 
@@ -248,9 +257,10 @@ export const FileArchive: Drawing = root => {
     // Three quick button checks up the teeth, a slide home, then one tug to be certain.
     const climb = live * (ramp(time, 0, .12) + ramp(time, .35, .47) + ramp(time, .7, .82) - 3 * ramp(time, 1.05, 1.35));
     const tug = beat(1.38, 1.5, 1.72) - .5 * beat(1.66, 1.8, 2.02);
-    const py = -1.05 * climb + 1.1 * tug + .45 * gy - .3 * shy + .7 * hold - 2.6 * zip;
+    const takeUp = .85 * shy * (1 - state.over);
+    const py = -1.05 * climb + 1.1 * tug + .45 * gy - .3 * shy - takeUp + .7 * hold - 2.6 * zip;
     const edge = 15.5 + Math.min(0, py) + .45 * gx + .35 * tug;
-    const wallX = 4 - .3 * climb - .75 * zip - .6 * beat(.33, .42, .6);
+    const wallX = 4 - takeUp - .3 * climb - .75 * zip - .6 * beat(.33, .42, .6);
     set(page, { d: `M13.659 22H18a2 2 0 0 0 2-2V8a2.4 2.4 0 0 0-.706-1.706l-3.588-3.588A2.4 2.4 0 0 0 14 2H6a2 2 0 0 0-2 2L${f(wallX)} ${f(edge)}` });
     const ry = 2 + .15 * hold + .1 * tug, rx = 2 - .1 * hold;
     set(pull, { cx: f(8 + .9 * gx - .5 * tug), cy: f(ceil(20 + py + ry, 23) - ry), rx: f(rx), ry: f(ry) });
@@ -268,7 +278,7 @@ export const FileArchive: Drawing = root => {
     set(low, { d: `M${f(8 + part3 + .3 * gx)} ${f(18 + d3)}v-2` });
     set(mid, { d: `M${f(8 + part2 + .3 * gx)} ${f(12 + d2)}v-1` });
     set(top, { d: `M${f(8 + part1 + .3 * gx)} ${f(7 + d1)}V${f(6 + d1)}` });
-    fold(corner, .4 * shy + 1.4 * tap(.12, .3, .58) - .5 * tap(.5, .68, .95) + .5 * beat(.78, .88, 1.05) + .6 * beat(1.45, 1.55, 1.75));
+    fold(corner, .4 * shy + takeUp * state.near + 1.4 * tap(.12, .3, .58) - .5 * tap(.5, .68, .95) + .5 * beat(.78, .88, 1.05) + .6 * beat(1.45, 1.55, 1.75));
   };
 };
 

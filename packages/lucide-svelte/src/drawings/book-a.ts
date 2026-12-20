@@ -338,11 +338,12 @@ export const BookType: Drawing = root => {
   const hat = path(root, "");
   return state => {
     const { hold } = state;
-    const { beat, swing, tap, gx, gy, shy } = cue(state, 2);
-    const sway = swing(2), rock = swing(2, .1);
+    const { live, beat, swing, tap, gx, gy, shy } = cue(state, 2);
+    // Let the stem lead before the brim and cover rock back.
+    const sway = swing(2), rock = swing(2, .1) * ramp(state.t, .09, .29);
     const heels = beat(.2, .3, .5) + beat(1.2, 1.3, 1.5);
     const snap = tap(0, .1, .3) - .35 * tap(.24, .38, .6), stamp = tap(.12, .24, .46) - .3 * tap(.38, .52, .74);
-    const fx = 12 + .3 * gx, fy = 13 + .2 * gy + .5 * stamp;
+    const fx = 12 + .3 * gx, fy = 13 + .2 * gy + .5 * stamp - 1.25 * live * pulse(state.t, 0, .14, .33);
     const tx = 12 + .5 * gx + .9 * sway, ty = floor(6 - .4 * shy + .45 * gy + .35 * Math.abs(sway) + 2.8 * hold - 1.3 * snap, 4.7, .6);
     set(stem, { d: `M${f(fx)} ${f(fy)}L${f(tx)} ${f(ty)}` });
     const foothalf = 2 + .7 * stamp + .25 * hold;
@@ -363,6 +364,6 @@ export const BookType: Drawing = root => {
       top: 2 + .3 * gy + .4 * hold - .3 * snap, page: 17 + .3 * hold + .35 * stamp,
       sag: .4 * swing(2, .2) + .4 * hold + .6 * stamp, bend: .5 * swing(1, .4) + .4 * hold,
     }) });
-    pose(root, { cx: 12, cy: 22, turn: 1.1 * gx + 1.4 * swing(1, .3), y: .25 * gy + .3 * stamp + .3 * heels });
+    pose(root, { cx: 12, cy: 22, turn: 1.1 * gx + 1.4 * swing(1, .3) * ramp(state.t, .16, .34), y: .25 * gy + .3 * stamp + .3 * heels });
   };
 };

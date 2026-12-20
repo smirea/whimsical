@@ -381,29 +381,33 @@ export const Popcorn: Drawing = root => {
     const jiggle = free * ring(click, 3);
     // Kernels pop one after another round the crown, right to left, applauding.
     const tilt = 7 * x + 7 * h * wave(t, 2, .1) + 2 * near * x;
+    const ready = (1 - over) * free * (1 - pulse(click, 0, .2, .7));
+    const dip = (.85 * clamp(y) - .4 * clamp(-y)) * ready;
+    const rim = (px: number, py: number, w = 1) => spin(px, py + dip * w, 12, 8 + dip, tilt * w);
+    const center = .5 * near * (1 - h) * free + .35 * clamp(y) * ready;
     const bulge = KERNELS.slice(0, 5).map((_, i) => {
       const look = clamp(FACE[i][0] * x + FACE[i][1] * y);
       const popIn = h * pulse(phase(t - i * .4, 2), 0, .09, .3);
       const burst = free * late(click, .05 * i);
-      return 1 + .5 * near * (i === 2 ? 1 : 0) * (1 - h) * (1 - hold) + .55 * look + 1.5 * popIn - .5 * hold + .9 * burst;
+      return 1 + (i === 2 ? center : 0) + .55 * look + 1.5 * popIn - .5 * hold + .9 * burst;
     });
     // The tub already carries a northward gaze, so the crown's own lean-in fades there.
     const lift = -.3 * clamp(near + y) - .3 * h * wave(t, 1, .2);
     // The crown sits on the tub's rim, so it follows the tub's squash, shift and jiggle.
     const sx = 1 + .05 * hold, sy = 1 - .06 * hold, ox = .3 * x, oy = .3 * y + .4 * hold, jt = 4 * jiggle;
     const onTub = (px: number, py: number) => spin(12 + (px - 12) * sx + ox, 22 + (py - 22) * sy + oy, 12 + ox, 22 + oy, jt);
-    let d = `M${pt(...onTub(...spin(18, 8 + lift, 12, 8, tilt)))}`;
+    let d = `M${pt(...onTub(...rim(18, 8 + lift)))}`;
     for (let i = 0; i < 5; i++) {
       const [ax, ay] = KERNELS[i], [bx, by] = KERNELS[i + 1];
-      const end = onTub(...spin(bx, by + lift, 12, 8, tilt));
+      const end = onTub(...rim(bx, by + lift));
       const ang = Math.atan2(by - ay, bx - ax) * 180 / Math.PI + tilt;
       d += `A${r3(2 * sx)} ${r3(2 * bulge[i])} ${r3(ang + jt)} 0 0 ${pt(...end)}`;
     }
     set(kernels, { d });
     // The rim follows the crown's tilt and the stripes sway beneath it.
     const sway = .9 * h * wave(t, 1, .35);
-    set(cup, { d: warp(TUB, (px, py) => { const w = clamp((12 - py) / 4); return spin(px, py, 12, 8, tilt * w); }) });
-    const [lx, ly] = spin(9 + sway, 8, 12, 8, tilt), [rx, ry] = spin(15 + sway, 8, 12, 8, tilt);
+    set(cup, { d: warp(TUB, (px, py) => rim(px, py, clamp((12 - py) / 4))) });
+    const [lx, ly] = rim(9 + sway, 8), [rx, ry] = rim(15 + sway, 8);
     set(left, { d: `M10 22L${pt(lx, ly)}` });
     set(right, { d: `M14 22L${pt(rx, ry)}` });
     pose(tub, { x: ox, y: oy, turn: jt, sx, sy, cx: 12, cy: 22 });

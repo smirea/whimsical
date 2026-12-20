@@ -298,12 +298,13 @@ export const TextWrap: Drawing = root => {
     const curl = play * pulse(seam, .05, .24, .5);
     const peek = play * pulse(seam, .1, .36, .66) * wave(seam, .56);
 
+    const check = near * look * (1 - over);
     const corner = 17.5 + .8 * reach - 2.2 * swing - .5 * hold - 1.6 * curl;
     // The bend keeps breathing through the glance so the loop never parks.
     const bulge = cap(3.5 + .9 * x * look + .3 * near * look + 2.4 * swing - 1.2 * hold + 1.2 * rebound - .9 * ease + .8 * glance + 1.2 * curl, 1.8, 22 - corner);
     const drop = cap(.8 * y * look + 1.4 * swing - .6 * nudge - .4 * glance + .5 * curl, -.8, 1.4);
     const bottom = 19 + drop, ry = 3.5 + drop / 2;
-    set(long, { d: `M${f(3 + 2.2 * reach + 1.4 * ease)} 5H${f(21 + .9 * reach - 1.6 * ease)}` });
+    set(long, { d: `M${f(3 + 2.2 * reach + 1.4 * ease)} 5H${f(21 + .9 * reach - 1.6 * ease + check)}` });
 
     // The arrow travels along the return and turns its head to look back. Held,
     // the head winds small. Its upper wing never reaches the middle line or the
@@ -311,17 +312,17 @@ export const TextWrap: Drawing = root => {
     const size = 1 - .2 * hold;
     const room = (bottom - 14.8) / (4.243 * size);
     const turn = Math.max(
-      cap(14 * y * look - 10 * clamp(-x) * look + 22 * dart - 16 * ease + 14 * glance + 20 * peek - 8 * rebound, -30, 24),
+      cap(14 * check + 14 * y * look - 10 * clamp(-x) * look + 22 * dart - 16 * ease + 14 * glance + 20 * peek - 8 * rebound, -30, 24),
       room < 1 ? 45 - Math.asin(room) * 180 / Math.PI : -30,
     );
     const rad = turn * Math.PI / 180, cos = Math.cos(rad), sin = Math.sin(rad);
     const wingX = 3 * size * (cos + sin), wingY = bottom + 3 * size * (sin - cos);
     const arcX = corner + bulge * Math.sqrt(clamp(1 - ((wingY - 12 - ry) / ry) ** 2));
-    const tip = Math.min(13 + cap(-.4 * near * look - 1.8 * dart + .6 * nudge + 1.4 * hold - 1.7 * shoot + .3 * swing - .6 * curl, -1.8, 1.6), arcX - 2.8 - wingX, corner - 1);
+    const tip = Math.min(13 + cap(-.4 * near * look - .75 * check - 1.8 * dart + .6 * nudge + 1.4 * hold - 1.7 * shoot + .3 * swing - .6 * curl, -1.8, 1.6), arcX - 2.8 - wingX, corner - 1);
     pose(arrow, { x: tip - 13, y: drop, turn, sx: size, cx: 13, cy: 19 });
     set(curve, { d: `M3 12H${f(corner)}a${f(bulge)} ${f(ry)} 0 0 1 0 ${f(7 + drop)}H${f(tip)}` });
     // The short line nudges out, but always stops short of the arrowhead.
-    set(short, { d: `M3 ${f(19 - 1.5 * hop - .9 * nudge)}H${f(Math.min(9 + 2.2 * nudge - .5 * hold, tip - 3.3))}` });
+    set(short, { d: `M3 ${f(19 - .75 * check - 1.5 * hop - .9 * nudge)}H${f(Math.min(9 + 2.2 * nudge - .5 * hold, tip - 3.3))}` });
   };
 };
 
@@ -345,9 +346,10 @@ export const Underline: Drawing = root => {
     const hop = go * pulse(click, .12, .3, .5);
     const settle = go * pulse(click, .4, .65, 1) * wave(click, .3);
 
-    const sag = cap(1.3 * bow - .7 * flick + .5 * clamp(y) * look - .8 * clamp(-y) * look + 1.5 * hold - .4 * ripple, -.9, 1.6);
+    const load = (near - clamp(-y)) * look * (1 - over);
+    const sag = cap(.45 * load + 1.3 * bow - .7 * flick + .5 * clamp(y) * look - .8 * clamp(-y) * look + 1.5 * hold - .4 * ripple, -.9, 1.6);
     // The end nearer the pointer lifts, and a release runs a crest left to right.
-    const lifts = (side: number) => 1.4 * clamp(side * x) * look;
+    const lifts = (side: number) => .65 * load + 1.4 * clamp(side * x) * look;
     // The crest fades in from the middle and back out, never switching.
     const carry = go * ramp(click, 0, .08) * (1 - ramp(click, .36, .62));
     const crest = 12 + (12 * clamp(click / .42) - 6) * carry;
@@ -361,7 +363,7 @@ export const Underline: Drawing = root => {
       const ry = (1 - s) ** 2 * (20 - lifts(-1)) + 2 * s * (1 - s) * cy + s * s * (20 - lifts(1));
       if (Math.abs(rx - 12) < 6) room = Math.min(room, ry - 13.3 - Math.sqrt(36 - (rx - 12) ** 2));
     }
-    const down = Math.min(1.1 * drop + 1.3 * hold - 1.8 * toss - 1.6 * hop - 1.3 * clamp(-y) * look + .3 * near * look, room);
+    const down = Math.min(1.1 * drop + 1.3 * hold - 1.8 * toss - 1.6 * hop - 1.3 * clamp(-y) * look + .3 * near * look + .4 * load, room);
     pose(letter, {
       y: down, turn: 6 * x * look + 5 * wobble + 4 * settle, sy: 1 - .08 * hold + .05 * toss + .07 * clamp(-y) * look, cx: 12, cy: 16,
     });

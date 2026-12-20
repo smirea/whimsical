@@ -211,15 +211,16 @@ export const Watch: Drawing = root => {
     const flare = go * (pulse(click, .14, .32, .64) - .25 * pulse(click, .6, .76, .96));
 
     const windUp = play * (pulse(beat, 2.18, 2.39, 2.64) + pulse(beat + 2.4, 2.18, 2.39, 2.64));
-    const fx = .6 * x * look + .35 * sway - .25 * rollBack + .4 * tock - .65 * windUp;
-    const fy = .5 * y * look - .8 * roll - .2 * near * look + .9 * rollBack - .3 * catchUp - .4 * tock;
+    const ready = look * (1 - over);
+    const fx = x * (.6 * look + .35 * ready) + .35 * sway - .25 * rollBack + .4 * tock - .65 * windUp;
+    const fy = (y * (1 - .5 * over) - .2 * near * over) * look - .8 * roll + .9 * rollBack - .3 * catchUp - .4 * tock;
     set(face, { cx: 12 + fx, cy: 12 + fy });
-    const a = play * (44 * scurry) + 26 * tock - 18 * windUp + 50 * hold - 42 * apart;
+    const a = -24 * near * ready + play * (44 * scurry) + 26 * tock - 18 * windUp + 50 * hold - 42 * apart;
     const b = 122 + play * 24 * trail - 40 * hold + 36 * apart;
     set(hand, { d: hands(12 + fx, 12.2 + fy, a, 2.2 * (1 - .15 * hold), b, 1.887 * (1 - .1 * hold)) });
 
     // Strap ends bend away from the gaze; pressure draws them in tight.
-    const bend = -.9 * x * look;
+    const bend = -x * (.9 * look + .45 * ready);
     const spread = .7 * flare - .35 * hold;
     const ax = fx * .8, ay = fy * .8;
     const tx = bend + .2 * sway + .4 * catchUp + .85 * windUp, ty = cap(-.8 * flexTop + 1 * hold - .6 * flare + .3 * fy - 1 * catchUp + .3 * rollBack, -.8, 1.2);

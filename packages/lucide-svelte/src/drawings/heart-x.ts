@@ -72,13 +72,16 @@ export const HouseHeart: Drawing = root => {
     const breath = loop * (.5 - .5 * wave(t, 2.2, .25));
     // The walls take the breath a beat after the roof.
     const walls = loop * (.5 - .5 * wave(t - .3, 2.2, .25));
-    const flutter = loop * .3 * wave(t, .55);
-    const scale = 1 + free * (.1 * near + .16 * breath + .08 * flutter + .23 * bloom) - .2 * hold;
+    // The window beats twice under each slow breath, tugging first one
+    // eave and then the other. Its fullest bloom belongs to the click.
+    const flutter = loop * wave(t, 1.1, -.14);
+    const scale = 1 + free * (.1 * near + .16 * breath - .08 * (loop - flutter) + .23 * bloom) - .2 * hold;
     const gaze = free * (1 - bloom - .6 * breath);
     pose(heart, { cx: 12, cy: 13.4, sx: scale, x: gaze * .8 * x, y: gaze * .6 * y - .22 * bloom });
-    const lift = free * (.4 * near - .4 * y + 1.3 * breath + .2 * flutter + 1.5 * pop) - .5 * hold;
-    const widen = free * (.65 * walls + .2 * near) - .9 * hold;
-    set(shell, { d: house(3 - widen + free * .3 * x, 21 + widen + free * .3 * x, lift, 12 + free * .7 * x, 0, 0, 3 - .6 * widen, 21 + .6 * widen) });
+    const lift = free * (.4 * near - .4 * y + 1.65 * breath + .36 * flutter + 1.5 * pop) - .5 * hold;
+    const widen = free * (1.1 * walls + .2 * near) - .9 * hold;
+    const eave = .85 * loop * wave(t, 1.1, -.36);
+    set(shell, { d: house(3 - widen + free * .3 * x, 21 + widen + free * .3 * x, lift, 12 + free * .7 * x, eave, -eave, 3 - .6 * widen, 21 + .6 * widen) });
   };
 };
 
@@ -98,15 +101,17 @@ export const HousePlus: Drawing = root => {
     const hop = loop * Math.sin(Math.PI * beat / .85) ** 2;
     const stretch = loop * (pulse(beat, .15, .45, .9) + .5 * pulse(beat, 1, 1.2, 1.55));
     const shuffle = loop * (pulse(beat, .4, .75, 1.3) - .35 * pulse(beat, 1.2, 1.45, 1.7));
-    const px = 18 + free * (.65 * x - .5 * near - .25 * hop + .2 * pop) - 1 * hold;
-    const py = 18 + free * (.6 * y - .35 * near - 1 * hop - 1.5 * pop) - .8 * hold;
+    const welcome = free * near * (1 - ramp(click, 0, .08) + ramp(click, .75, 1));
+    const step = welcome * (1 - over * ramp(t, 0, .42));
+    const px = 18 + free * (.65 * x - .5 * near - .25 * hop + .2 * pop) - .4 * step - hold;
+    const py = 18 + free * (.6 * y - .35 * near - 1 * hop - 1.5 * pop) - .4 * step - .8 * hold;
     const arm = 3 - .55 * hold + free * .3 * pop;
     set(across, { d: `M${px - arm} ${py}h${2 * arm}` });
     set(upright, { d: `M${px} ${py - arm}v${2 * arm}` });
-    const tall = free * (.3 * near + .5 * x + 1.4 * stretch + 1.6 * spring) - .6 * hold;
+    const tall = free * (.3 * near + .5 * x + 1.4 * stretch + 1.6 * spring) + .95 * welcome * (1 - over * ramp(t, .15, .45)) - .6 * hold;
     set(door, { d: `M14.8 ${12.4 - tall}a1 1 0 0 0-.8-.4h-4a1 1 0 0 0-1 1v${8 + tall}` });
-    const peak = 12 + free * (1.1 * x - 1.3 * shuffle - .3 * near) - .4 * hold;
-    const lift = free * (.5 * pop - .3 * y + .3 * hop) - .3 * hold;
+    const peak = 12 + free * (1.1 * x - 1.3 * shuffle - .3 * near) - .7 * welcome * near * (1 - over * ramp(t, .4, .75)) - .4 * hold;
+    const lift = free * (.5 * pop - .3 * y + .3 * hop) + .7 * welcome * (1 - over * ramp(t, .36, .85)) - .3 * hold;
     set(shell, { d: `M12.35 21H5a2 2 0 0 1-2-2v-9a2 2 0 0 1 .71-1.53L${peak - 1.29} ${2.47 - lift}a2 2 0 0 1 2.58 0L20.29 8.47A2 2 0 0 1 21 10v2.35` });
   };
 };
@@ -160,12 +165,17 @@ export const ImageMinus: Drawing = root => {
     const wipe = loop * (pulse(beat, 0, .35, .85) + .7 * pulse(beat, 1.1, 1.38, 1.8));
     const duck = loop * (pulse(beat, .12, .5, 1.1) + .65 * pulse(beat, 1.2, 1.5, 2));
     const sink = loop * (pulse(beat, .3, .7, 1.3) + .6 * pulse(beat, 1.3, 1.6, 2));
-    const mx = free * (.85 * x + .45 * Math.abs(x) - .4 * near - 1.7 * wipe + 1.6 * away) - .9 * hold;
-    const my = 5 + free * (.4 * y + .9 * wipe + .4 * loop * wave(t, .5));
+    // Each part keeps its flinch until its own first beat. A click lets the sun peek out even off the frame.
+    const flinch = near * (1 - ramp(click, 0, .12) + ramp(click, .65, 1));
+    const slide = flinch * (1 - over * ramp(t, .12, .42));
+    const hide = flinch * (1 - over * ramp(t, .21, .53));
+    const slump = flinch * (1 - over * ramp(t, .58, 1.1));
+    const mx = free * (.85 * x + .45 * Math.abs(x) - .4 * near - 1.6 * slide - 1.7 * wipe + 1.6 * away) - .9 * hold;
+    const my = 5 + free * (.4 * y + .8 * slide + .9 * wipe + .4 * loop * wave(t, .5));
     set(dash, { d: `M${16 + mx} ${my}h6` });
-    set(sun, { cx: 9 + free * (.9 * x + .8 * duck) + .9 * hold, cy: 9 + free * (.6 * y + 1.3 * duck - .9 * peek) + 1.5 * hold,
+    set(sun, { cx: 9 + free * (.9 * x - .55 * hide * (1 + x) + .8 * duck) + .9 * hold, cy: 9 + free * (.6 * y + 1.3 * hide + 1.3 * duck - .9 * peek) + 1.5 * hold,
       r: 2 - free * .35 * duck - .8 * hold + .2 * peek });
-    set(hill, { d: ridge(free * (-1.1 * sink - .3 * y + .5 * x + .4 * peek) - .5 * hold) });
+    set(hill, { d: ridge(free * (-1.1 * sink - (1.2 + .3 * near) * slump - .3 * y + .5 * x + .4 * peek) - .5 * hold) });
   };
 };
 
@@ -188,11 +198,15 @@ export const ImagePlus: Drawing = root => {
     const twirl = loop * (pulse(beat, 0, .25, .55) - pulse(beat, .45, .7, 1) + .8 * pulse(beat, 1.35, 1.55, 1.8) - .5 * pulse(beat, 1.7, 1.85, 2) + .3 * wave(t, .5, .5));
     const rise = loop * (pulse(beat, .2, .65, 1.4) + .25 * wave(t, 1, .1));
     const peak = loop * (pulse(beat, .5, 1.05, 1.55) + .6 * pulse(beat, 1.5, 1.75, 2));
-    pose(cross, { cx: 19, cy: 5, turn: free * (6 * near * (.5 + .5 * x) + 16 * twirl) + 16 * spin,
+    const reach = near * (1 - ramp(click, 0, .16) + ramp(click, .5, 1));
+    const waveIn = reach * (1 - over);
+    const dawn = reach * (1 - over * (.65 * ramp(t, .1, .6) + .35 * ramp(t, .65, 1.4)));
+    const climb = reach * (1 - over * ramp(t, .5, 1.05));
+    pose(cross, { cx: 19, cy: 5, turn: free * (6 * near * (.5 + .5 * x) - 20 * waveIn + 16 * twirl) + 16 * spin,
       x: free * (.35 * x + .2 * Math.abs(x)) - .5 * hold,
-      y: free * (.55 * y * (1 - peak) - .78 * peak) + .5 * hold, sx: 1 - .2 * hold + free * (.1 * twirl - .115 * peak) });
-    set(sun, { cx: 9 + free * .6 * x, cy: 9 + free * (.4 * y - .9 * rise - 1.1 * bounce) + .3 * hold });
-    set(hill, { d: ridge(free * (.3 * near - .3 * y + 1.6 * peak + .6 * bounce) - .3 * hold) });
+      y: free * (.55 * y * (1 - peak) - .78 * peak - .8 * climb) + .5 * hold, sx: 1 - .2 * hold + free * (.1 * twirl - .115 * peak) });
+    set(sun, { cx: 9 + free * .6 * x, cy: 9 + free * (.4 * y - 1.1 * dawn - .9 * rise - 1.1 * bounce) + .3 * hold });
+    set(hill, { d: ridge(free * (.3 * near + (.55 + .35 * near) * climb - .3 * y + 1.6 * peak + .6 * bounce) - .3 * hold) });
   };
 };
 

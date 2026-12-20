@@ -23,12 +23,16 @@ export const FolderLock: Drawing = root => {
     const tug = loop * (pulse(beat, 0, .15, .34) + .5 * pulse(beat, .86, 1.02, 1.24));
     const jam = loop * (pulse(beat, .32, .4, .6) + .4 * pulse(beat, 1.22, 1.3, 1.5));
     const rattle = loop * (pulse(beat, .36, .5, 1.1) + .45) * wave(t, .27);
-    const lift = free * (.5 * near - .35 * y + 1.35 * tug - .95 * jam + 1.5 * hop - .5 * thunk) - 1.15 * hold;
+    // Ease the upward gaze while standing guard so the corner can still clear the shackle.
+    const watch = (1 - over) * (1 - hop);
+    const guard = free * near * watch;
+    const gazeY = y * (1 - .6 * watch);
+    const lift = .55 * guard * near + free * (.5 * near - .35 * gazeY + 1.35 * tug - .95 * jam + 1.5 * hop - .5 * thunk) - 1.15 * hold;
     set(shackle, { d: `M20 17v${-2 - lift}a2 2 0 1 0-4 0v${2 + lift}` });
-    const drop = .25 * hold + free * (.45 * y + .55 * thunk + .3 * jam);
+    const drop = .25 * hold - guard + free * (.45 * gazeY + .55 * thunk + .3 * jam);
     pose(lock, { cx: 18, cy: 22, x: free * (.65 * x + .32 * rattle), y: drop,
-      turn: free * (3 * x + 6 * rattle - 4 * thunk) });
-    const flinch = free * (.35 * near + .3 * x + 1.1 * jam + .9 * thunk + .45 * loop * wave(t, .8, .2)) + .6 * hold;
+      turn: 4 * guard + free * (3 * x + 6 * rattle - 4 * thunk) });
+    const flinch = 1.2 * guard + free * (.35 * near + .3 * x + 1.1 * jam + .9 * thunk + .45 * loop * wave(t, .8, .2)) + .6 * hold;
     set(file, { d: `M${10 - .7 * flinch} 20H4a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h3.9a2 2 0 0 1 1.69.9l.81 1.2
       a2 2 0 0 0 1.67.9H20a2 2 0 0 1 2 2V${Math.min(10.5 - .9 * flinch, 10.4 - lift + drop)}` });
   };

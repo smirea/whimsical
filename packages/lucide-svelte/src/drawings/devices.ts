@@ -1,4 +1,4 @@
-import { clamp, mix, part, path, pose, pulse, ramp, set, wave, type Drawing } from "../runtime/art.js";
+import { carryHover, clamp, mix, part, path, pose, pulse, ramp, set, wave, type Drawing } from "../runtime/art.js";
 
 const f = (n: number) => Math.round(n * 1000) / 1000;
 const pt = (x: number, y: number) => `${f(x)} ${f(y)}`;
@@ -14,11 +14,14 @@ export const Sun: Drawing = root => {
     const go = 1 - hold;
     const free = go * (1 - .8 * pulse(click, 0, .22, .7));
     const look = free * (1 - .3 * over);
-    const play = over * free;
+    const play = over * (carryHover(hold, click) + go * ramp(click, .35, .86));
     const beat = t % 2.4;
 
     // Before each dawn every ray tucks in again, so the loop starts crouched.
     const crouch = ramp(beat, 1.95, 2.4);
+    // The top ray peeps over the sill twice while the others stand up.
+    const peek = play * (pulse(beat, .03, .35, .69) + .8 * pulse(beat, .66, 1.05, 1.45));
+    pose(root, { y: 1.2 * (play * crouch + play * (1 - ramp(beat, 0, .25)) - peek) });
     const yawn = play * pulse(beat, 1.2, 1.55, 2);
     const shiver = yawn * wave(t, .12);
     const bounce = go * (.75 * pulse(click, 0, .1, .3) - .35 * pulse(click, .25, .4, .6));
@@ -29,18 +32,18 @@ export const Sun: Drawing = root => {
 
     let d = "";
     for (let k = 0; k < 8; k++) {
-      const angle = k * Math.PI / 4;
+      const angle = k * Math.PI / 4 + .11 * play * wave(t, .8, -.085 * k);
       const ux = Math.sin(angle), uy = -Math.cos(angle);
       // The top ray is the lookout. The others unfold clockwise behind it like counted fingers.
       const start = k ? .26 + .11 * k : .05;
       const tuck = play * (crouch + 1 - ramp(beat, start, start + .24));
-      const peep = k ? .6 * pulse(beat, start + .14, start + .3, start + .55) : 1.3 * pulse(beat, .12, .4, .85);
+      const peep = k ? 1.45 * pulse(beat, start + .14, start + .3, start + .55) : 1.6 * pulse(beat, .12, .4, .85);
       const toward = ux * x + uy * y;
       const ring = Math.min(k, 8 - k);
       const burst = go * pulse(click, .02 + .06 * ring, .14 + .06 * ring, .42 + .06 * ring);
       const settle = go * pulse(click, .5 + .04 * k, .6 + .04 * k, .7 + .04 * k);
       const trem = (k % 2 ? .5 : -.5) * shiver;
-      const inner = Math.max(r + 2.6, 8 - 1.3 * tuck + .25 * toward * look + 1.1 * yawn + .6 * burst - 1 * hold + trem);
+      const inner = Math.max(r + 3.16, 8 - 1.3 * tuck + .25 * toward * look + 1.1 * yawn + .6 * burst - hold + trem);
       const outer = Math.max(inner + .3, 10 - 2.3 * tuck + 2 * toward * look + play * peep
         + 1.3 * yawn + 2.4 * burst - .5 * settle - 2 * hold + trem);
       d += `M${pt(12 + ux * inner, 12 + uy * inner)}L${pt(12 + ux * outer, 12 + uy * outer)}`;
@@ -70,7 +73,7 @@ export const Moon: Drawing = root => {
     const droop = play * pulse(beat, .45, .95, 1.58);
     const jolt = play * pulse(beat, 1.5, 1.62, 1.92);
     const late = play * pulse(beat, 1.62, 1.86, 2.22);
-    const wobble = play * pulse(beat, 1.85, 2.1, 2.58) * wave(t, .325);
+    const wobble = play * (pulse(beat, 1.85, 2.1, 2.86) + pulse(beat + 2.6, 1.85, 2.1, 2.86)) * wave(t, .325);
     const breathe = play * wave(t, 1.3);
 
     // The hollow faces up and right. It turns toward the pointer like a cupped ear.
@@ -80,7 +83,7 @@ export const Moon: Drawing = root => {
     const forward = go * pulse(click, .15, .32, .55);
     const back = go * pulse(click, .45, .64, .9);
 
-    const turn = turnToward - 17 * recline + 8 * jolt + 2 * breathe + 11 * forward - 5 * back;
+    const turn = turnToward - 17 * recline + 8 * jolt + 3.6 * breathe + 2.1 * wobble + 11 * forward - 5 * back;
     pose(cradle, { turn, x: 9 * turn * Math.PI / 180 + 1.1 * x * look, y: .8 * y * look, cx: 12, cy: 12 });
 
     // Positive top and low angles bring the horns toward each other.

@@ -190,12 +190,14 @@ export const GitBranchPlus: Drawing = root => {
   return ({ near, x, y, over, hold, t, click }) => {
     const beat = t % 2.1;
     const spring = pulse(click, 0, .21, .58);
-    const look = (1 - .72 * over) * (1 - spring);
     const play = over * (1 - ramp(click, 0, .21) + ramp(click, .69, 1));
+    // Reach into the first bend. Only later laps pull in from the last nod.
+    const reach = 1 - ramp(t, 0, .32);
+    const look = (1 - .72 * over) * (1 - spring) + .72 * play * reach;
     const bend = pulse(beat, 0, .46, 1.03);
     const nod = pulse(beat, .21, .63, 1.08) - .55 * pulse(beat, .85, 1.16, 1.45)
       + .6 * pulse(beat, 1.24, 1.58, 1.97);
-    const gather = pulse((beat + .54) % 2.1, .02, .33, .86);
+    const gather = pulse((beat + .54) % 2.1, .02, .33, .86) - 1.1 * reach;
     const bx = 18 + mix((1.66 * x - .5 * near) * look + play * (1.5 * bend - 1.9 * gather - 1.4 * nod)
       + 1.62 * spring - 1.16 * pulse(click, .39, .61, 1), -4.5, hold);
     const nodY = 6 + mix((1.6 * y + 1.06 * near) * look + play * (2.68 * nod - 1.17 * gather)

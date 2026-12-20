@@ -37,24 +37,25 @@ export const SquarePi: Drawing = root => {
     // The bar tips like a hat toward the visitor and seesaws a beat behind the stride.
     // On approach the steady tip outweighs the gaze lean, so no direction cancels it.
     const fn = free * near;
+    const greet = fn * (1 - over);
     const tilt = -(.5 + .65 * over) * gx + .95 * fn * (1 - .75 * over) + 1.1 * (b(.06, .26, .62) - b(.86, 1.06, 1.42)) - .3 * hold;
     // The approach lifts the hat at least partway whatever the vertical gaze.
-    const lift = Math.max(.6 * fn, .85 * fn - .75 * gy);
-    const roofY = Math.max(5.5 + Math.abs(tilt), 7 - lift + 1.7 * hold - 1.1 * pop + .45 * (b(.38, .46, .6) + b(1.18, 1.26, 1.4)));
+    const lift = Math.max(.6 * fn, .85 * fn - .75 * gy) + .5 * greet;
+    const roofY = Math.max(5.5 + .3 * greet + Math.abs(tilt), 7 - lift + 1.7 * hold - 1.1 * pop + .45 * (b(.38, .46, .6) + b(1.18, 1.26, 1.4)));
     const rx = .5 * gx + .5 * step;
     const at = (px: number) => roofY - tilt * (12 - px) / 5;
     set(roof, { d: `M${f(7 + rx)} ${f(at(7))}L${f(17 + rx)} ${f(at(17))}` });
-    const bow = 1.7 * hold - 1.1 * spring + 1.7 * fn * (1 - over);
+    const bow = 1.7 * hold - 1.1 * spring + 2.55 * greet;
     const footY = 17 - .3 * hold + .75 * gy;
     const lx = 10 + .6 * rx, ly = at(10);
     const fl = -1.1 * liftL + .35 * gx, fly = footY - 2.2 * liftL;
     set(left, { d: `M${f(lx)} ${f(ly)}Q${f(lx - bow - .9 * liftL + .2 * gx)} ${f((ly + fly) / 2)} ${f(10 + fl)} ${f(fly)}` });
     const tx = 14 + .6 * rx, ty = at(14);
-    const fr = .7 * liftR + .35 * gx, fry = footY - 2 * liftR;
-    const knee = 15 - .3 * hold - 2 * liftR + .75 * gy;
+    const fr = .7 * liftR + .35 * gx, fry = footY - 2 * liftR - 1.9 * greet;
+    const knee = fry - 2;
     set(right, {
       d: `M${f(tx)} ${f(ty)}Q${f(tx + bow + .5 * liftR)} ${f((ty + knee) / 2)} ${f(14 + fr)} ${f(knee)}`
-        + `Q${f(14 + fr)} ${f(fry)} ${f(16 + fr + 1.6 * kick + .3 * spring)} ${f(fry - 1.4 * kick)}`,
+        + `Q${f(14 + fr)} ${f(fry)} ${f(16 + fr + 1.6 * kick + .3 * spring)} ${f(fry - 1.4 * kick - .5 * greet)}`,
     });
   };
 };

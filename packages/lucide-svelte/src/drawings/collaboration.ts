@@ -278,16 +278,18 @@ export const CircleEllipsis: Drawing = root => {
     const bounce = free * (pulse(click, .02, .27, .55) - .51 * pulse(click, .5, .68, 1));
     const follow = free * (1 - pulse(click, 0, .24, .97));
     const play = over * follow;
-    const look = follow - .83 * play;
+    // Let the marbles start rolling before they give up their lean.
+    const rock = follow - play * ramp(beat, .1, .55) * (1 - ramp(beat, 1.48, 1.75));
+    const look = .17 * follow + .83 * rock;
     const tip = play * (pulse(beat, .26, .73, 1.14) - .69 * pulse(beat, 1.11, 1.41, 1.75));
-    const bank = play * wave(t, 1.75, -.05);
+    const bank = play * wave(t, 1.75);
     pose(dish, { x: .62 * tip, y: .57 * bank, sx: 1 - .095 * hold + .072 * tip + .063 * bounce,
-      sy: 1 - .095 * hold - .094 * tip - .047 * bounce });
+      sy: 1 - .04 * near * rock - .095 * hold - .094 * tip - .047 * bounce });
     for (let i = -1; i <= 1; i++) {
       const lead = .09 * (1 - i);
       const roll = play * pulse(beat, lead, .45 + lead, i === 0 ? 1.55 : 1.25 + lead);
       const hop = free * pulse(click, .105 * (1 + i), .2 + .105 * (1 + i), .56 + .11 * (1 + i));
-      const drift = look * (1.6 + .45 * i * x);
+      const drift = look * (1.6 + .45 * i * x) + rock * (.6 - .3 * Math.abs(x));
       pose(marbles[i + 1], { cx: 12 + 5 * i, x: drift * x - 1.62 * i * hold + (2.42 - 1.29 * i) * roll
         + i * hop - .47 * i * near * look,
         y: drift * y + 1.84 * i * tip + .61 * bank - 2.38 * hop + .66 * bounce,

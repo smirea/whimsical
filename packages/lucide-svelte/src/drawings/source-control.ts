@@ -310,13 +310,14 @@ export const BookUser: Drawing = root => {
     const free = (1 - hold) * (1 - .87 * pop);
     const play = over * free;
     const beat = t % 2.3;
-    const open = play * (.54 + .57 * wave(t, 2.3, -.13));
+    const notice = near * free * (1 - over);
+    const open = .58 * notice + play * (.54 + .57 * wave(t, 2.3, -.13));
     const peek = play * wave(t, 2.3, -.26);
-    const shrug = play * (pulse(beat, .49, .86, 1.27) + .82 * pulse(beat, 1.24, 1.59, 2.05));
+    const shrug = .86 * notice + play * (pulse(beat, .49, .86, 1.27) + .82 * pulse(beat, 1.24, 1.59, 2.05));
     const flex = play * wave(t, 1.15, .07);
     const close = shut * (1 - hold);
     const edge = 20 - 2.23 * open + .43 * x * free + close - .67 * hold;
-    const hinge = 4 - .58 * near * free + 1.48 * flex + 1.24 * hold - .66 * close;
+    const hinge = 4 - .58 * near * free - 1.35 * notice + 1.48 * flex + 1.24 * hold - .66 * close;
     const lid = 2 + .41 * y * free + .59 * flex + 1.25 * hold - .4 * close - .44 * shrug;
     set(cover, { d: `M4 19.5Q${f(hinge)} 12 4 ${f(lid + 2.5)}a2.5 2.5 0 0 1 2.5 -2.5H${f(edge - 1)}a1 1 0 0 1 1 1V17H20v4a1 1 0 0 1-1 1H6.5a1 1 0 0 1 0-5H${f(edge)}` });
     const body = 12 - 1.15 * open + .58 * x * free;
@@ -324,7 +325,7 @@ export const BookUser: Drawing = root => {
     const neck = 13 - .83 * shrug + .65 * hold + .55 * bounce + .42 * y * free;
     const span = 3 + .59 * shrug + .44 * hold - .31 * flex;
     set(collar, { d: `M${f(body + span)} ${f(neck)}a${f(span)} ${f(3 - .61 * hold)} 0 1 0 ${f(-2 * span)} 0` });
-    set(head, { cx: body + 1.21 * peek + .37 * x * free, cy: Math.max(lid + 4.87, neck - 5 - .7 * near * free + .88 * hold + .61 * bounce + .48 * flex),
+    set(head, { cx: body + 1.21 * peek + (.37 + .5 * (1 - over)) * x * free, cy: Math.max(lid + 4.87, neck - 5 - .7 * near * free + .88 * hold + .61 * bounce + .48 * flex),
       rx: 2 + .28 * hold - .12 * peek, ry: 2 - .32 * hold + .16 * peek });
     pose(root, { turn: (3.2 * x - 2.3 * near) * free + 4.1 * play * wave(t, 2.3, .03) + 3.1 * close,
       y: .81 * play * wave(t, 1.15, -.26) });

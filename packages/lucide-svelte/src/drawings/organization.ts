@@ -298,7 +298,6 @@ export const SlidersHorizontal: Drawing = root => {
   return ({ near, x, y, over, hold, t, click }) => {
     const go = 1 - hold;
     const free = go * (1 - .8 * pulse(click, 0, .22, .7));
-    const look = free * (1 - .3 * over);
     const play = over * free;
     const beat = t % 2.6;
     const moves = [
@@ -311,11 +310,14 @@ export const SlidersHorizontal: Drawing = root => {
     rows.forEach(({ row, knob, gap, left, right, handle }, i) => {
       // The row nearest the pointer answers it most, sliding and lifting.
       const weight = [clamp(-y * 1.4), 1 - Math.abs(y), clamp(y * 1.4)][i];
+      const take = over * pulse(beat, [0, .3, .65][i], [.4, .7, .82][i], 2.6);
+      const look = free * (1 - .3 * take);
       const toward = look * (.45 + .55 * weight);
       const scatter = go * pulse(click, .04 + .1 * i, .2 + .1 * i, .5 + .1 * i);
       const back = go * pulse(click, .3 + .1 * i, .44 + .1 * i, .66 + .1 * i);
-      // Each knob stays on its own track, with room for its short arm.
-      const home = within(knob + 4 * x * toward + play * moves[i] + (i === 1 ? -jitter : jitter)
+      // From above or below the knobs start balancing each other along their tracks.
+      const trim = (i === 1 ? -2 : 1.9) * Math.abs(y) * (1 - Math.abs(x)) * (1 - take);
+      const home = within(knob + (4 * x + trim) * toward + play * moves[i] + (i === 1 ? -jitter : jitter)
         + hold * (12 - knob) + (knob - 12) * (.35 * scatter - .12 * back), gap < 0 ? 8 : 4, gap < 0 ? 20 : 16);
       const lift = (1.6 * toward + .5 * near * look * weight) * y;
       const knobY = row + lift;
@@ -425,6 +427,7 @@ export const PanelLeft: Drawing = root => {
 
     // The frame leans toward the pointer and its nearest wall bows out to meet it.
     const lean = 1.2 * x * look;
+    const tug = y * (1 - over) * free;
     const reach = 2.4 * look;
     const left = 3 - reach * clamp(-x * 1.5) + 2.2 * follow - .8 * hold;
     const right = 21 + reach * clamp(x * 1.5);
@@ -438,6 +441,12 @@ export const PanelLeft: Drawing = root => {
     // and never past it, so it can't read as a right-hand panel.
     const slide = 2.4 * x * look + 3.4 * out - 1.8 * past + .9 * correct + shuffle - 2.8 * hold + 3.8 * swing - 1.2 * glide;
     const at = (n: number) => f(within(n, 4.5, 12, 2.4));
-    set(divider, { d: `M${at(9 + slide + lean * .33)} 3Q${at(9 + slide + 1.6 * follow)} 12 ${at(9 + slide)} 21` });
+    // A pull from above or below opens the near end first. Ride both bowed rails.
+    const upper = at(9 + slide + lean * .33 + 3.2 * Math.max(0, -tug));
+    const lower = at(9 + slide + 3.2 * Math.max(0, tug));
+    const rail = (u: number, bow: number) => 2 * clamp(u) * (1 - clamp(u)) * bow;
+    const start = 3 + rail((upper - 5 - lean) / 14, top - 3);
+    const end = 21 + rail((lower - 5) / 14, bottom - 21);
+    set(divider, { d: `M${upper} ${f(start)}Q${at(9 + slide + 2.4 * Math.abs(tug) + 1.6 * follow)} 12 ${lower} ${f(end)}` });
   };
 };
