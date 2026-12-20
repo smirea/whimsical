@@ -67,6 +67,8 @@ In live demos and inline comparisons, disable text selection on the interactive 
 
 Run `bun run lint:ci`, `bun run typecheck`, `bun run test`, `bun run audit`, `bun run benchmark`, `bun run build` and `bun run package`. The audit compares rest with upstream at 18 px, checks approach, press versus click and seeking back from a release, then samples 1,500 interrupted poses per icon.
 
-Look at the full hover cycle after eight seconds and the quietest 600 ms at 100 ms intervals. Check that something still carries the action there. The bottom strip starts on the right and goes clockwise through eight directions. Approach leaves out the shared zoom so a blind spot stands out. Pressure and release combine those directions with different parts of the hover loop. Inspect small gaps here, where several gestures can add up. Check a consuming application with a packed archive as well.
+Look at the full hover cycle after eight seconds and the quietest 600 ms at 100 ms intervals. Check that something still carries the action there. The direction strip starts on the right and goes clockwise through eight directions. Approach leaves out the shared zoom so a blind spot stands out. Pressure and release combine those directions with different parts of the hover loop. Inspect small gaps here, where several gestures can add up.
+
+The last strip shows the first 67 ms of release after a tap, a short press and a full hold. Look for a hidden hover gesture briefly resurfacing between pressure and release. A held Bell once flashed an extra sound arc before its clapper struck. Also check a consuming application with a packed archive.
 
 Include a changeset for published changes. Additions normally get a minor release and corrections a patch. Confirm any major bump with the maintainer first. Update the supported count in the two READMEs when the inventory grows. [CI](.github/CI.md) publishes only reviewed exports after the checks pass.

@@ -44,6 +44,14 @@ export function pulse(t: number, start: number, peak: number, end: number) {
   return t < peak ? ramp(t, start, peak) : 1 - ramp(t, peak, end);
 }
 
+// Keep the pose that was visible at the instant of a click. Pressure falls
+// before the release takes over, so a simple (1 - hold) can flash a hidden
+// hover beat. Compensate for that drop over the first two frames only.
+export function carryHover(hold: number, click: number) {
+  if (click >= .06) return 0;
+  return Math.max(0, 1 - hold * (1 + click / .03)) * (1 - ramp(click, 0, .06));
+}
+
 /** Optional softening for ambient motion. Direct hover keeps its full range. */
 export function energy(t: number) {
   return 1 - .42 * ramp(t, 2.4, 4.2);

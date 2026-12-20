@@ -1,4 +1,4 @@
-import { clamp, part, path, pose, pulse, ramp, set, wave, type Drawing } from "../runtime/art.js";
+import { carryHover, clamp, part, path, pose, pulse, ramp, set, wave, type Drawing } from "../runtime/art.js";
 
 // Pressure hands straight over to the release so no frame of the loop slips
 // between them. `pop` is the early payoff, `settle` the smaller beat after.
@@ -6,8 +6,8 @@ function gesture(pressure: number, click: number) {
   const free = 1 - pressure;
   const pop = free * pulse(click, 0, .16, .48);
   const settle = free * pulse(click, .38, .62, .96);
-  const hold = pressure + free * (ramp(click, 0, .04) - ramp(click, 0, .1));
-  return { hold: clamp(hold), pop, settle, play: 1 - clamp(hold) - pop };
+  const hold = Math.max(pressure, (1 - carryHover(pressure, click)) * (1 - ramp(click, 0, .12)));
+  return { hold, pop, settle, play: 1 - hold - pop };
 }
 
 function lap(t: number, period: number) {

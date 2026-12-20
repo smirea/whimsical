@@ -1,4 +1,4 @@
-import { mix, part, path, pose, pulse, ramp, set, wave, type Drawing } from "../runtime/art.js";
+import { carryHover, mix, part, path, pose, pulse, ramp, set, wave, type Drawing } from "../runtime/art.js";
 
 function clapper(root: SVGGElement) {
   const tongue = path(root, "M10.268 21a2 2 0 0 0 3.464 0");
@@ -16,7 +16,7 @@ export const Bell: Drawing = root => {
     const peal = (1 - hold) * (ramp(click, 0, .16) - ramp(click, .87, 1));
     const free = 1 - hold - peal;
     const look = free * (1 - .78 * over);
-    const ring = free * over;
+    const ring = over * (carryHover(hold, click) + (1 - hold) * ramp(click, .87, 1));
     const beat = t % 2.4;
     const swing = (b: number) => -8 * pulse(b, 0, .14, .26)
       + 19 * pulse(b, .14, .36, .54) - 16 * pulse(b, .54, .72, .96);

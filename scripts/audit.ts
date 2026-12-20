@@ -5,7 +5,7 @@ import * as lucide from "lucide-static";
 import { names, stories, type Name } from "../apps/web/src/lib/guide.ts";
 import { chapterAt, sample, sequence } from "../apps/web/src/lib/timeline.ts";
 import * as drawings from "../packages/lucide-svelte/dist/drawings.js";
-import { part, pose, releaseMs, rest, zoom, type Pose } from "../packages/lucide-svelte/dist/runtime.js";
+import { part, pose, pulse, releaseMs, rest, zoom, type Pose } from "../packages/lucide-svelte/dist/runtime.js";
 
 const { document } = parseHTML("<!doctype html><html><body></body></html>");
 const output = "out/review";
@@ -41,7 +41,7 @@ function difference(first: Uint8Array, second: Uint8Array) {
 }
 
 const hover = { near: 1, over: 1, x: .3, y: -.2 };
-const rowHeight = 212;
+const rowHeight = 248;
 const samples: [string, Partial<Pose>][] = [
   ["Rest", {}], ["Approach", { near: .45, x: -.4, y: .2 }], ["Close", { near: .93, x: .8, y: -.4 }],
   ["Hover .2s", { ...hover, t: .2 }], ["Hover .6s", { ...hover, t: .6 }], ["Hover 5s", { ...hover, t: 5 }],
@@ -221,6 +221,20 @@ for (const [index, name] of batch.entries()) {
     const x = 14 + 420 * i;
     sheet.push(`<text x="${x}" y="${y+141}">${label}</text><g transform="translate(0 36)">`);
     strip(x + 120, frames, 36);
+    sheet.push("</g>");
+  }
+  // At release, pressure can fall before the reply takes over. Trace the
+  // first 67 ms at 120 Hz to expose any stray frame of the hover loop.
+  for (const [i, label] of ["Tap", "Short hold", "Full hold"].entries()) {
+    const x = 14 + 420 * i;
+    let hold = i / 2;
+    const frames = Array.from({ length: 9 }, (_, j) => {
+      const click = j * (1000 / 120) / releaseMs;
+      if (j) hold = Math.max(hold * Math.exp(-1000 / (120 * 26)), .56 * pulse(click, 0, .04, .12));
+      return render({ ...sample(release, click, "ease-out"), hold });
+    });
+    sheet.push(`<text x="${x}" y="${y+177}">${label}</text><g transform="translate(0 72)">`);
+    strip(x + 120, frames, 32);
     sheet.push("</g>");
   }
   if (index % 6 === 5 || index === batch.length - 1) {
