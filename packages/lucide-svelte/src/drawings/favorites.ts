@@ -6,8 +6,8 @@ function gesture(pressure: number, click: number) {
   const free = 1 - pressure;
   const pop = free * pulse(click, 0, .16, .48);
   const settle = free * pulse(click, .38, .62, .96);
-  const hold = Math.max(pressure, (1 - carryHover(pressure, click)) * (1 - ramp(click, 0, .12)));
-  return { hold, pop, settle, play: 1 - hold - pop };
+  const play = carryHover(pressure, click) + free * ramp(click, .16, .48);
+  return { hold: clamp(1 - play - pop), pop, settle, play };
 }
 
 function lap(t: number, period: number) {

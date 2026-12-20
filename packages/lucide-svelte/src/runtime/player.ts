@@ -347,7 +347,11 @@ function createPlayer() {
       // while the new squeeze covers it. Even a sub-frame tap gets a windup.
       const repeat = click < .085 && click < state.click && state.click < 1 && state.hold < .8;
       state.click = repeat ? Math.min(1, state.click + dt / releaseMs) : click;
-      state.hold = Math.max(follow(state.hold, repeat ? 1 : goal.hold, pressure), .56 * pulse(click, 0, .04, .12));
+      // A release can arrive just before this frame. Decaying by the full
+      // interval would uncover the hover pose before the reply even starts.
+      const target = repeat ? 1 : goal.hold;
+      const rate = !target && click * releaseMs < dt ? 1 - Math.exp(-click * releaseMs / 26) : pressure;
+      state.hold = Math.max(follow(state.hold, target, rate), .56 * pulse(click, 0, .04, .12));
       // On exit, blend out the current pose without starting the next beat.
       // A quick re-entry resumes that same phase once the drawing is engaged.
       if (actor.busy || (goal.over && (state.t < .15 || state.over >= .45))) state.t += dt / 1000;
