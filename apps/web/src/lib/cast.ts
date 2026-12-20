@@ -3511,4 +3511,124 @@ export const cast: Record<Name, string[]> = {
     "The strongbox key has a square head and a locksmith's stubbornness. It practises its half turn in the dark, biting its notched teeth, because a stuck lock once embarrassed it before guests.",
     "It winds up at the square end. A wink of the slot, a twist of the shaft and two tiny bites at the far end ought to do it.",
   ],
+  LayoutDashboard: [
+    "The night foreman hangs four slates on his wall, tall ones for trouble and short ones for tea. He shuffles them constantly and never admits the tall ones keep winning.",
+    "Give him a minute and he'll find room for a pot. He slides one slate up and its neighbour down. There. Oh dear. Another breakdown.",
+  ],
+  LightbulbOff: [
+    "The reading lamp was unscrewed for humming during a funeral notice. It sits dark behind its bar, base threads still warm, trying very quietly to glow without being caught.",
+    "The glass fills with a little breath. A thread in the socket starts keeping time, the next joins in and the bar has to conduct them both to silence.",
+  ],
+  LinkBroken: [
+    "Two halves of a chain parted with a bang during the Tuesday rush and the sparks never quite went out. Each half leans in, loses nerve and jumps back.",
+    "It's always the same little rehearsal. They get within a whisker of shaking hands and somebody remembers Tuesday. You can see the crackle run round the corners.",
+  ],
+  LinkInterlocked: [
+    "They were forged as a pair and have hauled the mail hoist together ever since. One pulls, the other gives, and neither has ever once let the rope go slack.",
+    "The top link takes the weight of the morning sack. There's a tiny delay before the bottom one comes too, just long enough for a joke to travel down the chain.",
+  ],
+  LinkOff: [
+    "A bar came down between them the night the hoist was condemned. The upper half still passes notes along the short stub, and the lower half pretends not to read them.",
+    "A small knock means the coast is clear. Two mean wait. The lower half has a very elaborate way of looking elsewhere while counting up to two.",
+  ],
+  MoonStar: [
+    "The moon took the lamplighter's job when the gas ran out, and keeps one spark on a short lead for company. She rocks on her back while it scampers overhead.",
+    "She gives the spark enough room for a tumble. Watch the upper horn a moment later. That's how she counts the landings.",
+  ],
+  MoveUpRight: [
+    "The junior runner takes every staircase diagonally and two steps at a time. He once reached the roof before the message was finished, and waited there looking pleased.",
+    "His cap gets there even before he does. The brim bends at the landing and his trailing foot comes flying up the last stair behind it.",
+  ],
+  NotebookTabs: [
+    "The registrar keeps her ledger thumbed to three places at once and her spine stitched four times. She riffles the markers with one nail whenever someone claims a letter never arrived.",
+    "The cover yields under her thumb and the page edge leans over. Each marker tips in turn. By the time the bottom one moves she's already found the signature.",
+  ],
+  PackageCheck: [
+    "The parcel passed inspection on its third try and has been insufferable since. It puffs its lid, shows off the tape and holds its tick up like a medal.",
+    "It practises the inspector's pen stroke between collections. When it gets the long upstroke just so, the tape slips sideways and the parcel has to straighten its uniform again.",
+  ],
+  PaintBucket: [
+    "The sign painter's pail is always a little too full. It tips to greet people, regrets it at once and watches one fat drop swing from the lip.",
+    "The handle sways one way and the paint washes the other. Just as the drop seems about to go, it bobs back up for another look.",
+  ],
+  PaintGun: [
+    "The stencil sprayer marks every crate with the office crest and coughs before each pass. It takes aim too long, then mists the whole wall in three shy puffs.",
+    "The little trigger curls in. Three coughs send the barrel backwards and the drops out in a fan. Long after the crest is finished the tin on top is still shaking.",
+  ],
+  PaintRoller: [
+    "The corridor decorator hums one waltz and paints to it, long pass, turn, long pass. The walls have forty coats and she has not yet found the right cream.",
+    "She can manage the whole dance with one wrist. The roller takes long sliding steps while the handle swings the other way, keeping time through both turns.",
+  ],
+  PenTool: [
+    "The cartographer's nib draws only curves and thinks straight roads vulgar. It pivots on its little eyelet, testing arcs in the air before committing a single one to vellum.",
+    "Watch the fine cut down the middle. It takes the bend a fraction after the point has chosen it, and the heavy silver collar rocks to keep up.",
+  ],
+  PhoneForwarded: [
+    "The switchboard girl never answers a question herself. Her receiver is barely off the hook before she has slid the caller briskly along to somebody on another floor.",
+    "She has a lovely way of putting people through. The arrow is halfway out of the exchange before the earpiece has finished its polite little nod.",
+  ],
+  PhoneMissed: [
+    "It rang eleven times while the clerk was fetching coal. The receiver has sulked under its little cross ever since, rattling the cradle at anyone who walks past too slowly.",
+    "The cross can scarcely keep its arms together. One end of the phone shrugs, the other hangs low and the whole thing rattles with the effort of keeping quiet.",
+  ],
+  PhoneOutgoing: [
+    "The debt collector's line only dials out. It clears its throat, leans toward the window and throws its voice across town with a flick it has practised for decades.",
+    "First comes the familiar hitch of the receiver. Then the voice flies out through the top corner, spreading at the very last instant to reach both sides of the street.",
+  ],
+  PlaneLanding: [
+    "The night mail pilot is afraid of exactly one thing, which is the ground. She comes in nose low with her tail up, feeling for the strip like cold bathwater.",
+    "The fin waggles a nervous little signal as she sinks. Even the strip seems to wobble. She gets within an inch of it and decides on another circuit.",
+  ],
+  PlaneOff: [
+    "Grounded by fog since the equinox, he sits behind the barrier revving his wings. Every so often he taxis one hopeful inch and the bar clears its throat.",
+    "Both wings are busy making a good case for departure. The nose edges ahead on the far side of the bar. A reprimand travels down the line and his tail sags.",
+  ],
+  PlaneTakeoff: [
+    "The dawn courier has left on time every morning for twenty years and still whoops at the lift. Her nose comes up early and the runway goes quite pale.",
+    "Her tail dips for a good push. The nose gets ahead of the rest of her and even the straight white line down on the field catches the excitement.",
+  ],
+  RedoDot: [
+    "The proofreader's apprentice does everything twice to be sure. She swings round the same bend with her full stop tucked underneath, and the stop always arrives a moment late.",
+    "The corner has to put on the brakes quite hard at the end of the curve. Underneath, the full stop rolls along and hops up to ask if they might go again.",
+  ],
+  Rotate3d: [
+    "The globe turner used to spin the lobby atlas for children and never stopped feeling the orbit. Two hoops swing round him at different speeds and his elbow points the way.",
+    "His elbow gets a head start. One hoop cuts across the other, and for a moment you can almost hear the little brass bearings run.",
+  ],
+  ScanBarcode: [
+    "The customs reader squints at every stripe on every sack. Three bars shuffle under her gaze like suspects in a lineup, and the one standing apart always cracks first.",
+    "Sure enough, the stripe on the right sidles over first. The others try to look taller. She brings the corners of her glass in for a better look.",
+  ],
+  ScanBox: [
+    "The weighmaster trusts no parcel until he has looked at it from four corners at once. The crate holds very still, then gives itself away with one small lid twitch.",
+    "Watch the corners take their turns. By the time the fourth has leaned in, the lid is up and that telltale line down the front has gone with it.",
+  ],
+  ScanFace: [
+    "The doorkeeper recognises regulars by their grin and practises his own in the brass plate. He frames it with four fingers, raises both eyes and holds the smile too long.",
+    "One eye tries a wink. The other gets there late, by which time the grin has started to go crooked from the effort of keeping it up.",
+  ],
+  ScanSquare: [
+    "A stamp inspector who lost one misprinted square in his youth. He has been closing four corners round every blank tile since, slowly, the way you would trap a moth.",
+    "Just when he has it lined up, the tile slips sideways on the counter. His fingers creep after it, each a little more cautiously than the last.",
+  ],
+  ShieldBan: [
+    "The gate sergeant turned away a duke in his first week and liked the feeling. His crossbar swings down a shade too eagerly and he squares his shoulders afterward.",
+    "He practises on empty air between deliveries. Down goes the bar, out go the shoulders, and the point in the floorboards gets a little deeper.",
+  ],
+  ShieldHalf: [
+    "Half of her polishes all night and the other half has not been asked. The seam down her middle keeps the peace, sliding a little toward whichever side is sulking.",
+    "She gives the left a bit more room, then the right demands the same. Up at the crest a little nod settles it for another minute.",
+  ],
+  ShieldHouse: [
+    "The watchman built a hut small enough to stand behind his own shield. Each night he steps out to check the door, then ducks back when the wind picks up.",
+    "The little roof rises just clear of the draught. The door swings on its bottom hinge, and the great curve above bends to shelter the whole business.",
+  ],
+  ShieldKeyhole: [
+    "The vault warden swallowed the keyhole years ago for safekeeping. It sits in her chest, turning slightly whenever someone lies, and she pats it flat with a breath.",
+    "First the round part rolls away from the fib. The stem takes a longer route back, ticking to and fro while her sides swell with the effort of keeping quiet.",
+  ],
+  SquareAsterisk: [
+    "The footnote clerk lives in a small box at the bottom of everything. He waves three crossed arms at readers who skip him and spins a little when someone finally looks.",
+    "He gets one arm out first and the others rush to catch up. Even the corners of his box have taken to turning a little after he does.",
+  ],
 };
