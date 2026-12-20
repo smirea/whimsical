@@ -52,6 +52,12 @@ export function carryHover(hold: number, click: number) {
   return Math.max(0, 1 - hold * (1 + click / .03)) * (1 - ramp(click, 0, .06));
 }
 
+// A second press can catch a long sweep at its peak. Undo the pressure
+// follower's exponential rise so the hand brakes evenly over about 53 ms.
+export function remainingTurn(hold: number) {
+  return Math.max(0, 1 + .49 * Math.log(Math.max(.1, 1 - hold)));
+}
+
 /** Optional softening for ambient motion. Direct hover keeps its full range. */
 export function energy(t: number) {
   return 1 - .42 * ramp(t, 2.4, 4.2);

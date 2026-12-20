@@ -1,4 +1,4 @@
-import { clamp, part, path, pose, pulse, ramp, set, wave, type Drawing } from "../runtime/art.js";
+import { clamp, part, path, pose, pulse, ramp, remainingTurn, set, wave, type Drawing } from "../runtime/art.js";
 
 const f = (n: number) => Math.round(n * 1000) / 1000;
 const pt = (x: number, y: number) => `${f(x)} ${f(y)}`;
@@ -161,11 +161,12 @@ export const Timer: Drawing = root => {
     // Each tick knocks the crown up a hair, so the count reads at a glance.
     const knock = play * (pulse(beat, .1, .14, .22) + pulse(beat, .22, .26, .34) + pulse(beat, .34, .38, .5));
     const popUp = go * pulse(click, 0, .08, .26);
-    const lap = go * (150 * pulse(click, .04, .26, .62) - 20 * pulse(click, .56, .68, .84) + 6 * pulse(click, .8, .88, 1));
+    const room = remainingTurn(hold);
+    const lap = room * (150 * pulse(click, .04, .26, .62) - 20 * pulse(click, .56, .68, .84) + 6 * pulse(click, .8, .88, 1));
     const bounce = go * pulse(click, .16, .32, .56);
 
     const toward = 48 * x * look + 30 * y * look;
-    const a = 45 + toward + play * (30 * ticks - 14 * recoil + 12 * creep) + lap - 45 * hold;
+    const a = 45 * room + toward + play * (30 * ticks - 14 * recoil + 12 * creep) + lap;
     const cy = 14 + .5 * hold - .4 * bounce;
     const r = 8 - .5 * hold + .35 * bounce + .15 * near * look;
     set(face, { cy, r });

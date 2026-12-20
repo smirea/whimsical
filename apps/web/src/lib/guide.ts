@@ -6934,7 +6934,7 @@ export const stories = {
     "Knob lifts toward you as the whole stick tilts on its meaty end.",
     "Knob spins about the bone while the meat swings round the joint and the stick sways.",
     "Meat squashes down onto the bone and the stick sinks and tips.",
-    "Whole stick flips end over end like a baton, then the knob flicks round and the meat rebounds."),
+    "The stick flips end over end, flicks its knob and catches itself on the backswing."),
   Duck: story("Debug an issue", "Lily. Lily. Not a lily. Lily.", 2.3,
     "Eye glances toward you and the tail lifts a little.",
     "Bill dips to dabble, tail wags quickly and the body rocks on the pond.",

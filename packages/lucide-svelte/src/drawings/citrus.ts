@@ -1,4 +1,4 @@
-import { carryHover, part, path, pose, pulse, ramp, set, wave, type Drawing } from "../runtime/art.js";
+import { carryHover, part, path, pose, pulse, ramp, remainingTurn, set, wave, type Drawing } from "../runtime/art.js";
 import { weightedLine } from "../runtime/pen.js";
 
 export const Citrus: Drawing = root => {
@@ -211,7 +211,7 @@ export const Contrast: Drawing = root => {
   return ({ near, x, y, over, t, hold, click }) => {
     const free = 1 - hold;
     const read = over * (carryHover(hold, click) + free * ramp(click, .4, 1));
-    const turn = free * free * (pulse(click, 0, .26, .78) - .15 * pulse(click, .73, .86, 1));
+    const turn = remainingTurn(hold) * (pulse(click, 0, .26, .78) - .15 * pulse(click, .73, .86, 1));
     const peek = read * wave(t, 2.16, -.18);
     const rock = read * wave(t, 2.16, -.34);
     const sweep = .34 * near + .15 * x - .55 * peek - .79 * turn - .58 * hold;

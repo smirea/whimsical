@@ -1,4 +1,4 @@
-import { carryHover, clamp, part, path, pose, pulse, ramp, set, wave, type Drawing } from "../runtime/art.js";
+import { carryHover, part, path, pose, pulse, ramp, remainingTurn, set, wave, type Drawing } from "../runtime/art.js";
 import { weightedLine } from "../runtime/pen.js";
 
 // Decaying shake for release replies, zero at both ends of the timeline.
@@ -77,11 +77,9 @@ export const Drumstick: Drawing = root => {
     const rebound = free * (pulse(click, .3, .5, .72) - .4 * pulse(click, .66, .82, 1));
     // Linger broadside and pass edge-on quickly, like a real baton.
     const turnOf = (u: number) => 2 * Math.PI * u - .4 * Math.sin(4 * Math.PI * u);
-    // The baton twirl stays in the picture plane: one full turn about the balance point.
-    // Pressure packs the turn around its midpoint, so a squeeze mid-flip settles the
-    // stick back to the nearer end of the turn. It tucks in while it lies across the frame.
-    const half = .3 * clamp((free - .15) / .85) ** 2;
-    const twirl = half > .001 ? 360 * ramp(click, .3 - half, .3 + half) % 360 : 0;
+    // Flip the baton end over end and catch it on the backswing. A second
+    // press can arrest the turn anywhere, including at the top of the arc.
+    const twirl = remainingTurn(hold) * (194 * pulse(click, 0, .29, .67) - 15 * pulse(click, .62, .76, .97));
     const across2 = Math.sin(2 * twirl * Math.PI / 180) ** 2;
     const tuck = 1 - .2 * across2;
     const sway = march * wave(t, 2);
@@ -251,7 +249,7 @@ export const Fan: Drawing = root => {
     const free = 1 - hold;
     const gossip = over * (carryHover(hold, click) + free * ramp(click, .4, 1));
     // A bounded whip forward. Its slow drift back hides under the returning hover spin.
-    const whip = free * free * (75 * pulse(click, 0, .26, 1));
+    const whip = remainingTurn(hold) * (75 * pulse(click, 0, .26, 1));
     const wink = free * (pulse(click, .1, .2, .34) - pulse(click, .34, .48, .7));
     // A quarter turn per second with a surge in the middle of each. A partial weight
     // narrows the surge around its midpoint, so a fading hover settles each quarter

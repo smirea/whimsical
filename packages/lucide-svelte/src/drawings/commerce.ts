@@ -1,4 +1,4 @@
-import { clamp, mix, part, path, pose, pulse, ramp, set, wave, type Drawing } from "../runtime/art.js";
+import { clamp, mix, part, path, pose, pulse, ramp, remainingTurn, set, wave, type Drawing } from "../runtime/art.js";
 
 const f = (n: number) => Math.round(n * 1000) / 1000;
 const pt = (x: number, y: number) => `${f(x)} ${f(y)}`;
@@ -455,11 +455,12 @@ export const Gauge: Drawing = root => {
     const quiver = hold * wave(t, 2.3 / 32);
     const stir = play * pulse(beat, 0, .14, .42) * wave(t, 2.3 / 20);
     const echo = play * pulse(beat, 1.5, 1.75, 2.1);
-    const swing = go * (-125 * pulse(click, 0, .18, .42) + 45 * pulse(click, .3, .47, .65) - 18 * pulse(click, .55, .7, .85) + 6 * pulse(click, .75, .87, 1));
+    const room = remainingTurn(hold);
+    const swing = room * (-125 * pulse(click, 0, .18, .42) + 45 * pulse(click, .3, .47, .65) - 18 * pulse(click, .55, .7, .85) + 6 * pulse(click, .75, .87, 1));
 
     // The needle turns by the cross product so it never flips as the pointer passes behind.
     const toward = Math.SQRT1_2 * (x + y);
-    const turn = 38 * toward * look + 62 * creep + 6 * tremble + 4 * stir + fallBack + 68 * hold + 3 * quiver + swing;
+    const turn = 38 * toward * look + 62 * creep + 6 * tremble + 4 * stir + fallBack + 68 * (1 - room) + 3 * quiver + swing;
     const a = (turn - 45) * rad;
     const length = 5.657 + .8 * near * look - .5 * hold;
     set(needle, { d: `M12 14L${pt(12 + length * Math.cos(a), 14 + length * Math.sin(a))}` });

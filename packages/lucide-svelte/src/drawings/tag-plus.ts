@@ -1,4 +1,4 @@
-import { carryHover, part, path, pose, pulse, ramp, set, wave, type Drawing } from "../runtime/art.js";
+import { carryHover, part, path, pose, pulse, ramp, remainingTurn, set, wave, type Drawing } from "../runtime/art.js";
 
 function loop(over: number, hold: number, click: number) {
   return over * (carryHover(hold, click) + (1 - hold) * ramp(click, .42, 1));
@@ -224,7 +224,8 @@ export const WifiSync: Drawing = root => {
   return ({ near, x, y, over, t, hold, click }) => {
     const h = loop(over, hold, click);
     // A bounded exchange lets either messenger be caught mid-flight.
-    const pass = (1 - hold) * pulse(click, 0, .32, .86);
+    const room = remainingTurn(hold);
+    const pass = room * pulse(click, 0, .32, .86);
     const ping = (1 - hold) * (pulse(click, 0, .21, .49) + .42 * pulse(click, .5, .68, .93));
     const chase = h * wave(t, 1.95);
     const ripple = h * wave(t, .975, -.13);
@@ -234,7 +235,7 @@ export const WifiSync: Drawing = root => {
     set(upper, { d: `M11.965 ${14.105 - arm}v${arm}L13.5 12.5a5 5 0 0 1 8 1.5M11.965 14.105h${arm}` });
     set(lower, { d: `M${21.965 - arm} 18.105h${arm}L20.43 19.71a5 5 0 0 1-8-1.5M21.965 ${18.105 + arm}v${-arm}` });
     pose(pair, { cx: 16.965, cy: 16.105, x: -draw + .2 * x, y: -.32 * draw + .3 * y - (1 - near) * ping + .34 * hold,
-      turn: 21 * near + 12 * x + 83 * over * wave(t, 1.95) - 48 * hold + 144 * pass - 14 * ping,
+      turn: 21 * near + 12 * x + 83 * over * wave(t, 1.95) - 48 * (1 - room) + 144 * pass - 14 * ping,
       sx: 1 - .145 * draw - .07 * hold });
     pose(upper, { y: -.4 * tick - .22 * ping });
     pose(lower, { y: .4 * tick + .22 * ping });

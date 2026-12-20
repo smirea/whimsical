@@ -1,4 +1,4 @@
-import { part, path, pose, pulse, ramp, set, wave, type Drawing } from "../runtime/art.js";
+import { part, path, pose, pulse, ramp, remainingTurn, set, wave, type Drawing } from "../runtime/art.js";
 
 const f = (n: number) => Math.round(n * 1000) / 1000;
 const rad = Math.PI / 180;
@@ -63,7 +63,7 @@ export const RotateCcw: Drawing = root => {
     // A bounded haul: a re-press restarts the release clock, so a whole turn
     // would skip home. This one winds back hard and springs past rest, and
     // pressure only ever shrinks it towards rest.
-    const haul = go * ramp(go, 0, .36) * (-165 * pulse(click, 0, .3, .7) + 18 * pulse(click, .56, .72, .88) - 6 * pulse(click, .8, .9, 1));
+    const haul = remainingTurn(hold) * (-165 * pulse(click, 0, .3, .7) + 18 * pulse(click, .56, .72, .88) - 6 * pulse(click, .8, .9, 1));
     draw({
       turn: play * now - 8 * grab + 15 * cross * look - 14 * hold + haul,
       dx: .5 * x * look, dy: .5 * y * look,
@@ -99,7 +99,7 @@ export const RotateCw: Drawing = root => {
     const brake = play * pulse(beat, 1.24, 1.42, 1.74);
     // A bounded roll, since a re-press restarts the release clock and a
     // whole turn would skip home. Travel is its own small pulse, not the spin.
-    const spin = go * ramp(go, 0, .36) * (170 * pulse(click, 0, .32, .72) - 14 * pulse(click, .62, .76, .9));
+    const spin = remainingTurn(hold) * (170 * pulse(click, 0, .32, .72) - 14 * pulse(click, .62, .76, .9));
     const travel = go * (pulse(click, 0, .26, .64) - .35 * pulse(click, .56, .72, .9));
     const roll = run + 9 * x * look + spin - 7 * wobble;
     const cross = .55 * -x - .83 * y, toward = .83 * x - .55 * y;
