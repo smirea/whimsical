@@ -2631,4 +2631,164 @@ export const cast: Record<Name, string[]> = {
     "A rain cloud that promised the roof menders a dry Saturday and kept its word. It has been unbearably pleased with itself all season, puffing out its chest and underlining the promise.",
     "The cloud swells and floats on a slow breath while the tick hangs below and swings a beat behind.",
   ],
+  Columns3Cog: [
+    "Three ledger columns and the little wheel that decides how wide each one is. The wheel lost an argument with the middle column once and now adjusts it out of spite.",
+    "Every hover it ratchets twice, prying the middle wider with a kick at each tooth. It strains a moment, slips back, and the dividers slam home again.",
+  ],
+  DatabaseCog: [
+    "An old butter churn with a crank the canteen cook added herself. Turn the crank and the layers inside go round, and she swears the top always finishes a turn behind.",
+    "The cog cranks two teeth round and whips back while the band and the base sway one after the other. The lid tips last, as though it only just heard.",
+  ],
+  DatabaseMinus: [
+    "The petty cash barrel, and somebody takes one coin from it every night. It has never caught the thief but it feels each loss, sinking a notch and sighing through the bung.",
+    "The minus braces and tugs outward twice. With each tug the band drops a notch and the lid sags after it, until the barrel draws a long breath and rises again.",
+  ],
+  DatabasePlus: [
+    "A rain butt under the office gutter, greedy for every drop. It counts them in, and at each one its rim lifts a little as though the next might be the one that overflows.",
+    "The plus hops and drops three times a loop, each landing heavier. At every landing the lid lifts and the middle band swells up to meet it.",
+  ],
+  DatabaseSearch: [
+    "The lost property drum holds four hundred single gloves. A little glass was hired to pair just one of them, the mayor's left, and it is still circling the staves.",
+    "The lens bobs up the side, tilts to peer, and sinks back for a shorter second look. The band and wall it comes near lift away from it.",
+  ],
+  DatabaseX: [
+    "The condemned vat. A chalk cross went on it the day the ink inside turned, and it holds its breath to this day so nobody smells what happened.",
+    "The cross snips twice in quick pairs. Each time the vat flinches left and narrows, and its lid rattles on top until it remembers to keep still.",
+  ],
+  FileArchive: [
+    "A letter folded into its travelling coat for the long sleep in the cellar. It checks its own buttons before bed, top to bottom, then tugs the pull to be certain.",
+    "The pull climbs the zip and each tooth hops up ahead of it and steps aside, the top one last. A shorter climb follows before it slides home.",
+  ],
+  FileBadge: [
+    "The only certificate the office ever earned, for tidiest counter in the district. Its rosette is worn like a boutonniere, and the ribbons get straightened whenever a visitor comes near.",
+    "The rosette swings on its pin like a pendulum. The ribbon tails trail behind each swing and flare apart as they pass the bottom.",
+  ],
+  FileBox: [
+    "A parcel that arrived with its paperwork and refuses to be separated from it. It leans on the page like a child on a parent's leg, and lifts its lid to check it is still there.",
+    "The lid flaps hinge up, the box rocks onto one corner and back, and the page's dog-ear flutters as if to say yes, still here.",
+  ],
+  FileCode: [
+    "A page of instructions written by a clerk who trusted nobody to read them right. Its two brackets stand guard around the empty middle and glance at each other when footsteps come.",
+    "They talk in turns. Left jabs twice, right answers, left adds a word and right has the longest say, while the dog-ear twitches at each change of speaker.",
+  ],
+  FileDatabase: [
+    "A page that carries a little keg around on its hip. Inside is every name it has ever been asked to remember, and it pats the keg now and then to hear them slosh.",
+    "When you lean close the lid lifts on your side. On hover the middle band sloshes up and down the keg, the lid rocks a beat behind it, and the page leans in to listen.",
+  ],
+  FileDigit: [
+    "The tally sheet for the stamp drawer. It was caught one short in the audit of ninety one and has recounted itself aloud every night since, nought one, nought one, still nought one.",
+    "The zero tips over onto its side and the one hops up in answer. Then the zero rolls back upright, the one hops again, and the page corner knocks along with the count.",
+  ],
+  FileInput: [
+    "The suggestion box page. It has swallowed forty years of complaints about the tea and still opens gladly for each new slip, gulping it down before anyone can change their mind.",
+    "The gap in its side gapes open, the arrow slides deep inside, and the lips press shut behind it. Then the arrow backs out past the doorway for another go.",
+  ],
+  FileKey: [
+    "The page with the safe combination, guarded by a key on a string. The key has never been used and practises its turn in the air, afraid it will forget which way.",
+    "It swings on its string with the bow as the weight, while the little tooth flicks a moment late like a hand testing the motion. The page sways the other way to give it room.",
+  ],
+  FileOutput: [
+    "A carbon copy that slips out under the door each dawn for the baker next door. Nobody authorised this. The page just likes knowing its words get read over warm bread.",
+    "The arrow stretches out through the gap in the page, turns its head to peek back once, then drifts home. The page leans after it like someone holding the door.",
+  ],
+  FileStack: [
+    "Three forms in triplicate, white, pink and yellow. The bottom one is always filed last and has developed a habit of scooting out sideways to be noticed first.",
+    "The back sheet slides out furthest and tilts, the middle fans after it, and the front sheet knocks down twice to tap the pile square again.",
+  ],
+  FileTerminal: [
+    "The telegraph operator's pad, where a little wedge waits for the next word. It was trained on urgent wires and cannot sit still, tapping the line beside it for more.",
+    "The underscore stretches out, then blinks down to a dot. The wedge leans in and raps twice toward it, and the page corner ticks with each rap.",
+  ],
+  FolderClock: [
+    "The pending tray, whose contents were due last Tuesday. Its little clock is honest about this and ticks loudly, which the folder pretends not to hear while edging away.",
+    "The minute hand jumps four hard ticks, then the whole clock rattles like an alarm. The folder tab shrinks back and the folder sidles left until the hand springs home.",
+  ],
+  FolderDown: [
+    "The dumbwaiter folder. It rides down to the basement registry forty times a night and has learned to bend its knees for the landing so the papers inside stay asleep.",
+    "The arrow sinks in three stages. On the last the folder floor sags to catch it, the arrowhead widens like bent knees and the tab lifts. Then the arrow rises for the next trip.",
+  ],
+  FolderHeart: [
+    "A folder of valentines the office sends itself each February so nobody goes without. The heart on the front is the smallest clerk's work, and it skips when she passes.",
+    "The heart skips right with a tilt, lands with a little squash, then skips home again. After each landing the folder tab flutters like a hand pressed to the chest.",
+  ],
+  FolderLock: [
+    "The personnel files, locked since the scandal with the stationery budget. The padlock takes the job gravely, rattling its own shackle on the hour to prove it has not gone soft.",
+    "Hover and the shackle yanks up, then jams back home with a clatter. The little body shakes on its seat and the folder corner flinches every time.",
+  ],
+  FolderMinus: [
+    "The diet folder. Head office ordered it slimmed by a sheet every week, and it has grown rather proud of its waist, sucking in to show the single line it has left.",
+    "It breathes in from both sides at once and the last line shrinks with it. The tab bows a little as if checking the mirror, then everything lets go.",
+  ],
+  FolderNetwork: [
+    "The switchboard folder sits on a junction of speaking tubes. It listens to both ends of every argument in the building and passes the gossip along the pipe, left first.",
+    "The node swells with news, the left tube twitches, then the right one answers. Each pulse pumps up the stem and the folder bobs on top like a cork.",
+  ],
+  FolderSymlink: [
+    "A forwarding address pinned where a folder used to be. The real papers moved to the annex years ago, and this one points the way with the weary courtesy of a hotel porter.",
+    "The chevron beckons twice, folding in like a gloved hand, then sweeps right on a long arm. The bottom edge of the folder bows along like a polite back.",
+  ],
+  FolderUp: [
+    "The pneumatic tube folder, fired to the director's floor with a hiss. It adores the launch and hates the wait, bouncing on the pad until somebody pulls the lever.",
+    "The arrow hops in quick little jumps and the tab flaps up every time it lands. It crouches when pressed and shoots for the ceiling the moment you let go.",
+  ],
+  GitCompare: [
+    "Two proofreaders at facing desks, each holding the other's draft. They slide pages across at the same moment every time and have never admitted whose version is better.",
+    "The top elbow reaches across, then the bottom one answers. The two circles keep sidling around to watch each other the whole time.",
+  ],
+  Grid2X2: [
+    "The window of the night counter, four panes. The crossbars were hung by a carpenter with hiccups and still jump a little to one side, then apologise back to centre.",
+    "The upright jerks sideways first and the crossbar hops up a beat later. The panes resize under them as both bars creep sheepishly home.",
+  ],
+  Grid3X2: [
+    "Six pigeonholes for six clerks, though there have only ever been five. The two uprights shuffle along the shelf every night trying to make the empty one look less obvious.",
+    "The right upright steps over first and the left one follows, then they shuffle back in the same order. The shelf sags under each step.",
+  ],
+  HandTruck: [
+    "Old Barrow hauled the Christmas mail of sixty winters and his wheel still squeaks the same two notes. He rocks back on it when idle, daydreaming of one more heavy crate.",
+    "The truck rocks to and fro on its wheel and rolls a little each way. The crates jostle and slide up the frame as he tips back.",
+  ],
+  HeartMinus: [
+    "A heart that gives one beat away to every sad telegram it carries. It keeps a careful account of what is owed and is quietly sure the sum will come back.",
+    "The minus slides out of the notch and the heart lets out a little air. When the line drifts home again the heart fills right back up.",
+  ],
+  HeartX: [
+    "It was returned to sender twice with the same two pencil strokes across the corner. It wears them like crossed arms now and flinches whenever the mail slot rattles.",
+    "HeartX keeps its arms folded tight. They clamp, open a crack to check the slot is quiet, and clamp again while the heart turns its shoulder and a lobe gives a nervous twitch.",
+  ],
+  HouseHeart: [
+    "The caretaker's cottage behind the office, where a kettle is always on. Its heart is the lit window, and the roof lifts a little with every warm breath from inside.",
+    "HouseHeart breathes slowly. The window swells, the roof peak rises on the same breath, and the walls widen a moment later as if the whole cottage were settling into a chair.",
+  ],
+  HousePlus: [
+    "The lodging house keeps adding rooms for new messengers. The landlady has never turned anyone away, and each arrival makes the doorframe stretch and the eaves shuffle over to make space.",
+    "HousePlus has a newcomer bouncing on the step. Each hop of the plus sends the doorframe up a little taller, and the roof peak shuffles aside to fit one more.",
+  ],
+  HouseWifi: [
+    "The gossip of the whole street passes through this parlour. Its wireless set was won in a raffle, and the house leans in for every broadcast, eaves pricked like ears.",
+    "HouseWifi cocks its roof left, then right, the way you tilt a head toward a voice. The signal cups inward from the wide arc to the dot, and the walls lean in last.",
+  ],
+  ImageMinus: [
+    "The portrait wall loses one picture whenever a clerk retires. This frame has watched its neighbours go and keeps its own mountain very still, hoping the dash in the corner passes by.",
+    "ImageMinus watches the dash wipe in and back out. The sun ducks down toward the ridge each time, and the mountain sinks a little lower to hide it.",
+  ],
+  ImagePlus: [
+    "The office album, hungry for snapshots. It once got two pictures in a single night and has waved its little cross at every passing camera since, sun grinning in advance.",
+    "ImagePlus waves its cross back and forth like a hand above a crowd. The sun climbs up ahead of the shot, and the mountain stretches a taller peak for the picture.",
+  ],
+  ImageUp: [
+    "A postcard of the mountain the postmaster never climbed. Each night the picture tries the ascent for him, sun first, and gets a little higher before the glue pulls it back.",
+    "ImageUp climbs in three short steps. The ridge tilts steeper with each, the sun floats higher, and then the whole picture slips back down to try again.",
+  ],
+  LaptopMinimal: [
+    "The night clerk's folding desk, opened at ten and shut at six. It yawns on its hinge when things are slow and snaps to attention at the first footstep.",
+    "LaptopMinimal sags forward slowly, lid lowering toward the keys. Then it jerks upright past straight, and the base line seesaws under the shock.",
+  ],
+  LayoutFreeform: [
+    "Three notices pinned by three different people who do not speak. Each one inches away from the others at night, and by morning somebody has to straighten the whole board.",
+    "LayoutFreeform lets each square drift outward in turn and twist a little, the top one first. They shuffle back, still crooked, before anyone notices.",
+  ],
+  LayoutTemplate: [
+    "The front page of the office gazette, laid out the same way since the founder. The banner sits heavy on the two columns below, and they take turns holding it up.",
+    "LayoutTemplate tips its banner onto the wide column, which heaves it back level. Then it leans onto the narrow one, and that one shoves back too.",
+  ],
 };
