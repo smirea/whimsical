@@ -4391,4 +4391,164 @@ export const cast: Record<Name, string[]> = {
     "A prospector's pick struck one flake of gold in a creek long ago. It has swung at every pebble since, entirely certain of the next.",
     "It draws back at the smallest glint. Down comes the head with all the weight of a mountain behind it, and the two sharp ends go on ringing while the handle catches up.",
   ],
+  Proportions: [
+    "A tailor's apprentice who measures everything against her own thumb. She once hemmed the office curtains a third too short and still rechecks nightly.",
+    "She lays a shelf across the cloth, runs a thumb back along it and gives the whole length a tug. That last little spring of the divider is her checking the allowance.",
+  ],
+  Ratio: [
+    "Two rival picture frames share one nail. The tall one dreams of portraits and the wide one of seascapes, so they trade places hourly.",
+    "The nail squeaks. One stretches out to fit a particularly long horizon while the other hitches up its shoulders. Give them a squeeze and the seascape gets the first word.",
+  ],
+  Recycle: [
+    "An old bottle collector walks the same three corners every night. He hums in thirds and has never once dropped a jar on the turn.",
+    "Watch the top corner. The point takes a little step ahead and dips its hat, then the next one does the same. The loose ends always arrive just after the turn.",
+  ],
+  Repeat: [
+    "The night porter tells the same joke at every shift change. Nobody laughs anymore, so he delivers it twice in case they missed it.",
+    "He sends the first delivery speeding along the top rail. The bottom one fires straight back with exactly the same inflection. He keeps his elbows out in case of applause.",
+  ],
+  Replace: [
+    "A dotted ghost of a box waits by the window for its successor. It practises graceful exits and keeps a farewell speech ready.",
+    "The little arrow pours the new arrival into place. All four corners start waving goodbye in succession. When the solid box jumps up to wave back, the ghost forgets to leave.",
+  ],
+  Rewind: [
+    "Twin sisters who always walk backwards out of rooms. They once reversed a whole parade to find a lost glove and found it.",
+    "The one in front flinches at the door. Her sister gives her a push in the back and off they go, elbows tucked in, looking for the next thing somebody lost.",
+  ],
+  Road: [
+    "A long-haul driver turned clerk who still counts dashes to stay awake. She keeps a thermos and waves at every passing envelope.",
+    "She steers with one hand. The nearest stripe slips sideways under her thumb and the verges roll from side to side. Let her go and she counts off a fresh stretch of road.",
+  ],
+  Rose: [
+    "The florist's daughter saved one bloom from a returned bouquet. She turns its face toward whoever enters and hides its single leaf when embarrassed.",
+    "The stem bends to offer you the good side. As the outer petal opens, the leaf peeps out from behind it. A squeeze makes her wrap the flower up all over again.",
+  ],
+  Router: [
+    "A lighthouse keeper's nephew who mans a little box on the shelf. He blinks two lamps in code for ships that never write back.",
+    "He tips the mast and sends a ripple out over the shelves. While it travels, one lamp gives a short blink, then its neighbour. He leans closer to listen for a reply.",
+  ],
+  Section: [
+    "A retired contortionist files the legal paperwork. She ties herself in the same double knot each evening to prove her spine still remembers.",
+    "She starts with the top hook. One shoulder slides round the other and the ends curl up like toes. Squeeze the knot tight and she can still spring out of it in an instant.",
+  ],
+  Shirt: [
+    "Freshly pressed for an interview that was postponed eleven years ago. He still shrugs his sleeves straight whenever a door opens, just in case.",
+    "He gets one shoulder presentable and the other one slips. By the time the collar sits right again the hem has swung clear round to the other side.",
+  ],
+  Sigma: [
+    "The bookkeeper adds up every crumb left on the break table. She folds like an accordion when the total comes out even.",
+    "The point of her pencil pokes through the middle of the sum. In come the two ruled edges of the book, ready to clap shut on the answer.",
+  ],
+  Signal: [
+    "Five siblings in a choir stand by height. The smallest only ever hums one dot and the tallest holds the last note too long.",
+    "The dot swells for the opening hum. Every singer steps up in turn, shoes and all. Four are already trembling for breath while the fifth is still enjoying the view.",
+  ],
+  Siren: [
+    "An excitable night watchman who once raised the alarm over a moth. He has apologised to nobody and keeps his lamp polished for next time.",
+    "A glint on the glass sets him rocking on his stand. The glint races round the rim again and again, with the little wire inside stretching to catch it.",
+  ],
+  Space: [
+    "A hammock strung between two words. It was told long ago to hold a gap open and takes pride in sagging exactly enough.",
+    "The left knot goes up to take the strain. Then the right one has a go. Between them the belly swings low enough for a comma to have a nap.",
+  ],
+  Subscript: [
+    "A shy footnote who lives under the stairs. The small two crouches below the crossed beams and whispers corrections nobody asked for.",
+    "A footstep overhead sends the two down another stair. It bobs up to put the record straight, checks the angle of the beams and thinks better of it.",
+  ],
+  Summary: [
+    "The minutes taker who boils every meeting down to one arrow. She crosses off long sentences with relish and points at the door.",
+    "First she trims the opening remarks. By the time she reaches any other business the margin itself is disappearing round the bend. That leaves just enough paper for a very pointed goodbye.",
+  ],
+  Sunset: [
+    "A weary lamplighter sinks behind the windowsill at closing time. He pulls his own blind down by its cord and yawns in four directions.",
+    "Each tug costs him a little more height. The rays go limp one after another, but a noise outside brings all four to attention and up he comes for one last look.",
+  ],
+  Superscript: [
+    "An ambitious intern who sits on the top shelf to feel important. The little two keeps climbing even though the ceiling is right there.",
+    "One more rung, one small wobble, then a look down to see who's watching. The cross stretches up after the two like a ladder someone forgot to tie down.",
+  ],
+  Turntable: [
+    "The janitor plays one scratched waltz after midnight. He lowers the arm with two fingers and dances with the mop until the side ends.",
+    "Round goes the little spindle, just off centre. The arm catches on the same beat every time and the whole cabinet takes a step to help it along.",
+  ],
+  Tv: [
+    "An old set with rabbit ears that only receives weather from another decade. It wiggles each ear separately, hoping for one clear cartoon.",
+    "The left ear has a promising spot picked out. The right has other ideas. For a second the picture shrinks to a bright little band and both ears stand straight up to see.",
+  ],
+  Usb: [
+    "A three-pronged fork who thinks it is a trident. It guards the drawer of cables and salutes with a different tine each night.",
+    "Even the handle knows the drill. One end stays planted in the drawer lining while the shaft bends to let each little sentry have a turn at the front.",
+  ],
+  Vegan: [
+    "A garden sprout sneaked indoors inside a lunch box. It leans toward the desk lamp all night and unfolds its one proud leaf for visitors.",
+    "It has worked out how to rock the whole rim of its little pot. That gets the leaf a good inch closer to the bulb, even on the lowest shelf.",
+  ],
+  Vibrate: [
+    "A nervous pager who drank the whole coffee pot. It rattles on the desk before every delivery and pretends that was a stretch.",
+    "First one elbow sticks out, then the other. Pin them both down and the whole case starts winding up for the most tremendous stretch of the morning.",
+  ],
+  Wallpaper: [
+    "A landscape painter who never left the office paints the same hill on a screen. Each night she moves the moon a little.",
+    "She props the picture up on its stand and tilts it to check the light. The hill has begun to follow the moon of its own accord. She keeps that part in.",
+  ],
+  Webhook: [
+    "Three trapeze artists hang from one another by the ankles. The lowest one snatches passing notes and swings them up the chain without looking.",
+    "There's a little curl at the end of each swing where a slip of paper can ride quite safely. The last artist signs for all three.",
+  ],
+  Whistle: [
+    "The old football referee keeps order in the mail queue. He puffs his round cheek before every call and the little pea still rattles.",
+    "The sound starts well before he blows. You can see the slot ticking back and forth while he fills his cheek, waiting for one more toe to cross the line.",
+  ],
+  CornerUpRight: [
+    "A courier who learned the building by one turn only. She hugs the same corner every round and leans into it like a cyclist.",
+    "Her front wheel is already down the corridor while the back one is still taking the bend. Give her a clear run and the tail swings wide on the polished floor.",
+  ],
+  ArmenianDram: [
+    "A mountain shepherd's crook hung with two washing lines. He counts coins the way he counted sheep and dozes off at eleven.",
+    "The curl of his staff drops a little lower with every nod. A tug on one washing line sets the other sliding, and for a moment he is wide awake again.",
+  ],
+  ArrowBigDown: [
+    "A heavy plumb weight who takes gravity personally. He was dropped once from the mezzanine and has recommended the experience to everybody since.",
+    "He hangs by the very top of his shaft, stretching for the floor. Even when the point has landed, the broad shoulders keep bouncing with the pleasure of it.",
+  ],
+  ArrowBigDownDash: [
+    "A parachutist who leaves his hat on the plane every jump. He looks up at it the whole way down, a little wistfully.",
+    "The little brim tips goodbye. He sways under it, chin trembling in the wind. For one glorious instant on landing he springs up just as the hat comes sailing down.",
+  ],
+  ArrowBigLeft: [
+    "A stubborn usher who sends everyone back the way they came. She puts her whole shoulder into it and never checks the tickets.",
+    "The first shove usually does it. She lets the tail catch up, plants her shoulder a little lower and gives the empty corridor a second, much firmer shove.",
+  ],
+  ArrowBigRight: [
+    "A proud doorman who has shown guests onward for thirty winters. His chest swells before each gesture and his coat tails follow late.",
+    "There's a deep breath to get the brass buttons lined up. Out come the shoulders, forward goes the proud point and a moment later the back of his coat clears the door.",
+  ],
+  ArrowDownFromLine: [
+    "A springboard diver waits on the ceiling rail. She bounces it twice for luck and enters the water with barely a splash.",
+    "The board bows as she tests it. On the second bounce she folds herself up small, then opens both arms on the way down. The board goes on jumping without her.",
+  ],
+  ArrowDownNarrowWide: [
+    "A stair builder who starts every flight with the smallest step. He walks down them each night to check the creak in the third.",
+    "His toe goes out to try the top tread. Then it's one quick step, another quick step and all his weight on the long board. He'll fix that one tomorrow.",
+  ],
+  ArrowDownToDot: [
+    "A woodpecker turned stamp clerk aims for one full stop all night. He has hit it every time and still squints before each peck.",
+    "The beak narrows over the ink. Two quick taps, a little look sideways, then one for the ledger. Nobody has ever seen that full stop sit still for the stamp.",
+  ],
+  ArrowDownWideNarrow: [
+    "An icicle maker who drips the long thoughts first. By the bottom she has almost nothing left to say and likes it that way.",
+    "A shiver runs out to the end of the longest icicle. Watch the next two dwindle as she slips down beside them. The last word is barely a bead.",
+  ],
+  ArrowRightToLine: [
+    "A sleepwalker who always ends up nose against the east wall. He pats it politely, apologises and tries again a minute later.",
+    "He can make the whole journey in his sleep. His nose goes first, the shaft ambles up behind it and the wall gives a little shake that almost wakes him.",
+  ],
+  ArrowUpNarrowWide: [
+    "A kite seller sorts his tails from shortest to longest. He launches the littlest one first because it has the most to prove.",
+    "He gives the string a tug and lets the short tail take the air. By the time the rest have caught the breeze the longest one is flapping fit to tear loose.",
+  ],
+  ArrowUpToLine: [
+    "A balloon that slipped its string and met the ceiling. It bumps along the plaster all night looking for the skylight it remembers.",
+    "It drifts from one side to the other, trying the ceiling in two different places. Each knock flattens its top a little and sends a ripple along the plaster.",
+  ],
 };
