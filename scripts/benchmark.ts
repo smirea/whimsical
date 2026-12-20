@@ -45,6 +45,8 @@ const pitch = 60;
 const size = 28;
 const inset = (pitch - size) / 2;
 const gallery = document.body;
+const spacer = document.createElement("div");
+gallery.append(spacer);
 const controls: HTMLButtonElement[] = [];
 const cleanup: (() => void)[] = [];
 const states: Readonly<Pose>[] = [];
@@ -62,7 +64,10 @@ for (let i = 0; i < visible + offscreen; i++) {
   gallery.append(button);
   controls.push(button);
   const rect = { left: i % columns * pitch + inset, top: Math.floor(i / columns) * pitch + inset, width: size, height: size } as DOMRect;
-  node.getBoundingClientRect = () => { reads++; return rect; };
+  node.getBoundingClientRect = () => {
+    reads++;
+    return spacer.hidden ? { ...rect, top: rect.top - pitch } : rect;
+  };
   button.getBoundingClientRect = () => rect;
   entries.push({ target: node, isIntersecting: i < visible, boundingClientRect: rect });
   if (i >= visible) {
@@ -134,6 +139,20 @@ assert.equal(hiddenPaints, 0, "Offscreen drawings must not repaint");
 assert(paints < frames.length * visible / 2, "Only nearby or settling icons should repaint");
 frames.sort((a,b) => a - b);
 const perFrame = paints / frames.length;
+// Hiding a row can move still-visible controls under a parked pointer
+// without changing any of their sizes or intersection states.
+input("pointermove", 30, 30);
+for (let i = 0; i < 30; i++) advance();
+assert.equal(states[0].over, 1);
+hit = controls[columns];
+spacer.hidden = true;
+await Promise.resolve();
+for (let i = 0; i < 30; i++) advance();
+assert.equal(states[0].over, 0);
+assert.equal(states[columns].over, 1);
+assert.equal(states[columns + 1].near, proximity(pitch, size));
+spacer.hidden = false;
+await Promise.resolve();
 input("pointerout", 30, 30);
 settle();
 assert(states.every(state => state.t === 0 && state.near === 0));

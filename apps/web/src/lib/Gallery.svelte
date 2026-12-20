@@ -53,7 +53,10 @@
     const term = normalize(filter);
     return !term ? names : names.filter(name => terms.get(name)!.includes(term));
   });
-  const tabStop = $derived(filtered.includes(focused) ? focused : filtered[0]);
+  // Keep the drawings mounted. Clearing a search should only reveal the hidden
+  // buttons, without rebuilding the whole catalog and registering every SVG.
+  const matches = $derived(new Set(filtered));
+  const tabStop = $derived(matches.has(focused) ? focused : filtered[0]);
 
   onMount(() => {
     const screen = matchMedia("(max-width: 860px)");
@@ -138,14 +141,17 @@
       input.focus();
     }
   }
-  function move(e: KeyboardEvent, index: number) {
+  function focusCell(name: Name) {
+    (field.children[names.indexOf(name)] as HTMLButtonElement)?.focus();
+  }
+  function move(e: KeyboardEvent, name: Name) {
     if (!["ArrowLeft","ArrowRight","ArrowUp","ArrowDown","Home","End"].includes(e.key)) return;
     e.preventDefault();
     const columns = getComputedStyle(field).gridTemplateColumns.split(" ").length;
     const jump = e.key === "ArrowUp" ? -columns : e.key === "ArrowDown" ? columns : e.key === "ArrowRight" ? 1 : -1;
     const next = e.key === "Home" ? 0 : e.key === "End" ? filtered.length - 1 :
-      Math.max(0, Math.min(filtered.length - 1, index + jump));
-    (field.children[next] as HTMLButtonElement)?.focus();
+      Math.max(0, Math.min(filtered.length - 1, filtered.indexOf(name) + jump));
+    focusCell(filtered[next]);
   }
   function showRing(e: PointerEvent) {
     if (!ring || e.pointerType === "touch") return;
@@ -192,13 +198,13 @@
       <Controls bind:options {systemReduced} {measure} name={current}/>
       <div class="catalog">
         <div class="catalog-header">
-          <b>{pointing ?? (filter ? filtered.length + " of " + names.length : "All " + names.length) + " icons"}</b>
+          <b>{pointing && matches.has(pointing) ? pointing : (filter ? filtered.length + " of " + names.length : "All " + names.length) + " icons"}</b>
           <div class="search">
             <input type="text" aria-label="Filter icons" placeholder="Filter icons" bind:value={filter} bind:this={input}
               onkeydown={e => {
                 if (e.key === "Escape") { filter = ""; input.blur(); }
                 if (e.key === "Enter" && filtered.length) choose(filtered[0]);
-                if (e.key === "ArrowDown") { e.preventDefault(); (field.children[0] as HTMLButtonElement)?.focus(); }
+                if (e.key === "ArrowDown" && filtered.length) { e.preventDefault(); focusCell(filtered[0]); }
               }}/>
             {#if filter}
               <button type="button" aria-label="Clear filter" class="tool" onclick={() => { filter=""; input.focus(); }}><X size={15}/></button>
@@ -209,16 +215,16 @@
           style:--tile={Math.max(51, options.size * 1.42 + 10) + "px"}
           style:--glyph-size={options.size + "px"} style:--glyph-stroke={options.stroke}
           onpointermove={showRing} onpointerleave={() => { if (ring) ring.style.visibility = "hidden"; }}>
-          {#each filtered as name, index (name)}
+          {#each names as name (name)}
             {@const Glyph = icons[name]}
-            <button type="button" class="cell" class:chosen={!compact && name === current}
+            <button type="button" class="cell" hidden={!matches.has(name)} class:chosen={!compact && name === current}
               tabindex={name === tabStop ? 0 : -1}
               aria-label={name} aria-current={!compact && name === current ? "true" : undefined}
               onpointerenter={e => { if (e.pointerType !== "touch") pointing = name; }}
               onpointerleave={() => pointing = undefined}
               onfocus={e => { focused = name; if (e.currentTarget.matches(":focus-visible")) pointing = name; }}
               onblur={() => pointing = undefined}
-              onkeydown={e => move(e, index)} onclick={e => choose(name, e.currentTarget)}>
+              onkeydown={e => move(e, name)} onclick={e => choose(name, e.currentTarget)}>
               <Glyph/>
               {#if measuring === name}
                 <span class="radius sample" aria-hidden="true" style:width={(options.size + options.reach) * 2 + "px"}

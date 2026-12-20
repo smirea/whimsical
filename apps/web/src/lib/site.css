@@ -86,14 +86,15 @@ svg[data-icon] { overflow:visible; }
 .prompt { color:var(--faint); }
 .short { display:none; }
 main { display:grid; grid-template-columns:minmax(0, 1.49fr) minmax(345px,1fr); gap: clamp(46px,6.25vw,94px); margin: clamp(40px,6vh,96px) 0 60px; align-items:start; }
-.desktop { position:sticky; top:28px; min-width:0; }
+/* Keep long stories reachable before the end of the catalog. Leave room for focus outlines. */
+.desktop { position:sticky; top:22px; min-width:0; max-height:calc(100dvh - 44px); overflow-y:auto; margin:-6px; padding:6px; }
 .intro h1 { margin:0; font-size:clamp(40px,4.6vw,64px); letter-spacing:-.069em; font-weight:590; line-height:1.06; text-wrap:balance; }
 .intro h1 span { position:relative; display:inline-block; }
 .intro h1 svg { width:106%; position:absolute; left:1%; bottom:-14%; color:var(--blue); overflow:visible; }
 .intro p { margin:21px 0 0; line-height:1.52; font-size:clamp(15px,1.4vw,18px); color:var(--muted); letter-spacing:-.018em; }
 .catalog { margin:17px 0 0; }
 .catalog-header { justify-content:space-between; margin-bottom:13px; min-height: 32px; }
-.catalog-header b { font-weight:610; font-size:14px; letter-spacing:-.015em; }
+.catalog-header b { font-weight:610; font-size:14px; letter-spacing:-.015em; overflow:hidden; text-overflow:ellipsis; white-space:nowrap; }
 .search { border-radius:8px; gap:7px; color:var(--muted); font-size:13px; min-height:30px; }
 .search input { color:inherit; text-align:right; font-size:inherit; width:113px; border:0; background:none; border-radius:5px; padding:3px; }
 .search input::placeholder { color:var(--faint); }
@@ -104,6 +105,7 @@ main { display:grid; grid-template-columns:minmax(0, 1.49fr) minmax(345px,1fr); 
 .field { display:grid; grid-template-columns: repeat(auto-fill,minmax(max(10%,var(--tile)),1fr)); align-items:center; margin:0 -7px; }
 /* Scrubbing either control updates the field once, even with the full catalog mounted. */
 .cell > svg { width:var(--glyph-size); height:var(--glyph-size); stroke-width:var(--glyph-stroke); }
+.cell[hidden] { display:none; }
 .cell { display:grid; place-items:center; position:relative; min-height:44px; width:100%; aspect-ratio: 1.095; border-radius: 14px;
   color:var(--ink); transition:color .14s; isolation:isolate; }
 .cell::before { position:absolute; inset:4px 6px; z-index:-1; content:""; border-radius:14px; background:transparent; transition:background .14s,scale .16s; }

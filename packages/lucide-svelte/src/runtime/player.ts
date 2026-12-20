@@ -566,8 +566,11 @@ function createPlayer() {
     for (const { type, target, attributeName } of records) {
       // The Pages separator exposes its width on every drag, double-click
       // and arrow key. Track that instead of observing all inline styles.
-      if (type !== "attributes" || attributeName === "aria-valuenow") {
+      if (type !== "attributes" || attributeName === "aria-valuenow" || attributeName === "hidden") {
         layout = true;
+        // Filtering can change the hit under a parked pointer. Sample once
+        // for the whole batch, even when no icons entered or left the viewport.
+        if (attributeName === "hidden" && pointer && !dirty) update();
         continue;
       }
       if (!(target instanceof Element) || attributeName === "inert" || attributeName === "open" || target.localName === "fieldset") {
@@ -587,7 +590,7 @@ function createPlayer() {
   });
   switches.observe(document, {
     subtree: true, childList: true, characterData: true,
-    attributeFilter: ["aria-expanded", "aria-pressed", "aria-checked", "aria-selected", "aria-busy", "aria-disabled", "aria-valuenow", "disabled", "inert", "open", "data-icon-active", "data-icon-busy"],
+    attributeFilter: ["aria-expanded", "aria-pressed", "aria-checked", "aria-selected", "aria-busy", "aria-disabled", "aria-valuenow", "hidden", "disabled", "inert", "open", "data-icon-active", "data-icon-busy"],
   });
 
   function start(actor: Actor, handoff?: Pose) {
