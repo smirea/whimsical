@@ -1351,4 +1351,84 @@ export const cast: Record<Name, string[]> = {
     "UserLock is the night clerk who carries the strongbox home each evening under one arm. The box has only ever held the stamp money and a spare pair of spectacles.",
     "That is not the point. A shoulder comes round to cover it. The lock gets a small sideways jiggle to be sure. Then a look back over the other shoulder, in case anyone saw.",
   ],
+  AppWindow: [
+    "AppWindow is the hatch over the counter, the one that goes up at six sharp with a rattle everybody in the street can hear. It has opened on time every day but one.",
+    "It gets nervous beforehand. The two little catches on the rail drum like fingers, one then the other. The rail gives a small bounce. Then the whole frame lifts at the top, as if taking a breath before the queue.",
+  ],
+  LinkHorizontalBroken: [
+    "There was a bar through the middle once, and a pen on a chain at the end of it. LinkHorizontalBroken does not talk about where either of them went.",
+    "The two halves stretch their open ends toward each other across the gap and stop just short. One of them turns a little away, as if it had only been yawning. The other droops, and waits to be asked again.",
+  ],
+  ShieldQuestionMark: [
+    "ShieldQuestionMark is the porter's old dog, who knows forty people by their boots and regards the forty first as a matter for inquiry. It has never bitten anyone. It has never needed to.",
+    "It tips to one side to consider you. The hook cranes forward for a better look and the dot hangs back. Meanwhile the point at the bottom taps the floor, slowly, counting.",
+  ],
+  Pen: [
+    "Pen signed for the first registered parcel the office ever took and has considered itself the senior instrument ever since. It does not scribble. It commits.",
+    "The nib comes down and the whole barrel bows with the pressure, springy as a diving board. It draws one small hook to the left and back, with the top end swinging the other way, the way a tall thing must.",
+  ],
+  Badge: [
+    "Badge is the brass seal from the bottom drawer, cut with scallops all round and nothing in the middle. The engraver was paid and never came back to finish it.",
+    "It practises being pressed into wax all the same. Down it goes, spreading wide and low, the side scallops squeezing out. Then it peels up from the top, slowly, to see what mark it left.",
+  ],
+  Briefcase: [
+    "Briefcase belongs to the district inspector, who visits twice a year and is feared in four villages. It has never held anything more alarming than lunch and a timetable.",
+    "It has the walk, though. The handle stays level and the case swings beneath it, bottom edge trailing, at exactly the pace of a man who wants you to wonder what he is carrying.",
+  ],
+  Brush: [
+    "Brush paints the numbers on the pigeonholes, and the small red dot that means a hole is full. It has never done a wall and would not care to.",
+    "It works from the wrist. The handle lifts, the tip comes down twice in quick succession, and the round drop at the end wobbles after each touch. The little collar halfway up gives a twitch, which is the nearest it gets to showing off.",
+  ],
+  Volume: [
+    "Volume is the speaking tube to the sorting loft. After the night it woke the postmaster's baby it was asked to keep things down, and it has tried very hard.",
+    "It leans in close and narrows its mouth to let out the smallest word it can. The box at the back puffs with the effort. Then comes one tiny cough it could not help, and a guilty lean away.",
+  ],
+  FileBraces: [
+    "FileBraces packs the fragile parcels. Straw first, then the thing, then more straw, and its two arms round the lot until the string is tied.",
+    "With nothing to pack it hugs the air. The ends of both braces curl in toward each other, the little elbows poke out at the sides, and the page tucks its corner down to keep the draught off.",
+  ],
+  ListPlus: [
+    "ListPlus runs the bench outside the money order window, which seats three and has seated seven. It knows there is always a gap if people are asked firmly enough.",
+    "The middle line pulls its elbow in. The top and bottom shift apart. Then the plus comes sidling in toward the space, upright first, pleased to be let through.",
+  ],
+  MailOpen: [
+    "The letter inside was a recipe for plum cake. On a slow night the whole office read it over one another's shoulders, and MailOpen has not managed to close since.",
+    "It keeps its flap up like a tent and airs the page. Lean in and the peak tips your way while the fold sinks to show you where the good part starts.",
+  ],
+  SlidersVertical: [
+    "The piano tuner left his apprentice at the office one winter and never quite collected them. Three knobs on three wires, each convinced the other two are a hair flat.",
+    "Stand close and the middle one moves first, hunting for the note. The others slide to answer it. For one breath they all agree, and then somebody has to check.",
+  ],
+  SquareMenu: [
+    "Under the counter stands a cabinet with three shallow drawers for stamps, string and sealing wax. SquareMenu was the cabinet's label for thirty years and learned the order by heart.",
+    "It cannot resist showing off. The top drawer slides out first, then the next, each tucked back with a hip as the one below starts to open.",
+  ],
+  TextSearch: [
+    "The proofreader's glass went missing in 1962 and turned up in the ledger room, still reading. It has been through every line of the tariff book twice and found one comma out of place.",
+    "It is looking for the second. The glass slides along under the long line, the handle trailing like a heel, and the short lines stretch up to be checked.",
+  ],
+  UserRoundX: [
+    "Somebody has to cross names off the tea rota when people move away. That job fell to the kindest clerk in the building, who still writes each one a card.",
+    "Watch the two strokes. One goes down, a pause, then the other. The figure beside them leans off a little and lifts a shoulder, already half out of the doorway and waving.",
+  ],
+  Activity: [
+    "The office kettle has a loose lid, and one line on the recorder paper learned its rhythm from that lid. A rise for the rattle, a deep drop for the hiss.",
+    "It keeps time for the whole night shift. Come near and the tall spike reaches higher to show you it is awake, then the dip takes its turn while the flat ends twitch.",
+  ],
+  Book: [
+    "Someone pressed a violet in the rule book at page ninety and forgot it. The book has opened there ever since, to the paragraph about parcels tied with string.",
+    "It tries to look like any closed book. Then the cover lifts a crack at the far edge, the page band below slips down as the leaves fan, and you catch a faint purple smell.",
+  ],
+  Flower: [
+    "It grows in a chipped teacup on the sill above the sorting table. There is no daylight on the night shift, so it turns to whichever desk lamp was lit last.",
+    "You count as a lamp. The petals open toward you one after another, the little ticks around the eye lengthen as if to drink, and the eye itself nods you a good evening.",
+  ],
+  Focus: [
+    "The photographer's assistant had one job, which was to say when the picture was sharp. They were short sighted and too proud to mention it.",
+    "So there is a lot of squinting. Two corners pinch in, then the other two, and the ring in the middle tightens to a bead. Then doubt arrives and everything drifts wide again to have another go.",
+  ],
+  Key: [
+    "It hangs on the third nail by the back door with a paper tag gone blank. Nobody recalls the cupboard it belongs to.",
+    "Key practises anyway, in case the lock turns up. The shaft eases forward, the teeth fold flat and come out the other side as if something gave, and the ring at the top rocks with the small satisfaction of it.",
+  ],
 };
