@@ -4151,4 +4151,84 @@ export const cast: Record<Name, string[]> = {
     "Tamsin drives tent pegs for the travelling post office each spring. She cannot see a nail standing proud without wanting to finish the job.",
     "She sights along the head and gives it two brisk taps. Then she stands back for the third. The last blow makes even the floorboards jump, which she considers a good sign.",
   ],
+  SquareLetterV: [
+    "Verity keeps a rescued jackdaw chick in her apron pocket. It gapes hugely at every rustle of paper, sure that supper has arrived.",
+    "Verity has taken to opening letters very slowly. The little V spreads as far as her pocket will allow, snaps to a beak and swallows a quite imaginary worm.",
+  ],
+  SquareLetterY: [
+    "Yates works the points where the mail trolley rails divide. He throws his lever left and then right all night, purely for the clunk.",
+    "Watch the bottom of the Y. That's the handle. The rest of the junction gives a little at each stop, and by dawn even the signal box is rocking.",
+  ],
+  SquarePaddingBottom: [
+    "A footstool was built for the shortest telegraphist at the long counter. She drums it with both heels whenever the wires go quiet.",
+    "The first knock asks if anyone is there. The second gives her initials. While she waits for an answer, her heels come up again and the boards go on bobbing.",
+  ],
+  SquarePaddingHorizontal: [
+    "Twin doormen in matching braid have never once bowed together. Whenever one dips, the other rises on his toes to see who came in.",
+    "George on the left begins the welcome. His brother on the right promptly goes up an inch. They have worked here so long that the doorposts know the steps too.",
+  ],
+  SquarePaddingLeft: [
+    "The bolt on the stamp cupboard is shot by a clerk who checks it three times nightly. Twice briskly and then once very slowly.",
+    "The first two checks make the cupboard door chatter in its hinges. For the last one he runs the bolt its whole length with the tip of a single finger.",
+  ],
+  SquarePaddingRight: [
+    "The margin bell of the old typewriter rings when the carriage creeps close. A whole line of anticipation ends in one bright ding.",
+    "The bar edges up to the right margin one letter at a time. Just when there can't be room for another, the whole side of the machine rings like a tuning fork.",
+  ],
+  SquarePaddingTop: [
+    "The joiner left his spirit level lying on the lintel. Its bubble has never sat dead centre, though it keeps trying on windless nights.",
+    "The high end goes down a shade too far. Up comes the other end. Now the lintel is trying to help, which is quite the worst thing it could do.",
+  ],
+  SquarePaddingVertical: [
+    "Two halves of the letter press have longed for years to kiss. The pressman always keeps one sheet between them, and they clap regardless.",
+    "The upper plate leans down to listen. The lower one springs up with terrific news, and the whole press gives a start. The sheet comes out quite beautifully flat.",
+  ],
+  TabletSmartphone: [
+    "The big ledger's small nephew stands in front, copying whatever uncle does half a beat late. He is hoping for long trousers by spring.",
+    "Uncle bends to check the measure. Up goes the little phone on tiptoe, up another fraction when nobody is looking, and out goes its tiny button in a wink.",
+  ],
+  TextAlignJustifyCenter: [
+    "Two long benches and a milking stool are stacked for sweeping. The cleaner sets the stool dead centre, measuring twice with her broom handle.",
+    "She pushes the stool just past the mark and steps back to look. Both benches shift the other way. By the time she comes back with the broom the measurements are quite different.",
+  ],
+  TextAlignJustifyEnd: [
+    "The last carriage of the night mail always couples on at the far end. It arrives with a bump that shakes every sleeper awake.",
+    "There’s a good stretch of empty track behind that short carriage. It backs up to get a run at the buffers. First one sleeping car jumps, then the other, all the way up the train.",
+  ],
+  TextAlignJustifyStart: [
+    "A typist runs out of things to say a third of the way along her final line. She taps the margin and waits for inspiration.",
+    "Sometimes a whole word arrives on the strength of that tap. A second gets as far as the first letter. She winds the carriage back, leaving the two finished lines hanging patiently overhead.",
+  ],
+  UserRoundArrowLeft: [
+    "The junior clerk forgets his umbrella nightly and comes back for it. He bows a little each time he steps in again, redder than before.",
+    "He knows the way out perfectly well. His arm points it out, his head follows and his coat takes a moment to catch up. The quicker the exit, the deeper the apology.",
+  ],
+  UserRoundQuestionMark: [
+    "The new girl cannot find the stationery cupboard and is far too proud to ask. She scratches one ear and drifts hopefully toward doors.",
+    "One curl has worked loose in the search. It bobs over a solitary dot as she leans to listen. Every time the curl changes its mind her shoulder gives a little shrug.",
+  ],
+  UserRoundShield: [
+    "The mail guard rode beside the coachman through thirty winters. He still lifts his tin tea tray before his chest whenever the street door bangs.",
+    "He knows by ear which hinge needs oiling. Up goes the tray at the first squeak, his chin tucked in behind the rim. Once the china stops rattling he dares a look over the top.",
+  ],
+  Volume1: [
+    "A music box knows only the quiet verse. The landlady wound it down for the baby upstairs and it has hummed under its breath since.",
+    "A single breath has to last the whole tune. The little curve floats a way out from the mouth of the box. The mouth widens to let the very last bit through.",
+  ],
+  Ad: [
+    "Two letters share a sandwich board outside the pie shop. The round one elbows forward whenever a customer slows, and the tall one tiptoes.",
+    "The board hangs from a single nail. Every time D sticks out a round elbow it swings one way. A goes up on tiptoe to see past and the whole shop sign swings back.",
+  ],
+  Ampersand: [
+    "A ribbon tied by the florist's left hand, which never learned bows properly. One loop loosens every hour and she knots it again, humming.",
+    "Her thumb holds the crossing while the short bar slips sideways. Out comes a length of ribbon below it. One smart pull on the long end puts the small top loop back in order.",
+  ],
+  Ampersands: [
+    "Twin sisters knit one scarf from both ends and finish each other's rows. The left one always drops a stitch and the right sighs.",
+    "A dropped stitch makes quite a journey. It pulls the left bow down by the toe, travels across the gap and sets the other bow nodding. Two quick tugs and the row is even again.",
+  ],
+  Baseline: [
+    "The surveyor's tripod stands on a chalk line he snapped himself. He cannot cross a floor without kneeling to check whether it is flat.",
+    "He plucks the line from the middle and watches the tremor run out to the ends. Then he plants one foot, adjusts the other and waits for the little bar between them to lie level.",
+  ],
 };
