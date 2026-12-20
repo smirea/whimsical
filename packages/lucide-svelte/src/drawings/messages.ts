@@ -64,7 +64,8 @@ export const Pencil: Drawing = root => {
     const ex = 1.6 + dx + 1.7 * rub + 1.8 * hold;
     const ey = 20.2 + (.3 + .7 * sign) * dy + .8 * hold - 3.75 * lift;
     const a = spin * Math.PI / 180, b = toward * Math.PI / 180;
-    const mx = mix(nx + half * Math.cos(a), ex - half * Math.cos(b), flip);
+    // Pull back over the signature while the shaft turns broadside.
+    const mx = mix(nx + half * Math.cos(a), ex - half * Math.cos(b), flip) - 2.9 * airborne * sign;
     const my = mix(ny + half * Math.sin(a), ey - half * Math.sin(b), flip);
     const turn = mix(spin, toward, flip);
     const c = turn * Math.PI / 180;

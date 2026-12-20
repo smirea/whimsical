@@ -74,4 +74,6 @@ Look at the full hover cycle after eight seconds and the quietest 600 ms at 100 
 
 The last strip shows the first 67 ms of release after a tap, a short press and a full hold. Look for a hidden hover gesture briefly resurfacing between pressure and release. A held Bell once flashed an extra sound arc before its clapper struck. Also check a consuming application with a packed archive.
 
+At peak click zoom, check a 16 px drawing inside a 24 px button. The audit measures how much ink escapes in eight directions. MapPin once stretched up to look at the pointer and then stretched again as it jumped. Let the jump take over from the reach, or let another part recoil, so the defining gesture stays in view.
+
 Include a changeset for published changes. Additions normally get a minor release and corrections a patch. Confirm any major bump with the maintainer first. Update the supported count in the two READMEs when the inventory grows. [CI](.github/CI.md) publishes only reviewed exports after the checks pass.

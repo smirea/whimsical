@@ -228,7 +228,7 @@ export const TableTennis: Drawing = root => {
     const wrist = wave(t, 1.6, .17) * rally;
     pose(root, { x: .67 * x, y: .67 * y, turn: 5 * x - 4 * y });
     const size = 1 - .134 * flight - .08 * hold;
-    const step = -2.36 * flight - 1.25 * hold + .56 * swat;
+    const step = -2.36 * flight - 1.25 * hold + .56 * swat - 1.15 * ping;
     const swing = 13 * wrist - 14 * hold + 16 * swat - 6 * spin;
     pose(bat, { x: step, y: step, turn: swing, sx: size });
     // The ball hides the far edge at rest. Uncurl that edge as the ball lifts off.

@@ -67,13 +67,13 @@ export const RotateCcw: Drawing = root => {
     draw({
       turn: play * now - 8 * grab + 15 * cross * look - 14 * hold + haul,
       dx: .5 * x * look, dy: .5 * y * look,
-      sx: 1 - .13 * hold - .045 * dig + .06 * whip, sy: 1 - .13 * hold - .045 * dig + .06 * whip, cy: 12,
+      sx: 1 - .13 * hold - .045 * dig + .02 * whip, sy: 1 - .13 * hold - .045 * dig + .02 * whip, cy: 12,
       tail: 180 + stretch - 10 * near * look + 7 * hold + 5 * whip - 15 * swing + 7 * settle + 4 * count,
       curl: 2.4 * hold + .8 * dig,
       pinch: -7 * near * look - 6 * toward * look + 15 * dig - 15 * slip + 11 * grab + 16 * hold - 22 * whip + 6 * settle + 10 * strain,
       tilt: 8 * cross * look - 9 * count + 6 * strain,
-      length: 5 + .6 * near * look - .8 * hold + .9 * whip + .7 * count,
-      reach: 1.2 * toward * look + .6 * near * look - .6 * hold + .8 * whip,
+      length: 5 + .6 * near * look - .8 * hold + .15 * whip + .7 * count,
+      reach: 1.2 * toward * look + .6 * near * look - .6 * hold,
     });
   };
 };
@@ -111,8 +111,8 @@ export const RotateCw: Drawing = root => {
       curl: .7 * hold,
       pinch: -6 * near * look - 7 * toward * look - 15 * lead + 12 * brake + 15 * hold - 24 * open + 8 * wobble,
       tilt: 7 * cross * look + 5 * shake,
-      length: 5 + .5 * near * look + .6 * lead - .5 * hold + .8 * open,
-      reach: 1.2 * toward * look + .5 * near * look + .7 * lead - .3 * hold + .7 * open,
+      length: 5 + .5 * near * look + .6 * lead - .5 * hold + .1 * open,
+      reach: 1.2 * toward * look + .5 * near * look + .7 * lead - .3 * hold,
     });
   };
 };

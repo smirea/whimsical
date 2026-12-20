@@ -309,7 +309,10 @@ export const Gift: Drawing = root => {
     const crooked = go * (pulse(click, .3, .5, .8) - .35 * pulse(click, .72, .86, 1));
     const thud = go * pulse(click, .38, .5, .66);
 
-    const gx = x * look, gy = y * look;
+    // When the lid cocks open the bow follows its hinge. Reaching
+    // for the pointer too would push it past the top of a small button.
+    const glance = look * (1 - .85 * cock);
+    const gx = x * glance, gy = y * glance;
     // The lid hinges on whichever corner the combined tilt rolls toward, so
     // exactly one corner lifts on either side and the other never sinks in.
     const lidTurn = -8 * gx - 9 * cock - 4 * creak + 8 * crooked;
@@ -326,7 +329,7 @@ export const Gift: Drawing = root => {
     set(body, { d: `M${pt(20 + w, 11 + squat)}V19A2 2 0 0 1 ${pt(18 + w, 21)}H${f(6 - w)}A2 2 0 0 1 ${pt(4 - w, 19)}V${f(11 + squat)}` });
     set(ribbon, { d: `M${pt(kx, ky)}L12 21` });
 
-    const height = 5 + 1.1 * clamp(-gy) - .9 * clamp(gy) + .5 * near * look + 1 * cock - 2.4 * hold + 1.1 * tall + .3 * listen + .9 * rattle;
+    const height = 5 + 1.1 * clamp(-gy) - .9 * clamp(gy) + .5 * near * glance + cock - 2.4 * hold + 1.1 * tall + .3 * listen + .9 * rattle;
     const spread = 1.2 * hold - .4 * tall;
     const lean = 1.4 * gx - 1.6 * flop + .4 * listen;
     const tipL = 7 - Math.max(1.2, height + .4 * lean), tipR = 7 - Math.max(1.2, height - .4 * lean);

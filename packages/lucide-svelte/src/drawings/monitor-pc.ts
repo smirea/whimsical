@@ -63,7 +63,7 @@ export const NavigationVertical: Drawing = root => {
     const climb = h * wave(t, 1.65);
     const kick = h * wave(t, 1.65, .15);
     const flutter = (1 - hold) * pulse(click, .07, .32, 1) * wave(click, .33);
-    const nose = 2.62 - 1.45 * near + 1.1 * y - 1.58 * climb + 5 * hold - 2.42 * launch;
+    const nose = 2.62 - 1.45 * near + 1.1 * y * (1 - launch) - 1.58 * climb + 5 * hold - 2.42 * launch;
     const centre = 11.07 + 2.16 * x + .89 * kick;
     const wing = 1.8 * h * wave(t, 1.65, .36) + .81 * near + 1.23 * hold + 1.7 * flutter;
     const base = 20.9 + .4 * y - 2 * climb - 3.8 * launch + .72 * hold;
@@ -151,7 +151,8 @@ export const PackageSearch: Drawing = root => {
     pose(lens, { x: 1.39 * near + 1.57 * sweep + .39 * x + 2.26 * recoil - 1.84 * hold,
       y: .58 * y + .39 * near - 1.22 * sweep + .58 * trail + 1.76 * recoil - .36 * hold });
     pose(handle, { cx: 18.5, cy: 16.5, turn: -15 * near + 32 * trail + 32 * hold + 31 * clatter });
-    pose(root, { x: .47 * x, y: .74 * y, cy: 16, turn: tilt });
+    // The carton kicks back as the glass springs away from it.
+    pose(root, { x: .47 * x - 1.8 * recoil, y: .74 * y, cy: 16, turn: tilt });
   };
 };
 

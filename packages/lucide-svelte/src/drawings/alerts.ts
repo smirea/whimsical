@@ -327,17 +327,19 @@ export const LockOpen: Drawing = root => {
     const hop = (1 - hold) * pulse(click, .14, .32, .62);
 
     const rock = over * 3.6 * late - 2.5 * x + 6 * spring(click, hold, 1.5);
-    const bodyY = -1.2 * hop + .4 * hold + .5 * y;
+    const bodyY = -.82 * hop + .4 * hold + .5 * y;
     pose(body, { turn: rock, cx: 12, cy: 22, y: bodyY });
 
     // Shorten the planted leg so pressure brings the free end down, still open.
     // A pointer above draws the loop up on its leg; one below settles it lower.
-    const leg = 7 + 1.1 * hold - 1.2 * fling + .9 * y - .5 * near;
+    const leg = 7 + 1.1 * hold - .22 * fling + (.9 * y - .5 * near) * (1 - fling);
     set(shackle, { d: `M7 11V${leg}a5 5 0 0 1 9.9-1` });
 
     // Cap the swing so the free end always keeps daylight above the rocked case.
-    const shackleY = -1.2 * hop;
-    const caseTop = 22 + bodyY + 5 * Math.sin(rock * Math.PI / 180) - 11 * Math.cos(rock * Math.PI / 180);
+    // Intersect the upright leg at x=7 with the rocked top of the case.
+    const angle = rock * Math.PI / 180;
+    const shackleY = 11 + bodyY - (11 + 5 * Math.sin(angle)) / Math.cos(angle);
+    const caseTop = 22 + bodyY + 5 * Math.sin(angle) - 11 * Math.cos(angle);
     const lift = leg - 12, reach = Math.hypot(9.9, lift), tilt = Math.atan2(lift, 9.9);
     const most = (Math.asin(Math.min(1, (caseTop - 4 - shackleY - 11) / reach)) - tilt) * 180 / Math.PI;
     const turn = cap(16 * x - 6 * near + out - 16 * fling + 4 * hold, most, 6);

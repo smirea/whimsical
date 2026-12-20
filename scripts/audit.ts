@@ -32,12 +32,25 @@ await mkdir(output, { recursive: true });
 function group() {
   return document.createElementNS("http://www.w3.org/2000/svg", "g") as SVGGElement;
 }
-function image(body: string, size: number) {
-  return `<svg xmlns="http://www.w3.org/2000/svg" width="${size}" height="${size}" viewBox="0 0 24 24"
+function raster(body: string, size = 18, viewBox = "0 0 24 24") {
+  const svg = `<svg xmlns="http://www.w3.org/2000/svg" width="${size}" height="${size}" viewBox="${viewBox}"
     fill="none" color="black" stroke="black" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">${body}</svg>`;
+  return new Resvg(svg, { font: { loadSystemFonts: false } }).render().pixels;
 }
-function raster(body: string, size = 18) {
-  return new Resvg(image(body, size), { font: { loadSystemFonts: false } }).render().pixels;
+// A 16px glyph in a 24px button with four extra pixels around each side.
+// Include the player's zoom. A strong stretch and an upward gaze once
+// pushed a sixth of MapPin's head above the button on release.
+function overflow(body: string) {
+  const pixels = raster(body, 32, "-12 -12 48 48");
+  let outside = 0, total = 0;
+  for (let y = 0; y < 32; y++) {
+    for (let x = 0; x < 32; x++) {
+      const alpha = pixels[(y * 32 + x) * 4 + 3];
+      total += alpha;
+      if (x < 4 || x >= 28 || y < 4 || y >= 28) outside += alpha;
+    }
+  }
+  return total ? outside / total : 1;
 }
 function difference(first: Uint8Array, second: Uint8Array) {
   let mass = 0, delta = 0;
@@ -138,6 +151,10 @@ for (const [index, name] of batch.entries()) {
       }
     }
     const point = { ...gaze(1), over: 1, t: story.period * i / 8 };
+    const lost = overflow(render({ ...point, click: .22 }));
+    if (lost > .08) {
+      throw new Error(`${name}: ${Math.round(lost * 100)}% of the ink leaves a 24px button on release at ${i * 45}°.`);
+    }
     // A programmatic click can arrive without a press. Resetting the release
     // clock must preserve the pose even halfway through a squeeze.
     for (const hold of [0, .5, 1]) {

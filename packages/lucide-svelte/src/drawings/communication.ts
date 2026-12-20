@@ -60,11 +60,15 @@ export const MessageCircle: Drawing = root => {
     const tipY = 1.2 * Math.abs(drag) - .9 * hold + 1.6 * pop - .9 * snap;
     set(body, { d: `M2.992 16.342a2 2 0 0 1 .094 1.167L${f(2.021 + tipX)} ${f(20.799 + tipY)}`
       + `a1 1 0 0 0 1.236 1.168L6.67 20.969a2 2 0 0 1 1.099.092A10 10 0 1 0 2.992 16.342` });
+    // Push off the foot, straightening up as the tail stretches. Otherwise
+    // the lean and the launch can carry the rim into the row above.
+    const leanIn = (1 - pop) * (1 - .2 * over - .6 * hold);
     pose(body, {
-      turn: 9 * x + 13 * lean + 2 * bob,
+      turn: 9 * x * leanIn + 13 * lean + 2 * bob,
       x: .5 * x,
-      y: .9 * y - .5 * near - 2.2 * pop + .9 * snap,
-      sx: 1 + .08 * hold - .03 * pop + .04 * y, sy: 1 - .14 * hold + .08 * pop - .04 * snap - .08 * y + .04 * near,
+      y: (.9 * y - .5 * near) * leanIn - 1.6 * pop + .9 * snap,
+      sx: 1 + .08 * hold - .045 * pop + .04 * y,
+      sy: 1 - .14 * hold + .08 * pop - .04 * snap + (.04 * near - .08 * y) * leanIn,
       cx: 4, cy: 21.5,
     });
   };
@@ -338,11 +342,15 @@ export const MapPin: Drawing = root => {
     const plant = play * pulse(beat, 1.35, 1.48, 1.75);
     const jolt = play * pulse(beat, 1.45, 1.6, 2.1) + bounce;
     const look = play * pulse(beat, 1.7, 1.95, 2.2) * wave(t, 2.2 / 3);
+    // The tip is the pivot, so every bit of stretch travels the full pin.
+    // Once airborne, let the spring take over from the directional reach.
+    const reach = (.05 * near - .1 * y) * (1 - spring) * (1 - .65 * stretch - .2 * hang) * free;
     pose(pin, {
-      y: -2 * hang + .6 * plant - 2.8 * spring,
+      y: -2 * hang + .6 * plant - 2.1 * spring,
       turn: 12 * x + 4 * look - 3 * hang, cx: 12, cy: 22,
-      sx: 1 - .06 * stretch + .1 * hold - .04 * spring + .05 * y, sy: 1 + .12 * stretch - .16 * hold + .1 * spring - .06 * plant + .05 * near - .1 * y,
+      sx: 1 - .06 * stretch + .1 * hold - .08 * spring + .05 * y,
+      sy: 1 + .12 * stretch - .16 * hold + .065 * spring - .06 * plant + reach,
     });
-    set(ring, { cy: 10 + 1.3 * jolt - .6 * stretch + 1.1 * y - .4 * near, r: 3 - .5 * jolt + .4 * hold });
+    set(ring, { cy: 10 + 1.3 * jolt - .6 * stretch + (1.1 * y - .4 * near) * free + .85 * spring, r: 3 - .5 * jolt + .4 * hold });
   };
 };

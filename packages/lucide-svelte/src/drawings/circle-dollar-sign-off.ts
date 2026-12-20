@@ -197,11 +197,12 @@ export const FilePenLine: Drawing = root => {
   const ink = path(root, "");
   return ({ near, x, y, over, hold, click, t }) => {
     const h = loop(over, hold, click);
-    const sweep = h * wave(t, 2.1, -.18) + (1 - hold) * pulse(click, 0, .2, .54);
+    const sign = (1 - hold) * pulse(click, 0, .2, .54);
+    const sweep = h * wave(t, 2.1, -.18) + sign;
     const lift = h * wave(t, 2.1, -.45) + (1 - hold) * pulse(click, 0, .24, .66);
     const flourish = h * wave(t, 1.05, -.36) + (1 - hold) * wave(click, .74) * pulse(click, 0, .25, .94);
     const dash = h * wave(t, 2.1, -.28) + (1 - hold) * pulse(click, .1, .37, .83);
-    pose(root, { x: .51 * x, y: .5 * y });
+    pose(root, { x: .51 * x - 1.15 * sign, y: .5 * y });
     const fold = 14 + 1.31 * flourish - .49 * lift - 1.36 * hold - .42 * near;
     set(page, { d: `M20 ${19.645 + .43 * sweep + .63 * near}Q20 22 18 22H6a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2H${fold}a2.4 2.4 0 0 1 1.704.706l${2.516 - .43 * lift - .75 * near} ${2.516 - .43 * lift - .75 * near}` });
     set(ear, { d: `M${fold} 2v${5 - .56 * lift - .78 * hold - .74 * near}a1 1 0 0 0 .487 .858` });

@@ -97,12 +97,12 @@ export const Bomb: Drawing = root => {
   return ({ near, x, y, over, hold, t, click }) => {
     const { loop, kick, echo } = beats(over, hold, click);
     const gulp = .103*loop*wave(t,2,-.17) + .09*echo;
-    pose(body, { cx:11, cy:13, x:.6*x, y:.6*y + 1.85*hold - .65*echo,
+    pose(body, { cx:11, cy:13, x:.6*x - 1.65*echo, y:.6*y + 1.85*hold + .8*kick - .65*echo,
       sx:1+gulp+.09*hold, sy:1+gulp-.245*hold+.04*near });
     pose(cap, { cx:11, cy:13, turn: -11*near + 5*x + 4*y + 19*loop*wave(t,2,-.09) + 16*hold + 23*echo });
     const wag = 52*loop*wave(t,1) - 111*kick + 49*echo;
     const angle = (-45 + 18*near*(1-hold) + wag)*Math.PI/180;
-    const length = 1.5*Math.SQRT2 + 1.16*near + .83*loop*wave(t,.5,-.11) + 1.18*hold + .67*kick;
+    const length = 1.5*Math.SQRT2 + 1.16*near + .83*loop*wave(t,.5,-.11) + .58*hold + .67*kick;
     set(fuse, { d: `M20.5 3.5l${length*Math.cos(angle)} ${length*Math.sin(angle)}` });
   };
 };
