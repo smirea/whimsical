@@ -40,6 +40,7 @@
   let modal = $state(false);
   let sheet = $state<HTMLDialogElement>();
   let filter = $state("");
+  let catalog: HTMLDivElement;
   let field: HTMLDivElement;
   let input: HTMLInputElement;
   let focused = $state<Name>("Smile");
@@ -144,6 +145,11 @@
   function focusCell(name: Name) {
     (field.children[names.indexOf(name)] as HTMLButtonElement)?.focus();
   }
+  function filterIcons(value: string) {
+    // The filter follows the grid down the page. Start a new search at the first match.
+    if (ready && catalog.getBoundingClientRect().top < 0) catalog.scrollIntoView({ block: "start" });
+    filter = value;
+  }
   function move(e: KeyboardEvent, name: Name) {
     if (!["ArrowLeft","ArrowRight","ArrowUp","ArrowDown","Home","End"].includes(e.key)) return;
     e.preventDefault();
@@ -196,21 +202,21 @@
         <p>{names.length} hand-animated Lucide icons for Svelte. Pick one to explore.</p>
       </div>
       <Controls bind:options {systemReduced} {measure} name={current}/>
-      <div class="catalog">
+      <div class="catalog" bind:this={catalog}>
         <div class="catalog-header">
           <!-- Changing a text node on each pointer crossing invalidates every cached icon position. -->
           <b data-pointing={pointing && matches.has(pointing) ? pointing : undefined}>
             <span>{filter ? filtered.length + " of " + names.length : "All " + names.length} icons</span>
           </b>
           <div class="search">
-            <input type="text" aria-label="Filter icons" placeholder="Filter icons" bind:value={filter} bind:this={input}
+            <input type="text" aria-label="Filter icons" placeholder="Filter icons" bind:value={() => filter, filterIcons} bind:this={input}
               onkeydown={e => {
-                if (e.key === "Escape") { filter = ""; input.blur(); }
+                if (e.key === "Escape") { filterIcons(""); input.blur(); }
                 if (e.key === "Enter" && filtered.length) choose(filtered[0]);
                 if (e.key === "ArrowDown" && filtered.length) { e.preventDefault(); focusCell(filtered[0]); }
               }}/>
             {#if filter}
-              <button type="button" aria-label="Clear filter" class="tool" onclick={() => { filter=""; input.focus(); }}><X size={15}/></button>
+              <button type="button" aria-label="Clear filter" class="tool" onclick={() => { filterIcons(""); input.focus(); }}><X size={15}/></button>
             {:else}<kbd aria-hidden="true">/</kbd>{/if}
           </div>
         </div>
@@ -225,7 +231,13 @@
               aria-label={name} aria-current={!compact && name === current ? "true" : undefined}
               onpointerenter={e => { if (e.pointerType !== "touch") pointing = name; }}
               onpointerleave={() => pointing = undefined}
-              onfocus={e => { focused = name; if (e.currentTarget.matches(":focus-visible")) pointing = name; }}
+              onfocus={e => {
+                focused = name;
+                if (e.currentTarget.matches(":focus-visible")) {
+                  pointing = name;
+                  e.currentTarget.scrollIntoView({ block: "nearest" });
+                }
+              }}
               onblur={() => pointing = undefined}
               onkeydown={e => move(e, name)} onclick={e => choose(name, e.currentTarget)}>
               <Glyph/>
