@@ -1,8 +1,15 @@
-import { mix, part, path, pose, pulse, ramp, set, wave, type Drawing } from "../runtime/art.js";
+import { carryHover, clamp, mix, part, path, pose, pulse, ramp, set, wave, type Drawing } from "../runtime/art.js";
 
 // Give the first reply room to land, then let the ongoing gesture catch it.
 function attention(hold: number, click: number) {
   return (1 - hold) * (1 - ramp(click, 0, .2) + ramp(click, .36, .94));
+}
+
+// As attention, but only the hover that was visible under pressure carries into
+// the release. Pressure decays faster than attention's carry fades, which would
+// uncover a loop beat the press had hidden.
+function carried(hold: number, click: number) {
+  return carryHover(hold, click) + (1 - hold) * ramp(click, .36, .94);
 }
 
 // The stem nods from its foot. The rim is the last thing to wake up.
@@ -13,7 +20,7 @@ export const CirclePower: Drawing = root => {
   const arc = path(switchBody, "");
   return ({ near, x, y, over, t, hold, click }) => {
     const beat = t % 2.5;
-    const free = attention(hold, click);
+    const free = carried(hold, click);
     const play = over * free;
     const yawn = play * (pulse(beat, 0, .86, 1.34) + .62 * pulse(beat, 1.28, 1.82, 2.42));
     const nod = play * (pulse(beat, .23, 1, 1.21) - .32 * pulse(beat, 1.15, 1.3, 1.53)
@@ -22,10 +29,12 @@ export const CirclePower: Drawing = root => {
     const sag = play * (pulse(beat, .5, 1.04, 1.57) + .94 * pulse(beat, 1.39, 1.71, 2.19)
       - .72 * pulse((beat + .33) % 2.5, 0, .38, .79) + .57 * pulse(beat, .13, .31, .54))
       + 1.18 * hold + (1 - hold) * (-pulse(click, .09, .32, .61) + .56 * pulse(click, .48, .69, 1));
-    pose(rim, { y: .88 * sag, sx: 1 + .04 * sag, sy: 1 - .1 * sag });
-    pose(switchBody, { turn: 16 * x * free + 16 * play * wave(t, 2.5, .18), y: .68 * y * free + .67 * sag });
-    pose(stem, { cy: 11, turn: 29 * nod + (10 - 5 * over) * x * free, y: 1.68 * hold + 1.15 * yawn - 1.25 * blink });
-    const widen = (.31 * near + .08 * y) * free * (1 - .7 * over) + .28 * yawn + .36 * blink;
+    pose(rim, { y: .88 * sag + .35 * y * free * (1 - over), sx: 1 + .04 * sag, sy: 1 - .1 * sag - .02 * near * free * (1 - over) });
+    // The gap turns to face a pointer at the side; one above opens it wider
+    // and one below makes the whole switch duck toward it.
+    pose(switchBody, { turn: 22 * x * free + 16 * play * wave(t, 2.5, .18), x: .6 * x * free, y: .8 * y * free + .67 * sag });
+    pose(stem, { cy: 11, turn: 29 * nod + (12 - 5 * over) * x * free, y: 1.68 * hold + 1.15 * yawn - 1.25 * blink + .7 * y * free * (1 - over) });
+    const widen = (.34 * near - .14 * y) * free * (1 - .7 * over) + .28 * yawn + .36 * blink;
     const angle = .6435 + .29 * hold - widen;
     const half = 5 * Math.cos(angle);
     const top = 12 - 5 * Math.sin(angle);
@@ -140,7 +149,7 @@ export const FileSliders: Drawing = root => {
   const lower = slider(root, 17);
   return ({ near, x, y, over, t, hold, click }) => {
     const beat = t % 1.7;
-    const free = attention(hold, click);
+    const free = carried(hold, click);
     const play = over * free;
     const look = free - .85 * play;
     const right = play * (5.42 * pulse(beat, 0, .32, 1.43) - .96 * pulse(beat, 1.24, 1.43, 1.7));
@@ -149,12 +158,14 @@ export const FileSliders: Drawing = root => {
       + pulse((beat + .35) % 1.7, 0, .27, .52));
     const first = (1 - hold) * (pulse(click, 0, .16, .43) - .62 * pulse(click, .34, .53, .81));
     const second = (1 - hold) * (pulse(click, .07, .29, .55) - .55 * pulse(click, .48, .68, 1));
-    upper(-2 * (1 - hold) + (1.52 * near + 1.6 * x) * (.68 - .32 * y) * look + right - 1.4 * first,
-      .91 * hold - .72 * first + .15 * right);
-    lower(2 * (1 - hold) + (-1.52 * near + 1.6 * x) * (.68 + .32 * y) * look - left + 1.4 * second,
-      .91 * hold - .68 * second + .13 * left);
+    // The knob that holds back braces against the pull and its rail flexes,
+    // so a pointer level with the page still moves both sliders.
+    upper(-2 * (1 - hold) + (1.52 * near + 1.6 * x) * (.86 - .3 * y) * look + right - 1.4 * first,
+      .91 * hold - .72 * first + .15 * right + .9 * clamp(-x) * look);
+    lower(2 * (1 - hold) + (-1.52 * near + 1.6 * x) * (.86 + .3 * y) * look - left + 1.4 * second,
+      .91 * hold - .68 * second + .13 * left - .9 * clamp(x) * look);
     fold(.67 * near * free + 1.66 * flick + 1.16 * second);
-    pose(root, { turn: (1.95 * x + 3.77 * near) * free + 1.86 * (left - right) - 5.12 * play * pulse(beat, .97, 1.34, 1.65) - 3.3 * second,
+    pose(root, { turn: (1.2 * x + 3.77 * near) * free + 1.86 * (left - right) - 5.12 * play * pulse(beat, .97, 1.34, 1.65) - 3.3 * second,
       sy: 1 - .056 * hold, y: .39 * y * free + 1.19 * flick });
   };
 };

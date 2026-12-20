@@ -137,10 +137,11 @@ export const Car: Drawing = root => {
     const skipFront = go * pulse(click, .14, .26, .44), skipRear = go * pulse(click, .22, .34, .52);
 
     // Negative turns lift the nose; near rocks the body toward your side.
-    const pitch = play * (-5 * squat + 3.5 * lurch + 5 * rock) + look * (4 * x - 3.6 * near) - 5 * surge + 3 * settle;
-    const shift = play * (.72 * cough + 1.2 * lurch + .7 * rock) + look * .9 * x + 1.3 * surge;
-    const rise = mix(play * (.75 * squat - 1.1 * bob + .6 * rock) + look * (.65 * y + .42 * near), .5, hold) - 1.1 * surge;
-    const height = mix(1, .78, hold);
+    const pitch = play * (-5 * squat + 3.5 * lurch + 5 * rock) + look * (4.5 * x - 5.5 * near) - 5 * surge + 3 * settle;
+    const shift = play * (.72 * cough + 1.2 * lurch + .7 * rock) + look * 1.1 * x + 1.3 * surge;
+    const rise = mix(play * (.75 * squat - 1.1 * bob + .6 * rock) + look * (.85 * y + .55 * near), .5, hold) - 1.1 * surge;
+    // Noticed, she sits back on her haunches and draws herself up toward you.
+    const height = mix(1 + look * (.06 * near - .07 * y), .78, hold);
     pose(body, { x: shift, y: rise, turn: pitch, sy: height, cx: 12, cy: 17 });
     const frontX = mix(play * .5 * lurch, .5, hold), frontY = mix(-play * .5 * lurch, .2, hold) - 1.1 * skipFront;
     const rearX = mix(play * .3 * lurch, -.5, hold), rearY = mix(play * .3 * squat, .2, hold) - 1.1 * skipRear;

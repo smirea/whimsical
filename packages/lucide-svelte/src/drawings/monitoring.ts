@@ -274,14 +274,15 @@ export const MonitorCog: Drawing = root => {
     const lean = play * (pulse(beat, .12, .38, .93) - pulse(beat, .96, 1.25, 1.9));
     const foot = play * wave(t, 1.9, -.103);
     const rock = go * (pulse(click, .04, .29, .57) - .49 * pulse(click, .44, .65, 1));
-    const tilt = -3.2 * x * look - 4.4 * lean - 4.6 * rock;
-    const dy = 1.06 * hold + (.72 * y + .56 * near) * look + .71 * play * wave(t, .95, -.13) + .74 * rock;
+    // Noticed, the screen tips back to be judged, the same way the first click tips it.
+    const tilt = (-1.6 * x - 2.4 * near) * look - 4.4 * lean - 4.6 * rock;
+    const dy = 1.06 * hold + (.9 * y + .4 * near) * look + .71 * play * wave(t, .95, -.13) + .74 * rock;
     // Rock about the knob so the outer teeth stay inside the corner.
-    const dx = -.16 * tilt - .45 * foot - .23 * x * look;
+    const dx = -.16 * tilt - .45 * foot - .5 * x * look;
     pose(tv, { cx: 12, cy: 17, x: dx, y: dy, turn: tilt, sx: 1, sy: 1 - .14 * hold });
-    dial(45 * notch + (19 * x + 9 * y) * look + 7 * play * (clickUp - clickBack),
-      1 + .21 * near * look - .31 * hold + .28 * flare, click, go);
-    const toe = 12 - 1.68 * foot - .94 * x * look - 1.23 * rock;
+    dial(45 * notch + (14 * near + 8 * x + 6 * y) * look + 7 * play * (clickUp - clickBack),
+      1 + .42 * near * look - .31 * hold + .28 * flare, click, go);
+    const toe = 12 - 1.68 * foot - (.94 * x + .5 * near) * look - 1.23 * rock;
     set(leg, { d: `M${f(12 + dx)} ${f(17 + dy)}L${f(toe)} 21m-4 0h8` });
   };
 };

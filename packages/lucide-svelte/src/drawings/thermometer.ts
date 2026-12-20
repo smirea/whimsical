@@ -389,17 +389,17 @@ export const Torus: Drawing = root => {
     const P = 2.2;
     const a = 2 * Math.PI * t / P;
     const burst = free * pop(click);
-    // The outer ring flattens onto the table, its base stays put.
-    const ry = 8.5 - 2.6 * hold + .35 * h * wave(t, P / 2, .25) + .7 * free * late(click, .1);
+    // The outer ring flattens onto the table, its base stays put. Watched, it tips its face toward you.
+    const ry = 8.5 - 2.6 * hold - .5 * y * free + .35 * h * wave(t, P / 2, .25) + .7 * free * late(click, .1);
     const rx = 10 + .6 * hold - .25 * h * wave(t, P / 2, .25);
     const cy = 21 - ry;
     set(ring_, { cx: 12, cy: r3(cy), rx: r3(rx), ry: r3(ry) });
     // The tilt trails the hole's orbit a little.
     pose(ring_, { turn: 3 * x + 5 * h * Math.cos(a - 1.1), cx: 12, cy: 21 });
     // The hole looks around inside like an eye. Held, the outer oval takes the squeeze and the hole keeps its height.
-    const hx = 12 + 1.6 * x + 1.7 * h * Math.cos(a) * (1 - hold);
-    const hy = cy - 1.5 * ry / 8.5 + .8 * y * (1 - .6 * hold) + .9 * h * Math.sin(a) * (1 - hold);
-    set(hole, { cx: r3(hx), cy: r3(hy), rx: r3(3 + .3 * hold + 1.3 * burst + .15 * near), ry: r3(2 - .35 * hold + 1 * burst + .1 * near) });
+    const hx = 12 + 1.9 * x * (1 - .3 * h) + 1.7 * h * Math.cos(a) * (1 - hold);
+    const hy = cy - 1.5 * ry / 8.5 + 1.3 * y * (1 - .6 * hold) * (1 - .3 * h) + .9 * h * Math.sin(a) * (1 - hold);
+    set(hole, { cx: r3(hx), cy: r3(hy), rx: r3(3 + .3 * hold + 1.3 * burst + .45 * near * free), ry: r3(2 - .35 * hold + 1 * burst + .4 * near * free) });
   };
 };
 

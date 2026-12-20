@@ -433,19 +433,22 @@ export const ListTodo: Drawing = root => {
     const settle = go * pulse(click, .4, .6, .9) * wave(click, .25);
 
     const boxPose = {
-      y: 1.3 * hope - 1.5 * jump + .3 * y * look, x: .5 * x * look,
-      turn: 14 * hope - 9 * redraw - 6 * x * look * (1 - hope) + 9 * rock + 5 * settle + 3 * near * look,
+      y: 1.3 * hope - 1.5 * jump + .5 * y * look, x: .8 * x * look,
+      turn: 14 * hope - 9 * redraw - 6 * x * look * (1 - hope) + 9 * rock + 5 * settle + 6 * near * look,
       sx: 1 + .15 * hold, sy: 1 - .25 * hold + .04 * jump + .08 * proud, cx: 6, cy: 10,
     };
     pose(box, boxPose);
 
     // The long arm swings about its elbow toward the pointer, but never past
     // a steep 62 degrees, and shortens rather than touch the leaning box.
+    // The whole tick also leans its elbow toward the pointer, most when it is
+    // behind the short arm, where turning the long arm alone shows little.
+    const ox = .5 * x * look, oy = .45 * y * look;
     const angle = Math.min(62, 45 - 14 * x * look - 16 * y * look + 6 * near * look + 22 * flick + 20 * proud - 26 * hold + 14 * snap - 4 * nod) * Math.PI / 180;
     const want = 5.657 * (1 + .14 * clamp(x) * look + .12 * clamp(y) * look - .6 * redraw + .12 * flick + .1 * proud - .3 * hold + .15 * snap);
     const [l1, t1] = place(3, 10, boxPose), [r1, b1] = place(9, 10, boxPose), [r0, t0] = place(9, 4, boxPose);
     const clearance = (arm: number) => {
-      const px = 5 + arm * Math.cos(angle), py = 19 - arm * Math.sin(angle);
+      const px = 5 + ox + arm * Math.cos(angle), py = 19 + oy - arm * Math.sin(angle);
       return Math.min(...[[l1, t1, r1, b1], [r0, t0, r1, b1]].map(([ax, ay, ex, ey]) => {
         const u = clamp(((px - ax) * (ex - ax) + (py - ay) * (ey - ay)) / ((ex - ax) ** 2 + (ey - ay) ** 2));
         return Math.hypot(px - ax - u * (ex - ax), py - ay - u * (ey - ay));
@@ -461,7 +464,7 @@ export const ListTodo: Drawing = root => {
       }
       arm = lo;
     }
-    set(check, { d: `M3 17l2 2L${pt(5 + arm * Math.cos(angle), 19 - arm * Math.sin(angle))}` });
+    set(check, { d: `M${pt(3 + ox, 17 + oy)}l2 2L${pt(5 + ox + arm * Math.cos(angle), 19 + oy - arm * Math.sin(angle))}` });
 
     [5, 12, 19].forEach((row, i) => {
       const land = go * pulse(click, .3 + .08 * i, .42 + .08 * i, .62 + .08 * i);

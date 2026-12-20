@@ -295,18 +295,24 @@ export const FileBadge: Drawing = root => {
     const sway = 10 * swing(2) + 2.5 * swing(4, .1);
     const speed = live * wave(t, 1.1, .25) ** 2;
     const lag = -1.1 * swing(2, -.1) + 1.4 * tap(.04, .14, .34) - .7 * tap(.3, .46, .7);
-    const spread = .45 * speed + 1.1 * hold + .9 * tap(0, .1, .3) + .25 * shy;
+    const spread = .45 * speed + 1.1 * hold + .9 * tap(0, .1, .3) + .7 * shy;
     const r = lag + spread, l = lag - spread, up = .3 * spread;
-    set(tails, { d: `M7.69 16.479L${f(8.98 + r)} ${f(21.359 - up)}a.5.5 0 0 1-.698.591L${f(6.439 + lag)} ${f(21.101 - .6 * up)}`
-      + `a1 1 0 0 0-.879.001L${f(3.714 + l)} ${f(21.952 - up)}a.5.5 0 0 1-.692-.593L4.312 16.479` });
     // Half a twirl, edge-on in the middle, round at both ends.
     const twirl = Math.sin(Math.PI * ramp(click, 0, .45)) ** 2 * (1 - hold);
-    set(rosette, { cx: f(6 + .3 * gx), cy: f(14 + .4 * hold), rx: f(3 + .35 * hold - 1.6 * twirl - .25 * Math.abs(gx)), ry: f(3 - .7 * hold) });
+    // Near, the rosette turns its face toward the pointer, slimming to that side.
+    const cx = 6 + .7 * gx, cy = 14 + .4 * hold + .25 * gy;
+    const rx = 3 + .35 * hold - 1.6 * twirl - .45 * Math.abs(gx) * (1 - twirl), ry = 3 - .7 * hold - .3 * Math.abs(gy);
+    set(rosette, { cx: f(cx), cy: f(cy), rx: f(rx), ry: f(ry) });
+    // Both roots ride the rosette's rim, so the ribbons stay pinned to it as it
+    // narrows edge-on or slides toward the pointer.
+    const right = 1.69 / 3 * rx, left = 1.688 / 3 * rx, rootY = f(cy + 2.479 / 3 * ry);
+    set(tails, { d: `M${f(cx + right)} ${rootY}L${f(8.98 + r)} ${f(21.359 - up)}a.5.5 0 0 1-.698.591L${f(6.439 + lag)} ${f(21.101 - .6 * up)}`
+      + `a1 1 0 0 0-.879.001L${f(3.714 + l)} ${f(21.952 - up)}a.5.5 0 0 1-.692-.593L${f(cx - left)} ${rootY}` });
     const turn = sway + 6 * gx + 8 * tap(.1, .3, .6);
     // Follow the outer ribbon tip in page coordinates, including its pendulum arc.
     const tipX = 6 + .5 * gx + (1 + .05 * shy) * ((2.98 + r) * Math.cos(turn * rad) - (12.359 - up) * Math.sin(turn * rad));
     set(page, { d: `M${f(Math.max(13, tipX + 3.7))} 22H18a2 2 0 0 0 2-2V8a2.4 2.4 0 0 0-.706-1.706l-3.588-3.588A2.4 2.4 0 0 0 14 2H6a2 2 0 0 0-2 2v3.3` });
-    pose(badge, { cx: 6, cy: 9, turn, x: .5 * gx, y: .5 * gy - .3 * shy + .3 * hold, sx: 1 + .05 * shy });
+    pose(badge, { cx: 6, cy: 9, turn, x: .5 * gx, y: .5 * gy - .4 * shy + .3 * hold, sx: 1 + .08 * shy });
     fold(corner, .3 * shy + .5 * tap(.2, .35, .6));
   };
 };
@@ -326,14 +332,14 @@ export const FileBox: Drawing = root => {
     // A big look, a quick one, then a last peek with the box leaning the other way.
     const open = beat(0, .25, .6) + .75 * beat(.8, 1, 1.3) + .6 * beat(1.5, 1.72, 2.02);
     const rock = beat(.15, .4, .75) - beat(.6, .85, 1.2) + .8 * beat(1.1, 1.35, 1.7) - .8 * beat(1.6, 1.85, 2.15);
-    const flap = 18 * open + 4 * shy - 5 * hold + 26 * tap(0, .12, .38) - 7 * tap(.32, .5, .78);
+    const flap = 18 * open + 20 * shy * (1 - .8 * tap(0, .12, .38)) - 5 * hold + 26 * tap(0, .12, .38) - 7 * tap(.32, .5, .78);
     const c = Math.cos(flap * rad), s = Math.sin(flap * rad);
     set(seams, { d: `M${f(7 - 4.736 * c + 2.748 * s)} ${f(16.5 - 4.736 * s - 2.748 * c)}L7 16.5L${f(7 + 4.737 * c - 2.748 * s)} ${f(16.5 - 4.737 * s - 2.748 * c)}` });
-    pose(box, { cx: 7, cy: 21.8, turn: 4 * rock + 3 * gx + 2.5 * shy + 4 * tap(.2, .38, .65),
+    pose(box, { cx: 7, cy: 21.8, turn: 4 * rock + 4 * gx - gy + 2 * shy + 4 * tap(.2, .38, .65),
       x: .25 * shy + .85 * gx, y: -.15 * shy + .75 * gy - 1.6 * tap(.04, .18, .45) + .3 * tap(.42, .58, .82),
       sx: 1 + .08 * hold, sy: 1 - .16 * hold });
     fold(corner, .7 * beat(.35, .45, .6) - .5 * beat(.55, .65, .82) + .6 * beat(1.35, 1.45, 1.6) - .4 * beat(1.55, 1.65, 1.85)
-      + .3 * shy - .3 * gy + .6 * tap(.15, .3, .55));
+      + .45 * shy - .2 * gy + .6 * tap(.15, .3, .55));
   };
 };
 

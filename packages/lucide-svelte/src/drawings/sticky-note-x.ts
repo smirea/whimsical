@@ -46,21 +46,23 @@ export const StickyNoteX: Drawing = root => {
     const shudder = h * wave(t, .425, .3);
     const snap = kick(click, free);
     const flap = kick(click, free, .07);
+    // The approach pose is a first wince: it yields to the squeeze once pressed.
+    const lean = near * free;
     // k folds the dog-ear further in. Arcs are translated, so the rest path is Lucide's.
-    const k = crumple + 2 * hold - 1.5 * flap;
+    const k = crumple + .9 * lean + 2 * hold - 1.5 * flap;
     set(fold, { d: `M${15 - k} 3v${5 + k}a1 1 0 0 0 1 1h${5 + k}` });
     set(body, { d: `M21 12V${9 + k}a2.4 2.4 0 0 0-.706-1.706L${16.706 - k} 3.706A2.4 2.4 0 0 0 ${15 - k} 3H5a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h7` });
-    pose(note, { x: .35 * shudder + .25 * x, y: .2 * y, sx: 1 - .05 * hold, cx: 12, cy: 12 });
+    pose(note, { x: .35 * shudder + .35 * x, y: .3 * y, sx: 1 - .05 * hold, cx: 12, cy: 12 });
     // The cross works like scissors around its own centre.
-    const open = 9 * near + 18 * snip - 10 * hold + 34 * snap;
-    const len = 3.54 * (1 - .22 * hold + .12 * snap);
-    const cx = 18.5 + .55 * x + .2 * near, cy = 18.5 + .5 * y + .2 * near;
+    const open = 22 * lean * (1 - .6 * snap) + 18 * snip - 10 * hold + 34 * snap;
+    const len = 3.54 * (1 + .1 * lean - .22 * hold + .12 * snap);
+    const cx = 18.5 + .65 * x + .2 * near, cy = 18.5 + .7 * y + .2 * near;
     const stroke = (node: SVGPathElement, deg: number) => {
       const a = deg * Math.PI / 180, ux = Math.cos(a) * len, uy = Math.sin(a) * len;
       set(node, { d: `M${cx - ux} ${cy - uy}L${cx + ux} ${cy + uy}` });
     };
-    stroke(one, 45 + open / 2 + 6 * x);
-    stroke(two, -45 - open / 2 + 6 * x);
+    stroke(one, 45 + open / 2 + 8 * x);
+    stroke(two, -45 - open / 2 + 8 * x);
   };
 };
 
@@ -164,13 +166,15 @@ export const AlignHorizontalJustifyEnd: Drawing = root => {
     const rattle = h * wave(t, .3) * (.45 + .55 * wave(t, 1.8, -.22));
     const reel = kick(click, free), reelB = kick(click, free, .05);
     const ox = .4 * x, oy = .4 * y;
+    // Approaching, the front one already hurries for the door and the rear one tips in behind.
+    const hurry = near * free * (1 - .8 * h);
     const wA = 6 - hold, wB = 6 - 1.1 * hold;
     // The back passenger leans in from the heels and shoves the front one into the door.
-    const rA = 8 + ox + shove + 1.4 * hold - .4 * reel;
-    const rB = 18 + ox + .3 * near + 1.1 * bump + 1.1 * hold - 1.5 * reelB;
-    rear(rA - wA / 2, 12 + oy - .5 * reel, wA, 14, 3 * shove - h - 4 * reel, rA - wA / 2, 19 + oy);
-    front(rB - wB / 2, 12 + oy, wB, 10, -1.5 * bump - .5 * near - 7 * reelB, rB - wB / 2, 17 + oy);
-    door(22, 2, 22, 22, -.7 * rattle - .8 * hold + 1.2 * reelB);
+    const rA = 8 + ox + shove + .5 * hurry + 1.4 * hold - .4 * reel;
+    const rB = 18 + ox + .6 * hurry + 1.1 * bump + 1.1 * hold - 1.5 * reelB;
+    rear(rA - wA / 2, 12 + oy - .5 * reel, wA, 14, 3 * shove + 3.5 * hurry - h - 4 * reel, rA - wA / 2, 19 + oy);
+    front(rB - wB / 2, 12 + oy, wB, 10, -1.5 * bump + 3.5 * hurry - 7 * reelB, rB - wB / 2, 17 + oy);
+    door(22, 2, 22, 22, -.7 * rattle - .7 * hurry - .8 * hold + 1.2 * reelB);
   };
 };
 
@@ -182,14 +186,16 @@ export const AlignHorizontalJustifyStart: Drawing = root => {
     const shoot = kick(click, free), shootB = kick(click, free, .04);
     const lean = h * (.5 + .5 * wave(t, 1, .2)) + .6 * shoot;
     const ox = .3 * x, oy = .1 * y, south = near * Math.max(0, y);
-    // Feet stay pinned to the floor so every stretch shows at the top.
-    const footA = 19 + oy - .15 * sA - .2 * shoot, footB = 17 + oy - .15 * sB - .2 * shootB;
-    const hA = 14 + 2 * sA + 1.1 * near * (1 - x) / 2 + 1.4 * south - 3 * hold + 2.2 * shoot;
-    const hB = 10 + 2.4 * sB + 1.1 * near * (1 + x) / 2 + .5 * south - 2.5 * hold + 2.6 * shootB;
-    const wA = 6 - .4 * sA + .4 * hold, wB = 6 - .4 * sB + .4 * hold;
+    // Noticed, both draw themselves up at once, the one on your side the most.
+    const reach = near * free * (1 - .55 * h), up = Math.max(0, -y) * free * (1 - .55 * h);
+    // Feet stay nearly pinned to the floor so every stretch shows at the top.
+    const footA = 19 + oy - .15 * sA - .3 * reach - .2 * shoot, footB = 17 + oy - .15 * sB - .3 * reach - .2 * shootB;
+    const hA = 14 + 2 * sA + 1.5 * reach - x * free + .8 * up + 1.4 * south - 3 * hold + 2.2 * shoot;
+    const hB = 10 + 2.4 * sB + 1.5 * reach + x * free + .8 * up + .5 * south - 2.5 * hold + 2.6 * shootB;
+    const wA = 6 - .4 * sA - .3 * reach + .4 * hold, wB = 6 - .4 * sB - .3 * reach + .4 * hold;
     tall(9 + ox, footA - hA / 2, wA, hA, 2 * (sB - sA), 9 + ox, footA);
     short(19 + ox, footB - hB / 2, wB, hB, 2 * (sA - sB), 19 + ox, footB);
-    wall(2 + ox, 22, 2 + ox - .6 * lean - .3 * near, 2, .3 * lean);
+    wall(2 + ox, 22, 2 + ox - .6 * lean - .7 * reach, 2, .3 * lean + .2 * reach);
   };
 };
 

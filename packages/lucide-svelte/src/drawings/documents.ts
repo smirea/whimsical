@@ -294,14 +294,20 @@ export const FilePen: Drawing = root => {
     const scratch = scratchA + scratchB;
     const wag = play * (scratchA - scratchB) + play * pulse(beat, 1.3, 1.45, 1.6) * .4;
 
-    const slide = 1.8 * backUp - 1.1 * scratch + 1.5 * flick - .7 * hold - .3 * landing;
+    // Gaze splits along the pen's own slant and across it. Across, the top
+    // swings about the nib; along, the pen reaches up or backs up the slant
+    // like a runner. One of the two is always large, so no direction goes dead.
+    // Turning up toward the page's open edge, it rises on its slant instead of
+    // leaning all the way, keeping the gap at the edge open.
+    const along = .707 * (x - y) * look, across = .707 * (x + y) * look;
+    const slide = 1.8 * backUp - 1.1 * scratch + 1.5 * flick - .7 * hold - .3 * landing + 1.1 * along + .7 * clamp(-across);
     pose(pen, {
-      x: slide, y: -slide + .4 * near * look,
-      turn: 14 * (x - .6 * y) * look + 12 * wag - 14 * hold + 12 * flick,
+      x: slide, y: -slide,
+      turn: 15 * across + 5 * clamp(-across) - 2 * near * look + 12 * wag - 14 * hold + 12 * flick,
       cx: 5, cy: 21,
     });
-    pose(page, { turn: -2.5 * hold + 1.2 * scratch, cx: 12, cy: 22 });
-    flap(fold, .3 * scratch + .1 * backUp + .5 * pop - .2 * hold + .12 * near * look);
+    pose(page, { turn: -2.5 * hold + 1.2 * scratch - 1.5 * across, cx: 12, cy: 22 });
+    flap(fold, .3 * scratch + .1 * backUp + .5 * pop - .2 * hold + .18 * near * look);
   };
 };
 
