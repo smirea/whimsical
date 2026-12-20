@@ -2951,4 +2951,84 @@ export const cast: Record<Name, string[]> = {
     "Half a medal, cut down the middle when two couriers tied for bravery. She keeps to her side of the ribbon and leans across at dusk, feeling for the edge of the other.",
     "The bottom point gets a good purchase first. Then she reaches as far as she can, curling the tip just a little in case the other half should reach back.",
   ],
+  TagPlus: [
+    "The luggage label loves a long journey and wants one more destination written on. She flutters her free corner at the porter and holds up her little cross like a raised hand.",
+    "The eyelet slips in its hole as she swings out. Even when the porter tucks her away, that hand comes bobbing up again.",
+  ],
+  TagX: [
+    "A price ticket struck off the sale rail. He was marked down four times, then cancelled outright, and he dangles there shaking his crossed corner at anybody who says bargain.",
+    "His eyelet rolls at the very word. The ticket kicks away and the cross gives a sharp little shake of its own, just to be clear.",
+  ],
+  TextCursor: [
+    "The proofreader's caret stands in the gap between two words with her arms and feet thrown wide. She waits for a letter and sways thin as a reed while the writer hesitates.",
+    "She tries a space to the right. Her feet catch up, her sleeves fan out and she's back where she started before the ink comes.",
+  ],
+  TextInitial: [
+    "A drop capital from the abbey school who came to the office to head the notices. He takes up two lines of everybody else's room and plants his feet wider when told to shrink.",
+    "One grand stride and the column makes room. The line below bows like a floorboard under his shoes and straightens when he springs up.",
+  ],
+  TextQuote: [
+    "The court reporter repeats what others said, word for word, standing well back behind a rail. She clears a margin with one long arm before she lets the sentence in.",
+    "She runs the rail along the page and the two lower lines shuffle over in order. One last line leans out above her to hear the witness better.",
+  ],
+  TimerOff: [
+    "The egg timer in the canteen was struck through when the cook went home for good. He has no idea how long anything takes now and lets his one hand hang wherever it falls.",
+    "His hand swings from the stroke that stopped him. The two pieces of the case drift apart and the little button wobbles on top like a loose hat.",
+  ],
+  TimerReset: [
+    "She was the starter at the pigeon races and missed a false start by a blink. Now her thumb never leaves the crown and she winds back to nought at a cough.",
+    "The arrow pulls the case round, her hand winds back to the top and the button keeps bobbing. She practises even on days when the birds stay in.",
+  ],
+  WifiHigh: [
+    "The loudest of three singing sisters stands on a milk crate at the back so the whole street can hear. Her voice arrives before she does and she fans it out wider.",
+    "One breath swells the little dot. The inside note rises first and the big one comes soaring over it, with just enough time to take another breath.",
+  ],
+  WifiLow: [
+    "The youngest sister hums into her collar. She only knows the chorus and keeps it close, one small note that barely clears the counter before it turns round and comes home.",
+    "She nods herself in. The tips curl close at the end of each little phrase and she tries it over again, this time leaning the other way.",
+  ],
+  WifiSync: [
+    "Two messenger boys on opposite pavements toss the same bundle back and forth under the telegraph wires. Neither will go home until the other has the newer edition.",
+    "One leans out, the other swings round to meet him. The wire overhead ripples with every exchange and a little tap from the pavement calls for the next.",
+  ],
+  WifiZero: [
+    "A cricket under the floorboards who has forgotten the tune. He sits where the song should start, taps one foot and listens to hear whether anyone else will begin.",
+    "One hopeful hop. He stands on tiptoe to catch the answer, sinks practically into the wood and tries again, a little higher this time.",
+  ],
+  ArchiveArrowDown: [
+    "The coal chute under the records room swallows finished files with a thump. She lifts her lid just enough, lets one drop and listens for it to land in the dark.",
+    "Watch the point of the arrow. It hangs under the raised lid for a moment before slipping clean between the two little feet of the chute.",
+  ],
+  ArrowBigUp: [
+    "A dumbwaiter who has carried supper to the top floor for thirty years. He is broad in the shoulders and proud of it, and he shrugs them before every lift.",
+    "His elbows come out first. The little square foot can barely keep up with the rest of him on the ascent, then gets a head start on the way down.",
+  ],
+  BadgeExclamationPoint: [
+    "The fire warden wears a frilled rosette and takes every drill personally. She raps her stick on the floor twice and bounces the knob at the bottom until the room looks round.",
+    "Even the pleats of her uniform know the drill. A ripple goes round the edge while the stick delivers its two knocks and the knob dances on the spot.",
+  ],
+  BadgeJapaneseYen: [
+    "The exchange clerk came from Yokohama with a lacquer seal and two sashes round his waist. He raises both arms to greet each coin and bows from the middle afterward.",
+    "His sleeves open wide enough to welcome a whole purse. The two sashes part with the effort and slide neatly back into place as the seal turns.",
+  ],
+  CalendarChevronsLeft: [
+    "The almanac keeper is homesick for last spring. He thumbs backward through the months two leaves at a time, looking for the Tuesday the swallows nested in the letterbox.",
+    "One thumb feels for the edge, the other holds his place. A short turn and a longer one, then the hooks tug at the paper to go back again.",
+  ],
+  CalendarChevronsRight: [
+    "An impatient bride to be counts the weeks on the office wall and skips ahead whenever nobody watches. Her two fingers are always already on the next page but one.",
+    "The leading finger makes a break for the right margin. For a moment the other is stranded behind, and then the whole calendar seems to remember the date.",
+  ],
+  ChartNoAxesGantt: [
+    "Three porters carry one long ladder through the corridor in turns. The first sets off early, the second takes the middle and the third hurries to be there at the end.",
+    "Watch for the handover. Each man gives his end a little hoist just as the next takes the weight, and they file back to the start in the same order.",
+  ],
+  CircleChevronsRight: [
+    "The turnstile at the express counter spins for people in a hurry. He was a carousel horse in his youth and still takes the corner twice as fast as anyone requires.",
+    "He takes the straight at a gallop. The second arrow stretches to keep up and the pair come round underneath, with the rim leaning hard into the turn.",
+  ],
+  CircleDollarSign: [
+    "A silver dollar from the tip saucer who stands on his edge to seem taller. He twirls the cane through his middle when the till rings and hopes somebody is counting.",
+    "The two bends of his S swing in opposite directions as the cane slips through his grip. He can keep that up all evening without falling flat.",
+  ],
 };
