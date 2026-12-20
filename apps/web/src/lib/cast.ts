@@ -1911,4 +1911,164 @@ export const cast: Record<Name, string[]> = {
     "The copy editor cannot leave a short line alone. She once extended a farewell telegram by four words out of pity, and the sender married the recipient the following spring.",
     "The pen scribbles at the bottom line and it grows a little longer under the nib. Meanwhile the middle line wriggles, quite sure it deserves the attention more.",
   ],
+  UserGroup: [
+    "Three choristers share one hymn sheet in the back room. The tall one in front hums the tune while the two behind trade places whenever they think nobody is counting heads.",
+    "The left singer bobs first and the right one answers. The tall one sways through the verse, and the pair behind drift toward the middle as if to swap.",
+  ],
+  UserKey: [
+    "The locksmith's apprentice wears the strongroom key on a ribbon and checks it against his chest every few minutes. He dropped it down a drain once and fished for it until dawn.",
+    "So the key never stops swinging and the tooth rattles twice per swing. His head follows every pass, and a firm press pulls the whole thing to his chest.",
+  ],
+  UserShield: [
+    "A bodyguard who trained by carrying a tea tray through a crowded market without spilling. She keeps her buckler low and forward, and steps between her charge and any draught.",
+    "The buckler sweeps across her charge while the head ducks behind it. Then it rocks level like a full tray, and she peeks over the rim before the next pass.",
+  ],
+  UsersRound: [
+    "The clerk has a twin on the day shift who leaves him notes in the margin. At the handover they stand shoulder to shoulder for one minute and compare identical yawns.",
+    "The twin slides out from behind and the clerk tilts to meet him. They rock shoulder to shoulder, then both heads stretch tall in one long matching yawn.",
+  ],
+  WalletCards: [
+    "A billfold that belonged to a travelling stamp dealer and still fans its contents to show off. The top slip is a pressed tram ticket from a city since renamed.",
+    "The top card climbs out for a look and the pocket gulps as it drops back in. A press clamps the pocket shut, and letting go sends the ticket right out the top.",
+  ],
+  WifiPen: [
+    "The signal painter touches up the aerial's rings by hand each dusk because the weather fades them. He works from the smallest outward and whistles a rising scale to match.",
+    "The pen climbs from ring to ring while each arc pulls back and is laid again a moment behind it. Two quick dabs finish the round.",
+  ],
+  CreditCardMinus: [
+    "The ledger card of a frugal postmistress who strikes one luxury from her list every payday. Last month it was marmalade, and she drew the line with real ceremony.",
+    "She draws the minus short, then rules it long with a slow hand. The stripe sinks at the loss, the chip quietly gives itself up, and the line bows before the next entry.",
+  ],
+  CreditCardPlus: [
+    "A charge plate that swells with pride whenever a new stamp subscription is added. Its owner collects commemoratives and has never once regretted a purchase aloud.",
+    "The upright bar hops and lands on the crossbar twice, the second time smaller. A glint runs along the stripe and the chip stretches wide to be admired.",
+  ],
+  CreditCardX: [
+    "The card was refused at the buffet car on the night express and has never recovered its composure. It flinches at tills and keeps both arms crossed across its corner.",
+    "Each arm of the cross pulls back and slashes through again, one right after the other. The stripe shudders, the whole card flinches and the chip slips away to hide.",
+  ],
+  MemoryStick: [
+    "A row of filing teeth that recites the day's telegrams back to itself in order so nothing slips. It learned by rote from a schoolmaster who rapped the desk at each mistake.",
+    "The three inner pins tick left to right like a lesson. The five teeth below answer from the far end, and the side nubs twitch when the body raps the desk.",
+  ],
+  SmartphoneUserRound: [
+    "The caller steps out from behind her handset to see who is really ringing. She was fooled by a voice impressionist one winter and has insisted on faces ever since.",
+    "Her round head slides out past the phone edge for a good look and her shoulders shuffle after. The home button blinks while she checks, then she ducks back and risks one shyer peek.",
+  ],
+  SquareChartGantt: [
+    "The roster keeper staggers three shifts so that someone is always awake by the kettle. He nudges each bar along by a quarter hour when the supervisor sleeps in.",
+    "The top bar goes first, a touch too far, and settles. The middle one follows late and the bottom catches up last. Then all three walk back in the same order, so somebody is always moving.",
+  ],
+  SquareChevronLeft: [
+    "The usher at the back stair has pointed visitors toward the cloakroom for thirty years. She taps the wall twice with her elbow so that no one misses the turn.",
+    "Her elbow is the chevron tip. It knocks the left wall twice, the second knock firmer, and the wall dents out each time while her arms drag a beat behind. Then she sways back to her post.",
+  ],
+  SquareChevronUp: [
+    "A lift attendant in a single storey building who nonetheless announces the upper floor with hope. He rises on his toes each time the bell rings and waits for the ceiling to open.",
+    "The arm ends are his feet. They lift first and flatten the peak as he rises on tiptoe, the lid bows up hopefully, he teeters, and then he drops back on his heels with a little bump.",
+  ],
+  SquareChevronsDown: [
+    "Two coal porters share one chute to the cellar. The lower fellow always goes first and calls up when the landing is clear, and the upper one counts to three.",
+    "The lower chevron drops and the floor sags under his weight. Up top, his partner bobs a count of three before following him down. They climb back out staggered, upper one first.",
+  ],
+  SquareChevronsLeft: [
+    "Two sisters who rewind the telegraph tape at closing. The elder pulls and the younger skips behind to keep the slack from tangling, and they race the last yard.",
+    "The left chevron tugs ahead and stretches long. The right one skips twice to close the gap, the slack opens up again, the frame leans with the pull, and both dash for the wall.",
+  ],
+  SquareChevronsRight: [
+    "A pair of express runners who pass the baton in the corridor. The rear one shoves, the front one sprints, and neither has ever admitted which of them is faster.",
+    "The rear chevron crowds in and shoves, the front one darts for the right wall and lengthens its stride, the rear catches up, and both bounce back to the line for another go.",
+  ],
+  TrendingDown: [
+    "The sledging enthusiast in accounts charts every hill in town by how fast it drops. He leans into the final slope with his scarf out behind and brakes with both heels.",
+    "He pushes off from the top left, the bump rises under him, and the arrowhead slides down the last slope while its corner flares wide to brake. His scarf end flutters all the way down.",
+  ],
+  UserExclamationPoint: [
+    "The fire warden noticed smoke from the sealing wax once and has raised the alarm at every candle since. He stands very straight and bounces his whistle on its cord.",
+    "The exclamation stem hops clear and its dot bounces after like the whistle on its cord. His head snaps round to check the alarm and his shoulders go up, then he does it all again, a bit smaller.",
+  ],
+  UserRoundCog: [
+    "The clerk who winds the office clock keeps its spare wheel in his waistcoat pocket and fiddles with it during long silences. He sets his own mood a few minutes fast.",
+    "The cog ticks on half a tooth at a time and his head nods with each click. Then the teeth flick out one after another under his thumb before he rolls the wheel back, shoulders swaying all along.",
+  ],
+  UserRoundPen: [
+    "The registrar signs her own name in the visitors book each evening to check that the nib still knows it. The flourish under the surname has grown longer every year.",
+    "The pen does the signing here. It creeps up the line of her shoulder, scribbling as it goes, while her head turns to follow every letter. Then the nib flicks off into that flourish and she can't help looking pleased.",
+  ],
+  BadgeCent: [
+    "A penny token from the staff canteen, good for one bun. It was flipped to settle who would work the holiday and has been proud of landing upright ever since.",
+    "Ask it anything and the C starts rolling from side to side on its edge, narrowing as it turns like a coin wobbling on a counter. The stem tips after it a moment late and a ripple runs round the scallops.",
+  ],
+  BadgeInfo: [
+    "The enquiries rosette is worn by a porter who knows where everything is but takes his time saying so. He clears his throat, rises on his heels, then answers.",
+    "Each answer starts with the dot hopping up and the stem stretching after it like a man rising on his heels. The scallops pass a ripple round clockwise, the dot lands with a small squash, and a second shorter hop follows.",
+  ],
+  BadgeMinus: [
+    "A demerit seal given to the clerk who lost a parcel of eels. He wears it flat and level, and smooths it down with his thumb whenever anyone looks.",
+    "Under a stare the dash pulls in to a stub, and the scallops are pressed flat one after another round the rim as if under a thumb. Once the last one is smoothed the dash slides back out to its full length.",
+  ],
+  BadgePlus: [
+    "The commendation rosette awarded for an extra pot of tea on the coldest night. Its ribbon petals fluff out whenever another good turn is mentioned within earshot.",
+    "The vertical stretches tall first and the crossbar follows wide, so the plus seems to grow. Then the petals fluff out one by one around the rim and the plus wobbles back into place, ready to be asked again.",
+  ],
+  BadgeX: [
+    "A void stamp that once cancelled the mayor's own invitation by mistake. It has been strict ever since, crossing its arms and refusing to be talked round.",
+    "It answers every plea the same way. One stroke slashes down, the other cuts across a beat later, and the scallops bristle in alternate spikes. Then the whole cross shakes no from side to side before it slashes again.",
+  ],
+  BellDot: [
+    "The desk bell has one unread note stuck to its shoulder and cannot stop glancing at it. It rang all through the night once, until someone finally peeled the note away.",
+    "The dot beats twice like a tap on the shoulder. The bell leans over to look while the clapper swings the opposite way and the rim trails behind, then it straightens up and leans in again.",
+  ],
+  BellMinus: [
+    "A chapel bell that agreed to ring one stroke fewer after the neighbours complained. It hums the missing note under its breath and keeps a finger to its lips.",
+    "The bell starts a soft swing and the dash leans in against its side like a finger, damping each swing smaller until it is nearly still. Then the dash eases off and the swing creeps back.",
+  ],
+  BellPlus: [
+    "The dinner bell asks for an extra chime at every festival and usually gets one. It practises the encore on tiptoe, swinging a little wider than is strictly necessary.",
+    "The bell swings wide from side to side with the clapper lagging behind. At each end of the swing the plus bobs up like a hand raised for more, and its crossbar stretches out a moment after.",
+  ],
+  BookHeadphones: [
+    "The switchboard trainee learns the codebook by listening to it read aloud at night. She nods along with her earpieces on and turns the page late every single time.",
+    "The left earpiece pulses with a word and the right one answers, the band bounces as she nods along, and only once the sentence is over does the page corner lift and turn.",
+  ],
+  BookLock: [
+    "A diary kept by the night manager, clasped ever since a junior read aloud the page about the pigeon. The shackle is checked twice each hour with a sharp little tug.",
+    "BookLock tugs its shackle up twice in quick succession and rattles the little lock body to be sure. The cover corner lifts a crack to peek at who is asking, then everything seats with a click.",
+  ],
+  BookMinus: [
+    "The abridged almanac loses a page every time a holiday is cancelled. It has grown thin and rather vain about it, and slips the removed sheets out from the middle.",
+    "BookMinus draws the dash out sideways like a loose sheet. Only then does the cover pull in its right edge and bow its spine, admiring the new figure, and the bottom page sags with a sigh.",
+  ],
+  BookPlus: [
+    "A scrapbook belonging to the errand girl who pastes in every interesting postmark. It bulges at the middle and she presses new finds down with the heel of her hand.",
+    "BookPlus raises the upright bar and stamps it down onto the crossbar. The cover bulges out at the side and the bottom pages thicken, then the plus lifts for the next find.",
+  ],
+  BookX: [
+    "The withdrawn code manual, cancelled after a rival office copied it. The old cipher clerk still crosses it out again each evening, one stroke for each lost station.",
+    "BookX redraws its first stroke, then the second slashes across it, and the whole cover shudders under the pen. The bottom page droops before the cross stands firm again.",
+  ],
+  BookmarkCheck: [
+    "A ribbon that marks the place where the reader finished the entire rule book. It was fluttered triumphantly in front of the supervisor and has kept the habit.",
+    "BookmarkCheck draws its short leg out from the pivot and then the long one, as if ticking off the last rule again. The tick lifts off proudly while the ribbon tails swish one after the other.",
+  ],
+  BookmarkOff: [
+    "The marker fell out of the timetable on a windy platform and its owner read the wrong page for a week. It now hangs loose and slides away from any spine.",
+    "BookmarkOff lets its upper piece slip down along the slash while the left tail swings loose below. The slash wobbles like a failed catch, then the pieces climb back into line.",
+  ],
+  BriefcasePlus: [
+    "The travelling inspector packs one more rubber stamp than his bag allows. He sits on the lid, fastens the middle strap, and hands the spare to whoever stands nearest.",
+    "BriefcasePlus stretches its handle strap up and lets the side and bottom bulge. The plus bobs by the corner and pushes in toward the case, which opens its torn corner to make room.",
+  ],
+  CalendarHeart: [
+    "The almanac page for the anniversary of the telegraphist's engagement, which she proposed herself by wire. She circles it in red a month early and taps it daily.",
+    "CalendarHeart beats twice like a tapped key while the two rings pull up one after the other. The header line bounces on the second beat and the heart leans left, dreaming a little.",
+  ],
+  CalendarMinus: [
+    "A rota page that lost its bank holiday to a mail surge. The steward rubbed the day out so hard that the corner tore, and nobody has mentioned it since.",
+    "CalendarMinus scrubs its dash back and forth until the torn bottom corner curls up. The header line sinks and the rings droop as if embarrassed by the effort.",
+  ],
+  CalendarOff: [
+    "The closed season calendar hangs with a strip of tape across it while the river is frozen. The ferryman who owns it leans on the wall and dozes behind the tape.",
+    "CalendarOff lets its ring sag behind the slash and lets the header pieces drift apart. The slash rocks like a barrier nudged by a sleeper, then the pieces shuffle back together.",
+  ],
 };
