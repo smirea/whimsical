@@ -265,7 +265,7 @@
   .details b { font-weight: 600; color: var(--ink); }
   details { border-top: 1px solid var(--line); margin-top: 8px; }
   summary { display: flex; align-items: center; gap: 6px; width: fit-content; min-height: 44px;
-    list-style: none; cursor: pointer; color: var(--blue); font-size: 14px; font-weight: 580; }
+    list-style: none; cursor: pointer; color: var(--blue); font-size: 14px; font-weight: 580; overflow-wrap: anywhere; }
   summary::-webkit-details-marker { display: none; }
   details p { margin: 0 0 .8em; color: var(--ink); font-size: 15px; line-height: 1.6; text-wrap: pretty; }
   @media(max-width: 1100px) { .hint { top:1%; left: calc(50% + 69px); } .hint svg { width: 81px; } }

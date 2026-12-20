@@ -564,7 +564,7 @@ export const cast: Record<Name, string[]> = {
     "One edges outward to make room for a volume that is never coming. The other hurries to match. Then one leans in to look at the gap, and the other leans in too, and they both straighten up and say nothing.",
   ],
   FolderGit2: [
-    "FolderGit keeps the office family tree, which is one clerk, her aunt and a great many crossings out. A new twig gets pencilled in most weeks.",
+    "The office family tree fits in a single folder. It lists one clerk, her aunt and a great many crossings out. A new twig gets pencilled in most weeks.",
     "It is very proud of the newest one. The tab lifts like a lid and the twig comes stretching out of the corner, far end first, to be admired. Then it is folded away again before the ink can smudge.",
   ],
   Server: [
