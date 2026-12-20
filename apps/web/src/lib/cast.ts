@@ -3431,4 +3431,84 @@ export const cast: Record<Name, string[]> = {
     "The confidential folder hides her key under her own corner like a doormat. She pats it every few minutes, and the key turns once to say it is there.",
     "She has worn a round place in the mat from all that checking. The little brass ring rolls across it and back, giving the tooth a chance to wave.",
   ],
+  FolderOutput: [
+    "The dispatch folder once kept a love letter three days too long and never forgave itself. Now every finished page gets shoved out the side hatch before the ink has dried.",
+    "The point catches the draught first. The shaft pays out behind it and the whole folder kicks back so hard the tab goes on flapping.",
+  ],
+  FolderRoot: [
+    "The oldest folder in the cellar grew a root through the floorboards the winter nobody visited. It tastes the ground each midnight and reports damp to anyone who lingers.",
+    "First the floor gives a little. Then the round tip nods, the stem bends and the tab comes up like an eyebrow at the news.",
+  ],
+  FolderSync: [
+    "Two errand twins share one folder and one hat between them. They pass it round the lower corner all night, each convinced the other has had it longer.",
+    "One corner cocks forward. The other follows so promptly that the folder has to tuck in its edges to make room for the chase.",
+  ],
+  Grid: [
+    "The sorting rack has nine pigeonholes and a superstition about the middle one. It rattles each row in turn before dawn, checking nothing has crept into the centre uninvited.",
+    "It tests the two shelves from the top down. The partitions sway in their wake and even the stout outside frame takes a nervous breath.",
+  ],
+  GridLines: [
+    "Four loose rules escaped the rack when its frame was sent off for mending. They keep their crossing out of loyalty and drift apart only when they think nobody watches.",
+    "One pair edges out sideways while the others slip past each other like conspirators on a landing. They always keep one square between them.",
+  ],
+  HandFist: [
+    "The night porter knocks on the counter exactly twice before speaking, a habit from years guarding a door that stuck. His knuckles still remember where the wood was softest.",
+    "The first rap finds the spot. The second lands harder, sending a little roll across the knuckles that ends in a twitch of his folded thumb.",
+  ],
+  HandGrab: [
+    "She caught a runaway telegram by its tail in the great draught of ninety one and has flexed her fingers over every loose sheet since, ready for the next gust.",
+    "Her little finger tests the air first. By the time the forefinger comes down the thumb has already made a hook and the palm is rocking back for another try.",
+  ],
+  HandHelping: [
+    "A retired ferryman who cannot watch anyone carry a sack alone. His palm slides under every burden in the office, often before the owner realises the thing was heavy.",
+    "He dips his hand to catch the weight, then rows it up in one long stroke. His thumb comes after and the cuff rocks like a boat at its mooring.",
+  ],
+  HandMetal: [
+    "The mailroom drummer lost her band to day jobs and kept the salute. Whenever the sorting machine hits a good rhythm her horns go up and her wrist starts shaking.",
+    "Index and little finger punch the air twice to every swing of her wrist. The two folded fingers bounce and her thumb keeps a private offbeat.",
+  ],
+  HandPlatter: [
+    "The tea steward has carried the midnight tray up four flights for thirty years without spilling. He lifts the dome only for those who say please, and steam does the rest.",
+    "His hand sways with the climb but the tray stays level. The lid floats clear and its knob gives a small wobble as the cuff catches up.",
+  ],
+  HeartCrack: [
+    "She read a returned letter once, stamped unknown at this address, and a seam opened down her front. It widens whenever the returns bin fills, then she pulls herself together.",
+    "First a little tremor at the fold. Both shoulders give way and the tear takes another crooked bite. For one brave instant she can squeeze the tear down to a tight zigzag.",
+  ],
+  HeartHandshake: [
+    "Two rival couriers shook on a truce inside her after the flood year. She keeps their grip warm and pumps it up and down whenever an argument starts near the stove.",
+    "The pair can hardly remember who started it. One set of knuckles comes up, the other rolls over and the whole heart puffs up with the effort of agreeing.",
+  ],
+  HeartOff: [
+    "He handles the notices nobody wants to send, and long ago laid a ruler across his chest to keep steady. Behind it something still thumps when a kind word passes.",
+    "The point of his heart gives him away. It hangs a little lower with every beat until even the ruler starts to shake.",
+  ],
+  HeartPulse: [
+    "The office nurse listens to the pneumatic tubes like a chest. She taps out every thud on her own ribbon and gets short of breath when the express line runs.",
+    "The needle gets there first. The walls of her heart catch up a beat later, just in time for the next delivery.",
+  ],
+  HousePlug: [
+    "The caretaker's cottage runs on one socket and a great deal of optimism. Each evening its plug wriggles two prongs, hunting for the hum that means the kettle will work.",
+    "One prong tests the air, then the other. The cord swings like a bell rope and the rafters give a hopeful little lift.",
+  ],
+  ImageOff: [
+    "A portrait hung in the lobby until the sitter fell out of favour. The frame stayed, sun and hill half scrubbed away, and it still tries to pose behind the bar.",
+    "One corner hitches up. A sliver of sunshine and a hillside edge into view together before the bar can put a stop to it.",
+  ],
+  ImagePlay: [
+    "The lantern slide operator shows the same seaside picture every night and still gasps at the wave. Her finger hovers over the little triangle long before anyone asks.",
+    "The wave rolls in from the left. Up goes the sun and out darts the triangle, so eager to get to the splash that the edge of the slide flickers.",
+  ],
+  ImageSparkles: [
+    "The retoucher cannot leave a dull sky alone. He dabs two glints above every landscape that crosses his desk, steps back, squints and adds a touch more to the larger one.",
+    "He twirls the big glint on the end of his brush. The little one catches the light a moment later and even the hill gets a new highlight.",
+  ],
+  ImageUpscale: [
+    "A thumbnail from the lost property drawer who dreams of being a mural. Each night it stretches one corner toward the ceiling and measures how far the arrow got.",
+    "The arrow takes a long stride up the diagonal. The old corners spread and the landscape strains after them, its hill still wobbling when the measuring is done.",
+  ],
+  KeySquare: [
+    "The strongbox key has a square head and a locksmith's stubbornness. It practises its half turn in the dark, biting its notched teeth, because a stuck lock once embarrassed it before guests.",
+    "It winds up at the square end. A wink of the slot, a twist of the shaft and two tiny bites at the far end ought to do it.",
+  ],
 };
