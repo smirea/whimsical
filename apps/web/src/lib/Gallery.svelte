@@ -23,8 +23,12 @@
   for (const [alias, icon] of Object.entries(icons)) {
     const name = byComponent.get(icon);
     if (!name || alias.endsWith("Icon") || alias.startsWith("Lucide")) continue;
+    // Lucide spells Grid3X2 as grid-3x2. Keep exact spellings ahead of
+    // compact aliases so LetterS and Letters still open different drawings.
+    const compactName = normalize(alias);
+    if (!bySlug.has(compactName)) bySlug.set(compactName, name);
     bySlug.set(slug(alias), name);
-    terms.set(name, terms.get(name)! + normalize(alias));
+    terms.set(name, terms.get(name)! + compactName);
   }
   let options = $state<Options>({ ...base });
   let current = $state<Name>("Smile");
@@ -73,7 +77,8 @@
     theme.addEventListener("change", updateTheme);
     const url = new URL(location.href);
     options = fromUrl(url);
-    const requested = bySlug.get(url.searchParams.get("icon") ?? "");
+    const query = url.searchParams.get("icon") ?? "";
+    const requested = bySlug.get(slug(query)) ?? bySlug.get(normalize(query));
     if (requested) {
       current = focused = requested;
       if (compact) openSheet();
