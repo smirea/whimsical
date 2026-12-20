@@ -1,64 +1,100 @@
-import { mix, part, path, pose, pulse, set, wave, type Drawing } from "../runtime/art.js";
+import { mix, part, path, pose, pulse, ramp, set, wave, type Drawing } from "../runtime/art.js";
 
 export const Plus: Drawing = root => {
   const arms = path(root, "");
 
   return ({ near, x, y, over, hold, t, click }) => {
-    const pop = (1 - hold) * pulse(click, 0, .26, .53);
-    const recoil = (1 - hold) * pulse(click, .26, .47, .7);
-    const echo = (1 - hold) * pulse(click, .5, .67, .95);
     const free = (1 - hold) * (1 - pulse(click, 0, .27, .8));
     const look = free * (1 - .62 * over);
+    const play = free * over;
     const dx = look * x, dy = look * y;
 
-    // Alternate which pair reaches out as the hub winds up and clicks back.
+    // A coat stand on the night shift holds out one arm for anyone's coat,
+    // dips politely and waits, then tries the other. Nobody comes, so it
+    // shrugs, gives two little hops and gets ready to offer again.
     const beat = t % 1.95;
-    const play = free * over;
-    const wind = play * (pulse(beat, 0, .2, .35) + .65 * pulse(beat, .42, .58, .72));
-    const tick = play * (pulse(beat, .2, .36, .58) + .7 * pulse(beat, .58, .73, 1.03));
-    const turn = 12 * pop - 7 * recoil + 3 * echo - 10 * hold - 12 * wind + 8 * tick;
-    pose(root, { x: 1.45 * dx, y: 1.45 * dy, turn: turn + 3 * play * wave(t, 1.47) });
+    // The exchange between arms straddles the start of the next loop.
+    const exchange = beat > 1 ? beat - 1.95 : beat;
+    const left = play * (ramp(beat, .12, .38) - ramp(beat, .7, .96) + .45 * pulse(exchange, -.13, 0, .15));
+    const right = play * (ramp(beat, .76, 1.04) - ramp(beat, 1.42, 1.7) + .5 * pulse(exchange, -.1, .05, .18));
+    // Two polite dips of the offered arm, the stand bowing along with it.
+    const dips = (start: number) => pulse(beat, start, start + .08, start + .17) + .8 * pulse(beat, start + .17, start + .25, start + .36);
+    const bob = play * (dips(.4) + dips(1.06));
+    const hop = 1.4 * play * (pulse(beat, 1.5, 1.6, 1.71) + .65 * pulse(beat, 1.7, 1.79, 1.9));
+    const shrug = play * pulse(beat, 1.52, 1.7, 1.92);
 
-    // The crossbar bows under pressure. Let the stem spring upright
-    // first and have the crossbar snap past it on the return stroke.
-    const bow = 2 * hold - 1.65 * pop + 1.2 * recoil + wind - tick - 1.7 * dy;
-    const lag = .85 * wind - .6 * tick - 1.4 * pop + 1.1 * recoil;
-    const radius = 7 + .43 * near * free - .91 * hold + 2.42 * pop - .8 * recoil + .58 * echo;
-    const stretch = play * wave(t, 1.16) + .9 * (wind - tick);
-    const w = radius + stretch + .65 * Math.abs(dx) + .55 * hold;
-    const h = radius - stretch + .65 * Math.abs(dy) - .2 * hold;
+    // Release: the upright springs tall first, the crossbar bounces level after.
+    const spring = (1 - hold) * (pulse(click, 0, .16, .42) - .3 * pulse(click, .42, .56, .74));
+    const bounce = (1 - hold) * (pulse(click, .1, .3, .5) - .4 * pulse(click, .5, .63, .82));
+    const shimmy = (1 - hold) * (pulse(click, .26, .38, .5) - .6 * pulse(click, .5, .62, .76));
+    pose(root, {
+      x: .9 * dx, y: .9 * dy - .9 * hop,
+      turn: 2.6 * (right - left) + 1.6 * play * (dips(1.06) - dips(.4)) + 2.5 * dx + 4 * shimmy + 1.5 * play * wave(t, 1.95 / 2),
+    });
+
+    // The arm nearest the pointer reaches furthest. An offered arm droops
+    // at the tip and bobs while it waits. Pressure sags the crossbar.
+    const offerWest = left + .5 * Math.max(0, -dx), offerEast = right + .5 * Math.max(0, dx);
+    const reach = 7 + .43 * near * free + .6 * bounce;
+    const west = reach + .9 * Math.max(0, -dx) + 2.1 * offerWest - .6 * offerEast;
+    const east = reach + .9 * Math.max(0, dx) + 2.1 * offerEast - .6 * offerWest;
+    const level = 12 - 1.1 * bounce + .3 * hop;
+    const sag = 1.6 * hold - .5 * bounce + .5 * hop - .9 * dy;
+    const droop = (arm: number) => level + (1.3 + bob) * arm - .8 * shrug - .4 * hold + .5 * dy;
+    const stand = 7 + .43 * near * free - 1.8 * hold + 2.8 * spring + .35 * hop;
+    const top = stand + 1.8 * Math.max(0, -dy), foot = stand + 1.8 * Math.max(0, dy) - .6 * hop;
+    const lean = 1.1 * (left - right) + .8 * dx - .25 * hold + .6 * play * (dips(.4) - dips(1.06));
     set(arms, {
-      d: `M${12 - w + dx} ${12 + bow - lag}q${w} ${lag - 2 * bow} ${2 * w} ${2 * lag}
-          M${12 - 1.7 * dx} ${12 - h + dy}q${3.4 * dx} ${h} 0 ${2 * h}`,
+      d: `M${12 - west} ${droop(offerWest)}Q${12 - west / 2} ${level + sag} 12 ${level + sag}T${12 + east} ${droop(offerEast)}
+          M${12 + lean} ${12 - top}L12 ${12 + foot}`,
     });
   };
 };
 
 export const X: Drawing = root => {
-  const blades = path(root, "");
+  const legs = path(root, "");
 
   return ({ near, x, y, over, hold, t, click }) => {
-    const cut = (1 - hold) * (pulse(click, 0, .22, .46) + .31 * pulse(click, .46, .6, .78));
-    const spring = (1 - hold) * (pulse(click, .22, .42, .63) + .14 * pulse(click, .63, .78, .96));
-    const free = (1 - hold) * (1 - pulse(click, 0, .23, .71));
+    const free = (1 - hold) * (1 - pulse(click, 0, .2, .7));
     const look = free * (1 - .64 * over);
     const play = over * free;
-    const beat = t % 2.1;
-    const snip = play * (pulse(beat, .05, .22, .41) + .78 * pulse(beat, .44, .58, .82));
-    const rock = play * wave(t, 1.05);
+    const length = 6 * Math.SQRT2;
 
-    // The blades stay straight through the pivot. Only the two grips curl.
-    const angle = (45 + 7 * near * free + 3 * rock - 22 * snip + 12 * hold - 22 * cut + 9 * spring) * Math.PI / 180;
-    const width = Math.sin(angle), height = Math.cos(angle);
-    const tip = 6 * Math.SQRT2 + (.9 * near - y) * look + snip + 1.05 * cut;
-    const grip = 6 * Math.SQRT2 + .8 * y * look - .7 * hold;
-    const hook = 1.2 * (near * free + snip + spring) + 2.75 * hold + 2.3 * cut;
-    pose(root, { x: .55 * x * look, y: .9 * y * look + hold - .85 * cut, turn: 11 * x * look + 4 * rock - 6 * cut + 4 * spring });
-    function blade(side: number) {
-      const dx = width * side;
-      return `M${12 - dx * tip} ${12 - height * tip}L12 12q${dx * grip} ${height * grip} ${dx * (grip - hook)} ${height * grip + width * hook}`;
+    // A folding stool that has wanted to go home since ten past nine. Two
+    // snips towards closed, held halfway up, then it remembers the hour,
+    // sinks back wider than before and taps a foot. The crossing anchors,
+    // the top ends lead and the feet follow a beat late.
+    function spread(beat: number) {
+      const b = (beat + 2.1) % 2.1;
+      const fold = ramp(b, .34, .46) - ramp(b, .76, 1.02);
+      const sink = ramp(b, .8, 1.12) - ramp(b, 1.66, 2.02);
+      const snip = (1 - hold) * (pulse(click, 0, .14, .42) + .3 * pulse(click, .42, .56, .74));
+      const angle = play * (4 * pulse(b, 0, .1, .18) - 14 * pulse(b, .12, .24, .36) - 17 * fold + 12 * sink)
+        - (7.5 - 2.5 * over) * near * free + 13 * hold - 21 * snip;
+      return { angle, sink };
     }
-    set(blades, { d: blade(-1) + blade(1) });
+    const beat = t % 2.1;
+    const lead = spread(beat), feet = spread(beat - .07);
+    const shiver = .6 * play * pulse(beat, .44, .58, .8) * wave(t, .15);
+    const tap = play * (pulse(beat, 1.2, 1.27, 1.37) + .85 * pulse(beat, 1.42, 1.49, 1.6));
+    // Then a glance over at the clock before it gathers itself to try again.
+    const glance = play * (pulse(beat, 1.62, 1.76, 1.9) - .5 * pulse(beat, 1.9, 2, 2.1));
+    const hop = (1 - hold) * pulse(click, .14, .29, .5);
+    pose(root, {
+      x: .55 * x * look,
+      y: .9 * y * look + 1.4 * play * lead.sink + 1.3 * hold - 1.3 * hop,
+      turn: 5 * x * look + 3 * tap - 5 * glance,
+    });
+
+    function leg(side: number) {
+      const top = (45 + lead.angle) * Math.PI / 180, foot = (45 + feet.angle + 17 * tap * side) * Math.PI / 180;
+      const reach = length + (.6 * near - .8 * y) * look;
+      const step = length - (side > 0 ? 1.6 * tap : 0) + .4 * y * look;
+      const jitter = side * shiver;
+      return `M${12 - side * Math.sin(top) * reach + jitter} ${12 - Math.cos(top) * reach}L12 12
+        L${12 + side * Math.sin(foot) * step} ${12 + Math.cos(foot) * step}`;
+    }
+    set(legs, { d: leg(1) + leg(-1) });
   };
 };
 
@@ -122,29 +158,41 @@ export const Ellipsis: Drawing = root => {
 export const Menu: Drawing = root => {
   const bars = path(root, "");
 
-  return ({ x, y, over, open, hold, t, click }) => {
+  return ({ near, x, y, over, open, hold, t, click }) => {
     const free = (1 - hold) * (1 - pulse(click, 0, .3, .86));
     const look = free * (1 - .6 * over);
-    const play = over * free * (1 - .55 * open);
+    // An open stack stays spread wide, with a breath travelling down the edges.
+    const play = over * free * (1 - open);
     const dx = x * look, dy = y * look;
 
-    // The fold travels down the stack. Each strip straightens, then
-    // buckles the other way before the strip below it catches up.
+    // Ever since the Great Spill it opens with care: a short squeeze, a deep
+    // breath with top and bottom bowed apart, then a long sigh. The middle
+    // strip anchors, the top leads and the bottom follows a beat late. A
+    // crease runs down the stack as the paper settles.
     function strip(row: number) {
-      const beat = t % 2.24 - .145 * (row + 1);
-      const roll = play * (pulse(beat, 0, .22, .46) - .8 * pulse(beat, .46, .68, 1.02));
+      const beat = (t + 2.24 - .07 * (row + 1)) % 2.24;
+      const squeeze = play * pulse(beat, 0, .13, .28);
+      const inhale = play * (ramp(beat, .18, .64) - ramp(beat, 1.06, 1.5));
+      const sigh = play * (ramp(beat, 1.08, 1.52) - ramp(beat, 1.76, 2.22));
+      const fold = (beat + 2.24 - .1 * (row + 1)) % 2.24;
+      const roll = play * (pulse(fold, 1.18, 1.4, 1.64) - .8 * pulse(fold, 1.64, 1.86, 2.16) + .45 * pulse(fold, .2, .36, .56));
+      const quiver = play * (row ? .5 : .2) * pulse(beat, .58, .8, 1.12) * wave(t, .17, .3 * row);
       const sway = play * wave(t, 1.36, -.2 * row);
       const release = click - .065 * (row + 1);
       const fan = (1 - hold) * (pulse(release, 0, .22, .47) - .55 * pulse(release, .47, .61, .85));
       const crease = 1.86 * hold - 1.9 * fan + 1.2 * roll - .92 * dy;
-      const gap = 7 - 1.65 * hold + .84 * fan;
-      const cx = 12 + (2 * row * row - .3) * dx + 2.1 * roll + .82 * sway + 1.2 * row * (hold - fan);
+      const breath = free * over * open * wave(beat, 1.12, -.13 * row);
+      const belly = row * (.9 * breath - 1.5 * inhale) - 1.2 * sigh + quiver;
+      const gap = 7 + .5 * near * look - .8 * squeeze + .95 * inhale - .8 * sigh + open * free + .4 * breath - 1.65 * hold
+        + (1 - hold) * (2 * pulse(release, 0, .2, .47) - .45 * pulse(release, .47, .61, .85));
+      const cx = 12 + (2 * row * row - .3) * dx + 1.1 * dx * (1 - row * row) + 2.1 * roll + .82 * sway + 1.2 * row * (hold - fan);
       const cy = 12 + row * gap + .5 * crease + 1.6 * dy;
-      const w = 8 - 1.35 * hold + .56 * fan + 1.15 * row * dy - .7 * roll - (row + 1) * open * free;
-      const slope = .9 * dx + .65 * sway - 1.18 * (roll + hold) + .8 * fan;
+      const w = 8 - 1.35 * hold + .56 * fan + 1.15 * row * dy - .7 * roll + .35 * inhale - .25 * sigh;
+      const slope = .9 * dx + .65 * sway - 1.18 * (roll + hold) + .8 * fan + .74 * breath;
       const ripple = 2.55 * roll + .5 * hold - 1.25 * fan;
-      return `M${cx - w} ${cy + slope}q${w / 2} ${ripple - crease / 2} ${w} ${-crease - slope}
-        q${w / 2} ${crease / 2 - ripple - slope} ${w} ${crease - slope}`;
+      // The crease folds to a point. The breath swells into a smooth belly.
+      return `M${cx - w} ${cy + slope}q${w / 2} ${ripple - crease / 2 - belly} ${w} ${-crease - belly - slope}
+        q${w / 2} ${crease / 2 - ripple - slope} ${w} ${crease + belly - slope}`;
     }
     set(bars, { d: strip(-1) + strip(0) + strip(1) });
   };
@@ -155,24 +203,39 @@ export const Settings: Drawing = root => {
   const iris = part(root, "ellipse");
 
   return ({ near, x, y, over, hold, t, click }) => {
-    const crank = (1 - hold) * pulse(click, 0, .31, .72);
-    const lock = (1 - hold) * pulse(click, .36, .6, .85);
     const free = (1 - hold) * (1 - pulse(click, 0, .3, .85));
     const play = over * free;
-    const look = (1 - .8 * over) * free;
-    const beat = t % 2.4;
-    const wind = play * (pulse(beat, 0, .18, .34) + .68 * pulse(beat, .47, .68, .81));
-    const drive = play * (pulse(beat, .18, .36, .69) + 1.35 * pulse(beat, .68, .86, 1.43));
-    const turn = (16 * near + 4 * x - 4 * y) * look - 13 * wind + 18 * drive + 4 * play * wave(t, 1.2);
-    pose(wheel, { turn: turn - 20 * hold + 34 * crank - 7 * lock });
+    const look = (1 - .7 * over) * free;
 
-    // Pull the cam inward as the iris widens so it clears the gear teeth.
-    const orbit = .92 * play - .45 * drive + .35 * wind;
-    const r = 3 - .65 * near * look - .47 * wind + .45 * drive + .52 * crank - .65 * lock;
+    // The dial on the office safe knows two numbers of three. A nudge back,
+    // two clicks one way, a long turn back, then a hopeful push at the hub
+    // and an ear to the door. Every turn shifts the hub against it a beat late.
+    const beat = t % 2.4;
+    const knock = pulse(beat, .15, .23, .37) + pulse(beat, .45, .53, .67);
+    const sweep = pulse(beat, .8, 1.04, 1.36);
+    const push = pulse(beat, 1.34, 1.44, 1.56) + .8 * pulse(beat, 1.6, 1.7, 1.84);
+    const listen = pulse(beat, 1.86, 2.08, 2.4);
+    const dial = 30 * (ramp(beat, .15, .27) + ramp(beat, .45, .57)) - 60 * ramp(beat, .8, 1.3)
+      - 7 * pulse(beat, 0, .08, .16) + 5 * (pulse(beat, .25, .3, .4) + pulse(beat, .55, .6, .7))
+      - 4 * pulse(beat, 1.28, 1.34, 1.44) + 2.5 * push * wave(t, .1) + 5 * listen * wave(t, .52);
+
+    // Release cranks a whole notch. Sixty degrees looks like rest, so the
+    // turn can start one notch back and arrive exactly at the rest pose.
+    const crank = 60 * (ramp(click, 0, .27) - 1) + (1 - hold) * (8 * pulse(click, .2, .3, .5) - 3 * pulse(click, .5, .6, .78));
+    const lock = (1 - hold) * pulse(click, .25, .4, .7);
+    const hop = (1 - hold) * pulse(click, .1, .24, .44);
+    pose(wheel, {
+      turn: (16 * near + 4 * x - 4 * y) * look + play * dial - 20 * hold + crank,
+      x: .8 * play * knock - .9 * play * sweep,
+      y: play * (.85 * push - .6 * knock) - 1.1 * hop,
+    });
+
+    // Keep the hub's offset plus radius under four units, clear of the teeth.
+    const r = 3 - .65 * near * look - play * (.2 * sweep + .45 * knock + .35 * push) - .8 * hold + .8 * lock;
     set(iris, {
-      cx: 12 + 1.67 * x * look + orbit * wave(t, 1.6),
-      cy: 12 + 1.67 * y * look - orbit * wave(t, 1.6, .25) + 1.38 * hold - .32 * crank + .85 * lock,
-      rx: r - .27 * hold, ry: r - 1.25 * hold,
+      cx: 12 + 1.67 * x * look + play * (1.1 * sweep - 1.2 * knock + listen),
+      cy: 12 + 1.67 * y * look + play * (1.45 * push - .3 * sweep) + .4 * hold - 1.3 * hop,
+      rx: r + .45 * play * push, ry: r - .55 * play * push,
     });
   };
 };
@@ -184,24 +247,51 @@ export const Hash: Drawing = root => {
     const free = (1 - hold) * (1 - pulse(click, 0, .23, .92));
     const play = over * free;
     const look = free * (1 - .76 * over);
+    const beat = t % 2.1;
 
     function pluck(time: number) {
       return pulse(time, 0, .16, .28) - .65 * pulse(time, .28, .37, .47)
         + .36 * pulse(time, .47, .57, .67) - .16 * pulse(time, .67, .75, .86);
     }
-    // Each pair has a small phase offset. Keep the ends pinned while a
-    // strum travels across the uprights and then the two cross strings.
-    function bend(aim: number, side: number, offset: number) {
-      const delay = (side + 1) * .027;
-      const bow = aim * look * (2.28 + .4 * aim * side);
-      const flick = pluck(t % 2.1 - offset - delay);
-      const hum = .78 * wave(t, 1.12, -.7 * offset - delay) * (1 - Math.abs(flick));
-      const twang = pluck(click - .17 * offset - delay);
-      return 2 * (bow + 1.16 * side * hold + play * (hum + 2.16 * flick) - 2.34 * (1 - hold) * twang);
+    // A sign painted in a hurry tries to stand up straight. It gathers itself,
+    // rises tall and square on tiptoe, then slumps further over than before.
+    // The crossbars follow the uprights a beat late and the strum keeps going.
+    function posture(time: number) {
+      const stand = ramp(time, .18, .48) - ramp(time, .86, 1.12);
+      const slump = ramp(time, .9, 1.24) - ramp(time, 1.62, 2.02);
+      // Recovering from the slump it overshoots towards upright, a hopeful half try.
+      return { stand, slump, crouch: pulse(time, 0, .12, .26), rebound: pulse(time, 1.66, 1.88, 2.1) };
     }
-    set(strings, {
-      d: `M4 9q8 ${bend(y, -1, .48)} 16 0 M4 15q8 ${bend(y, 1, .48)} 16 0
-          M10 3q${bend(x, -1, 0) - 1} 9 -2 18 M16 3q${bend(x, 1, 0) - 1} 9 -2 18`,
-    });
+    const lead = posture(beat), late = posture((beat + 2.02) % 2.1);
+    const square = (1 - hold) * pulse(click, 0, .16, .62);
+    const lean = 1 + play * (.5 * lead.crouch - lead.stand + .95 * lead.slump - 1.05 * lead.rebound) - square + .55 * x * look;
+    const tiptoe = play * lead.stand;
+    const shiver = .6 * play * pulse(beat, .44, .62, .9) * wave(t, .17);
+    // The lower bar slips on the slump and plucks itself. The upper hums back.
+    const slip = play * pulse(beat, 1.3, 1.46, 1.7);
+
+    function bend(aim: number, side: number, flick: number, hum: number, time: number) {
+      const bow = aim * look * (2.28 + .4 * aim * side);
+      const twang = pluck((click - .1 - time - (side + 1) * .027) / .88);
+      return 2 * (bow + 1.3 * side * hold + play * (.78 * hum * (1 - Math.abs(flick)) + 2.3 * flick) - 2.34 * (1 - hold) * twang);
+    }
+    function upright(foot: number, side: number) {
+      const flick = pluck(beat - (side + 1) * .027);
+      const top = 3 - 1.6 * tiptoe + play * (.8 * lead.slump - .7 * lead.rebound);
+      const base = 21 - .5 * tiptoe;
+      const dx = 2 * lean + (side < 0 ? shiver : -shiver);
+      const b = bend(x, side, flick, wave(t, 1.12, -(side + 1) * .027), 0);
+      return `M${foot + dx / 2} ${top}q${b - dx / 2} ${(base - top) / 2} ${-dx} ${base - top}`;
+    }
+    function bar(row: number, side: number) {
+      const time = beat - .48 - (side + 1) * .027;
+      const struck = pluck(time) + (side > 0 ? 1 : .45) * pluck((beat + 2.1 - 1.38) % 2.1)
+        + (side < 0 ? .7 : .3) * pluck((beat + 2.1 - 1.78) % 2.1);
+      const sag = 1.5 * late.slump - .7 * late.rebound - .5 * side * late.stand;
+      const shift = side > 0 ? -1.4 * slip : 0;
+      const b = bend(y, side, struck, wave(t, 1.12, -.34 - (side + 1) * .027), .08) + 2 * play * sag;
+      return `M${4 + shift} ${row + side * .5 * play * late.stand}q8 ${b} 16 0`;
+    }
+    set(strings, { d: bar(9, -1) + bar(15, 1) + upright(9, -1) + upright(15, 1) });
   };
 };

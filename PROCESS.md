@@ -27,6 +27,7 @@ The cast works the night shift at a little message office. Someone approaches th
 - **Scrub in both directions.** Use the pose and local clock directly. Remembering a time from the previous paint made Mail show two different pictures at the same scrub position. Check the same frame after a seek and after skipped samples. Keep directional input available during hover where the character is still paying attention.
 - **Test the way back.** Compare activation and deactivation under the same pressure. Sample the real change in `open`, `sleep` or `swap` during release. Test close without a click on the trigger as well. The user may close a panel with Escape or get a reply on another device.
 - **Keep a status legible through interruptions.** Sample several points in the loop when closing with Escape, both over the control and away from it. History once reversed course by half a turn as the pointer left. Try rapid presses and watch the strokes that carry meaning. A mute bar can flex on impact and still span the whole mic.
+- **Interrupt the biggest move.** Try a short tap, a long hold and five taps a second halfway through a turn. Pencil used to spin back through half a revolution in a frame when pressed eraser down. Now either end takes the pressure and the turn keeps its own time. Check delayed parts at their own loop boundaries too. The last strip of Menu finishes folding after the first one starts again.
 
 ## Calibrate before expanding
 

@@ -69,7 +69,7 @@ export const cast: Record<Name, string[]> = {
   ],
   Copy: [
     "The sheet in front is the original and hasn’t looked behind it in years. The one at the back was made from it at four in the morning, in a hurry, and has wondered ever since whether anything got left out.",
-    "So when the office is quiet it slides out for a look. It lines itself up along the top edge, checks the corners, and is back in place before the front sheet can turn one of its own.",
+    "So when the office is quiet it slides out for a look. It lines itself up along the top edge, checks both corners and slips back in with a small bump. The original turns up a corner. Better check that one again.",
   ],
   Reply: [
     "Years ago a question came in at closing time and sat in the tray until Monday. It was a proposal of marriage. The couple are very happy now and keep a dog, but Reply has never quite got over it.",
@@ -101,7 +101,7 @@ export const cast: Record<Name, string[]> = {
   ],
   Settings: [
     "Settings is the dial on the office safe. The manager who set the combination retired to the coast and took the third number with her. The first two it knows by heart. Seventeen, then four.",
-    "So most nights go the same way. Two clicks one way, a long turn back, and a hopeful little push at the middle to see whether anything gives. Nothing gives. Still, there are only so many numbers, and the shift is long.",
+    "So most nights go the same way. Two clicks one way, a long turn back, and a hopeful pair of pushes at the middle. It puts an ear to the door. Nothing. Still, there are only so many numbers, and the shift is long.",
   ],
   Hash: [
     "The channel sign was painted in a hurry by someone with a train to catch. Four strokes, done in under a minute, and the two tall ones leaning like a man in a wind.",
