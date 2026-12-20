@@ -41,7 +41,7 @@ function difference(first: Uint8Array, second: Uint8Array) {
 }
 
 const hover = { near: 1, over: 1, x: .3, y: -.2 };
-const rowHeight = 176;
+const rowHeight = 212;
 const samples: [string, Partial<Pose>][] = [
   ["Rest", {}], ["Approach", { near: .45, x: -.4, y: .2 }], ["Close", { near: .93, x: .8, y: -.4 }],
   ["Hover .2s", { ...hover, t: .2 }], ["Hover .6s", { ...hover, t: .6 }], ["Hover 5s", { ...hover, t: 5 }],
@@ -59,9 +59,9 @@ let chapters = 0;
 function renderer(name: Name) {
   const lens = group();
   const paint = drawings[name](part(lens, "g"));
-  return (patch: Partial<Pose>) => {
+  return (patch: Partial<Pose>, withZoom = true) => {
     const frame = { ...rest, ...patch };
-    pose(lens, { sx: zoom(frame) });
+    pose(lens, { sx: withZoom ? zoom(frame) : 1 });
     paint(frame);
     const result = lens.outerHTML;
     if (/NaN|undefined|Infinity/.test(result)) throw new Error(`${name}: invalid geometry at ${JSON.stringify(frame)}`);
@@ -102,6 +102,31 @@ for (const [index, name] of batch.entries()) {
   if (drift > .055) throw new Error(`${name}: rest differs by ${(100*drift).toFixed(2)}% of Lucide's ink.`);
   if (difference(raster(poses[0]), raster(poses[2])) < .1) throw new Error(`${name}: approach is not visible at 18px.`);
   if (difference(raster(poses[6]), raster(poses[7])) < .1) throw new Error(`${name}: press and click are indistinguishable.`);
+
+  // Zoom can make a motionless glyph pass the single approach sample. Look
+  // along the axes and diagonals, including both sides of any change in sign.
+  const still = raster(poses[0]);
+  const approach: string[] = [], held: string[] = [], released: string[] = [];
+  for (let i = 0; i < 8; i++) {
+    const angle = i * Math.PI / 4;
+    const gaze = (near: number, offset = 0) => ({
+      near, x: near * Math.cos(angle + offset), y: near * Math.sin(angle + offset),
+    });
+    const close = render(gaze(.92), false);
+    if (difference(still, raster(render(gaze(.45), false))) < .02 || difference(still, raster(close)) < .05) {
+      throw new Error(`${name}: weak approach at ${i * 45}° without zoom.`);
+    }
+    for (const over of [0, 1]) {
+      const side = (delta: number) => raster(render({ ...gaze(1, delta), over, t: .33 }, false));
+      if (difference(side(-.0001), side(.0001)) > .05) {
+        throw new Error(`${name}: gaze jumps across ${i * 45}° with over=${over}.`);
+      }
+    }
+    const point = { ...gaze(1), over: 1, t: story.period * i / 8 };
+    approach.push(close);
+    held.push(render({ ...point, hold: 1 }));
+    released.push(render({ ...point, click: (i % 2 ? 120 : 70) / releaseMs }));
+  }
 
   // Scrubbing back from a release should recover the same part of the loop.
   const seek = { ...hover, t: story.period * .27 };
@@ -175,6 +200,14 @@ for (const [index, name] of batch.entries()) {
     <text x="845" y="${y + 105}">Quietest · ${(8 + quietest / 10).toFixed(1)}s</text>`);
   strip(166, parked.slice(0, cycle), 665 / cycle);
   strip(984, parked.slice(quietest, quietest + 7), 42);
+  // At large offsets the pointer, gesture and release can all pull the same
+  // stroke into its neighbour. Show those combinations at real button size.
+  for (const [i, [label, frames]] of ([["Approach", approach], ["Pressure", held], ["Release", released]] as const).entries()) {
+    const x = 14 + 420 * i;
+    sheet.push(`<text x="${x}" y="${y+141}">${label}</text><g transform="translate(0 36)">`);
+    strip(x + 120, frames, 36);
+    sheet.push("</g>");
+  }
   if (index % 6 === 5 || index === batch.length - 1) {
     const page = Math.floor(index / 6) + 1;
     const svg = `<svg xmlns="http://www.w3.org/2000/svg" width="1270" height="${32 + rowHeight*((index%6)+1)}" font-family="sans-serif" font-size="13">
