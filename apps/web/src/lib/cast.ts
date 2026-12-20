@@ -6471,4 +6471,164 @@ export const cast: Record<Name, string[]> = {
     "A proud trumpeter with one enormous round cheek. He puffs it before every announcement and deflates with a small whistle.",
     "The bowl swells as he breathes in and the stem rocks back on its heel. He holds it a moment, then lets it out in a wobbling hiss and leans forward. Pressed, the cheek squashes flat.",
   ],
+  LetterT: [
+    "A tightrope walker's balance pole resting on its stand. The crossbar still tips left and right, remembering the wire and the long pause in the middle where the crowd went quiet.",
+    "LetterT teeters the bar slowly while the stem leans the other way to catch it, and the ends dip at each tilt. A press bows the pole down. On release it snaps level and the ends flutter.",
+  ],
+  LetterV: [
+    "A bird in a child's drawing who escaped the paper. She flaps twice and glides, pretending the ceiling is sky and the lamp is a slow white sun.",
+    "LetterV beats both arms up twice while her point dips under each stroke, then spreads wide and glides. Pressed, she folds her wings narrow. Let go, her point kicks and the arms flare open.",
+  ],
+  LetterY: [
+    "A dowsing rod belonging to the janitor. He quivers over the floorboards, convinced the water main runs beneath desk nine.",
+    "LetterY lets the stem dip and swing forward while both fork tips shiver and pinch toward each other, never quite crossing. A press drives the stem down. Release springs the fork wide open.",
+  ],
+  LineHeight: [
+    "A little accordion player squeezed between floor and ceiling. Each breath shoves the rails apart and he savours the headroom.",
+    "LineHeight breathes in. The rails open first, the letter stretches tall a moment later, and then both rails sag back toward him. A press squeezes everything flat. Release throws the rails apart.",
+  ],
+  LoaderPinwheel: [
+    "A paper windmill won at a village fair she never attended. She spins for imagined breezes and slows to listen.",
+    "She whirls and eases off in turn, never stopping, and her blades curl harder as she speeds up while the rim wobbles on its stick. A press winds her backward. Let go, she flings round.",
+  ],
+  LocateFixed: [
+    "An old darts champion's eye that never blinks. She narrows on the bullseye and her four ticks creep inward breathless.",
+    "LocateFixed creeps one tick in at a time, clockwise from the top, while the ring tightens and the dot throbs inside it. Pressed, the ring clamps down around the dot. Released, every tick pings out.",
+  ],
+  LocateOff: [
+    "A retired spy who misplaced himself on purpose. He drifts off centre and lets the slash hide him like a fence.",
+    "LocateOff lets the broken ring drift along the slash while the ticks wander loose at their outer ends and the slash slides across a beat behind. A press ducks the ring small. Release scatters the ticks.",
+  ],
+  MapPinCheckInside: [
+    "A pin who visited every address on the round. She ticks each one off and taps her point twice for luck.",
+    "MapPinCheckInside pulls her check back and draws it again, hops twice on her point, then swells with quiet pride. A press plants her deep. Let go, the check flicks long and she hops.",
+  ],
+  MarginBottom: [
+    "A sleepy cat on a windowsill who needs exactly one paw of space below her and measures it by sinking.",
+    "MarginBottom sinks slowly toward the line, the sill bows under her a beat late, and she floats back up still breathing slow. Pressed, she settles wide and heavy. Release flicks the sill and tosses her up.",
+  ],
+  MarginHorizontal: [
+    "A librarian's bookend pair with one slim volume. They shuffle apart to let it breathe and creep back when ignored.",
+    "MarginHorizontal steps the left bar out, top first and foot after, then the right answers while the box sways toward the wider gap. Both creep back in. A press pinches the box. Release flings them wide.",
+  ],
+  MarginLeft: [
+    "A wallflower at the dance keeps a polite arm's length from the wall and checks the distance with a toe. Every song she measures it again, in case the wall has moved.",
+    "The square leans its corner out, creeps closer and the wall bows away as if tickled. She scurries back to her spot. Pressed, she gives up and hugs it, and the wall shoves her back onto the floor.",
+  ],
+  MarginRight: [
+    "A tugboat nudges up to a quay in fog. He bumps the fenders gently, listens for the thud to come back, and drifts off to try again.",
+    "The square rides a slow swell toward the right edge and bumps it with a tilt of the bow. A ripple runs down the quay from top to bottom. Pressed, he leans in hard and the quay bulges. Let go and he backs far out.",
+  ],
+  MarginTop: [
+    "A chandelier crystal hangs under the beam. She swings on an invisible thread and misses the ballroom she once lit, turning a little at each end of the arc to catch light that isn't there.",
+    "The square swings like a pendulum from the line's middle and twists at the turns. The line dips where she hangs and tilts after her. Pressed, she drags down hard. Let go, she bounces up and the line twangs.",
+  ],
+  MarginVertical: [
+    "A pressed flower between two glass slides. He holds his breath while they part and sighs when they gently return, because being squashed is the only way he knows he is still there.",
+    "The top line lifts first, the bottom follows a beat later, and the square stretches taller between them. When they come home he shrinks a hair. Pressed, both lines bow in and flatten him. Let go and he pops.",
+  ],
+  MegaphoneOff: [
+    "A town crier with laryngitis. He still raises the horn each hour, mouths the news and hears the slash cough.",
+    "The horn tips its mouth up and heaves three times without a sound, swelling a little each time. Then the slash shudders like a cough and the handle sags. Pressed, the horn deflates and dips. Let go, the slash twangs and the horn hiccups twice.",
+  ],
+  MessagesCircle: [
+    "Two soap bubbles argue over who formed first. The big one swells to make her point and the small one bobs away, then sneaks back with a word of his own.",
+    "The front bubble puffs up and the back one shrinks into his corner, tails wagging. Late in the loop he swells back and she shrinks. Pressed, they squash into each other. Let go, the back bubble pops free and wobbles.",
+  ],
+  OctagonPause: [
+    "A referee at the snail races. He raises both paddles and the whole sign leans back on its heel, daring anyone to creep forward even a slime's width.",
+    "The bars lift one after the other like paddles while the octagon rocks back and forth on its base. Pressed, the bars spread apart and the sign plants. Let go, the bars clap together and spring apart.",
+  ],
+  PackageQuestionMark: [
+    "A parcel forgot its own contents somewhere near Dover. It shakes itself gently at night and listens to the rattle, hoping for a clue.",
+    "The box rattles, then the question mark leans over toward the lid to listen while the top flap peeks up. Pressed, the box hugs itself shut and the question ducks. Let go, the question springs up and the dot lands after.",
+  ],
+  PanelBottomClose: [
+    "A stage manager lowers the trapdoor after the magician. She peers once more down the hatch before letting it thud, because nobody ever counts the rabbits.",
+    "The arrow presses down into the divider and pushes it lower while the frame squats from the top. The divider thuds, the arrow peers down once more and climbs back. Pressed, the divider sinks low. Let go, the arrow rebounds up.",
+  ],
+  PanelBottomOpen: [
+    "A toaster in disguise. He adores the moment the drawer springs and always jumps a little higher than the bread.",
+    "The arrow crouches, springs up first and the divider pops up after it while the frame stretches taller. Then the divider quivers like a lever. Pressed, the arrow crouches flat on the divider. Let go, it vaults high and the divider follows.",
+  ],
+  PanelLeftOpen: [
+    "A cuckoo clock door on the west wall. The chevron is the bird, bursting out to announce nothing at all, every hour and several times between.",
+    "The divider creaks like a hinge, the bird pops out and nods its call twice, then backs inside. Let go and it shoots for the far wall hard enough to rattle the whole case.",
+  ],
+  PanelLeftRightDashed: [
+    "A seamstress who marked both hems with tailor's chalk and now runs her needle down each dotted line, softly humming an old tune from the shop.",
+    "Her left row is stitched downward while the right climbs back up, so the cloth twists gently in her hands. Squeeze and the stitches bunch, let go and both hems ripple out.",
+  ],
+  PencilLine: [
+    "He signs every form with the same flourish learned from an old ferry captain, and admires the underline before lifting.",
+    "The pencil scribbles its little loop, the line pulls back and is drawn out again as the pencil sweeps along, then the eraser wags proudly. Press and the tip digs in with a bow.",
+  ],
+  PencilOff: [
+    "A poet under contract to write nothing until dawn. She hovers over the page and the slash raps her knuckles each time she leans in.",
+    "She strains down toward the paper, the slash follows and shoves her back, and she trembles there with her eraser twitching. The slash stays across her the whole time.",
+  ],
+  PencilRuler: [
+    "Old rivals from the drafting table. The pencil races down the ruler's edge and the ruler counts ticks out loud to slow her.",
+    "She shoots along its length, each tick stretches as she passes and the ruler braces against her, then she creeps back up for another go. Press and the two cross tight like shears.",
+  ],
+  PencilSparkles: [
+    "She believes every doodle might be the masterpiece. Three stars rehearse around her tip and the smallest keeps missing its cue.",
+    "The pencil swirls a flourish while the big stars twinkle in turn, and the little one flares late, then tries again and only half lands. Let go and all three burst outward.",
+  ],
+  PersonEllipse: [
+    "A night guard who found a hoop in lost property. He practises behind the parcels after midnight and nearly keeps it up.",
+    "His hips swing, the hoop chases a beat behind, his arms see-saw for balance and his head leans the other way. Press and it sinks to his ankles, let go and he flings it high.",
+  ],
+  RadioReceiver: [
+    "A bedside wireless tuned to a station that closed in 1971. Its one little lamp still blinks the old call sign faithfully.",
+    "The lamp spells out dots and dashes while the box hums and taps one foot then the other. Press and the cabinet squats, let go and the lamp flashes as the radio hops.",
+  ],
+  RectangleCircle: [
+    "A full moon rising behind a garden wall. She likes to roll along the top and peek round its straight edge.",
+    "The circle rolls right and rises for a look while the wall's edge bows and the wall tips after her. Press and she squashes down flat, let go and she rolls back as the wall rocks.",
+  ],
+  RemoveFormatting: [
+    "A barber who shaves the curls off fancy letters. He tilts each one upright and sweeps the trimmings into a cross.",
+    "The slanted stem straightens up, the bar wobbles level, and the cross snips the curls off to the right before sliding back. Press and the shears pinch closer, let go and they flick away.",
+  ],
+  RobotVacuum: [
+    "He patrols the mailroom floor after midnight, collecting hole punch confetti and bumping the same desk leg with unembarrassed devotion every round.",
+    "He trundles right, bonks the leg, blinks and rocks back proudly while his visor keeps sweeping. He squats at a touch, then swings his face almost upside down and back. His eye takes the long way home.",
+  ],
+  RotateCcwKey: [
+    "She winds the office clock backward each night hoping to reread one telegram from a sailor, key swinging at her hip.",
+    "Each wind is three stubborn clicks of the arc, the arrowhead flicking with every notch while the key swings behind and jingles. Then the spring gives way.",
+  ],
+  RouteOff: [
+    "Two pins once shared a ferry line. Since the bridge closed they lean toward each other across the barrier and sigh.",
+    "They strain together until they tremble, their path stubs fluttering against the slash, then sag back with a sigh. Pressed, the barrier holds them off. Let go, they bounce apart.",
+  ],
+  SavePen: [
+    "A ledger keeper who cannot file anything without one last correction, licking the nib and squinting at the label first.",
+    "The pen dabs up for a lick, scribbles at the label edge, then tilts back to squint while the disk sways and its shutter nods along to every stroke.",
+  ],
+  SavePlus: [
+    "He hoards spare copies like jam jars for winter, and every fresh one earns a proud little tap on the lid.",
+    "The plus taps twice on the corner, growing with each tap, the disk rocks a beat behind and the shutter bobs last, like lids clinking down a shelf.",
+  ],
+  ScanQrCode: [
+    "A customs inspector with a monocle who treats each parcel stamp as a suspect and circles it twice before nodding.",
+    "Each corner leans in and slides along in turn, clockwise, twice round, with the centre square darting after the one on duty. Then the code nods and a dot winks.",
+  ],
+  ScratchBlocks: [
+    "Twin toy bricks from the sorting room nursery who still practise clicking together and apart, remembering the tower they nearly finished.",
+    "The top brick lifts off its sister and waggles its tab, and the notch below slides after it like a hand reaching for a hand before they click home.",
+  ],
+  ServerNas: [
+    "An archivist with three tall filing drawers who hums scales while checking them, left to right, pleased by tidy echoes.",
+    "The bars rise one after another like a sung scale, then come back softer from the right, the lamp flashing on every note while the cabinet hums.",
+  ],
+  SignpostBig: [
+    "A crossroads usher at the corridor junction who points both ways with great confidence and has never once left the spot.",
+    "The arms see-saw with grand certainty, each flapping a little at the end of its swing, while the post sways from its feet and never steps off them.",
+  ],
+  SixteenthNotes: [
+    "Sister notes who whistle the kettle's tune together, the smaller always rushing ahead while the taller drags her back by the beam.",
+    "The right note hops four quick sixteenths and the left one answers each a beat late, then the long left stem hauls the beam and pulls the rusher back down.",
+  ],
 };
