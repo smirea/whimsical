@@ -769,7 +769,7 @@ export const cast: Record<Name, string[]> = {
   ],
   Printer: [
     "Printer ran off the parish notices on a hand crank and misses the crank. It works itself up instead.",
-    "A shudder through the shoulders, the sheet on top sinking in by a finger, and then the finished page eases out below, warm and slightly crooked. Printer looks straight ahead as if it had nothing to do with it.",
+    "A shudder through the shoulders, the sheet on top sinking in by a finger, and then the finished page eases out below, warm and slightly crooked. You can count the turns of the missing crank as it goes.",
   ],
   BookOpen: [
     "BookOpen has been read aloud at the counter so often it knows which page comes next and cannot wait for it. The right side lifts at the corner on its own.",
@@ -1944,7 +1944,7 @@ export const cast: Record<Name, string[]> = {
     "The upright bar hops and lands on the crossbar twice, the second time smaller. A glint runs along the stripe and the chip stretches wide to be admired.",
   ],
   CreditCardX: [
-    "The card was refused at the buffet car on the night express and has never recovered its composure. It flinches at tills and keeps both arms crossed across its corner.",
+    "The buffet car on the night express once turned this card down for the price of a single boiled egg. At the sight of a till it folds both arms over its corner.",
     "Each arm of the cross pulls back and slashes through again, one right after the other. The stripe shudders, the whole card flinches and the chip slips away to hide.",
   ],
   MemoryStick: [
@@ -2617,7 +2617,7 @@ export const cast: Record<Name, string[]> = {
   ],
   ClipboardX: [
     "The rejections board. It was once told its own application for the day shift was declined, and since then it crosses things out with real feeling and a small shudder.",
-    "Each stroke of the cross pulls back and slashes through again, and the board shivers after every cut.",
+    "One stroke for the application and a second for the appeal. Each sends a shiver up the board. By the time the clip stops rattling there's another form underneath.",
   ],
   ClockCheck: [
     "The station clock was wrong for thirty years and the inspector finally passed it last March. It keeps the tick beside it like a medal and glances down at it between minutes.",
@@ -3320,8 +3320,8 @@ export const cast: Record<Name, string[]> = {
     "A kind word to the right terminal sets the whole box rocking. The left one sticks out a long thin lip, then gives a little hop too, purely to keep the van level.",
   ],
   CarFront: [
-    "The postmaster's little motor waits in the yard with its mirrors pricked like ears. It blinks one headlamp at a time and rocks on its tyres hoping for a run.",
-    "First one mirror catches a sound, then the other. By the time a key turns in the office door the two back tyres have already taken a few impatient steps.",
+    "The postmaster's little motor knows the road to the next village by heart. On slow nights it drives the whole route without leaving the yard.",
+    "Left lamp for the bakery, right lamp for the bend by the mill. The mirrors flap going over the cobbles. By the time a key turns in the office door the tyres are halfway home.",
   ],
   CheckLine: [
     "A tightrope tick trained in a travelling fair before the office hired him. He lands both feet on the wire, bows deeply and makes the wire hum.",
@@ -6820,7 +6820,7 @@ export const cast: Record<Name, string[]> = {
     "He saves most of his breath for the first beat. Two short puffs chase it out of the bellows, just in time for the next great armful of air.",
   ],
   BotCheck: [
-    "A trainee robot who finally passed the stamp exam and keeps glancing at the tick beside him to make sure.",
+    "After six attempts at the stamp exam the trainee robot has a tick of his very own. He's pinned it just inside the range of his right eye.",
     "He tries to stand very still for his certificate. His aerial gives him away, wagging right through a solemn blink. The check gets a fresh stroke just to be certain.",
   ],
   BotOff: [
@@ -7052,8 +7052,8 @@ export const cast: Record<Name, string[]> = {
     "The boy went away quite short. Nobody wrote down whether those six feet meant the boy or the scarf. The needles have agreed to carry on until they hear otherwise.",
   ],
   LetterZ: [
-    "The office snorer naps between deliveries, sliding lower in his chair with each breath until the bell jolts him awake.",
-    "He keeps one heel planted on the floor. That way when the bell goes he can sit bolt upright and claim he was just about to get the door.",
+    "Z volunteered to take the minutes of the midnight meeting. He can sleep sitting up with the nib of his pen still touching the paper.",
+    "His elbow slips. A long diagonal line droops across the page. At the sound of his name he snaps upright and turns it into a very convincing signature.",
   ],
   MirrorRectangular: [
     "A hallway mirror who checks every clerk's collar before the inspector arrives and saves her brightest gleam for the shy ones.",
@@ -7852,7 +7852,7 @@ export const cast: Record<Name, string[]> = {
     "One long sweep takes three little dips. The soft bundle of yarn swings round under the handle, and a light comes on at either end of the floor in turn.",
   ],
   MoundShovel: [
-    "Under the yard the gardener's shovel digs for a time capsule the first clerks buried, tossing soil over its shoulder.",
+    "The first clerks buried a time capsule under the yard in the best silver teapot. The gardener's shovel has been following a trail of teaspoons across the lawn.",
     "The blade feels for the lid, then levers up a whole hill of dirt. Something rattles underneath. Even after the handle stops the smaller heap keeps jiggling.",
   ],
   MountainSnow: [
