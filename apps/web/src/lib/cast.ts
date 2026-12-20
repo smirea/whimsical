@@ -231,4 +231,164 @@ export const cast: Record<Name, string[]> = {
     "Somebody sent the office runner to fetch the answer, and it has been running ever since. Round the corridor it comes, scarf flying, calling that it won’t be a moment.",
     "The far corner catches it out on every lap. Its heels skid, the scarf bunches up behind, and then it’s away down the straight with everything streaming. Nobody has seen it arrive. It’s always just about to.",
   ],
+  Search: [
+    "A postcard went missing in the spring of the big flood and Search was the one sent to find it. It turned up eleven years later behind the stamp drawer, dry as toast.",
+    "Search has never quite stopped looking. It runs along every line with its handle trailing behind, and when something catches the glass it drops in close and holds its breath.",
+  ],
+  House: [
+    "House is the only building on the round that leaves its door ajar. A carrier came back once at four in the morning, soaked through, and found every door on the street shut.",
+    "So the door swings when you come up the path and the roof lifts to see who it is. Ring the bell and everything pulls tight, then flies open.",
+  ],
+  Heart: [
+    "A valentine arrived one February with no name and no street. It has lived in the uncollected drawer ever since, and Heart sits on top of it like a paperweight.",
+    "Every footstep might be the owner. One side leaps first and the other hurries after, and the little point at the bottom tucks in to keep from hoping too loudly.",
+  ],
+  Star: [
+    "Each Friday the postmistress sticks a gold star on the neatest sorting bag. Star has been handed out two hundred times and has never once been the one picked.",
+    "So it stands very straight when you come by. The top point stretches, both arms go up a little late, and it drops back onto its heels with a small sigh.",
+  ],
+  Bookmark: [
+    "Bookmark holds the place in the big ledger and has done since the page was blank. It has read the same two columns so often it could recite the Tuesday parcels by weight.",
+    "When someone comes near it slips down between the pages to check the place is still there. The two tails kick apart behind it and close again, a little late.",
+  ],
+  User: [
+    "The counter clerk prides itself on knowing every customer by name. Once, years ago, it greeted Mrs Abernethy as Mrs Applethwaite, and the whole queue heard.",
+    "Now it takes a proper look first. The head tips one way, then the other, and the shoulders come up while it thinks. When the name arrives you get a nod you could set a watch by.",
+  ],
+  Users: [
+    "Two clerks share one stool at the sorting bench. The one in front got there first and has the better view of the door.",
+    "The one behind has spent the whole shift leaning out to see who came in. The front one leans the same way, purely by accident. Then they both slide back and the one behind is always a moment late.",
+  ],
+  Eye: [
+    "Eye keeps the night watch and is supposed to look at the door. Mostly it reads the postcards. There’s one from a lighthouse keeper that it has got through nine times.",
+    "You’ll see it go along a line, left to right, with the lids drawing down as the handwriting gets small. Then one slow blink, and it looks at you as if it had been watching all along.",
+  ],
+  EyeOff: [
+    "A parcel for the postmistress’s birthday sat on the counter for six days, and Eye Off gave its word. It held one arm straight across and kept it there.",
+    "The arm has never moved. What’s behind it is another matter. Something creeps along under the bar for a peek, gets as far as the edge, and ducks back with both lids falling after it.",
+  ],
+  Lock: [
+    "Lock was left undone one night in March. Nothing was taken, and nobody else knows. Lock has checked itself three times an hour ever since.",
+    "Watch the loop on top. It pulls up as hard as it can, finds itself held, and the whole case gives a little rattle of relief. Then it does it again to be sure.",
+  ],
+  TriangleExclamationPoint: [
+    "The warning board stood by the mop bucket for years telling everyone the floor was wet. One evening it went over on that very floor, flat on its face, in front of the cleaner.",
+    "It has been unsteady since. The top leans, catches itself and leans the other way, with the mark inside swinging like a weight on a string. The feet never leave the ground.",
+  ],
+  CircleExclamationPoint: [
+    "This one worked the telegraph key and sent ARRIVING MONDAY when the form said Tuesday. A whole family stood on a platform for nothing.",
+    "It taps everything twice now. The bar lifts and comes down, lifts and comes down, and the dot underneath jumps each time like a cup on a shaken table. The round frame is the last to stop humming.",
+  ],
+  Info: [
+    "Info sits at the enquiries window and knows which train the parcels really go on. It also knows who writes to whom, and how often, and in what colour ink.",
+    "It leans out over the counter, small head first. A look to the left. A look to the right. Then the head dips close, and whatever it tells you comes very quietly.",
+  ],
+  CircleX: [
+    "The cancelling stamp comes down on four thousand letters a night and has enjoyed every one. It likes the thump. It likes the clean black cross it leaves behind.",
+    "One arm goes up, then the other, and they land together hard enough to flatten the ring. Give it something to cancel and it strikes small and sharp, and the ring bounces back once.",
+  ],
+  CircleQuestionMark: [
+    "Lost property is one shelf and a biscuit tin, and Question keeps both. In the tin there is a single glove, a key to nothing, and a button it has been trying to place since autumn.",
+    "It curls up tight when it thinks. Then it straightens, and the dot rolls off to look under things, first one side and then the other.",
+  ],
+  CirclePlus: [
+    "Plus builds the pigeonholes. The wall had forty when it started and has sixty-three now, and there is a pencilled plan for more above the door.",
+    "It measures with its arms. Out to the sides, then up and down, and the frame has to swell to give it room. Hand it a new name and all four arms go out at once.",
+  ],
+  CircleMinus: [
+    "At midnight one counter window has to close, and it falls to Minus to pull down the blind. It has never liked doing it while someone is still in the queue.",
+    "So it goes slowly. One end draws in, then the other, until only a short dash is left. It waits there a moment in case you change your mind, and lets itself out again.",
+  ],
+  CircleCheckBig: [
+    "The inspector comes round at the end of every shift and signs the sheet with one tick. It is a famous tick. The tail leaves the box entirely and has twice gone off the edge of the page.",
+    "The short stroke dips first, like a pen finding the paper. Then the long one sweeps up through the gap, and the ring hurries to close behind it.",
+  ],
+  LockOpen: [
+    "Seven o’clock, shutters up, and Lock Open is off duty. It spent the night clenched over the cash drawer and nobody asked how its shoulder felt.",
+    "Now the loose arm swings out as far as it will go, and back, and out again. The case rocks the other way to keep its balance. It is in no hurry to be shut.",
+  ],
+  ShieldCheck: [
+    "Shield stands at the strongroom door in a waistcoat with one medal on it. The medal was for stopping a goat that walked in during the harvest fair, and Shield has not let anyone forget.",
+    "Come near and the chest goes out, shoulders first. The medal rides up a moment later. Then a long breath out, and the point of the waistcoat tucks back in.",
+  ],
+  MessageSquare: [
+    "The notice in the window has had the same thing to say for a month and has not yet said it. It practises after closing, when the square is empty.",
+    "A big breath in from the top. The little corner at the bottom reaches out, ready. Then the nerve goes, the air comes out, and the corner curls back a moment after everything else.",
+  ],
+  MessageCircle: [
+    "The round one is the office whisper. It knew about the new stamps a week early and about the postmistress’s nephew before the postmistress did.",
+    "It stands on one small foot and tips toward you until it nearly topples. A word in your ear. Then it rocks back upright, looking at the ceiling, and the foot takes a moment to stop stretching.",
+  ],
+  Send: [
+    "Somebody spoiled a customs form, folded it into a dart and left it on the sill. It has watched the window above the door all year. The window opens on warm nights.",
+    "It draws back along its own crease and pulls its wings in thin. Then it leans out wide and flat, the way you would on the air. Let go and it’s through the gap before the tail has finished shaking.",
+  ],
+  Link: [
+    "They were two rings on the end of the counter pen chain until the pen was stolen. The chain went in a drawer. These two came out holding on to each other.",
+    "They test it all night. Each pulls its own way until the little bar between them goes tight. Then they slide back together with a clink, rather closer than they started.",
+  ],
+  Image: [
+    "The picture over the stove shows a hill and a low sun, painted by a carrier who never saw the place in daylight. He worked nights for thirty years and guessed.",
+    "The sun has been trying to get higher ever since. It climbs toward the corner and the hill heaves up after it to see. Then both sink back to where the paint is.",
+  ],
+  CameraOff: [
+    "The staff planned a surprise for the postmistress and Camera was told, kindly, to sit this one out. It was given a sash to wear so nobody would ask.",
+    "The sash stays put. Behind it the lens turns over slowly like someone who can’t get comfortable, and the top of the case sags. Then one long sigh lifts everything back into place.",
+  ],
+  Calendar: [
+    "Calendar hangs by the door and tears a day off every midnight. It has been caught three times lifting Thursday early to see if Friday was underneath.",
+    "The top line bows up like a page with a thumb under it. One ring fidgets, then the other. The page falls back with a bump and the whole pad pretends to hang straight.",
+  ],
+  Clock: [
+    "The office clock runs four minutes fast. It was set that way on purpose the year the last collection kept getting missed, and nobody has had the heart to tell it.",
+    "It steals a little more whenever it can. The long hand takes two steps forward, the short one shuffles after, and then both slide back while the case rocks itself innocent.",
+  ],
+  Globe: [
+    "Globe has sat on the foreign counter for forty years and has never been anywhere. It knows the world by its postmarks. There is one small island it has had a single letter from.",
+    "It turns a little way round, tips its middle line like a hat, and then rolls back to find that island again. It always finds it.",
+  ],
+  MapPin: [
+    "For twenty years Pin has been stuck in the wall map at the same crossroads, marking a postbox that was taken away. Everyone has forgotten it is there.",
+    "It pulls itself up off the spot, head first, and hangs a moment over all the places it could go. Then it drops back into the same hole, and the little ring in its head jolts.",
+  ],
+  ChevronLeft: [
+    "ChevronLeft walks late customers back to the street door. The lamp in the corridor has been broken since spring, so it learned the way by counting.",
+    "Come near and the point leans off toward the door while its two ends trail like coat tails. It takes a step, looks round to check you are following, and takes the next one a little slower.",
+  ],
+  ChevronUp: [
+    "The registered parcels live on the top shelf and ChevronUp is the only ladder in the office. It has been up there four hundred times and still tests each rung with a toe.",
+    "Watch the feet. One lifts, the peak goes up after it, the other foot follows with a wobble. At the top it stretches as tall as it can and pretends that was easy.",
+  ],
+  Minus: [
+    "Minus keeps the stock book. Every stamp that leaves the drawer has to be struck off, and Minus still feels each one go. Years ago it struck off the last blue airmail stamp and has thought about it most nights since.",
+    "So it swallows first. One end tucks in, a small lump travels along the line, and the other end gives a tiny shrug.",
+  ],
+  ArrowUpRight: [
+    "On foggy nights somebody has to hang the lantern out of the corner window so the mail van can find the lane. ArrowUpRight is the pole it hangs on.",
+    "It likes the job more than it lets on. The pole slides out through the corner, the corner opens a little to let it pass, and for a moment it stays out there in the cold air looking down the road.",
+  ],
+  ArrowDownUp: [
+    "There is a dumbwaiter between the sorting room and the cellar with two trays on one rope. ArrowDownUp is both of them. They have never been on the same floor at the same time and they have a great deal to tell each other.",
+    "So they pass as slowly as they dare. Each head turns a little on the way by, then the rope takes over and off they go.",
+  ],
+  ChevronsRight: [
+    "The two fastest messengers in the office run the last post together. The one in front has always been in front. The one behind keeps a tally of how close it got each night, in pencil, on the underside of the bench.",
+    "You can see it creep up and give a nudge. The front one hops clear without even looking. The tally gets another mark anyway.",
+  ],
+  EllipsisVertical: [
+    "The night manager wears a waistcoat with three buttons and eats supper at his desk. EllipsisVertical is the buttons. The middle one has the hardest job in the building.",
+    "When he breathes in, it pushes out sideways and the other two lean in to help. When he breathes out, the top one pops up with relief. He keeps a spare in the drawer, just in case.",
+  ],
+  GripVertical: [
+    "GripVertical is the porter. It has moved every crate in the building at least twice and once carried a piano stool up to the roof for reasons nobody wrote down.",
+    "Before any lift it rubs its hands, one column sliding up and the other down. Then the fingers close from the top. If you stand there long enough it will do the whole warm up again.",
+  ],
+  Circle: [
+    "Circle is the rubber band that goes round the last bundle of the night. It was stretched round the Christmas post one year and has been trying to get back to that size ever since.",
+    "It limbers up when it thinks nobody is counting. A reach to one side, a reach upward, a long shiver all the way round. Then it lies there perfectly round and waits for the bundle.",
+  ],
+  Dot: [
+    "Dot fell off a nib in the middle of somebody's address and dried on the blotter. It has watched a great many letters go by since, and the ones it likes best have a little dot floating on top.",
+    "So it practises. A squat, a spring, a moment hanging in the air exactly where the dot of an i would be. It lands flat and has another go.",
+  ],
 };
