@@ -1111,4 +1111,84 @@ export const cast: Record<Name, string[]> = {
     "Trophy was won at the district sorting trials by a margin of one postcard. The engraver spelled the office name wrong and nobody has had the heart to send it back.",
     "It lifts its two handles like someone about to be carried round the room. Then it remembers the spelling, and the cup rocks on its stem while the handles come slowly down.",
   ],
+  BellRing: [
+    "BellRing was hung by the back door so the baker could be heard at five. The baker moved away. It has kept ringing at five ever since, for the look of the thing.",
+    "It likes the echo best. The bell swings once, and the two curved marks on either side jump out and back, and it listens to them fade before it swings again.",
+  ],
+  ThumbsUp: [
+    "ThumbsUp was the first thing the night clerk learned to say in the customer's language. It worked so well that for a month it was the only thing she said.",
+    "It still goes up a touch early. The thumb rises, the cuff follows to back it up, and then the thumb bends at the tip to check that it meant it.",
+  ],
+  ThumbsDown: [
+    "ThumbsDown reviews the canteen for the staff newsletter and has never once enjoyed giving a low mark. The cook is a friend. The cabbage soup is still the cabbage soup.",
+    "So the thumb goes down slowly, with a pause halfway in case things improve. The cuff looks away. At the bottom there is one small apologetic shake.",
+  ],
+  Hand: [
+    "Hand directed carts at the crossing by the depot for forty years and never lost a single hen. It knows how to stop a horse with a look and a flat palm.",
+    "Off duty the fingers still drum through the old sequence, little one to tall one, and the thumb sticks out to hold back a cart that left in the autumn.",
+  ],
+  HandHeart: [
+    "HandHeart carries the collection for the lamplighter's widow from window to window in an open palm. Coppers, a button, a note that says thinking of you. It has never dropped any of it.",
+    "It walks slowly for that reason. The heart sits a little above the hand and bobs with each step, and the fingers come up underneath whenever it bobs too high.",
+  ],
+  FaceGrinning: [
+    "FaceGrinning has told the story of the goose in the mail van four hundred times and has never reached the end without laughing. The laugh comes at the part with the hat.",
+    "You can watch it arrive. The grin widens early, the eyes squeeze shorter to hold it in, and the whole round head starts to shake before a word has got out.",
+  ],
+  FaceSlightlyFrowning: [
+    "FaceSlightlyFrowning brought a seed cake for the Tuesday shift and found Tuesday had been swapped with Wednesday. It ate one slice alone by the pigeonholes and wrapped the rest.",
+    "It tries to perk up when someone comes by. The mouth lifts, still a little downturned. Then the eyes drift down to the floor and the corners go with them.",
+  ],
+  FaceNeutral: [
+    "FaceNeutral plays draughts by post with a clerk in another town and has not lost since the war. Nobody has ever learned a thing from its expression.",
+    "There is one tell. The flat mouth slides a tiny way to the side when it is thinking, and the eyes follow separately, one and then the other, like a move being counted out.",
+  ],
+  FaceAngry: [
+    "FaceAngry keeps its stamp pad at a particular angle on a particular corner of the desk. This evening it was found on the windowsill with a cup on it.",
+    "The brows come down like a lid. The eyes shrink under them and the mouth bunches up tight. A little tremble runs through the whole head, and then it breathes out through its nose.",
+  ],
+  PartyPopper: [
+    "PartyPopper was bought for the stationmaster's retirement and he left quietly by the side gate. It has been in the drawer with its string out ever since, fully loaded.",
+    "Any small good news will do. The cone rears back, the streamers whip out longer than they are, the dots scatter, and the two stripes on its side shake with the effort of going off.",
+  ],
+  SquareCheck: [
+    "SquareCheck is the box at the bottom of the closing sheet, the one beside lamps out and door bolted. It has been ticked every night for twenty years by people who were already thinking of supper.",
+    "It would like the moment noticed. The tick is drawn with a slow first stroke and a long proud second, and the frame squares its corners around it.",
+  ],
+  SquarePlus: [
+    "SquarePlus built the pigeonholes along the back wall, forty at first and sixty one by the end. It carries two short battens crossed under its arm in case anyone needs another.",
+    "It measures before it is asked. The upright batten slides up and down to size the gap, the cross one widens to match, and the frame around them stretches hopefully.",
+  ],
+  SquareMinus: [
+    "SquareMinus packed the office for the move across the square using one tea chest. Everyone said it could not be done. It folded the curtains inside the kettle.",
+    "It folds by habit now. The bar in its middle draws in from both ends until it is hardly a dash, and the frame sinks flatter over it like a lid being sat on.",
+  ],
+  SquareX: [
+    "SquareX pulls the shutter on the parcels window at nine sharp. There is always somebody running across the square with a hatbox at one minute past.",
+    "It has learned to close in two goes. The crossed bars swing nearly shut and wait, the frame leans out to look down the street, and then they come together with a neat small click.",
+  ],
+  CheckCheck: [
+    "The two ticks of CheckCheck are sisters who walk the evening round together. The tall one knocks and hands over the letter. The small one waits at the gate to see it opened.",
+    "They report back in the same order every time. The tall one arrives with a sweep, and the small one hurries in behind and tucks herself close.",
+  ],
+  ListChecks: [
+    "ListChecks keeps the round sheet for the hill route. Two of the three farms are done by noon. The third is up a track with a gate that sticks and a dog called Minister.",
+    "The first two ticks go on quickly with their lines jumping out beside them. The middle line is still waiting, and it stretches a little each time it is looked at.",
+  ],
+  CircleDashed: [
+    "CircleDashed holds seats at the Sunday band concert with eight folded coats laid round in a ring. Nobody has arrived yet. The cornet is already tuning.",
+    "It keeps going round to pat each coat. One dash at a time swells and slips a short step along, and the gap it leaves is closed by the next. The ring never quite turns.",
+  ],
+  SquareDashed: [
+    "SquareDashed marks out the floor for the Christmas party with chalk dots, here the table, there the piano. It has never stayed for the party itself.",
+    "It paces the outline instead. The corners swing out wide to try a bigger room, the little side dashes shuffle along to keep the spacing, and everything steps back to where it started.",
+  ],
+  Triangle: [
+    "Triangle is the wedge that holds the depot door open on warm nights. It was cut from the leg of a broken stool and is quietly the most dependable thing in the building.",
+    "It tests itself anyway. The peak leans as far as it dares to one side, the base corner on that side digs in, and the peak comes back upright with a small satisfied wag.",
+  ],
+  OctagonExclamationPoint: [
+    "OctagonExclamationPoint stands at the top of the cellar steps, where the ninth stair is missing. It has stopped a great many people and feels dreadful about its tone each time.",
+    "The stroke jumps up tall to get your attention and the dot drops like a foot coming down. Then the eight sides give a little shrug of apology.",
+  ],
 };
