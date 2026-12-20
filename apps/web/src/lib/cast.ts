@@ -1591,4 +1591,84 @@ export const cast: Record<Name, string[]> = {
     "The tailor next door lent the office a dressmaker's form for the uniform fittings, with a brass wheel at the hip to raise the shoulders. Nobody gave it back.",
     "It adjusts itself to each visitor out of politeness. The wheel clicks round a tooth, the shoulders come up with it, the head gives a small nod a moment after, and then everything is let down again to start fresh.",
   ],
+  UserPen: [
+    "The brass name plate on the counter has been lettered four times this year. The clerk behind it keeps deciding on a better middle initial.",
+    "So the pen never quite goes away. It comes out for two quick practice strokes on the air, the head tips over to admire them, and the pen is tucked back by the shoulder as if nothing were under review.",
+  ],
+  AtSign: [
+    "Before the speaking tube was fitted, one clerk paged the whole sorting floor by voice, a hand cupped round the mouth. The hand is still cupped.",
+    "Come close and the long tail loosens to let a name out. The little ring in the middle rolls toward the opening, loses its nerve and rolls back, and the tail curls shut around it.",
+  ],
+  OctagonX: [
+    "This was the crossing paddle outside the loading yard until a mail van reversed over the pole. Inside the office there is very little traffic to halt.",
+    "It halts what it can. The crossed arms pull in tight, then fling out one after the other, and the eight sides rock on their flat bottom with the effort of being obeyed.",
+  ],
+  SquareArrowDownLeft: [
+    "The pigeonhole in the bottom left corner of the rack is the only one without a label. One sorter decided long ago that it was for anything nice.",
+    "Postcards with boats go there. The arrow draws back, darts for the corner and lands with both barbs spread, and the frame gives a small bump on that side to make room.",
+  ],
+  Blocks: [
+    "A crate of letter trays arrived one tray short of a full stack. The spare stood on the shelf beside the others for a year, measuring itself against the gap by eye.",
+    "It still does. The loose block lifts, tips to check its corners, drops toward the notch with a bump that shivers the stack, and hops back to think again.",
+  ],
+  Presentation: [
+    "The easel was bought for the annual talk on correct string tension. Eleven people attended the first year, counting the speaker and the speaker's sister.",
+    "It rehearses anyway. The screen's lower edge rolls up a little and drops, the top rail slides across like a pointer finding its place, and the two legs shuffle to a braver stance.",
+  ],
+  CalendarCog: [
+    "The date wheel in the franking machine was wound by hand every morning until somebody fitted a little escapement behind it. The clerk who fitted it listens for the tick.",
+    "One tooth, a tiny recoil, then stillness. The two rings on top nod with each tick and the rule under the month gives a small jump, as if the day had landed.",
+  ],
+  ChartNetwork: [
+    "News in this office travels by pneumatic tube, and the tubes all meet at three brass junctions behind the counter. Each junction rattles when something passes.",
+    "You can follow a rumour by ear. The top junction tugs, the link below it stretches, the middle one swings after, and the last one gets the news late and wobbles longest.",
+  ],
+  CircleEllipsis: [
+    "The sorting clerk keeps three glass marbles in a saucer for counting bags, one moved across for every ten. On a slow night the saucer gets tilted just to hear them.",
+    "They roll to one side in a line, bump together, and the saucer tips after them. Then they find their places again, the middle one always last.",
+  ],
+  CircleList: [
+    "The address drum on the counter holds three names at a time behind a round glass. Turn the knob and the top name rolls under while a new one comes up from below.",
+    "The drum loves the moment in between. Three rows climb one place, bullets a step ahead of their lines, and the top row shortens as it meets the curve.",
+  ],
+  CirclePower: [
+    "The night lamp over the counter has been switched off at four every morning for thirty years and has never once made it there fully awake.",
+    "Come near and the arc opens in a slow yawn. The little stem nods to one side, jerks upright, nods again, and the round rim sags a fraction before it remembers itself.",
+  ],
+  CloudCog: [
+    "There is a crank in the attic that nobody can explain, with a brass wheel and a view of the sky. The junior clerk is certain it runs the weather.",
+    "The wheel turns one slow tooth against the wind and floats a little as it goes. Above it the cloud swells with each tooth, as if being pumped, and lets the breath out afterwards.",
+  ],
+  FileCog: [
+    "The strongbox in the back room holds nothing but the tea money and one sealed envelope. Its keeper turns the dial the same way every time and covers it with a sleeve.",
+    "Left one tooth. Right two. A pause to listen. Then the folded corner of the page lifts, just a crack, and drops before anyone can look in.",
+  ],
+  FileSliders: [
+    "Whoever sets the franking pressure is never satisfied. A little more for thick envelopes, a little less for airmail, and then the first setting was better after all.",
+    "The two knobs slide past each other on their rails, overshoot, and creep back. The corner of the page gives a flick each time one of them finally comes to rest.",
+  ],
+  FileUser: [
+    "Every staff file has a small portrait pinned inside, taken on the first day. This one was taken at the exact moment the sitter was asked to look natural.",
+    "The head rises too tall out of the shoulders, tips to find its good side, and sinks until the shoulders come up around it. The folded corner twitches like a shutter.",
+  ],
+  FolderUser: [
+    "One drawer in the staff room has a name on it in pokerwork, burned in over a whole lunch hour. Its owner stands a little in front of it without meaning to.",
+    "When someone comes by, the figure sidles across to cover more of the folder, peers back over a shoulder to check the tab, and sidles out again looking unconcerned.",
+  ],
+  FolderUsers: [
+    "Two clerks keep one folder between them and have agreed that either may open it. Only one of them ever does. The other watches.",
+    "The watcher leans out from behind for a look, the one in front shuffles over to make room, and the watcher ducks back in as soon as the lid of the folder moves.",
+  ],
+  GlobeBan: [
+    "The heaviest stamp on the customs desk says REFUSED and takes two hands. Its keeper is sorry every time and brings it down with great care.",
+    "The barred disc lifts off the corner, hovers, and comes down onto the globe with a little thump. The meridian flinches away from it and the whole globe rocks back afterwards.",
+  ],
+  GlobeClock: [
+    "A row of clocks behind the counter shows the hour in six ports. One clerk winds them all and can never resist setting one ahead to see who notices.",
+    "The short hand jumps an hour. The globe turns to catch up, its meridian sliding across, and the hand creeps back while the globe is still on its way.",
+  ],
+  GlobeCode: [
+    "The telegraph clerk can put any message into code and back, and announces each one by clearing the throat twice.",
+    "That is the two brackets. They part like shutters, hold while the meridian leans in to listen, and pinch closed with a click. Sometimes one closes a moment before the other and has to wait.",
+  ],
 };
