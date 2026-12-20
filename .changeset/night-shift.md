@@ -2,4 +2,4 @@
 '@whimsical-icons/lucide-svelte': patch
 ---
 
-Refine the drawings’ approach, hover, press and release gestures. WifiOff keeps its signal and slash legible at small sizes, Bell rings using just its rim and clapper, and Mail stays consistent when you scrub or interrupt an action. The public API and interaction settings are unchanged.
+Give the icons more expressive responses as you approach, hover, press and click. Watch the ripple travel back through WifiOff, the rim of Bell quiver after each peal and the return wave in Ellipsis. The public API, resting shapes and interaction settings stay the same.

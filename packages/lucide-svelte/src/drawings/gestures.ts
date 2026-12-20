@@ -72,7 +72,7 @@ export const Ellipsis: Drawing = root => {
     const look = free * (1 - .72 * over) * (1 - open);
     const play = free * over * (1 - open);
     const balance = free * open;
-    const sway = 2 * x + over * 1.45 * wave(t, 2.05);
+    const sway = 2 * x + over * 2.15 * wave(t, 2.05);
     pose(root, { turn: 90 * open });
 
     for (let i = 0; i < dots.length; i++) {
@@ -83,6 +83,14 @@ export const Ellipsis: Drawing = root => {
         : i === 1 ? pulse(beat, .23, .36, .5) : pulse(beat, .64, .82, 1.04));
       const land = play * (i === 0 ? pulse(beat, .29, .36, .46)
         : i === 1 ? pulse(beat, .44, .51, .59) : pulse(beat, .97, 1.06, 1.18));
+      // The youngest loads the bench, then sends a wave back down the row.
+      const windup = play * pulse(beat, .42, .61, .74);
+      const echo = beat + .16 * i;
+      const bounce = play * pulse(echo, 1.34, 1.5, 1.68);
+      const settle = play * pulse(echo, 1.6, 1.69, 1.83);
+      const bob = play * wave(t, 2.05 / 3, .25 - .17 * i);
+      // The base stays planted. Each shoulder corrects the lean a little late.
+      const rock = balance * over * wave(t, 2.05 / 2, .14 * i);
       const fidget = play * pulse(beat, 1.44, 1.72, 2.05);
       const lean = i === 1 ? -1.35 * play * pulse(beat, .07, .2, .34) : 0;
       const crouch = i === 2 ? hold * hold : hold;
@@ -94,15 +102,17 @@ export const Ellipsis: Drawing = root => {
       const thump = (1 - open * (1 - edge)) * (1 - hold) * pulse(phase, .43, .54, .72);
       const stretch = (side * x - .5 * near * (1 - edge)) * look;
       const squash = .17 * crouch + .27 * land - .17 * hop - .15 * stretch
+        + .18 * settle - .14 * bounce + .075 * bob + .1 * rock + .18 * side * windup
         + (1 - 2 * open) * (.22 * thump - .13 * vault);
       const along = ((1.95 - .48 * edge) * x + .88 * side * Math.abs(x)) * look
-        + lean + (i === 0 ? -1.64 : i === 1 ? .96 : 0) * fidget
-        + side * (.95 * vault - .67 * crouch - .42 * thump) + (2 - i) * .48 * y * balance;
+        + lean + .65 * side * bounce - .72 * side * windup + (i === 0 ? -1.64 : i === 1 ? .96 : 0) * fidget
+        + side * (.95 * vault - .67 * crouch - .42 * thump) + (2 - i) * .48 * y * balance + .68 * (2 - i) * rock;
       const across = ((1.45 + .96 * edge) * Math.min(0, y) - (2.3 - edge) * Math.max(0, y)
         - 2.35 * Math.max(0, side * x) - .85 * Math.max(0, -side * x)) * look
         + (2.5 - edge) * crouch + .96 * land - (i === 0 ? 3.8 : i === 1 ? 3.15 : 5.35) * hop
         - (i === 0 ? 1.7 * play * pulse(beat, 1.55, 1.83, 2.05) : 0)
-        - .5 * (2 - i) * sway * balance
+        + .66 * bob + 1.22 * side * windup - (3.25 - .7 * i) * bounce + .82 * settle
+        - .5 * (2 - i) * (sway * balance + 1.35 * rock)
         + mix(-3.4 * vault + 1.12 * thump, side * (1.65 * vault - .6 * thump), open);
       pose(dots[i], { cx: 5 + i * 7, x: along, y: across, sx: 1 + .74 * squash, sy: 1 - squash });
     }

@@ -10,6 +10,7 @@ function clapper(root: SVGGElement) {
 export const Bell: Drawing = root => {
   const shell = part(root, "path");
   const strike = clapper(root);
+  const echo = part(root, "path", { fill: "none" });
 
   return ({ near, x, y, over, hold, t, click }) => {
     const peal = (1 - hold) * (ramp(click, 0, .16) - ramp(click, .87, 1));
@@ -28,21 +29,35 @@ export const Bell: Drawing = root => {
     const toss = 20 - 34 * ramp(click, .17, .39) + 22 * ramp(click, .39, .57) - 8 * ramp(click, .57, .72);
     const trail = -4 + 8 * ramp(click, .17, .32) - 7 * ramp(click, .39, .52)
       + 3 * ramp(click, .58, .71) + 5.4 * (ramp(click, .71, .815) - ramp(click, .89, 1));
-    const tilt = 15 * x * look + ring * (swing(beat) + 6 * pride) - 13 * hold + peal * toss;
-    const offset = -3.6 * x * look + ring * (.23 * (swing(beat - .11) - swing(beat)) + tick)
+    // The struck lip kicks out, then pulls the other side after it.
+    const knock = ring * (pulse(beat, .38, .475, .63) - pulse(beat, .74, .845, 1.04));
+    const strikeBack = peal * (pulse(click, .23, .325, .46) - .87 * pulse(click, .45, .555, .7));
+    const hit = knock + strikeBack;
+    const bounce = ring * (pulse(beat, .51, .64, .79) - pulse(beat, .9, 1.06, 1.24)
+      + .75 * pulse(beat, 1.15, 1.29, 1.48) - .65 * pulse(beat, 1.5, 1.65, 1.81)
+      + pulse(beat, 1.84, 2.02, 2.24) - .45 * pulse(beat, 2.1, 2.24, 2.4))
+      + peal * (pulse(click, .32, .44, .57) - .8 * pulse(click, .56, .69, .8));
+    const flex = 1.35 * hit - bounce;
+    const tilt = 15 * x * look + ring * (swing(beat) + 6 * pride - 8 * hitch) + 6 * bounce - 13 * hold + peal * toss;
+    const offset = -3.6 * x * look + ring * (.23 * (swing(beat - .11) - swing(beat)) + tick - 3.3 * pulse(beat, 1.87, 2.08, 2.33))
       + 3.7 * hold + peal * trail;
     const flare = (.65 * near + 1.35 * y) * look + ring * (pride + .06 * Math.abs(swing(beat - .07)))
-      - 1.65 * hold + peal * pulse(click, .13, .29, .67);
-    const rim = 17 - (1.35 * near + .65 * y) * look - ring * (1.25 * hitch + 1.8 * breath)
+      + .9 * Math.abs(hit) - .8 * Math.abs(bounce) - 1.65 * hold + peal * pulse(click, .13, .29, .67);
+    const rim = 17 - (1.35 * near + .65 * y) * look - ring * (2 * hitch + 1.8 * breath)
       - 2.4 * hold - .85 * peal;
-    const bow = 1.5 * near * look + .85 * ring - 2.2 * hold + peal;
+    const bow = 1.5 * near * look + .85 * ring - 2.2 * hold + peal + 1.55 * Math.abs(hit) - 2 * Math.abs(bounce);
     pose(root, { cy: 2, y: -.7 * y * look + 1.5 * hold + ring * (.25 * pride - 1.55 * hitch), turn: -tilt });
     set(shell, {
-      d: `M${3.262 - flare} ${rim - 1.674}a1 1 0 0 0 .738 1.674Q12 ${rim + bow} ${20 + flare} ${rim}
-        a1 1 0 0 0 .74-1.673C${19.41 + flare} ${rim - 3.044} 18 12.499 18 8A6 6 0 0 0 6 8
-        C6 12.499 ${4.589 - flare} ${rim - 3.044} ${3.262 - flare} ${rim - 1.674}Z`,
+      d: `M${3.262 - flare + flex} ${rim - 1.674 + flex}a1 1 0 0 0 .738 1.674Q12 ${rim + bow} ${20 + flare + flex} ${rim - flex}
+        a1 1 0 0 0 .74-1.673C${19.41 + flare + flex} ${rim - 3.044 - flex} 18 12.499 18 8A6 6 0 0 0 6 8
+        C6 12.499 ${4.589 - flare + flex} ${rim - 3.044 + flex} ${3.262 - flare + flex} ${rim - 1.674 + flex}Z`,
     });
     strike(rim + .5 * bow, offset, -.4 * y * look - .55 * hold - .09 * Math.abs(offset));
+
+    const sound = (knock + .12 * tick * ring) * ramp(click, .84, 1) + strikeBack + .78 * peal * pulse(click, .78, .86, .99);
+    const side = Math.sign(sound);
+    const size = Math.abs(sound);
+    set(echo, { d: `M${12 + 10.35 * side} ${7 - 2.65 * size}q${2.2 * sound} ${2.65 * size} 0 ${5.3 * size}`, opacity: ramp(size, .12, .5) });
   };
 };
 

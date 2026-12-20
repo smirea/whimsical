@@ -196,33 +196,40 @@ export const Mail: Drawing = root => {
     const look = free * (1 - .65 * over) * (1 - .28 * open);
     // An open letter holds still until the reader leans in for another look.
     const offer = free * over * open * (.5 - .5 * wave(t, 1.26, .25));
+    // The letter tries both sides of the pocket before it gets caught.
+    const flutter = (b: number) => -pulse(b, .22, .45, .59) + pulse(b, .55, .73, .89) - .56 * pulse(b, .86, .98, 1.12);
+    const toss = (c: number) => pulse(c, .1, .33, .5) - .62 * pulse(c, .47, .62, .84);
+    const reach = live * flutter(beat) + offer * wave(t, 1.26) + deliver * open * toss(click);
+    const catchUp = live * flutter(beat - .085) + offer * wave(t, 1.26, -.08) + deliver * open * toss(click - .1);
     const lift = open * (1 - .5 * hold) + (1 - open) * free * near - tuck;
     // Let the paper trail the player's fast exponential close.
-    const paper = Math.sqrt(open) * (.5 * hold + free + deliver * (.5 + .5 * ramp(open, .3, .75) * ramp(click, 0, .22))) + .87 * peek;
+    const progress = Math.sqrt(open);
+    const paper = progress * (.5 * hold + free + deliver * (.5 + .5 * ramp(open, .3, .75) * ramp(click, 0, .22))) + .96 * (1 - progress) * peek;
     const text = ramp(open, .32, .98) * (.38 * hold + free + deliver * ramp(click, .09, .285))
-      + live * (ramp(beat, .32, .51) - ramp(beat, .87, 1.01)) * (.8 + .1 * wave(beat, .55));
+      + live * (ramp(beat, .32, .51) - ramp(beat, .87, 1.01)) * (.82 + .18 * Math.abs(reach));
 
     // The flap leads the paper out and snaps shut just after it disappears.
-    const seam = 7 + 3.45 * lift + 1.9 * hold + 1.25 * snap;
+    const seam = 7 + 3.45 * lift + 1.9 * hold + 1.25 * snap + .85 * Math.abs(catchUp) + 1.35 * seal;
     const join = seam - 1 - 2.3 * paper;
-    const top = seam - 3 - 5.8 * paper - pop - 1.55 * offer;
-    const peak = top - 2.15 * (lift - paper) + .85 * y * look * (1 - paper)
-      + 1.3 * snap - seal - 3.25 * corner;
-    const left = 2 + (3.1 + x * look) * paper;
-    const right = 22 - (3.1 - x * look) * paper;
-    const cx = 12 + 2.25 * x * look;
-    const ridge = cx + 5.5 * corner + 1.4 * x * look * (1 - paper);
-    const point = 13 + 2.15 * lift + 1.65 * y * look + 3.05 * hold + 1.7 * snap;
-    const bottom = 20 + 1.92 * lift - .85 * tuck;
+    const top = seam - 3 - 5.8 * paper - .75 * pop - 1.1 * offer - (1.65 - .85 * open) * Math.abs(reach);
+    const lean = 1.45 * reach + 1.2 * x * look * near;
+    const peak = top - 1.65 * (lift - paper) + .85 * y * look * (1 - paper)
+      + 1.3 * snap - seal - .55 * corner;
+    const left = 2 + (3.1 + x * look) * paper + reach;
+    const right = 22 - (3.1 - x * look) * paper + reach - 2.65 * corner;
+    const cx = 12 + 2.25 * x * look - 1.55 * catchUp;
+    const ridge = 12 + reach - 1.8 * corner + (3.65 - 1.4 * paper) * x * look;
+    const point = 13 + 2.15 * lift + 1.65 * y * look + 3.05 * hold + 1.7 * snap + 1.65 * Math.abs(catchUp) + 1.9 * seal;
+    const bottom = 20 + 1.92 * lift - .85 * tuck - 1.15 * Math.abs(catchUp) - .95 * seal;
     const slope = (point - seam) / 10;
-    pose(root, { turn: 4 * x * look - 4 * peek + 5 * tuck - 4 * corner + 3 * pop + 3 * offer });
+    pose(root, { turn: 4 * x * look - 2 * peek + 5 * catchUp + 5 * tuck - 4 * corner + 3 * pop + 3 * offer });
     set(envelope, {
       d: `M2 ${seam}V${bottom - 2}a2 2 0 0 0 2 2H20a2 2 0 0 0 2-2V${seam}
           L${cx + 1} ${point - .27}a2 2 0 0 1-2 0L2 ${seam}v-1L${left} ${join}
-          M${left} ${seam + (left - 2) * slope}V${top + 2}a2 2 0 0 1 2-2L${ridge} ${peak}L${right - 2} ${top - 2.5 * corner}
+          M${left} ${seam + (left - 2) * slope}V${top + 2 + lean}a2 2 0 0 1 2-2L${ridge} ${peak}L${right - 2} ${top - lean - 4.1 * corner}
           a2 2 0 0 1 2 2V${seam + (22 - right) * slope}M${right} ${join}L22 ${seam - 1}v1`,
     });
-    pose(line, { cx: 12, cy: 6, sx: text, x: .8 * x * look, y: top - 1.6 });
+    pose(line, { cx: 12, cy: 6, sx: text, x: .8 * x * look + 1.55 * reach, y: top - 1.6, turn: -10 * lean });
   };
 };
 

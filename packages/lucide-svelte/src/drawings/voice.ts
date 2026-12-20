@@ -153,39 +153,45 @@ export const PhoneOff: Drawing = root => {
 export const WifiOff: Drawing = root => {
   const signal = path(root, "");
   const far = [path(root, ""), path(root, "")];
-  const bar = path(root, "M2 2L22 22");
+  const bar = path(root, "");
 
   return ({ near, x, y, over, t, hold, click }) => {
     const beat = t % 1.68;
     const released = (1 - hold) * (ramp(click, 0, .16) - ramp(click, .71, 1));
     const free = 1 - hold - released;
     const live = over * free;
-    const look = free * (1 - .8 * over);
+    const look = free * (1 - .58 * over);
     const reach = near * look;
     const wind = live * pulse(beat, 0, .21, .39);
-    const shout = released * pulse(click, 0, .18, .39);
-    const hit = live * pulse(beat, .46, .55, .71) + released * pulse(click, .17, .33, .5);
-    const peek = live * (ramp(beat, .57, .76) - ramp(beat, 1.02, 1.29));
-    const sag = live * pulse(beat, 1.02, 1.34, 1.68);
-    const echo = released * pulse(click, .44, .59, .74);
+    const shout = released * pulse(click, 0, .17, .38);
+    const hit = live * pulse(beat, .44, .55, .72) + released * pulse(click, .16, .34, .53);
+    const peek = live * (ramp(beat, .55, .79) - ramp(beat, 1.02, 1.31));
+    const sag = live * pulse(beat, 1.04, 1.35, 1.68);
 
-    // The dot digs in first. On a tap all three rings leave together.
+    // Out from the heel in three beats, then back down the fan in reverse.
     const heel = live * pulse(beat, 0, .13, .3);
-    const first = live * pulse(beat, .18, .31, .47) + shout;
-    const next = live * pulse(beat, .26, .39, .55) + shout;
-    const last = live * pulse(beat, .34, .47, .64) + shout;
-    const crane = live * pulse(beat, .72, .91, 1.1);
+    const first = live * pulse(beat, .16, .31, .48) + shout;
+    const next = live * pulse(beat, .24, .39, .57) + shout;
+    const last = live * pulse(beat, .32, .47, .65) + shout;
+    const rebound = live * pulse(beat, .57, .73, .91) + released * pulse(click, .35, .5, .69);
+    const echo = live * pulse(beat, .7, .89, 1.07) + released * pulse(click, .46, .62, .78);
+    const hop = live * pulse(beat, .86, 1.07, 1.29) + released * pulse(click, .58, .76, .96);
+    const crane = live * pulse(beat, .91, 1.13, 1.36);
     const gather = wind + hold;
-    const lean = .32 * x * look - .14 * wind + .25 * peek - .14 * sag;
-    const cx = 12 - 3 * x * look - 2.65 * peek + 1.25 * wind + .75 * sag - .9 * echo;
-    const cy = 20 + .65 * reach + 1.45 * y * look + .85 * heel - 1.25 * peek - .35 * first + 1.2 * sag + .6 * hold;
-    const shake = live * wave(beat - .46, .125) + released * wave(click - .17, .16);
-    const shift = .6 * Math.max(0, x - y) * look + hit * (.6 + .6 * shake) - .55 * hold;
-    pose(bar, { x: shift, y: -shift });
+    const aim = 1.2 * x * look + .24 * live * wave(t, 1.68) - .57 * wind + .46 * last + .86 * peek - .58 * sag;
+    const lean = .19 * aim;
+    const cx = 12 - 2.25 * x * look - 2 * peek + 1.4 * wind + 1.1 * sag + 1.15 * hop;
+    const cy = 20 + 1.2 * y * look + .85 * heel - .75 * peek - .45 * first + 1.2 * sag + .7 * hold - 1.25 * hop;
 
-    // The near ends run into the branch as it recoils.
-    const distance = (cy - cx + 2 * shift) / Math.SQRT2;
-    const gap = 1.1 * (reach + live + released) + 2 * hold;
+    // The ends stay planted as the branch catches the wave and kicks back.
+    const shake = live * wave(beat - .48, .125) + released * wave(click - .23, .19);
+    const bend = .8 * Math.max(0, x - y) * look + hit * (1.45 + .78 * shake) - .65 * rebound - .65 * hold;
+    set(bar, { d: `M2 2Q${12 + 2 * bend} ${12 - 2 * bend} 22 22` });
+
+    // The slash bends furthest at its centre. The wave tips meet it
+    // closer to the ends where there is less room for them to travel.
+    const distance = (cy - cx + 1.32 * bend) / Math.SQRT2;
+    const gap = .75 * (reach + live + released) + 1.6 * hold - .75 * rebound;
     function ring(r: number, half: number) {
       // Ease through tangency so the inner tip doesn't snap past the slash.
       const cut = (distance - gap) / r;
@@ -196,27 +202,30 @@ export const WifiOff: Drawing = root => {
       const point = (angle: number) => `${cx + r * Math.sin(angle)} ${cy - r * Math.cos(angle)}`;
       return `M${point(start)}A${r} ${r} 0 0 1 ${point(end)}`;
     }
+    const toe = Math.min(1.2, 1.12 * heel + 1.1 * reach + 1.05 * peek + first + .7 * hit);
     set(signal, {
-      d: `M${cx} ${cy}h.01v${1.3 * heel + .9 * reach + 1.9 * peek + hit}`
-        + ring(5 + .8 * first - .5 * gather, Math.asin(.7) + .26 * reach + .38 * first - .13 * hold)
-        + ring(10 + 1.45 * reach + 1.75 * next - gather - .85 * sag, Math.asin(.7) + .18 * next + .13 * live)
-        + ring(15 + 1.35 * reach + 1.65 * last - 2 * gather - 1.6 * hit - 1.65 * sag + echo,
-          Math.asin(2 / 3) + .12 * last + .1 * live),
+      d: `M${cx} ${cy}h.01v${toe}`
+        + ring(5 + 1.1 * first - .5 * gather + .95 * echo, Math.asin(.7) + .26 * reach + .38 * first + .32 * echo - .13 * hold)
+        + ring(10 + 1.45 * reach + 2 * next - gather - 1.1 * sag + 1.15 * rebound, Math.asin(.7) + .18 * next + .17 * live + .13 * reach)
+        + ring(15 + 1.8 * reach + 2.35 * last - 2 * gather - 1.45 * hit - 1.85 * sag + 1.25 * crane - 1.55 * hop,
+          Math.asin(2 / 3) + .12 * last + .15 * live + .14 * reach),
     });
 
     // The far ends hinge at the cut. The crown lifts again to listen.
-    const tip = (2.6 * y - 2.65 * x) * look;
-    const lift = tip - 1.75 * peek - 1.85 * crane + 3.2 * sag;
+    const tip = 2.9 * aim + 2.2 * y * look;
+    const lift = 1.95 * y * look - 2.5 * reach * (1 - over) - 1.9 * peek - 1.8 * crane + 2.4 * sag;
     function farArc(i: number, r: number, start: number, height: number, width: number, fall: number) {
-      const left = Math.max(start + shift, height + 3.5 + 2 * shift);
+      const left = Math.max(start + bend, height + 3.2 + 2 * bend);
       const restSquared = i === 0 ? 2.008 ** 2 + 1.524 ** 2 : 11.288 ** 2 + 3.765 ** 2;
       const span = Math.min(width, 22.9 - left, Math.sqrt(Math.max(0, restSquared - fall * fall)));
       set(far[i], { d: `M${left} ${height}a${r} ${r} 0 0 1 ${span} ${fall}` });
     }
-    farArc(0, 10, 16.992, 11.335 + .6 * lift + gather - 1.65 * next - echo,
-      2.008 - 1.6 * hit - hold, 1.524 - hit - .6 * hold);
-    farArc(1, 15, 10.712, 5.055 + .45 * lift + 2 * gather - 1.7 * last + 2 * hit - echo,
-      11.288 - 2 * gather - 2.4 * hit, 3.765 + .55 * lift - 1.75 * hit - echo);
+    const answer = live * pulse(beat, .65, .82, .98) + released * pulse(click, .41, .6, .78);
+    const lose = .92 * sag + .95 * hop;
+    farArc(0, 10, 16.992, 11.335 + .55 * lift + .34 * tip + gather - 2 * next - 1.7 * rebound + 1.5 * hit,
+      2.008 - 1.85 * hit - hold - 1.78 * lose, 1.524 - 1.3 * hit - .6 * hold - 1.25 * lose);
+    farArc(1, 15, 10.712, 5.055 + .54 * lift + 2 * gather - 2.15 * last + 1.55 * hit - 1.35 * answer,
+      11.288 - 2 * gather - 2.5 * hit - 2.8 * lose, 3.765 + .82 * tip - 2.4 * echo - 2.85 * hit - 2.75 * crane - 2.1 * rebound);
   };
 };
 

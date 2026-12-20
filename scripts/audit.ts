@@ -40,6 +40,7 @@ function difference(first: Uint8Array, second: Uint8Array) {
 }
 
 const hover = { near: 1, over: 1, x: .3, y: -.2 };
+const rowHeight = 176;
 const samples: [string, Partial<Pose>][] = [
   ["Rest", {}], ["Approach", { near: .45, x: -.4, y: .2 }], ["Close", { near: .93, x: .8, y: -.4 }],
   ["Hover .2s", { ...hover, t: .2 }], ["Hover .6s", { ...hover, t: .6 }], ["Hover 5s", { ...hover, t: 5 }],
@@ -95,15 +96,28 @@ for (const [index, name] of batch.entries()) {
   if (difference(raster(poses[0]), raster(poses[2])) < .1) throw new Error(`${name}: approach is not visible at 18px.`);
   if (difference(raster(poses[6]), raster(poses[7])) < .1) throw new Error(`${name}: press and click are indistinguishable.`);
 
+  // Scrubbing back from a release should recover the same part of the loop.
+  const seek = { ...hover, t: story.period * .27 };
+  const before = raster(render(seek));
+  render({ ...hover, t: story.period * 1.5, click: .69 });
+  if (difference(before, raster(render(seek))) > .001) throw new Error(`${name}: hover changed after a seek.`);
+
   // A running clock can still look frozen at button size. Park dead centre
   // past the greeting and check each 600 ms window of a complete cycle.
-  const parked = Array.from({ length: Math.ceil(story.period * 10) + 7 }, (_, i) =>
-    raster(render({ near: 1, over: 1, t: 8 + i / 10 })));
+  const cycle = Math.ceil(story.period * 10);
+  const parked = Array.from({ length: cycle + 6 }, (_, i) =>
+    render({ near: 1, over: 1, t: 8 + i / 10 }));
+  const ink = parked.map(raster);
+  let quietest = 0, least = Infinity;
   for (let i = 0; i + 6 < parked.length; i++) {
-    const frames = parked.slice(i, i + 7);
-    if (!frames.some((a, j) => frames.some((b, k) => k > j && difference(a, b) >= .1))) {
-      throw new Error(`${name}: hover looks still at 18px from ${8 + i / 10}s to ${8 + (i + 6) / 10}s.`);
+    let change = 0;
+    for (let j = i; j < i + 6; j++) {
+      for (let k = j + 1; k <= i + 6; k++) change = Math.max(change, difference(ink[j], ink[k]));
     }
+    if (change < least) { least = change; quietest = i; }
+  }
+  if (least < .1) {
+    throw new Error(`${name}: hover looks still at 18px from ${8 + quietest / 10}s to ${8 + (quietest + 6) / 10}s.`);
   }
 
   for (let i = 0; i < 1500; i++) {
@@ -115,7 +129,7 @@ for (const [index, name] of batch.entries()) {
   if (index % 6 === 0) {
     sheet.push(...samples.map(([title], j) => `<text x="${205 + 92*j}" y="25" text-anchor="middle">${title}</text>`));
   }
-  const y = 85 + (index % 6)*129;
+  const y = 85 + (index % 6)*rowHeight;
   sheet.push(`<rect x="0" width="1270" height="44" y="${y+32}" fill="#18202e"/><text x="14" y="${y}">${name}</text>`);
   for (const [i, body] of poses.entries()) {
     for (const size of [48, 18]) {
@@ -124,9 +138,20 @@ for (const [index, name] of batch.entries()) {
         color="${color}" stroke="${color}" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">${body}</g>`);
     }
   }
+  // Show the whole performance, then isolate the part easiest to overlook.
+  const strip = (x: number, frames: string[], pitch: number) => {
+    for (const [i, body] of frames.entries()) {
+      sheet.push(`<g transform="translate(${x + pitch*i - 9} ${y + 92}) scale(.75)"
+        color="#18202e" stroke="#18202e" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">${body}</g>`);
+    }
+  };
+  sheet.push(`<text x="14" y="${y + 105}">Hover · ${story.period}s</text>
+    <text x="845" y="${y + 105}">Quietest · ${(8 + quietest / 10).toFixed(1)}s</text>`);
+  strip(166, parked.slice(0, cycle), 665 / cycle);
+  strip(984, parked.slice(quietest, quietest + 7), 42);
   if (index % 6 === 5 || index === batch.length - 1) {
     const page = Math.floor(index / 6) + 1;
-    const svg = `<svg xmlns="http://www.w3.org/2000/svg" width="1270" height="${32 + 129*((index%6)+1)}" font-family="sans-serif" font-size="13">
+    const svg = `<svg xmlns="http://www.w3.org/2000/svg" width="1270" height="${32 + rowHeight*((index%6)+1)}" font-family="sans-serif" font-size="13">
       <rect width="100%" height="100%" fill="white"/>${sheet.join("")}</svg>`;
     const png = new Resvg(svg).render().asPng();
     await Bun.write(`${output}/${String(page).padStart(2,"0")}-${batch[index - index%6]}.png`, png);
