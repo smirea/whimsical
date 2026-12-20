@@ -5391,4 +5391,44 @@ export const cast: Record<Name, string[]> = {
     "Baked crooked by a sleepy apprentice and proud of it. It flexes its horns like a strongman and flakes a little with every pose.",
     "The left horn insists it's the stronger one. The right would like a second opinion. Between bouts the whole stack of buttery folds lifts and settles, shedding crumbs all over the counter.",
   ],
+  Cross: [
+    "Night nurse of the message office, plump as a pillow. She stretches one arm at a time between rounds, remembering the telegram she once bandaged whole after it came in torn from a bicycle wheel.",
+    "Her top arm cranes to see who has come in. Then each arm reaches out in turn while her waist pinches and her corners go soft, before she folds everything close and flings it wide like a welcome.",
+  ],
+  Crosshair: [
+    "A retired darts champion who still squints at every envelope. His four whiskers twitch inward whenever a stamp sits even slightly off centre, and he has never once been wrong about it.",
+    "His aim drifts after you before anything else moves. Each tick creeps toward the bullseye in turn while the ring narrows like a squint, and a press clamps it all tight before the ring pops open and the ticks shiver.",
+  ],
+  Crown: [
+    "Won at a village raffle and never told it was paper. It practises tipping itself politely, one point at a time, to every memo that passes the counter.",
+    "The middle point perks up first when someone approaches. On hover the points dip left, middle, right like a row of bows while the base line slides underneath, and a press makes it squat before springing tall with a little hop.",
+  ],
+  Cuboid: [
+    "A parcel that was never collected. It keeps lifting its own lid a crack, hoping to finally learn what somebody once thought worth posting all those years ago.",
+    "The top face rises as you come near, stretching the front post. On hover its lid edges flap one side then the other while the walls bulge, and a press shuts the lid flat until it pops back up and the post bounces.",
+  ],
+  Cupcake: [
+    "Baked for a retirement party nobody attended. Each night it fluffs its frosting higher and balances the cherry, rehearsing a grand entrance down the corridor for the guest who never came.",
+    "The cherry rolls toward you along the rim. On hover each side of frosting swells in turn, the pleats sway and the cherry wobbles on top. A press squashes the frosting into the wrapper before the cherry is tossed high.",
+  ],
+  Cylinder: [
+    "An old pneumatic tube canister, dizzy from forty years of chutes. It still swirls its lid, listening for the whoosh that meant somebody needed it.",
+    "The lid tilts toward whoever approaches. On hover it circles like a coin settling, the walls lean after it and the floor sloshes. A press sinks the lid inside the rim, then it springs out and the walls wobble.",
+  ],
+  Dam: [
+    "A stern doorman built against a flood of late post. Secretly it lets one wave tickle through now and then, then counts its rungs to look busy.",
+    "Waves lap closer as you come near and the wall leans back from them. On hover the waves roll, the wall rocks away and the rungs reach out one by one. A press braces the wall and flattens the water until it surges.",
+  ],
+  Dessert: [
+    "A wobbling pudding saved from the canteen in 1962. It adores an audience and shivers its drips like a dancer's fringe whenever footsteps approach.",
+    "The cherry peeks up first. On hover the three drips flick longer in turn while the bowl sways under the pudding and the cherry bobs. A press lets the drips stretch long into the bowl, then they snap up and the cherry hops.",
+  ],
+  Diameter: [
+    "Two pen pals pinned on opposite rims of one coin. They tug their shared string taut each night, checking the other is still there.",
+    "The dot nearest you leans out to see you. On hover each pal tugs in turn, the arcs flatten and the string twangs. A press draws them together so the string sags, and release snaps it straight while the pair swings.",
+  ],
+  Diamond: [
+    "A square who tipped onto one corner during a sneeze and found it liked the view. It balances there, wobbling proudly like a tightrope walker.",
+    "Its top corner tilts toward you before anything else moves. On hover it teeters on its point while the side corners swing the other way to keep balance. A press squats it low and wide, and release springs it tall with a shiver.",
+  ],
 };
