@@ -251,7 +251,7 @@ export const Drama: Drawing = root => {
   const back = part(root, "g");
   path(back, "M10 11h.01");
   path(back, "M6.5 13.1h.01");
-  path(back, "M10.1 7.1C9 7.2 7.7 7.7 6 8.6c-3.5 2-4.7 3.9-3.7 5.6 4.5 7.8 9.5 8.4 11.2 7.4.9-.5 1.9-2.1 1.9-4.7");
+  const rim = path(back, "");
   const frown = path(back, "");
   const front = part(root, "g");
   path(front, "M14 6h.01");
@@ -266,12 +266,24 @@ export const Drama: Drawing = root => {
     // They lean in turns about the point where the gloomy one tucks behind.
     const lean = show * (wave(t, 2) + .35 * wave(t, 1, .2));
     const sulk = show * (wave(t, 2, .38) + .35 * wave(t, 1, .55));
-    pose(front, { cx: 12.75, cy: 12, turn: 5 * near + 7 * x - 3 * y + 8 * lean - 5 * hold + 8 * leap,
-      x: .5 * x + .2 * near, y: .45 * y - .2 * near - 2.2 * leap - .6 * show * ((1 + wave(t, 1, .1)) / 2) ** 2 });
+    const smileTurn = 5 * near + 7 * x - 3 * y + 8 * lean - 5 * hold + 8 * leap;
+    const smileX = .5 * x + .2 * near;
+    const smileY = .45 * y - .2 * near - 2.2 * leap - .6 * show * ((1 + wave(t, 1, .1)) / 2) ** 2;
+    pose(front, { cx: 12.75, cy: 12, turn: smileTurn, x: smileX, y: smileY });
     // Mid-loop the gloomy one heaves a long sigh, leaning hard away while the front one holds the light.
     const sigh = show * ((1 + wave(t, 2, -.06)) / 2) ** 3;
-    pose(back, { cx: 12.75, cy: 12, turn: 2 * x - 7 * sulk - 13 * sigh + 4 * hold - 6 * droop,
-      x: .25 * x + .3 * sigh, y: .25 * y + .8 * droop + .6 * sigh });
+    const sadTurn = 2 * x - 7 * sulk - 13 * sigh + 4 * hold - 6 * droop;
+    const sadX = .25 * x + .3 * sigh, sadY = .25 * y + .8 * droop + .6 * sigh;
+    pose(back, { cx: 12.75, cy: 12, turn: sadTurn, x: sadX, y: sadY });
+    // The smile uncovers more of the rear mask on its leap. Project its
+    // cheek and chin into the rear mask's frame so both seams follow it.
+    const angle = (smileTurn - sadTurn) * Math.PI / 180, undo = -sadTurn * Math.PI / 180;
+    const dx = smileX - sadX, dy = smileY - sadY;
+    const cx = 12.75 + dx * Math.cos(undo) - dy * Math.sin(undo);
+    const cy = 12 + dx * Math.sin(undo) + dy * Math.cos(undo);
+    const rx = 2.65 * Math.cos(angle) - 4.9 * Math.sin(angle);
+    const ry = 2.65 * Math.sin(angle) + 4.9 * Math.cos(angle);
+    set(rim, { d: `M${cx - rx} ${cy - ry}C9 7.2 7.7 7.7 6 8.6c-3.5 2-4.7 3.9-3.7 5.6 4.5 7.8 9.5 8.4 11.2 7.4C14.4 21.1 15.4 19.5 ${cx + rx} ${cy + ry}` });
     pose(root, { cx: 13, cy: 12, sx: 1 - .07 * hold, y: .4 * hold });
     const w = 1.2 * show * (1 + wave(t, 1, -.08)) / 2 + .7 * leap + .3 * near;
     set(smile, { d: `M${17.4 + .5 * w} 9.9c${-.8 - .1 * w} ${.8 + .7 * w} ${-2 - .9 * w} ${.8 + .7 * w} ${-2.8 - w} 0` });

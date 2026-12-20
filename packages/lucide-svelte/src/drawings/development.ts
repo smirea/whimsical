@@ -154,7 +154,7 @@ export const Code: Drawing = root => {
 // stretches out of the corner, far bud first, to be admired, then tucked away.
 export const FolderGit2: Drawing = root => {
   const folder = part(root, "g");
-  path(folder, "M9 20H4a2 2 0 0 1-2-2V8M22 8v5");
+  const sides = path(folder, "");
   const lid = path(folder, "M2 8V5a2 2 0 0 1 2-2h3.9a2 2 0 0 1 1.69.9l.81 1.2a2 2 0 0 0 1.67.9H20a2 2 0 0 1 2 2");
   const tree = part(root, "g");
   const trunk = path(tree, "M13 14v8");
@@ -184,7 +184,9 @@ export const FolderGit2: Drawing = root => {
     // Right lift hinges at the left corner and left lift at the right one.
     const rightLift = 10 * lift + 9 * clamp(x) * look + 4 * clamp(-y) * look + 2 * near * look + 13 * pop - 2.5 * shut - 1.5 * tuck + 3 * fold;
     const leftLift = 9 * clamp(-x) * look + 4 * clamp(-y) * look;
-    pose(lid, { turn: leftLift - rightLift, cx: 2, cy: 8, y: -20 * Math.sin(leftLift * Math.PI / 180) });
+    // When both corners lift, the walls reach up to the lower hinge.
+    const rise = 20 * Math.sin(Math.min(leftLift, rightLift) * Math.PI / 180);
+    pose(lid, { turn: leftLift - rightLift, cx: leftLift > rightLift ? 22 : 2, cy: 8, y: -rise });
     pose(folder, { sy: 1 - .13 * hold, sx: 1 + .03 * hold, turn: 3 * rock, cx: 12, cy: 20 });
 
     // The twig leans toward the pointer around the node where it buds.
@@ -203,14 +205,18 @@ export const FolderGit2: Drawing = root => {
     };
     const arc = fit(grow(stretch)), tip = fit(grow(lead));
     const [bx, by] = at(20, 19, tip);
+    // The open corner draws up just ahead of the rising bud.
+    const edge = Math.min(13, by - r - 2.8 - .55 * rock);
+    set(sides, { d: `M9 20H4a2 2 0 0 1-2-2V${8 - rise}M22 ${8 - rise}V${edge}` });
     const [c1x, c1y] = at(15.24, 19, arc), [c2x, c2y] = at(13, 16.76, arc);
     // The twig meets the rim of the bud on the side facing its first bend.
     const toBend = Math.hypot(c1x - bx, c1y - by) || 1;
     const ax = bx + r * (c1x - bx) / toBend, ay = by + r * (c1y - by) / toBend;
     set(twig, { d: `M${pt(ax, ay)}C${pt(c1x, c1y)} ${pt(c2x, c2y)} 13 14` });
     set(bud, { cx: bx, cy: by, r });
-    set(node, { cy: 12 - 1.3 * stretch + .4 * tuck - .9 * fold - .4 * spring });
-    pose(trunk, { sy: 1 - .1 * tuck + .16 * stretch, cy: 22 });
+    const top = 12 - 1.3 * stretch + .4 * tuck - .9 * fold - .4 * spring;
+    set(node, { cy: top });
+    set(trunk, { d: `M13 ${top + 2}V22` });
     pose(tree, { y: .9 * hold, x: .4 * x * look - .5 * hold });
   };
 };
