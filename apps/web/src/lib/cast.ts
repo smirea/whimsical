@@ -1271,4 +1271,84 @@ export const cast: Record<Name, string[]> = {
     "Paintbrush did the front counter green in a single afternoon and has been touching it up for six years. There is a spot by the scales that never looks quite right.",
     "The handle leads the stroke and the bristles drag behind, bent over. At the end of the pull they flick straight. Then back the other way, a little slower, to feather the edge.",
   ],
+  CircleStop: [
+    "CircleStop drove the mail tram for one summer before the line was pulled up. It still brakes like a driver, early and firmly, with everything behind it carrying on a little further than it meant to.",
+    "The square digs in its heels. The ring rolls on past, realises, and rocks back into place around it, looking as if it planned that.",
+  ],
+  Lightbulb: [
+    "Lightbulb hangs over the dead letter desk, where envelopes with no address wait for somebody clever. It has solved four in its time and nearly solved a great many more.",
+    "You can see one arriving. The glass bulges on the left, then on the right, as the thought rattles round inside. The two rings underneath shimmy in opposite directions, screwing it in tighter so it cannot get away.",
+  ],
+  CalendarArrowDown: [
+    "CalendarArrowDown has put off repainting the yard gate for nine consecutive Mondays. It is not lazy. It simply likes a job to have something to look forward to.",
+    "The arrow slips down out of the corner and takes the date with it. The two rings on top dip after it in turn, and the line under them sags on the right, where the weight went.",
+  ],
+  ChevronsLeftRightEllipsis: [
+    "ChevronsLeftRightEllipsis tells the story of the Christmas rush every year and every year it skips the part with the goose. Everyone knows there is a goose.",
+    "The two ends pull apart to make room and the three dots string out between them in a slow wave. Then the ends lose their nerve and squeeze back, and the middle dot pops up, unable to keep quiet.",
+  ],
+  Columns2: [
+    "Two clerks shared the long desk by the window and argued about elbows for eleven years. Columns2 is the pencil line they finally drew down the middle.",
+    "It is still being tested. The line gets nudged to the left, leans over at the top, and the wall on that side pushes back. Then it straightens, a hair further right than before, and waits for the next shove.",
+  ],
+  Keyboard: [
+    "Keyboard learned its scales from the piano in the chapel hall, heard through the wall on practice nights. It has only eight notes and uses all of them.",
+    "The run goes along the top row and down through the second, each key dipping as the next one lifts. Then the long bar at the bottom lands with a thump and the whole case gives a pleased little bounce.",
+  ],
+  Plug2: [
+    "Plug2 spent a year in a drawer with a tuning fork and came out with opinions about pitch. It can tell a healthy socket from a tired one before it is anywhere near.",
+    "It listens with both prongs. They splay apart, tilt together to one side, and the collar tips after them. Down below the round belly bobs along in time and the tail keeps the beat.",
+  ],
+  MessageSquareDashed: [
+    "On cold nights somebody breathes on the sorting room window and writes a word in the mist with one finger. MessageSquareDashed is the shape that word sits in.",
+    "It never holds for long. The dashes along the top drift apart, the ones at the sides shrink, and the little tail gives a flick as if to hurry you. Then everything rushes back into line for one more go.",
+  ],
+  Rows3: [
+    "Rows3 is the rack by the back door where the outgoing sacks sit overnight. It was built by the postmaster's brother, who was a baker, and it has always been a bit soft in the middle.",
+    "The top shelf sags first under an imaginary sack. Then the lower one takes its turn. The frame braces its sides and both shelves spring back level.",
+  ],
+  TextAlignStart: [
+    "TextAlignStart drilled the delivery boys in the yard every morning before the first round. Three of them, three different heights, and not one could stand still.",
+    "They drift. The middle one first, then the bottom, a shuffle to the right when they think nobody is looking. One sharp look and they snap back to the mark from the top down, their far ends still swaying.",
+  ],
+  Earth: [
+    "Earth is the painted ball on the postmaster's shelf, the one used for settling arguments about where Lisbon is. Its seas were done by hand and one coast is a good deal more generous than the atlas allows.",
+    "Late at night it lets the water move. The shorelines slide out a little way, as a tide does, and slide back, each coast keeping its own time.",
+  ],
+  Languages: [
+    "A sailor used to come to the counter with letters for a port nobody could spell. Languages worked out his meaning from his hands and has been translating ever since, with great confidence and fair accuracy.",
+    "The first sign speaks with its whole body, top bar tipping and legs kicking. The second listens, leans in, then repeats it back with one raised eyebrow.",
+  ],
+  Pilcrow: [
+    "Pilcrow read the notices aloud at the morning muster for many years. It never ran two matters together. It stopped, filled its chest and only then began the next.",
+    "It still does. The round cheek swells out to the left with a held breath. One leg steps down, then the other. The breath goes out slowly, and somewhere a new paragraph starts.",
+  ],
+  PictureInPicture2: [
+    "The big sorting table has a little stool beside it, kept for the apprentice. PictureInPicture2 is the stool. It was told to watch and learn and it has done a great deal of both.",
+    "It edges along the floor for a better view, then hops up into the gap for a proper look. The big table's loose ends reach after it and miss.",
+  ],
+  StickyNote: [
+    "StickyNote was put on the lamp to remind somebody about the coal man and has outlasted the lamp. It holds on by its top edge and by sheer sense of duty.",
+    "Any draught sets it going. The bottom swings out, the curled corner flaps a beat behind, and for a moment it looks ready to let go. It never has. There is still the matter of the coal man.",
+  ],
+  Table2: [
+    "Table2 rules the first page of every new ledger with the brass edge and a steady hand. One line across for the headings. One line down for the names. It has never needed a third.",
+    "It likes to check them. The cross line slides down a notch to see how a taller heading would look. The upright shifts over. Then both go back exactly where the brass edge put them.",
+  ],
+  Scale: [
+    "Scale has weighed every parcel that crossed the counter and trusts nobody, least of all the parcel. It once caught a farmer posting a goose as printed matter.",
+    "It weighs the air when there is nothing else. The beam tips to one side and the pans swing out behind it, late and wide. Then it thinks again, and tips the other way.",
+  ],
+  Ungroup: [
+    "Ungroup was a set of two matching trays, in and out, until the day somebody carried one of them to the far end of the counter. No reason was given.",
+    "They still check on each other. One drifts a step closer and the other leans to meet it. Just before the corners touch they remember, and both jump back, a little further than where they started.",
+  ],
+  MonitorSmartphone: [
+    "MonitorSmartphone is the wall clock and the pocket watch that is set by it every evening. The watch is quite sure it could manage alone. The clock is quite sure it could not.",
+    "The big one leans over to show how it is done. The small one stretches up as tall as it can go to look, then tries the same lean and nearly tips over.",
+  ],
+  UserLock: [
+    "UserLock is the night clerk who carries the strongbox home each evening under one arm. The box has only ever held the stamp money and a spare pair of spectacles.",
+    "That is not the point. A shoulder comes round to cover it. The lock gets a small sideways jiggle to be sure. Then a look back over the other shoulder, in case anyone saw.",
+  ],
 };
