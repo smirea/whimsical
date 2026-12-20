@@ -27,8 +27,8 @@ function image(body: string, size: number) {
   return `<svg xmlns="http://www.w3.org/2000/svg" width="${size}" height="${size}" viewBox="0 0 24 24"
     fill="none" color="black" stroke="black" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">${body}</svg>`;
 }
-function raster(body: string) {
-  return new Resvg(image(body, 18), { font: { loadSystemFonts: false } }).render().pixels;
+function raster(body: string, size = 18) {
+  return new Resvg(image(body, size), { font: { loadSystemFonts: false } }).render().pixels;
 }
 function difference(first: Uint8Array, second: Uint8Array) {
   let mass = 0, delta = 0;
@@ -116,10 +116,16 @@ for (const [index, name] of batch.entries()) {
     if (difference(still, raster(render(gaze(.45), false))) < .02 || difference(still, raster(close)) < .05) {
       throw new Error(`${name}: weak approach at ${i * 45}° without zoom.`);
     }
-    for (const over of [0, 1]) {
-      const side = (delta: number) => raster(render({ ...gaze(1, delta), over, t: .33 }, false));
-      if (difference(side(-.0001), side(.0001)) > .05) {
-        throw new Error(`${name}: gaze jumps across ${i * 45}° with over=${over}.`);
+    // A snapping clock hand can be a tiny fraction of the total ink. Look for
+    // a local change across the boundary, allowing for rasterisation noise.
+    for (const t of [0, .1, .33, 1.2]) {
+      const side = (delta: number) => raster(render({ ...gaze(1, delta), over: t ? 1 : 0, t }, false), 48);
+      const a = side(-.0001), b = side(.0001);
+      let changed = 0;
+      for (let k = 3; k < a.length; k += 4) {
+        if (Math.abs(a[k] - b[k]) > 160 && ++changed >= 2) {
+          throw new Error(`${name}: gaze jumps across ${i * 45}° at ${t}s.`);
+        }
       }
     }
     const point = { ...gaze(1), over: 1, t: story.period * i / 8 };
@@ -158,7 +164,7 @@ for (const [index, name] of batch.entries()) {
   const cycle = Math.ceil(story.period * 10);
   const parked = Array.from({ length: cycle + 6 }, (_, i) =>
     render({ near: 1, over: 1, t: 8 + i / 10 }));
-  const ink = parked.map(raster);
+  const ink = parked.map(body => raster(body));
   let quietest = 0, least = Infinity;
   for (let i = 0; i + 6 < parked.length; i++) {
     let change = 0;
