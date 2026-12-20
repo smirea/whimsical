@@ -711,4 +711,84 @@ export const cast: Record<Name, string[]> = {
     "Plug spent a year in the drawer with the odd keys before anyone found the lamp it belonged to. It has not forgotten the drawer.",
     "Its two prongs feel the air like a snail's horns, one then the other, and when they find something the whole body leans into it and the cord gives a happy wag below.",
   ],
+  CalendarClock: [
+    "CalendarClock books the telegram boy's rounds and has never trusted a date without a time on it. It taps the little clock in its corner the way some people pat a pocket for keys.",
+    "The hand jumps on a notch, the two rings on top hop in answer, and the page settles, reassured until the next tap.",
+  ],
+  AlarmClock: [
+    "AlarmClock overslept once, in its first week, and a whole sack of post went out at noon. It has slept on its feet ever since.",
+    "Every so often one bell twitches, then the other, and it is up on its toes with both hands out before it remembers the hour. It sits back down slowly, one foot after the other.",
+  ],
+  Timer: [
+    "Timer clocks the kettle every night and keeps the records in its head. The best is four minutes and nine seconds.",
+    "When someone reaches for the handle its top button ducks, the hand creeps to the mark and the whole case leans forward on the line, holding its breath for the off.",
+  ],
+  Watch: [
+    "Watch belonged to a guard on the mail train and was wound at every station for thirty years. It still expects to be looked at when the whistle goes.",
+    "The face turns up, the strap stretches at both ends like a wrist coming out of a cuff, and the hands hurry to the right place before anyone sees.",
+  ],
+  Radio: [
+    "Radio read the shipping news to an empty harbour office for a whole winter before learning the set was switched off. It kept the habit of checking.",
+    "A small cough from the middle, then a listen. The near rings go out first and the far rings wait to hear if anything comes back before they answer.",
+  ],
+  Video: [
+    "Video filmed the office outing to the seaside and every frame is of the chief clerk's hat. It has been working on its aim.",
+    "The cone on the front opens wide to find you, narrows when it loses its nerve, and the body tips to keep you in the middle. It nearly has it.",
+  ],
+  Phone: [
+    "Phone hung on the wall by the door for forty years and answered on the first ring every time. It cannot bear to keep anyone waiting.",
+    "The earpiece lifts before the bell has finished, the mouthpiece swings round after, and it hangs there half off the hook, listening hard for a voice it knows.",
+  ],
+  PhoneCall: [
+    "PhoneCall has been on the line to its sister at the next exchange since supper. It talks with its whole body.",
+    "Two rings of chatter roll off the earpiece, small one first, and the handset nods along underneath as if she could see. When she gets a word in, the rings pull back to listen.",
+  ],
+  MicVocal: [
+    "MicVocal sang one verse at the Christmas social and the room went so quiet it has been chasing that silence ever since. It rehearses by the coat pegs.",
+    "The head tips back for the high note, the handle swings out, and the cord snakes across the floor behind like the train of a very small gown.",
+  ],
+  Headset: [
+    "Headset worked the complaints line and found that most people only wanted to be heard to the end. So it listens with the whole band.",
+    "The mic arm swings in close when you start, the ear cups press a little tighter, and it stays like that, perfectly attentive, until it is sure you have finished.",
+  ],
+  MousePointer2: [
+    "MousePointer2 was the finger on the old directions sign and has pointed at the post box for so long it cannot stop. It picks a thing, any thing, and jabs at it.",
+    "The tip goes first. The broad back end swings round after like a dog's hindquarters, and the notch between gives a pleased little pinch.",
+  ],
+  MousePointerClick: [
+    "MousePointerClick rang the counter bell once to see what would happen and three clerks came running. It has been thrilled and sorry ever since.",
+    "It creeps up, gives one tiny tap, and the sparks fly off the tip before it can stop them. Then it ducks back a step and watches them fade with enormous interest.",
+  ],
+  Scan: [
+    "Scan checked postmarks with a jeweller's loupe and squints at everything out of habit.",
+    "It closes in on a thing from two corners first, then the other two, like fingers framing a picture. When the edges come sharp it holds dead still for a breath, very pleased. Then something else catches its eye and the corners drift apart again.",
+  ],
+  QrCode: [
+    "QrCode sorted the pigeonholes and believes any message will fit if you shuffle the small pieces enough. The three big boxes stay put and keep watch.",
+    "In between, the loose dots and dashes trade places when they think nobody is counting, and one little corner piece always arrives last, sliding in sideways.",
+  ],
+  Printer: [
+    "Printer ran off the parish notices on a hand crank and misses the crank. It works itself up instead.",
+    "A shudder through the shoulders, the sheet on top sinking in by a finger, and then the finished page eases out below, warm and slightly crooked. Printer looks straight ahead as if it had nothing to do with it.",
+  ],
+  BookOpen: [
+    "BookOpen has been read aloud at the counter so often it knows which page comes next and cannot wait for it. The right side lifts at the corner on its own.",
+    "It gets halfway to the spine, remembers the reader is slower, and lies back down with a sigh that spreads both covers flat.",
+  ],
+  BookBookmark: [
+    "BookBookmark is the office dictionary and its ribbon has been at the same page since the day someone looked up a word and laughed. It guards the place.",
+    "The ribbon's two tails swing when the book is jostled, the cover hunches to hold them, and the notch between them snips shut like a tiny pair of scissors.",
+  ],
+  Library: [
+    "Library shelves the returned directories and one of them will not stand up straight. It has tried bookends.",
+    "Each night the three good ones take turns propping it, shuffling along one after the other, and for a single proud second all four stand level. Then the end one slides down again with great dignity.",
+  ],
+  School: [
+    "School rang its own bell for sixty years and still feels it coming on the hour. The round clock gives a little jump.",
+    "The roof lifts off its walls like a cap being raised, the two low wings breathe out, and the door arch stretches tall enough for the smallest and the tallest to come in together.",
+  ],
+  GraduationCap: [
+    "GraduationCap passed the postal exam on the fourth try and has worn the hat to work every day since. It practises the throw when the office is empty.",
+    "A dip, a short toss, and the board tilts in the air while the tassel swings out wide. It always catches itself. The tassel takes longer to calm down.",
+  ],
 };
