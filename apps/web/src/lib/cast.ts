@@ -5271,4 +5271,124 @@ export const cast: Record<Name, string[]> = {
     "A little tree that believes it is an oak. It shakes its curly crown in imagined storms and plants its stalk more firmly.",
     "It can hear a gale in the rustle of a paper bag. The topmost tuft rises to meet it, the curls toss one after another and the little trunk braces for winter.",
   ],
+  Broom: [
+    "Sweeps the sorting floor at midnight and secretly waltzes. Every third stroke she lifts her skirt of bristles to twirl around a dropped stamp.",
+    "Her handle inclines at the first footstep. Two broad sweeps and up comes the hem on the third count. Even when somebody plants a boot on the straw, the stick keeps a little music in it.",
+  ],
+  Bubbles: [
+    "Three sighs the kettle let out in March. The littlest keeps chasing the biggest upward, hoping to see over the cabinet before popping.",
+    "Up goes the little one first. A gleam swims across the belly of the big one, who has stopped to let the others catch up. A squeeze puts all three within whispering distance.",
+  ],
+  Bus: [
+    "Runs the night route past the office and remembers every regular. It kneels at the kerb for the typist and counts windows like rosary beads.",
+    "The front end dips in greeting. Off go the tyres, then the whole heavy saloon catches up with them. For all the care he takes over that kerb, there’s always a rattle from underneath.",
+  ],
+  Cake: [
+    "Baked for a retirement party nobody remembered to hold. Its three candles still rehearse the wish, leaning together and whispering it over the icing.",
+    "The first light passes a secret down the row. Even the icing tries to repeat it. At the sound of a matchbox all three duck, then flare up together for the big moment.",
+  ],
+  Calculator: [
+    "Counted the stamp drawer wrong once in 1987 and never forgave itself. Now it taps every key twice and squints at its own display.",
+    "The readout narrows to a suspicious little dash. Two taps per row, a longer stroke on the big key and a good wide look at the answer. There were eleven stamps all along.",
+  ],
+  Can: [
+    "A tin of peaches kept for emergencies since the flood. It hums when shaken and lifts its lid a crack to smell tomorrow.",
+    "The tin tips its lid back on the last little bit of metal holding it on. The juice takes a while to settle. You can follow the level by the line on the label.",
+  ],
+  Candy: [
+    "Left in the clerk's coat pocket through four winters. It twists its own wrapper ends tighter each night, saving itself for somebody truly sad.",
+    "One paper ear pricks up at the rustle of a handkerchief. The other winds the opposite way, rolling the sweet between them. Both come gloriously undone at the first hint of tears.",
+  ],
+  Cannabis: [
+    "The herbalist's prize leaf, pressed in a ledger and still stretching. It fans seven fingers one by one, counting slow breaths until morning.",
+    "The tallest point noses up out of the margin. One tip after another curls away from the page, right down to the two little ones by the stalk. Closing time brings them all together again.",
+  ],
+  Caravan: [
+    "Retired from the travelling circus and parked behind the office. It still rocks on its one wheel at night, dreaming the door opens onto applause.",
+    "One nod of the tow bar and the old act begins. The house balances on its tyre, winks through a little square window and cracks the door for a bow. The tow bar takes an encore.",
+  ],
+  Carrot: [
+    "Pulled early by an impatient gardener and still embarrassed. It wags its leafy top like an apology and wriggles deeper into any pocket.",
+    "The green ears give the game away every time. First they stand up to listen, then they wag behind the twisting root. Even the little nick in its skin creeps along with the wriggle.",
+  ],
+  Carton: [
+    "Holds the office milk and a grudge against the fridge light. It folds its spout shut like pursed lips whenever anyone mentions tea.",
+    "The cap goes up at one corner. A little wave runs across the milk as the folds pull tight, and out comes a very small, very definite refusal.",
+  ],
+  Castle: [
+    "Built from a child's drawing pinned above the stamp desk. Its battlements count sheep each night while the gate yawns wider than any dragon.",
+    "One sheep clears the left tower. Four sleepy heads follow it over the wall and by the time it lands the gate is wide enough to let the whole flock through.",
+  ],
+  Cat: [
+    "Sleeps on the outgoing tray and considers every letter hers. One ear swivels toward the door while her nose twitches at fish stamps.",
+    "She can keep both eyes shut and still tell a sardine from a herring. Watch the tips of her ears take turns testing the air while her nose checks twice.",
+  ],
+  Cctv: [
+    "The night watchman who has seen nothing happen for eleven years. It sweeps the empty hall anyway and nods off between passes.",
+    "The arm gives a little under the weight of the hood. Just as the eye starts to close, the far end of the corridor needs checking again.",
+  ],
+  Certificate: [
+    "Awarded for perfect attendance to a clerk who then caught flu. It puffs its ribbon proudly and keeps rereading its own two lines.",
+    "First the long line, then the short one. At the end of each reading the seal rolls on its ribbon like a medal on a very grand chest.",
+  ],
+  Cheese: [
+    "The mouse's landlord, full of rooms it never rents. It winks one hole at a time and shifts the big bite to hide crumbs.",
+    "A suspicious little wink travels from the upstairs window to the bite in the roof, down the side and under the floorboards. The whole building leans over to see where it went.",
+  ],
+  Cherry: [
+    "Twins who shared one stem since the orchard. They swing apart to gossip, clack back together, and blame the leaf for listening in.",
+    "One pulls away to get a good look at the other. The stems bow, the two bump cheeks and the leaf fans itself in a fine show of innocence.",
+  ],
+  Church: [
+    "Rings for nobody at three each morning out of habit. Its steeple cross tilts to listen and the little door hums the old hymn.",
+    "The tower starts each note. Its cross hangs back just a fraction, then swings past the beat while the open doorway holds the vowel for as long as it can.",
+  ],
+  Cigarette: [
+    "The night porter's last one, kept unlit behind his ear since quitting. Its two smoke curls practise dancing anyway, tall and slow.",
+    "One curl knows the steps. The other insists on doing them backwards. Down below, the filter keeps time with a foot so small the porter has yet to notice.",
+  ],
+  Cinema: [
+    "Shows the same love story to two empty armchairs every night. The play button flutters at the kiss and both seats lean closer.",
+    "The left chair knows exactly when to lean in. The right one waits for the screen to take a breath and that little triangle to give its telltale shiver.",
+  ],
+  Citrus: [
+    "A lemon wedge left on a saucer by the summer temp. It still fans its segments like a hand of cards, bluffing sweetness.",
+    "The rind tips up to hide the hand. One rib slips sideways, the next two follow and suddenly every card is on the table. Somebody ought to tell it about the pips.",
+  ],
+  Cloudy: [
+    "An old cloud walking a young one past the office window. The small one tugs ahead and the big one sighs after it.",
+    "At every new pane the little one rises on tiptoe for a look. The old one lets out a long flat breath and stretches the hem of its coat to catch up.",
+  ],
+  Clover: [
+    "Grew a fourth leaf purely from wishing. It counts all four every hour, folding them like fingers, terrified one might be imaginary.",
+    "There's a little twitch in the stalk just before the count gets round to four. All the leaves close at once. When they spread again the fourth is right where it ought to be.",
+  ],
+  Club: [
+    "The card room's bouncer with three round shoulders. It rolls each in turn before a shift and taps its one foot to distant jazz.",
+    "There's a strict dress code and a very small dance floor. The top shoulder gets the first beat, the other two take a beat apiece and the foot gets away with murder.",
+  ],
+  Combine: [
+    "A matchmaker who cannot leave two lonely boxes alone. Her arrow loops under the table, nudging them toward the same empty chair.",
+    "She inches the place cards together every time the guests look away. At last a quick jab under the table makes the far square jump clean out of its seat.",
+  ],
+  Component: [
+    "Four kites flown by one invisible child. They tug outward in the draught, then dip back to touch corners so nobody drifts away.",
+    "The highest one feels a gust before the others do. Each tries a different angle on the wind until a quick gathering of the strings brings the four of them back within reach.",
+  ],
+  Computer: [
+    "The office elder who remembers dial tones. It blinks one drowsy light, hums through its drive slot and nods its heavy screen at visitors.",
+    "The old box has two speeds. A little dash winks in a hurry to say hello. The glass takes its time about bowing, and even longer to stop bouncing once it comes back up.",
+  ],
+  Construction: [
+    "A striped barrier who takes its job personally. It plants both legs, flashes its warning lights and marches the stripes along like ants.",
+    "The left boot stamps and the right lamp takes notice. Even when the whole board drops to block the way, those two lights are standing by to give the order to march.",
+  ],
+  Contrast: [
+    "Half of it stayed up reading by torch and half slept. The awake side keeps creeping across to check whether morning has come.",
+    "A crack of light moves round the room. The straight edge bends under the reader's weight as it leans out, and at the first hint of day the whole page flips over.",
+  ],
+  Croissant: [
+    "Baked crooked by a sleepy apprentice and proud of it. It flexes its horns like a strongman and flakes a little with every pose.",
+    "The left horn insists it's the stronger one. The right would like a second opinion. Between bouts the whole stack of buttery folds lifts and settles, shedding crumbs all over the counter.",
+  ],
 };
