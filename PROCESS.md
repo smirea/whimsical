@@ -6,7 +6,9 @@
 
 Work through the released set separately from expanding the collection. Save the current package as a reference before editing. Run the reference and the revision on the same input clock, at the same stroke and size. Watch the start of the approach, the quiet half of the loop and what actually happens to the control on release.
 
-`bun run inventory` compares the pinned Lucide catalog to the released drawing names. `bun run inventory --json` emits the full list of ready and pending IDs and export names. Both are read-only. Aliases count once. Pick a small group with a shared use case or anatomy. Leave every other pending drawing alone.
+`bun run inventory` compares the pinned Lucide catalog to the drawings in the checkout. `bun run inventory --json` emits ready and pending IDs and export names. Both are read-only. Aliases count once.
+
+[The queue](catalog/priority.txt) puts everyday interface actions first. The first groups balance common tasks with how often icons appeared in application imports. Further down, familiar families and general-purpose tools precede specialist variants. Each line groups up to ten canonical IDs. Keep entries in place as they ship. Inventory skips finished drawings, so the next run resumes without a second list of completed work. A new upstream ID starts at the end unless explicitly ranked.
 
 ## Give each icon a part
 
@@ -34,7 +36,11 @@ The cast works the night shift at a little message office. Someone approaches th
 
 Use five contrasting trials. WifiOff tests a broken signal at 11 px, Bell tests weight and delayed response, Ellipsis has only three dots, Mail has to open and close cleanly, and Smile sets the bar for facial acting. Preserve the beats that already work.
 
-For this pass Fable writes the individual character studies. Astra at medium effort draws the pilots. Neon and Opus independently review the rendered results. Repeat with revised directions and new frames before splitting the remaining drawings by source file. For the rest of the cast, Opus draws and both GPT-6.3 at medium effort and Neon at medium effort review every result.
+The original 57 used five trials drawn by Astra and reviewed by Neon and Opus. Restoring the secondary beats after the second pass made the quieter half of each gesture as important as its opening.
+
+For catalog expansion, Fable writes each backstory and directs the gestures. Opus at high effort draws the icons against the pinned artwork, then checks them at button size. Astra at high effort reviews every icon against the source, story and rendered sequence. Record a verdict per icon. Correct flagged poses and check the new frames before counting a drawing. The coordinator inspects at least one in every twenty independently, rotating through sizes and types of movement.
+
+Keep at most five concurrent streams across all stages. Give each group its own draft and sheets. Only the coordinator adds reviewed drawings to the published source and gallery. Check remaining allowances at handoffs and at least every fifteen minutes. Shorten batches as the reserves approach and leave enough for work in flight. Report progress after every hundred accepted drawings, counting each canonical ID once.
 
 Give each reviewer the baseline, the new drawing, the smallest real use and the state after activation. Ask which part leads, where the intent reads most clearly and which exact frame loses it. Compare the answers against the rendered motion. Record the decision, revise the instructions where a lesson transfers, and repeat the affected checks.
 

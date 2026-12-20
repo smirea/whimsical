@@ -79,7 +79,16 @@ ${markup(icon)}
 }
 
 if (process.argv.includes("--inventory")) {
-  const pending = Object.keys(upstream).sort().filter(id => !ready.has(id))
+  // The queue holds canonical artwork IDs. Keep the ranking stable as batches
+  // ship, and put previously unseen artwork from a Lucide upgrade at the end.
+  const order = (await Bun.file(resolve(import.meta.dir, "../catalog/priority.txt")).text()).trim().split(/\s+/);
+  const ranked = new Set(order);
+  if (ranked.size !== order.length) throw new Error("Duplicate artwork in catalog/priority.txt.");
+  for (const id of ranked) {
+    if (!byIcon.has(id)) throw new Error(`Unknown artwork in catalog/priority.txt: ${id}`);
+  }
+  for (const id of Object.keys(upstream).sort()) ranked.add(id);
+  const pending = [...ranked].filter(id => !ready.has(id))
     .map(id => ({ id, exports: byIcon.get(id) }));
   if (process.argv.includes("--json")) {
     console.log(JSON.stringify({ ready: Object.fromEntries(ready), pending }, null, 2));

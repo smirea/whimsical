@@ -1,7 +1,8 @@
 import { mkdir } from "node:fs/promises";
 import { parseHTML } from "linkedom";
 import { Resvg } from "@resvg/resvg-js";
-import { names, slug, stories, type Name } from "../apps/web/src/lib/guide.ts";
+import * as lucide from "lucide-static";
+import { names, stories, type Name } from "../apps/web/src/lib/guide.ts";
 import { chapterAt, sample, sequence } from "../apps/web/src/lib/timeline.ts";
 import * as drawings from "../packages/lucide-svelte/dist/drawings.js";
 import { part, pose, releaseMs, rest, zoom, type Pose } from "../packages/lucide-svelte/dist/runtime.js";
@@ -93,8 +94,9 @@ for (const [index, name] of batch.entries()) {
   const render = renderer(name);
   const release = steps.find(step => step.id === "release")!;
   const poses = samples.map(([, pose]) => render(pose.click === undefined ? pose : sample(release, pose.click, "ease-out")));
-  const file = new URL(import.meta.resolve(`lucide-static/icons/${slug(name)}.svg`));
-  const upstream = (await Bun.file(file).text()).split(/<svg[^>]*>/)[1].split("</svg>")[0];
+  // Names such as Grid2x2, ArrowUpAZ and legacy aliases cannot reliably
+  // be converted to filenames. Compare against the export consumers use.
+  const upstream = lucide[name].split(/<svg[^>]*>/)[1].split("</svg>")[0];
   const drift = difference(raster(upstream), raster(poses[0]));
   if (drift > maxDifference) { maxDifference = drift; maxName = name; }
   if (drift > .055) throw new Error(`${name}: rest differs by ${(100*drift).toFixed(2)}% of Lucide's ink.`);
