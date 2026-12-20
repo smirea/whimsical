@@ -28,6 +28,7 @@ The cast works the night shift at a little message office. Someone approaches th
 - **Test the way back.** Compare activation and deactivation under the same pressure. Sample the real change in `open`, `sleep` or `swap` during release. Test close without a click on the trigger as well. The user may close a panel with Escape or get a reply on another device.
 - **Keep a status legible through interruptions.** Sample several points in the loop when closing with Escape, both over the control and away from it. History once reversed course by half a turn as the pointer left. Try rapid presses and watch the strokes that carry meaning. A mute bar can flex on impact and still span the whole mic.
 - **Interrupt the biggest move.** Try a short tap, a long hold and five taps a second halfway through a turn. Pencil used to spin back through half a revolution in a frame when pressed eraser down. Now either end takes the pressure and the turn keeps its own time. Check delayed parts at their own loop boundaries too. The last strip of Menu finishes folding after the first one starts again.
+- **Turn a whole step.** A half-turn of RefreshCw swaps two identical arrows. Scaling that angle by pressure broke the illusion when a click landed on the last frame. Let the wheel complete the step and use pressure to change the curl of the arrows. Check both sides of a handoff with the same input and the remaining swap weight reversed.
 
 ## Calibrate before expanding
 
@@ -45,7 +46,7 @@ In live demos and inline comparisons, disable text selection on the interactive 
 2. Paint from the shared [Pose](packages/lucide-svelte/src/runtime/art.ts). Use `near` and the weighted `x/y` gaze for approach, `over` and local seconds `t` for loops, `hold` for pressure and `click` for release. The idle value of `click` is 1. Let pressure interrupt the release. The player already supplies zoom. Use `open`, `sleep` and `swap` when the control needs them.
 3. Add the [backstory](apps/web/src/lib/cast.ts) and [profile](apps/web/src/lib/guide.ts) to the gallery. Describe the visible approach, hover, press and click. Set the loop period in seconds. Include active, selected, disabled, busy and swap chapters only where the drawing supports them. Each note should tell someone where to look.
 4. Run `bun run lib:build`. The [generator](scripts/generate.ts) resolves canonical Lucide artwork and aliases, checks for collisions, emits static Svelte snippets and exposes the drawing through the named exports. Generated wrappers and build output stay out of Git. A new drawing automatically appears in the gallery once its profile is present.
-5. Run `bun run audit Smile Paperclip ArrowUp` with the names in your batch. Read the sheets under `out/review/` at native scale. Use `bun run dev` to inspect and scrub the motion. Copy a gallery link with the settings that reveal a problem.
+5. Run `bun run audit Smile Paperclip ArrowUp` with the names in your batch. The audit compares the ink just before and after a loop wraps, including partial pressure and release. For paired controls it checks that the incoming drawing starts where its partner left off. Read the sheets under `out/review/` at native scale. Use `bun run dev` to inspect and scrub the motion. Copy a gallery link with the settings that reveal a problem.
 
 ## Review each result
 

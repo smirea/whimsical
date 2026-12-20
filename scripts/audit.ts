@@ -51,10 +51,24 @@ const samples: [string, Partial<Pose>][] = [
 
 let seed = 7;
 const random = () => (seed = seed * 48271 % 2147483647) / 2147483647;
-let maxDifference = 0;
+let maxDifference = -1;
 let maxName = "";
 let stepCount = 0;
 let chapters = 0;
+function renderer(name: Name) {
+  const lens = group();
+  const paint = drawings[name](part(lens, "g"));
+  return (patch: Partial<Pose>) => {
+    const frame = { ...rest, ...patch };
+    pose(lens, { sx: zoom(frame) });
+    paint(frame);
+    const result = lens.outerHTML;
+    if (/NaN|undefined|Infinity/.test(result)) throw new Error(`${name}: invalid geometry at ${JSON.stringify(frame)}`);
+    stepCount++;
+    return result;
+  };
+}
+
 const sheet: string[] = [];
 for (const [index, name] of batch.entries()) {
   const story = stories[name];
@@ -76,17 +90,7 @@ for (const [index, name] of batch.entries()) {
     }
     chapters++;
   }
-  const lens = group();
-  const paint = drawings[name](part(lens, "g"));
-  function render(patch: Partial<Pose>) {
-    const frame = { ...rest, ...patch };
-    pose(lens, { sx: zoom(frame) });
-    paint(frame);
-    const result = lens.outerHTML;
-    if (/NaN|undefined|Infinity/.test(result)) throw new Error(`${name}: invalid geometry at ${JSON.stringify(frame)}`);
-    stepCount++;
-    return result;
-  }
+  const render = renderer(name);
   const release = steps.find(step => step.id === "release")!;
   const poses = samples.map(([, pose]) => render(pose.click === undefined ? pose : sample(release, pose.click, "ease-out")));
   const file = new URL(import.meta.resolve(`lucide-static/icons/${slug(name)}.svg`));
@@ -102,6 +106,25 @@ for (const [index, name] of batch.entries()) {
   const before = raster(render(seek));
   render({ ...hover, t: story.period * 1.5, click: .69 });
   if (difference(before, raster(render(seek))) > .001) throw new Error(`${name}: hover changed after a seek.`);
+
+  // Compare adjacent instants, since a second lap may have different acting.
+  // A symmetric rotation can hide a jump until a press interrupts it.
+  for (const patch of [{}, { open: 1 }, { over: .5 }, { hold: .5 }, { click: .64 }]) {
+    const frame = (t: number) => raster(render({ ...hover, ...patch, t }));
+    const gap = difference(frame(story.period - 1e-8), frame(story.period + 1e-8));
+    if (gap > .03) throw new Error(`${name}: loop jumps at ${story.period}s with ${JSON.stringify(patch)}.`);
+  }
+  // The player hands the incoming shape the complement of the outgoing swap.
+  if (story.swap) {
+    const incoming = renderer(story.swap);
+    for (const swap of [0, .25, .6, .9]) {
+      for (const click of [.24, .54, 1]) {
+        const p = { ...hover, open: .4, t: .7, click };
+        const gap = difference(raster(render({ ...p, swap })), raster(incoming({ ...p, swap: 1 - swap })));
+        if (gap > .03) throw new Error(`${name} jumps on handoff to ${story.swap} at swap ${swap}, click ${click}.`);
+      }
+    }
+  }
 
   // A running clock can still look frozen at button size. Park dead centre
   // past the greeting and check each 600 ms window of a complete cycle.
@@ -159,4 +182,4 @@ for (const [index, name] of batch.entries()) {
     sheet.length = 0;
   }
 }
-console.log(`${batch.length} icons, ${chapters} timeline chapters, ${stepCount.toLocaleString("en-US")} poses. Largest rest delta at 18px: ${(100*maxDifference).toFixed(2)}% ${maxName}. Sheets in ${output}.`);
+console.log(`${batch.length} icon${batch.length === 1 ? "" : "s"}, ${chapters} timeline chapters, ${stepCount.toLocaleString("en-US")} poses. Largest rest delta at 18px: ${(100*maxDifference).toFixed(2)}% ${maxName}. Sheets in ${output}.`);
