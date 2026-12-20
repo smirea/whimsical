@@ -2791,4 +2791,164 @@ export const cast: Record<Name, string[]> = {
     "The front page of the office gazette, laid out the same way since the founder. The banner sits heavy on the two columns below, and they take turns holding it up.",
     "LayoutTemplate tips its banner onto the wide column, which heaves it back level. Then it leans onto the narrow one, and that one shoves back too.",
   ],
+  LibraryBig: [
+    "The ledger volume stands square against the wall while her thinner neighbour dozes on her shoulder. She props him up through every shift and has never let him slide to the floor in front of customers.",
+    "You can see the weight arrive at her shoulder. One good shove from the spine gets him standing straight for a glorious instant. Then she feels the familiar corner digging in again.",
+  ],
+  ListEnd: [
+    "The newest clerk was told to go to the back of the queue and took it as an honour. He tucks every late telegram under the last line with a small bow.",
+    "His elbow follows the message all the way down. Even the names already on the list shuffle up to give him room for the bow.",
+  ],
+  ListRestart: [
+    "She lost her place in the roll call in front of the postmaster, and now she starts over at the faintest doubt. The top name is the only one she truly trusts.",
+    "One little backward twitch and she’s away. The bottom two names shrink to stubs in quick succession under the sweep of her pencil. Adams survives every pass.",
+  ],
+  ListStart: [
+    "An usher with a bent elbow who believes the best seat is the front one. He escorts each urgent parcel past the grumbling long lines and plants it at the head.",
+    "Watch the elbow hoist a parcel. The first name jumps clean out of the way and the weight of the newcomer travels down through the waiting rows.",
+  ],
+  LockKeyhole: [
+    "The strongbox on the counter has one round eye and keeps it on the door. Somebody picked her with a hairpin in the flood year and she has squinted at visitors ever since.",
+    "She looks once at your coat and once at your hat. The handle sinks into her shoulders as she gets a closer look. The box itself won’t budge.",
+  ],
+  MapPinned: [
+    "He walked every delivery round in the district before retiring to stand on the big table chart. Now he rocks on his point over the square he likes best, the one with the bakery.",
+    "His feet remember two little skips over a broken paving stone. The paper springs under his point and you can see the hole in his hat bob with each step.",
+  ],
+  MicSignal: [
+    "The announcer practises the morning bulletin to an empty hall, and her voice carries further than she thinks. She clears her throat twice and the rafters answer back in neat rings.",
+    "The first cough barely reaches the balcony. The second comes back so clearly that she tips on her stand to hear who else has arrived early.",
+  ],
+  MonitorCheck: [
+    "The inspection screen passed her own exam eleven years ago and still wears the mark. She redraws it slowly before breakfast, tongue out, to prove the hand has not slipped.",
+    "She sets down the short leg with great care. One long confident sweep finishes the mark and earns a nod so deep the foot of her stand rocks.",
+  ],
+  MonitorCloud: [
+    "A window with weather inside it. The forecast desk screen keeps one small cloud for company and lets it drift from edge to edge, because the real sky is far behind the shutters.",
+    "The cloud has learned a trick. It can puff up just as it reaches the edge and send the whole window tipping gently back the other way.",
+  ],
+  MonitorOff: [
+    "The retired display was unplugged when the new machines came and nobody told him why. He sits behind his sash dozing, and his neck creaks when the draught comes through.",
+    "The sash gives a shiver first. One corner of the old case droops, then the other. Every so often his foot tips up and he catches himself just in time.",
+  ],
+  MonitorPc: [
+    "A tall tower and a squat screen share a desk and a single cable. The tower does all the thinking and hums about it. The screen takes the credit and faces the room.",
+    "The little light gives the game away. Every time it blinks, the screen bends an ear to the humming slots and comes back up with another answer.",
+  ],
+  NavigationOff: [
+    "The office pigeon tore a wing on the weathervane and was struck from the flight roster. She still faces north by north east on her perch and ruffles whenever the wind turns.",
+    "The very tip of her wing still catches a gust. The tail gives three quick shivers against the bar before she remembers the doctor's orders.",
+  ],
+  NavigationVertical: [
+    "A paper dart folded by the boy who sweeps the chimney flue. It was thrown straight up the shaft one evening and dreams of reaching the pot at the very top.",
+    "He saves his best kick for the narrow bit. His wings tuck in as he shoots up, then open like a kite to catch the next draught.",
+  ],
+  NotebookText: [
+    "The stenographer keeps three lines of shorthand on each page and four rings down her spine. She flips to a fresh sheet the moment anyone inhales near her.",
+    "Even her binding takes dictation. Each ring clicks over as the pencil passes, and by the time the fourth has clicked she's already lifting the page.",
+  ],
+  PackageMinus: [
+    "This crate rode the mail coach with one jar too many and felt the axle groan. Now she insists on handing something back at every stop before she will let the lid close.",
+    "She prises the lid up just enough to slip the spare out sideways. The moment the little bar clears her side she practically floats off the seat.",
+  ],
+  PackageSearch: [
+    "Somewhere in him is a brass button that a widow posted to her sister, and he cannot remember which corner. A little lens circles his side, hunting for the rattle.",
+    "He tips one way and then the other to roll it into earshot. The glass goes round the corner first and its handle swings round after it.",
+  ],
+  PackageX: [
+    "Refused at the door three times and returned with a crossed stamp. The crate has grown stubborn about it and now folds her flaps before anybody can reach for the string.",
+    "Each time the stamp opens its scissors she leans out of reach. The crease across the lid comes down hard enough to make the string unnecessary.",
+  ],
+  PanelTop: [
+    "A roll top bureau with one long rail across his brow. He raises it like an eyebrow at whoever comes in and lowers it again when they turn out to be dull.",
+    "Occasionally he mistakes a pause for the end of a story. Down comes the shutter, followed by the whole brow, and up it goes again at the very next word.",
+  ],
+  Printer3d: [
+    "The model maker builds the postmaster a new chess set one pawn at a time, squeezing each layer out with a hum. He has never finished a knight and tries again every week.",
+    "The carriage hums across the bed twice, leaving a bead on each pass. Up comes the familiar arch. Perhaps this time it will grow ears.",
+  ],
+  PrinterCheck: [
+    "She proofreads every sheet before letting go of it, lips moving. Only when the last comma is where it belongs does she push the page out and stamp her approval beside it.",
+    "She reads in three little jerks. The tick has to wait with its pen poised until the last line feeds through, then it gets the whole margin to itself.",
+  ],
+  ScanEye: [
+    "The customs lookout lives behind four brass corners and blinks only on the hour. He let a smuggled kitten through in a hatbox one Easter and now stares twice as hard at hats.",
+    "One quick look each way, then he draws the brass in tight. A squeak! His eye goes round and the corners fly apart.",
+  ],
+  ScanHeart: [
+    "A nurse from the infirmary wagon who checks each sealed valentine for a pulse before it travels. She holds her four fingers round it gently and counts under her breath.",
+    "She can feel the answer in her fingertips. One lobe lifts, the other gives a little kick and her fingers jump in spite of her very best bedside manner.",
+  ],
+  ScanText: [
+    "The censor reads other people's letters three lines at a time through a cardboard frame. He is slow and fond, and the short line at the bottom always makes him sigh.",
+    "He runs each line out to see how far the ink goes. His frame walks down with him and waits a moment over that last poor scrap before going back for another read.",
+  ],
+  SearchCheck: [
+    "The auditor carried her glass through forty ledgers hunting a missing penny and found it under a teacup. The little tick inside the lens is her souvenir and she polishes it daily.",
+    "She rubs a circle on the glass. The tick follows a fraction late, coming up bright from the short end right out to its tip. The handle waggles like a loose spoon.",
+  ],
+  SearchCode: [
+    "He reads the punched tape that runs the telegraph and can tell a bad hole by ear. Two brackets live in his monocle and they part like curtains when something interesting passes.",
+    "Out they go for a good look. In they clap when the tape advances. He leans over the space between them and taps the table with the end of his glass.",
+  ],
+  SearchSlash: [
+    "Her spectacle lens cracked corner to corner in the hailstorm and she refused a new one. She tilts her head until the crack lines up with the fold of the letter.",
+    "One end of the crack goes a shade too far. She swings the handle the other way for balance, tries a shorter stroke and finally gets a good long crease.",
+  ],
+  SearchSparkles: [
+    "The lamplighter's boy looks for dropped coins by moonlight and finds mostly dew. He squints one eye, the glints jump, and he is sure every time that this one is silver.",
+    "The little light catches his eye first. He shuffles the glass along until a great bright glint fills the opening and a second, smaller one winks back at him.",
+  ],
+  ShieldLock: [
+    "An old gate guard who was issued a padlock for his belt after the ink robbery. He pats it every few steps and the pat has become a kind of walk.",
+    "His shoulder rolls over the buckle. Up comes the lock, up a little farther comes its loop, and the edge of his coat curls round to catch it on the way down.",
+  ],
+  ShieldMinus: [
+    "The quartermaster holds back one shilling from every guard's pay for broken lanterns. His face is a single flat line and it gets flatter still when you argue.",
+    "The line says no to the left and no to the right. His crest ducks a moment later, as if the argument had gone straight over his head. Then he puffs up to quote the price of glass.",
+  ],
+  ShieldPlus: [
+    "Matron of the first aid cupboard, crossed front and proud of it. She has bandaged every paper cut in the building and steps forward chest out whenever somebody says ouch.",
+    "First she stands up tall. Then out go both arms to measure the bandage. All this time one heel is rocking underneath her, ready to take the next step.",
+  ],
+  ShieldX: [
+    "The bouncer at the staff entrance folds his arms across his front and that is the whole conversation. He turned away a duke one Christmas and tells the story with his eyebrows.",
+    "Even the point of his helmet gets a word in. Up it goes as he steps across the doorway, just before those arms close the case.",
+  ],
+  ShoppingBag: [
+    "A paper carrier from the confectioner who came in with a delivery and stayed. Her handle hangs in a permanent smile and she swings it when she smells sugar.",
+    "Sometimes a wrapped sweet rolls into a corner. She gives her whole skirt a swing to send it back across and the smile goes skipping after it.",
+  ],
+  ShoppingBasket: [
+    "The wicker hamper goes to market for the whole shift and comes back creaking. He counts his ribs on the way home to see whether the cheese has stretched him.",
+    "There is a worrying dip in the wicker just where the wheel sat. He takes the weight on one handle and tries each rib separately.",
+  ],
+  SquareLibrary: [
+    "The shelf in the dictionary nook was built one book too wide. Three volumes spend the small hours shuffling along it, each certain the gap belongs on somebody else's side.",
+    "The last volume has taken to leaning into the vacancy before the others see it. By the time they shuffle over, the gap has changed ends.",
+  ],
+  SquarePilcrow: [
+    "The paragraph mark is a retired conductor with two straight legs and a round head full of pauses. He lives in a little booth and stamps wherever the thought should breathe.",
+    "An old habit from the pit persists. He gives the upbeat with his whole head and expects the floorboards to come in on the next stamp.",
+  ],
+  SquareScissors: [
+    "The coupon clipper lives in a matchbox and snips along dotted lines for sport. She cut out a paper doll chain during the long strike and still opens wide at any folded sheet.",
+    "She likes the instant just before the paper gives. Her finger rings roll apart for a great big bite and even the box winces at the crunch.",
+  ],
+  SquareSigma: [
+    "The tallyman adds up the stamps sold with his elbows out and his knees bent. He counts on his joints, and when the sum is large he folds almost double.",
+    "He gets down particularly low for a sheet of penny stamps. Then both arms shoot out across the counter to show how far he got.",
+  ],
+  SquareStar: [
+    "A commendation pinned in a glass case by the door. She was awarded for a delivery through snow that she barely recalls and spins shyly when anyone stops to read the plaque.",
+    "She tucks one point down when she hears the story. As she turns away, the next point comes puffing up, pleased in spite of herself.",
+  ],
+  StarCheck: [
+    "This one would not rise until every job on the slate was done. He ticks the last item with a flourish, stretches all five points and only then lets himself shine.",
+    "The corner of his coat curls up round the chalk. Watch the tick go down and you can see relief run all the way round his shoulders.",
+  ],
+  StarHalf: [
+    "Half a medal, cut down the middle when two couriers tied for bravery. She keeps to her side of the ribbon and leans across at dusk, feeling for the edge of the other.",
+    "The bottom point gets a good purchase first. Then she reaches as far as she can, curling the tip just a little in case the other half should reach back.",
+  ],
 };
