@@ -6631,4 +6631,84 @@ export const cast: Record<Name, string[]> = {
     "Sister notes who whistle the kettle's tune together, the smaller always rushing ahead while the taller drags her back by the beam.",
     "The right note hops four quick sixteenths and the left one answers each a beat late, then the long left stem hauls the beam and pulls the rusher back down.",
   ],
+  SpellCheck: [
+    "A proofreader with a red pencil behind her ear who reads every word aloud and ticks only after a suspicious pause.",
+    "She leans over the A and sounds out the difficult bit on its crossbar. Her pencil makes a tentative little check, thinks better of it and goes over the line again.",
+  ],
+  SquareArrowDownExit: [
+    "A laundry chute attendant who likes to hear each parcel land, so he leans out after every drop and listens hard.",
+    "His head goes down the chute almost as fast as the washing. The little tilt to one side is for the plink of a loose button after the thump.",
+  ],
+  SquareArrowLeftEnter: [
+    "A shy late guest who backs into the party, pauses in the doorway, then scurries inside the moment nobody is looking.",
+    "She knows the hinge squeaks on the second step. One foot goes in, then the other. The door twitches and there she is outside again, studying the number.",
+  ],
+  SquareArrowLeftExit: [
+    "He storms out the west door after every argument, forgets his hat, returns sheepishly and storms out again with relish.",
+    "The door has learnt to shudder in advance. It takes him one long stride to get out and half a dozen little sideways looks to come back for his hat.",
+  ],
+  SquareArrowUpEnter: [
+    "A toast enthusiast who enters every room from below like bread from a toaster, delighted and slightly singed each time.",
+    "He saves his best jump for the breakfast shift. For an instant the point hangs near the ceiling and the whole toaster comes up off the counter to join him.",
+  ],
+  SquareCheckBig: [
+    "An oversized signature that never fit the form, she sweeps her tail past the border proudly like a scarf in wind.",
+    "She learned to sign on the backs of envelopes. Now even a whole square feels a little snug. The corner stays open so the last stroke can catch the breeze.",
+  ],
+  SquareDashedBottomCode: [
+    "A stage whisperer in the prompt box under the footlights, feeding lines through cupped hands while the floorboards quiver below.",
+    "Each hand gets a different half of the sentence. When the actor finally remembers the words, both hands fly apart in relief and two boards jump underfoot.",
+  ],
+  SquareDashedMousePointer: [
+    "A butterfly collector's net chasing one bright specimen that always slips through the corner and waits, teasing, just outside reach.",
+    "He has mended every hole except the one the butterfly likes. Round goes the point, dragging a train of stitches. The last two always arrive a wingbeat late.",
+  ],
+  SquareDashedTopSolid: [
+    "A tent with one good ridgepole whose loose walls billow all night while the pole pretends everything is under control.",
+    "A gust gets under one peg and goes all the way round to the other. By the time anyone looks up the ridgepole has straightened its back again.",
+  ],
+  SquircleDashed: [
+    "A necklace of worry beads that an anxious clerk passes around his thumb, one by one, whenever the telephone rings.",
+    "The first ring starts his thumb moving. Each bead hurries clockwise in its turn, then eases back as the next one goes by. On the second ring he nearly drops the lot.",
+  ],
+  TableCellsMerge: [
+    "Two neighbours knocked down their shared wall for one long supper table and still marvel nightly at the roomy echo.",
+    "One end calls down the length of the table. The top swells with the shout and the little wall below dwindles as the echo comes back. They squeeze up together just for the pleasure of spreading out again.",
+  ],
+  TableCellsSplit: [
+    "A cook quartering a sandwich for fussy twins, measuring the cut three times so neither can complain about the crusts.",
+    "The knife travels the length of the argument, first well over here, then just a shade over there. The bread bobs under the blade. One firm chop and both portions spring away from the cut.",
+  ],
+  TableColumnsSplit: [
+    "A zipper on a stiff winter coat, teeth meshing down the middle while its wearer hops impatiently in the cold.",
+    "The first tooth shivers against its neighbour. Then the whole line runs down the coat in a rush. The two sides take turns hopping, each trying to shake the other loose.",
+  ],
+  TableRowsSplit: [
+    "A picket fence sagging over a creek, its slats clattering as the neighbourhood cat walks the middle rail every dusk.",
+    "You can follow every footfall. A dip in the rail passes from left to right and sets each loose board knocking in turn. Even after the cat jumps off, the last picket keeps going.",
+  ],
+  TextCursorInput: [
+    "A stammering announcer at the microphone who clears his throat, blinks twice and loses his place before every single sentence.",
+    "The little upright goes looking for the first word, taking the ends of the line along for the ride. Two quick blinks. The box tightens around him and up he jumps, quite sure he's got it this time.",
+  ],
+  TrainFrontTunnel: [
+    "A mole in driving goggles who dislikes daylight and inches out of her burrow nose first, headlamps blinking at the stars.",
+    "She puts one lamp out to test the dark. Then a little more of her nose, until the roof has to give. At a sound she ducks deep inside and comes bounding back to see what made it.",
+  ],
+  TrainHighSpeed: [
+    "A greyhound of the rails who flattens his ears on every straight and lets the night wind comb back his whiskers.",
+    "He puts his nose out past the platform and waits for the rail to sing. With every stride the window streams farther back. One low crouch and he's off, leaving the track humming behind him.",
+  ],
+  TypeOutline: [
+    "A hollow drum major who puffs her chest to fill the borrowed uniform and struts along the corridor though nobody follows.",
+    "The hat belongs to a much taller officer. Up it goes on a great breath and the whole letter marches underneath, planting first one heel and then the other. She can make a parade of one sound quite convincing.",
+  ],
+  VectorPolygon: [
+    "Four tent pegs holding a kite against the night breeze, each tugging its rope and arguing about who has the tightest corner.",
+    "The top peg starts it. A sharp pull takes the slack out of two strings, then the next peg insists on a demonstration. Gather them all together and they'll spring back to their posts at once.",
+  ],
+  ArrowDown01: [
+    "A cellar steward counting bottles from the top stair, tapping zero and then one as he descends with his lantern.",
+    "The point of his arrow feels for the next step. A round glint swings down after it, then a thin one. He hunches over his tally and drops the last stair with a bounce that rattles both figures.",
+  ],
 };
