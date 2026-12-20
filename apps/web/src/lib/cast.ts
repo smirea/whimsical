@@ -3831,4 +3831,164 @@ export const cast: Record<Name, string[]> = {
     "A dressmaker's chalk circle, drawn round a hem that was pinned but never sewn. She ticks it anyway to keep her spirits up and walks the stitches round to look busy.",
     "One stitch takes the place of the next. The tick gets halfway, hesitates, then makes a grand sweep as if the whole hem were finished.",
   ],
+  CircleFadingCheck: [
+    "The stamp pad is nearly dry by four in the morning. Each approval comes out bold on the right and ghostly on the left, so the clerk presses twice and leans.",
+    "Watch the heel of the check. Down it goes, then down again a little harder. By the time he lifts it the ink has worked its way right round the seal.",
+  ],
+  CircleFadingPlay: [
+    "A magic lantern show that the projectionist starts before the lamp has warmed. The picture swims up out of the dark edge by edge while he taps the slide forward.",
+    "He leaves a thumb on the bottom corner. A nudge there, a little recoil, and the light comes round clockwise until the whole right edge shines.",
+  ],
+  CircleFadingPlus: [
+    "The moon in the almanac window gains a sliver each night. The junior clerk pencils in the new piece himself, tongue out, and adds one more than he should.",
+    "First he measures the moon from top to bottom. Then he measures across. By the time the pencil comes away that last little bit is too dark to rub out.",
+  ],
+  CircleLetterA: [
+    "Agnes at the first window earned top marks in the civil service exam and had it embroidered on her cuff. She plants her feet apart and hitches her belt when praised.",
+    "The point of her cap comes up first. When both heels hit the floor her belt slides up another notch, and even the window frame stands a little prouder.",
+  ],
+  CircleLetterH: [
+    "Two hall porters named Hobbs carry the heavy ladder between them every night to change the lamp. Neither will go first, so the rung between them tips this way and that.",
+    "Watch the left Hobbs take a step. Just as the other catches up, the first has second thoughts. The only time that ladder sits level is when they put it down.",
+  ],
+  CircleLetterJ: [
+    "Jasper fishes for dropped coins through the floor grate with a bent umbrella handle. He caught a wedding ring that way once and has dangled hopefully ever since.",
+    "He pays out another inch of handle. The hook sweeps a wide arc under the grate and the rim dips with the weight of all that possible money.",
+  ],
+  CircleLetterP: [
+    "The parcels clerk blows a single bubble of pink gum while weighing things, against every regulation. It swells past her nose, and she tucks it away when the door goes.",
+    "She leans away to see the dial. The bubble pushes the edge of the scale out with it, then slips back behind the upright at the first squeak of a hinge.",
+  ],
+  CircleLetterT: [
+    "Tobias used to walk the tightrope in a circus and now carries tea trays above his head down the crowded corridor. The tray never spills, though it dips alarmingly at corners.",
+    "At the turn for Accounts the tray tips so far that you can see the pattern on the saucers. His feet go the other way. The tea arrives exactly on the line.",
+  ],
+  CircleLetterV: [
+    "The telegraph boy signals good news from the street with two fingers before he is even through the door. Once it was only a win at marbles, but he waved just the same.",
+    "He waves with one finger and then remembers the other. His chin bobs twice at the bottom of the V and his cap nods along a fraction late.",
+  ],
+  CircleLetterY: [
+    "Yolanda dowses for the lost property cupboard key with a forked hazel twig. The twig dipped once over a floorboard and found a sandwich, which she counts as proof.",
+    "Both prongs give a little shiver. Then the handle dives so decisively that the whole search party bends down for a look between the boards.",
+  ],
+  ClipboardPenLine: [
+    "The roster keeper signs everyone in with the same dash because he cannot spell half their names. He licks the nib, makes his little mark on the bottom rule and admires it.",
+    "He draws the dash out a little further for a name with a title. Up goes the pen in a handsome flourish and the clip bows on behalf of the entire office.",
+  ],
+  Clock1: [
+    "One in the morning is when the first kettle goes on. The short hand tips like a spout toward the waiting cup and the tall one stands straight as rising steam.",
+    "There's a knack to the first cup. A slow tip, a quick recovery and just enough of a tremble in the steam to tell you it's hot.",
+  ],
+  Clock10: [
+    "At ten the day clerks hand over the keys. One arm is held out up and to the left with the whole jangling ring of them, and the relief stands at attention to receive it.",
+    "The outgoing clerk gives the keys a good shake to make sure they're all there. The new man straightens up so smartly that the whole clock comes to attention.",
+  ],
+  Clock11: [
+    "Eleven is the last collection. The postman leans a little out of the door to see whether anyone is running up the street with a late letter, and he always allows them a minute.",
+    "He's seen a hat coming round the corner. He puts his head out farther for a better look and taps twice on the door frame to hurry it along.",
+  ],
+  Clock12: [
+    "Midnight in the office means the date stamp gets changed. Both hands meet in one upright stroke, like the clerk holding the little wheel still with his thumb while it turns over.",
+    "He bears down twice to get the numbers level. There's a little catch at the top of each stroke where he has to roll the wheel one notch by hand.",
+  ],
+  Clock2: [
+    "Two is the hour the night baker brings rolls to the back door. A short arm points at the hatch on the right and beckons him in, while a long nose sniffs the air.",
+    "The baker never needs to knock. Two little scoops of the wrist invite him straight in while the nose takes its time over the smell of warm bread.",
+  ],
+  Clock4: [
+    "By four the sorting is done and the stove gets banked. A poker held low to the right rakes the embers together while the flue above it draws straight up.",
+    "One deep poke dislodges the last lump of coal. A smaller one settles it on the heap. The heat goes dancing up the chimney all the while.",
+  ],
+  Clock5: [
+    "Five is when the charwoman arrives with her broom. She sweeps toward the right foot of the door in short strokes and the coat stand keeps well out of her way.",
+    "Three brisk strokes get the grit out from under the stand. By the third it's leaning well away and she's managed to lift the whole office to sweep underneath.",
+  ],
+  Clock6: [
+    "Six in the morning and the shutters go up. One long pole runs from lintel to sill, and the porter leans his whole weight on it until the slats rattle open.",
+    "The bottom end digs in first. When the shutter finally gives, the frame stretches tall and the loose end of the pole chatters against the lintel.",
+  ],
+  Clock7: [
+    "At seven the night staff hang up their aprons. An arm reaches down to the low peg on the left, misses once in the half light, then hooks it.",
+    "The first reach finds nothing but wall. The second goes a little too far and curls back around the peg. Only then does the other shoulder come loose.",
+  ],
+  Clock8: [
+    "Eight brings the day shift stamping in from the cold. The doorman props the low left door open with his foot and stands very upright so nobody notices he is yawning.",
+    "His heel digs in at eight. Up goes the long hand in a tremendous stretch. By the time the last boot is inside he has pulled himself straight again.",
+  ],
+  Clock9: [
+    "Nine is counter opening. The blind is pulled across flat to the left, the clerk squares her elbow at a perfect right angle and the first customer is already tapping the glass.",
+    "She can get the blind across in one sharp tug. It's that little double tap above her elbow that gives away how fast the queue is growing.",
+  ],
+  Columns3: [
+    "Three telephone booths stand in the lobby and only the middle one has a working door. Callers shuffle sideways between them all night while the partitions get elbowed about.",
+    "At the first hint of a call the left booth gives up a little space. The right one takes rather longer to persuade. By then somebody else wants to get through.",
+  ],
+  Columns4: [
+    "The pigeonhole rack has four slots for four villages. Whenever one fills, the sorter shoves the partitions along with her hip and they jostle back one after another.",
+    "She always starts at the village on the left. You can tell when the last letter has gone through by the little shove that travels all the way back.",
+  ],
+  DiamondMinus: [
+    "A road sign from the lane where the bridge was taken away. The carter who hung it in the office takes one sugar lump out of the bowl every time he passes beneath.",
+    "He looks both ways. The sign sucks in its cheeks and the little bar shrinks by half. By the time he passes the door again it's back at full stretch.",
+  ],
+  EthernetPort: [
+    "The switchboard socket has four brass teeth and a great hunger for plugs. It felt a spark once in a thunderstorm and now chatters its teeth whenever a cable comes near.",
+    "First one tooth feels the tickle, then the next. By the time it reaches the far side the socket has its mouth wide open for another bolt.",
+  ],
+  FileBracesCorner: [
+    "The codebook clerk hugs every secret between two curly arms. He was caught napping with a cipher open once, so now he squeezes tight and peeks out between his elbows.",
+    "He can keep one arm round the book while he opens the other a crack. Sometimes both get away from him and even the corner of the page jumps.",
+  ],
+  FileChartColumn: [
+    "Three brothers are measured against the door frame every birthday. The middle one shot up over one summer, and the youngest stands on tiptoe when anyone holds the pencil.",
+    "The pencil has barely touched the frame when the little one starts to stretch. Up goes the middle brother, then the one on the right demands another turn.",
+  ],
+  FileChartLine: [
+    "The barometer chart on the wall dipped the afternoon of the great hailstorm and everyone remembers where they stood. The pen still flinches at that spot before climbing to fair.",
+    "The first bump could be any afternoon in April. Then the pen hits that hollow, the paper shudders and the ink goes straight up the hill toward sunshine.",
+  ],
+  FileChartPie: [
+    "The cook divides the staff pie on paper before she cuts it, since the argument of last Easter. One slice always slides out a little for whoever is on nights.",
+    "She eases the wedge clear and gives it a little turn to see how generous it looks. The rest of the pie rolls after it, hoping for a recount.",
+  ],
+  FileMinusCorner: [
+    "The editor at the corner desk cuts one line from every notice before it goes up. He holds the offending strip between finger and thumb and pulls it thin.",
+    "Watch his thumb at the right end. The paper follows it in so closely that when he lets the strip slip back, even the dog ear gives a little flick.",
+  ],
+  FilePlusCorner: [
+    "A postscript writer who can never quite finish a letter. She thought of the cat after sealing the envelope once, so now she keeps a pen crossed at the bottom corner.",
+    "She makes the downstroke first. The cross stroke has to hurry to catch it, and by the time the paper has stretched to accommodate the addition, she has another.",
+  ],
+  FileTextSparkles: [
+    "The apprentice copied a dull notice out in gold ink the night before the fair and it glittered until dawn. He blows on every page since, in case it catches again.",
+    "The ink takes a moment to catch. A gleam runs down the writing and sets the big star turning. The little one always waits to see how it goes.",
+  ],
+  FileTypeCorner: [
+    "The sign painter sets one tall capital at the foot of every page and blocks it in before anything else. He steps back, tilts his head and nudges its hat straight.",
+    "The roof has a list to it. He gets the top square, stretches the upright to its full height and scoots the little foot back under it.",
+  ],
+  FileVideoCamera: [
+    "A newsreel man filmed the office for one afternoon and left his camera behind by mistake. It still swings its snout toward anything that moves and cranks a frame.",
+    "Its hinge is loose from a long afternoon filming the stamp drawer. Each turn of the handle throws the little box back on its heels and sends a flicker up the paper.",
+  ],
+  FileXCorner: [
+    "The censor from the war years never went home. He sits at the bottom of each page with two crossed pencils and strikes hard the moment a word looks at him oddly.",
+    "One pencil slides past the other for a last sharp point. A moment of consideration, then both come down so hard the whole notice flinches.",
+  ],
+  FolderOpenDot: [
+    "The folder at the end of the shelf is keeping a single dried pea that a child posted to her grandmother. It lifts its flap to check, and the pea rolls to the light.",
+    "The pea knows the sound of the flap. As soon as a crack of daylight shows, it rolls out for a look, and the tab at the back stands up to see too.",
+  ],
+  GitBranchMinus: [
+    "The gardener pruned the wrong limb off the courtyard pear in his first week. He ties a short twig at the stump to mark where it grew and visits it nightly.",
+    "Every night he finds the cut by touch. The top of the tree bends down to meet the twig, then the trunk draws itself up from the roots again.",
+  ],
+  Grid2X2Plus: [
+    "Four panes in the back window and the glazier has left a spare leaning in the corner. He holds it up to the gap every evening to see whether it fits.",
+    "He offers it up by the little cross of tape in the middle. The bars slide aside and one end of the frame strains to touch the glass.",
+  ],
+  Grid2X2X: [
+    "A boy with a ball broke the same corner pane three summers running. The caretaker stopped replacing it and nailed two laths across, which he tests with his fist.",
+    "The two strips sound quite different. One kicks up, the other knocks back, and the sound goes rattling round the frame long after his fist has come away.",
+  ],
 };
