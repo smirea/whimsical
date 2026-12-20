@@ -2311,4 +2311,164 @@ export const cast: Record<Name, string[]> = {
     "A dumbwaiter operator in a round cage, sending trays to the cellar two at a time. She calls each floor in a sing song even when nobody is listening below.",
     "The lower hatch dips first. The upper one lifts to make way and a tray slips between them. Three floors on the way down, three little nods of the cage.",
   ],
+  CircleChevronsLeft: [
+    "The rewinder of the office wall clock, employed for mistakes. When a clerk regrets a sentence he cranks the evening back two notches and looks politely at the ceiling.",
+    "The front chevron sets off first and the back one chases it like a second hand catching up. A little notch on the rim rolls back one click each pass.",
+  ],
+  CreditCardCheck: [
+    "This card paid for forty stamps and a sandwich tonight without a single decline. It keeps holding up its receipt like a schoolchild with a gold sticker, waiting for someone to look.",
+    "So the check keeps signing itself again with a flourish, the stripe flashes like a fresh swipe and the whole card lifts its chin.",
+  ],
+  CreditCardReader: [
+    "A stooped toll keeper with a slot for a mouth who has tasted every card in the parish. He claims he can tell a banker from a baker by the edge alone.",
+    "Each card slides down his slant for a taste. He rocks forward to chew it over, winks his little button twice and hands it back up.",
+  ],
+  FingerprintPattern: [
+    "Nobody else has these exact whorls and she knows it. The office seal presses herself onto every outgoing oath, turning slightly each time so the ridges catch the lamp.",
+    "Her centre whorl winds tighter first and lets go. The ripple runs out ring by ring while alternate ridges turn against each other, and the lone dot winks.",
+  ],
+  LayoutGridPlus: [
+    "Three stamp drawers and an empty corner that the carpenter promised to fill before winter. The drawers save the space anyway, shuffling over each night to measure it again.",
+    "One by one they lean into the gap to check it, and each time the plus in the corner stands a little taller, hoping.",
+  ],
+  ListSortAscending: [
+    "A stair builder who lays the shortest plank first and climbs as he goes. He started as a boy stacking firewood and still cannot leave a pile out of order.",
+    "Every line reaches right in turn from the top, and each push knocks the longer plank below it, so the stair grows downward one step at a time.",
+  ],
+  ListSortDescending: [
+    "The avalanche forecaster of the parcel shelves, who puts the heavy things on top and frets about it. She trims each lower row a little shorter to feel safer.",
+    "The long top line sags and trembles under its load, and the weight rolls down so the middle and bottom rows flinch shorter before everyone recovers.",
+  ],
+  MailExclamationPoint: [
+    "A letter from the dam keeper, marked urgent in red crayon by a child. It has been hopping at the front of the queue for an hour and refuses to be sorted alphabetically.",
+    "The mark hops over its dot again and again, stretching in flight and squashing on landing, and each landing jolts the envelope and sets the flap fluttering.",
+  ],
+  MessageCircleHeart: [
+    "The night operator saves the kind ones. In a round tin under the switchboard she keeps every sweet word that passed her wire, and the tin hums when she opens it.",
+    "The heart beats twice and the bubble breathes in after it, while the tail curls in close as if to hear the hum again.",
+  ],
+  MessageSquareDot: [
+    "One note is waiting and the little lamp on the corner will not let you forget. It learned persistence from a lighthouse cousin who signalled a fog bound ferry all night.",
+    "So the dot circles its notch like a beam on its turn, throbbing twice each round, while the bubble corner reaches up for it and the tail taps.",
+  ],
+  MessageSquareHeart: [
+    "A valentine clerk at the square counter reads every card aloud to herself before sealing it. She married the man from the fish stall after misdelivering his proposal to herself.",
+    "The heart swings from its top like a locket while she reads, and the bubble sighs wide and narrow a breath behind it. The tail gives a little swish at the end of each line.",
+  ],
+  RadioTower: [
+    "The mast on the roof shouts to ships she will never meet. She stands on tiptoe during storms, convinced that an extra inch once carried a warning past the headland.",
+    "Her bulb throbs first, then the near rings flare and the far rings answer. All the while the legs push the whole mast up onto its toes and let it settle again.",
+  ],
+  SquareChevronRight: [
+    "A turnstile attendant in a glass kiosk says go ahead with one eyebrow. He has waved through generals and goats with the same small courtesy since the tramline opened.",
+    "The chevron is that eyebrow. It darts to the right wall, sharpening as it goes, and the box skids a beat behind like a kiosk on loose wheels.",
+  ],
+  SquareChevronsUp: [
+    "The attic hoist carries two hatboxes at a time and hums a hymn while doing it. She dreams of the day someone orders a third so she can show off her reach.",
+    "Here the boxes ride in relay. The top one snaps up and squeezes flat under the ceiling, the lower one climbs into the room it left, and the frame stretches taller with every lift.",
+  ],
+  SquarePlusCorner: [
+    "The stationer left one corner of the blotter torn off so there is always room for an afterthought. The little cross that lives there greets every new idea like a guest.",
+    "So the plus steps out of its nook to meet you, waits a moment, and slips back in as the torn ends of the frame curl open like a door held for a guest.",
+  ],
+  UserRoundClock: [
+    "The relief clerk arrives eleven minutes early for every shift and waits by the door with a pocket watch. He was late once, to his own christening, and heard about it for decades.",
+    "He cannot stop checking. The minute hand sweeps a whole lap while he glances down at it twice, and each glance ends in a hunched little shrug as if the watch were slow.",
+  ],
+  UserRoundExclamationPoint: [
+    "She is the one who notices the smoke. A watchful courier with a whistle on a string, who would rather be wrong ten times than quiet once.",
+    "Her mark hops beside her shoulder like a whistle blast, and her head snaps toward it on every bounce. Her shoulders draw up tight and stay that way until the alarm has passed.",
+  ],
+  UserRoundMinus: [
+    "The temp who came for the harvest rush is handing in his badge. He folds his apron slowly and lingers by the hatch, lifting his cap twice before he actually goes.",
+    "The minus slips away toward the edge and he nods goodbye twice. His shoulders sag, then straighten, and by then the minus has crept back in little steps.",
+  ],
+  UserRoundSearch: [
+    "Somewhere in the staff ledger is a cousin she has never met. The archivist runs her glass along the names every quiet hour, and stops at each one beginning with W.",
+    "Her glass loops a little way along the shoulder and then up past her head, and she follows it with her whole head. The handle wags loosely like a pen tapped on a page.",
+  ],
+  UserRoundStar: [
+    "He was employee of the month for delivering a wedding cake across a frozen river. He carries the medal at his hip rather than his chest, and blushes whenever it catches the lamp.",
+    "The star twirls and swells on its ribbon, and every time it shines he dips his head and turns aside. His shoulder still lifts toward it, the way you do with something you're secretly proud of.",
+  ],
+  UsersRoundCollaboration: [
+    "Two apprentices share one ledger across a round table and pass it hand to hand without looking up. They have finished each other's addresses for so long that they now share a signature, and neither remembers whose loops are whose.",
+    "The upper arc reaches round for the lower head, the lower arc sweeps back the other way, and the two heads bob in turn like apprentices nodding over the same page.",
+  ],
+  Asterisk: [
+    "A tiny footnote who knows the real story. He stands at the bottom of official notices on three crossed legs, bursting to explain what the big words left out.",
+    "He can never stay small. The upright stretches tall first, then each crossed arm reaches out in turn like a long yawn while the whole star rocks a notch and back.",
+  ],
+  Bitcoin: [
+    "A coin with two tall antennae who never sleeps and checks his own worth every minute. He was a doorknob in a former life and misses being simply turned.",
+    "The prongs perk up at every footstep. On hover his belly loops puff one after the other, the spine tilts like a knob half turned, and the prongs above and below waggle out of step.",
+  ],
+  Bolt: [
+    "The hexagonal nut at the foot of the mail chute has held since the building was a granary. She gives herself a quarter turn each midnight, purely for the feeling of grip.",
+    "On hover she turns a sixth and holds it, the inner ring turning back the other way as if a thread pulls against her, then she twists on again for one more notch.",
+  ],
+  Cog: [
+    "A wheel from the stamping engine who counts her teeth before every shift and always gets twelve. The three spokes inside are her idea of jewellery and she turns to show them.",
+    "The rim turns steadily notch by notch while the spokes trail behind and catch up. Each tooth that passes the top gets a pulse from the hub, her way of counting aloud.",
+  ],
+  Earbuds: [
+    "Twins who listen to different songs and nod in different time. They were separated in a coat pocket one winter and now hang close, checking on each other between verses.",
+    "Left goes first, right answers a half beat later. Their stems swing like dangling legs, and every few bars they lean together to compare notes before swaying apart.",
+  ],
+  Euro: [
+    "The continental cashier wears two neat bars across her middle like a belt and braces. She rounds every bill in the customer's favour and balances it with her own lunch money.",
+    "Her curve opens and closes like a purse on its clasp while the bars shuttle left and right in opposition, counting change back across the counter.",
+  ],
+  Form: [
+    "Name on the first line, purpose of visit in the first box, nothing else left blank. The claims slip adores being completed and straightens each field as the pencil approaches.",
+    "She fills herself in on hover. The short lines write out one after another, the boxes widen to receive them, and the bottom box blinks ready for the next answer.",
+  ],
+  Forward: [
+    "A relay runner who never keeps the baton. He takes the corner out of the sorting room at a lean and has the next door open before the envelope knows it left.",
+    "His arrowhead surges right and the curved tail whips round the bend behind it, winding up again for the next lap before the head has even settled.",
+  ],
+  Logs: [
+    "The night watchman writes one line per round, with two little ticks for the hour and the door. Nine marks a row, every row, since the winter the stove exploded.",
+    "On hover he prints his rounds in order. The ticks tap time down the margin while each long line writes out left to right and slides up to make room for the next.",
+  ],
+  Metronome: [
+    "The choirmaster of the typing pool keeps forty clerks in step with one swinging arm. He once sped up by accident on a festival night and the whole office finished an hour early, and he still blushes when anyone mentions fireworks.",
+    "So the arm beats time with great care, the weight slides out at the top of each swing, and the case leans after it a breath late, like a conductor's shoulders following his hand.",
+  ],
+  Regex: [
+    "A riddle keeper with a starburst over her shoulder and a little box at her feet. She can spot every word ending in a vowel across a whole sack of mail before breakfast, and she hums the alphabet backwards while she does it.",
+    "Her star snaps round and freezes like a sorter's dial, the box hops up underneath to catch whatever matched, and the star snaps back to try again.",
+  ],
+  Rss: [
+    "The town crier's apprentice sits on one small stool and lets the news roll off him in rings. He practises at the duck pond, where the ripples keep honest time and the ducks heckle.",
+    "The dot throbs like a stone dropped in, the near ring rolls out first and the far ring follows a little wider, then both drift back to the bank.",
+  ],
+  Scroll: [
+    "A proclamation that has been read in the square by six different mayors. It curls its ends in a little whenever rain is mentioned, remembering the afternoon its ink ran.",
+    "Under the lamp it lets itself down an inch at a time. The bottom roll winds along after the sheet, and the top curl tightens nervously in answer, just in case.",
+  ],
+  Shredder: [
+    "The keeper of secrets eats what she is told to forget and never repeats a crumb. She chews slowly, in neat ribbons, a manner learned from a goat on her uncle's farm.",
+    "So the page goes down in slow bites while the ribbons below lengthen out of step, the dog-ear flaps as she chews, and the slot hums under its breath.",
+  ],
+  AudioWaveform: [
+    "An eel from the harbour who was hired to carry voices down the copper. He wriggles the tall notes through his spine and saves the low ones for his tail.",
+    "A swell runs along him from head to tail without stopping. Each crest lifts as it arrives and dips as it leaves, so the tallest note is never in the same place twice.",
+  ],
+  BadgePercent: [
+    "The market day bottle cap with scalloped edges and a bargain on its mind. It promises a tenth off to anyone polite and rolls itself along the counter to prove it.",
+    "It rocks a whole scallop each beat while its two dots scurry round to stand at the ends of the slash, which ducks and shortens to let them pass.",
+  ],
+  BatteryPlus: [
+    "The lamp trimmer's reserve cell takes a little more spark every evening and stores it for the long dark of February. A full belly makes it stand straighter than the brass.",
+    "So the plus swells with each breath of charge, the two halves of the case ease apart to make room, and the cap pokes out to taste the air.",
+  ],
+  BellCheck: [
+    "Rang for the fire drill, rang for the wedding, rang for the cat. Every summons was answered tonight, and this brass sentry wears the tick on its shoulder like a clean report.",
+    "It keeps rewriting the tick with a flourish of the long arm, then leans back on its rim to admire the work while the clapper swings underneath.",
+  ],
+  BellElectric: [
+    "A wall gong with a small hammer on a spring, wired to the front door by an inventor who disliked knocking. It trembles a little before every strike, being ticklish.",
+    "The striker cocks back, raps the dome three times in a hurry and the dome shivers while the sound arc flashes outward. Then the striker giggles in place and winds up again.",
+  ],
 };
