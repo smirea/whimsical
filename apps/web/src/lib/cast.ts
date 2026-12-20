@@ -5631,4 +5631,84 @@ export const cast: Record<Name, string[]> = {
     "He flew the mayor once and tells everyone, tilting his rotor at a rakish angle and hovering an inch above his skids.",
     "His rotor tilts as you approach. Hovering, the rotor seesaws and the cabin bobs above the skids, which follow a beat late, while the tail rotor flicks round twice. Press and the cabin sinks. Let go and the rotor whips round level as the tail wags.",
   ],
+  Hexagon: [
+    "A retired honeycomb cell who keeps one room warm for a bee that promised to visit. It turns each corner hopefully toward the door, one after another, in case the bee comes in from a direction nobody expected.",
+    "Hexagon lets one corner lean out at a time, so a slow ripple goes round the rim while the whole cell turns to look. A knock tucks every corner in, and the reply flings them wide in an uneven, delighted wobble.",
+  ],
+  Hole: [
+    "A shallow dip in the office floor that swallowed one dropped button years ago and has been hoping ever since for a second. It keeps its mouth just a little open, in case.",
+    "Hole opens wider when anyone passes, front lip sagging toward their pocket, while the far wall slips lower as if making room. A press pinches it nearly shut and the release is a proper gulp, rim bouncing and the inside rippling down.",
+  ],
+  Hop: [
+    "A climbing vine cone who measures every night by how far its scales have crept, and brags to the stapler about reaching the lamp. It has never reached the lamp.",
+    "Hop shakes itself out like a dog after rain. A ripple runs from the stem to the tip, each ring of scales lifting after the last, and the little stem tugs when the wave arrives. Pressed, it tucks up tight. Let go, it fans every scale and nods.",
+  ],
+  Hospital: [
+    "The night ward on the corner, whose cross keeps its own steady pulse. It counts the couriers home and props the door for latecomers, wider than it needs to be.",
+    "Hospital beats in pairs, lub then dub, the cross swelling twice before a long breath. The door eases wider after each pulse and the low wings rise and settle late, one then the other. Pressed, the walls lean in and brace. Released, the cross thumps and the door swings.",
+  ],
+  Houses: [
+    "A small cottage built in the shadow of a taller one. It practises standing on tiptoe so the mail carrier will notice its number first, and its door gets taller too.",
+    "Houses is a little stretch and a patient lean. The front cottage rises on its walls and sways, the door bobbing like someone waving, while the tall house behind bends over to see whenever it comes back down. Pressed, both duck. Released, the cottage pops up and the big one nods it along.",
+  ],
+  Images: [
+    "The top print in a stack of holiday photographs, forever sliding aside so the shy snapshot underneath can see the sun it remembers.",
+    "Images shuffles politely. The front print slides up and away with its sun riding high, and the back sheet creeps out and tilts a moment later to take a look. The hill rolls like a wave. Pressed, the stack squares up. Released, the sun flares and the back sheet fans out.",
+  ],
+  Infinity: [
+    "A racetrack for one very small thought that never finishes. The left loop does the driving while the right loop daydreams about being a pretzel.",
+    "Infinity breathes unevenly. The left loop swells and pushes the crossing over, and the right loop notices late, swells too and overshoots to catch up. Pressed, both loops flatten into a squint. Released, they snap round and the crossing twists one way then the other.",
+  ],
+  Jacket: [
+    "A doorman's coat left on the peg after his last shift. It still squares its shoulders and smooths both lapels whenever footsteps pass.",
+    "Jacket smooths the left lapel, then the right, as if a hand is running down each in turn. The sleeves swing one behind the other and the hem follows. Pressed, the shoulders hunch in. Released, both lapels flap open and the pockets jiggle.",
+  ],
+  Joystick: [
+    "An arcade veteran with a pocketful of imaginary coins. It rehearses one winning combination nightly, leaning hard into corners that are no longer there.",
+    "Joystick circles its stick in a slow arc and the ball swings late on top, so the shaft bends between them. The side button gets two quick taps each lap. Pressed, the stick plunges and the base spreads. Released, it whips upright and the ball quivers.",
+  ],
+  Kayak: [
+    "A slim river boat stuck in dry storage, paddling the air diagonally each night to keep the memory of one perfect rapid alive.",
+    "Kayak works the paddle like a seesaw, one blade dipping and then the other, and the hull rolls the other way just after. The blades feather as they swap. Pressed, the hull braces narrow. Released, the paddle sweeps through and the hull surges forward.",
+  ],
+  Lamp: [
+    "A bedside lamp who reads over shoulders. It tilts its shade to follow each line and sulks, nodding low, whenever a page turns too fast.",
+    "Lamp reads with its whole neck. The shade glides along the line, the stem bends to keep up and the base shuffles after it. Then a page flips and the shade drops in a little huff.",
+  ],
+  Laser: [
+    "A pinpoint beam who trained as a cat toy. It flickers its sparks in sequence, certain something small and furry is about to pounce.",
+    "Laser can never hold steady. Its dot trembles, a spark flares round the dial like a second hand and the beam darts its tip, always one twitch ahead of the paw.",
+  ],
+  Lasso: [
+    "A rope that has caught only daydreams so far. Every night it swings one lazy loop overhead, trying for the moon outside the window.",
+    "Lasso swings from the wrist. The loop narrows as it comes round and opens again, the knot slides along with it and the tail trails half a beat behind like a lazy cowhand's hand.",
+  ],
+  Leather: [
+    "A stretched hide from the bookbinder's drawer who remembers being a whole cow. It flexes its four corners like legs waking after sleep.",
+    "Leather stretches like a waking cow. One diagonal pair of corners reaches while the other gathers, then they trade, and a lazy ripple travels round every edge in between.",
+  ],
+  Lectern: [
+    "A stand that has heard ten thousand speeches and delivered none. Alone at night it clears its throat, leans forward and loses its nerve.",
+    "Lectern leans in on its post as if to begin, hangs there with its lamp arm fidgeting, and pulls back with one small second try before it gives up.",
+  ],
+  Lens: [
+    "A glass eye from a broken camera that still hunts for focus. Its highlight slides around the rim, searching for the face it once framed.",
+    "Lens searches like an autofocus that won't give up. The glint circles round, overshoots and creeps back while the rim breathes in and out, never quite finding the face.",
+  ],
+  Lollipop: [
+    "A fairground sweet saved for a special occasion that never came. It turns its swirl slowly, hypnotising itself into believing tomorrow is a carnival.",
+    "Lollipop winds its swirl round and unwinds it again, the rim wobbling after like soft sugar, while the stick tilts the other way to keep its balance.",
+  ],
+  Luggage: [
+    "A suitcase with one stamp from a seaside town. It rocks on its wheels at midnight, handle up, rehearsing the dash for a train.",
+    "Luggage rocks from wheel to wheel like a traveller bouncing on their heels. The handle pumps twice for every rock and its bars sway behind the case.",
+  ],
+  Mailbox: [
+    "A roadside box that fell for the postman. It lifts its little flag at every footstep and lowers it slowly when nobody stops.",
+    "Mailbox hopes fast and gives up slowly. The flag pops up, the door gapes a little and the slot slides over, and then the flag sinks back down at a long sad pace.",
+  ],
+  Mails: [
+    "Two letters travelling together since the sorting room. The back one hides behind the front one and whispers the address it has forgotten.",
+    "Mails rustles in pairs. The front flap flutters while the back letter edges out to whisper, sways with its partner and tucks itself away again.",
+  ],
 };
