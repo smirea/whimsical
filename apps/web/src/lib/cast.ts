@@ -1671,4 +1671,84 @@ export const cast: Record<Name, string[]> = {
     "The telegraph clerk can put any message into code and back, and announces each one by clearing the throat twice.",
     "That is the two brackets. They part like shutters, hold while the meridian leans in to listen, and pinch closed with a click. Sometimes one closes a moment before the other and has to wait.",
   ],
+  GlobePlus: [
+    "Every town the office has ever delivered to gets a brass pin in the wall map. There is a jar of pins on the sill and a clerk who shakes it hopefully.",
+    "The plus lifts, picks its spot and drops in with a tiny bounce. The globe dips under it, turns its meridian to show off the new place, and comes level again.",
+  ],
+  GlobeX: [
+    "When a route closes, somebody has to climb up and take its wire off the board. The clerk who does it keeps every clipped end in a tobacco tin.",
+    "The two strokes of the cross open like shears and close with a snip. The line across the middle of the globe jumps back from the cut and the globe slowly swings away.",
+  ],
+  MailPen: [
+    "The first word of a letter is the hardest and one clerk has been practising it since the spring. The blotter is covered in capital D.",
+    "The pen loops twice in the air above the corner, comes down for a tap, and lifts again. Each time it lands the flap of the envelope dips as if holding its breath.",
+  ],
+  NotebookDot: [
+    "The night log has one entry that nobody has initialled. A red wafer was stuck on the cover to mark it and the wafer has taken the duty to heart.",
+    "It hops on the corner and lands harder each time. The cover dips where it comes down and the four binding rings ripple from the top to the bottom, like a shiver going down a spine.",
+  ],
+  SmartphoneNfc: [
+    "The newest thing on the counter is a pad that takes payment with a touch, and the junior clerk cannot stop touching things to it. A stapler. A sandwich.",
+    "The phone tips over and bumps the air beside it. Three ripples go out, small to large, and come home in the opposite order while the phone rocks upright.",
+  ],
+  SquareList: [
+    "The card index by the door has three drawers and one keeper, who opens them in order every night to be sure nothing has moved.",
+    "Each bullet is a brass knob. It gives a little hop, its drawer slides out to the right and back, and the next knob is already hopping before the first drawer has shut. The cabinet rocks a touch at the end.",
+  ],
+  SquarePower: [
+    "The fuse box under the stairs has one big breaker and a card that says ASK FIRST. Its keeper asks first, out loud, even when alone.",
+    "Then the stem pushes up proud of the arc, the arc turns a notch like a dial locking, and the stem drops home with a clunk that rattles the whole box.",
+  ],
+  UserSearch: [
+    "The lost property clerk also finds lost people, mostly aunts, mostly at the wrong platform. The method is a big glass and a good memory for hats.",
+    "The glass sweeps up toward the face with its handle trailing behind. The head pulls back from it, then leans in to peer through from the other side, and the glass goes off to look elsewhere.",
+  ],
+  UserStar: [
+    "The gold star was awarded for March, three years ago, for finding a parcel everyone else had given up on. It has been polished every evening since.",
+    "The star rocks to catch the light, first one point up and then the next. The head tips over to admire it and the shoulder creeps up beside it, proud and a bit late.",
+  ],
+  UsersCollaboration: [
+    "Two clerks at opposite ends of the sorting floor share one ball of string and are both too busy to walk. So it flies.",
+    "The upper clerk bobs and the first arc sweeps across. The lower clerk dips to catch, bobs in turn, and the second arc carries it home. Neither of them has ever looked up from the work.",
+  ],
+  WifiCog: [
+    "The radio mechanic keeps a pocket watch movement beside the aerial and winds it whenever reception thins. She learned the trick on a lighthouse tender, where a stopped gear meant a silent coast.",
+    "One turn sends a little light up through the aerial. She winds until the teeth chatter, cups the wheel in her fist, then lets the whole coast hear it go.",
+  ],
+  GitPullRequestArrow: [
+    "A courier who once walked a parcel the whole length of the corridor only to be told the desk had moved. Now he hooks round the corner first and points back to prove where it belongs.",
+    "His elbow leads the way up from the parcel. Two quick jabs round the bend and even the fellow at the other end has to hop aside.",
+  ],
+  GitPullRequestClosed: [
+    "She carried a proposal for a third teapot up to the supervisor and met a crossed stamp at the door. She still walks that stair each night, stops short, and studies the mark politely.",
+    "Up goes the proposal on tiptoe. The stamp narrows its eyes and she makes herself very small indeed. Even when the door flies open she remembers to bow.",
+  ],
+  GitPullRequestDraft: [
+    "An apprentice who writes every letter in pencil dots first, leaving gaps where the hard words go. His grandmother embroidered that way, a stitch tonight and a stitch tomorrow, and nothing she made ever unravelled.",
+    "He works down the page a stitch at a time. The long pencil leans over to see. One pinch to pull the thread through and the last little loop winks at him.",
+  ],
+  LinkHorizontalOff: [
+    "Two halves of a chain bracelet that came apart the night the ferry bell rang twice. They sit on opposite sides of a ruled line and lean toward it whenever the office goes quiet.",
+    "One end steals forward, the other tries to meet it. For a moment the little bar might just reach. Then the line rings and the two halves let go.",
+  ],
+  PanelLeftClose: [
+    "The usher of the reading room, proud of a sliding screen she oils with candle stubs. At the first yawn she tucks the side shelf away so nobody notices how untidy the ledgers got.",
+    "The shelf slides away before her elbow catches up. She gives the screen one last push for luck. It always comes back an inch, which she blames on the wax.",
+  ],
+  SquareAxisHorizontal: [
+    "A tightrope walker retired to the mail room, she strings one taut cord across her crate and checks it for sag by humming. If the note wobbles she pulls both ends until it rings.",
+    "There it goes again, low in the middle. She takes a firm grip on the crate. A quick pluck lifts the lid and the last note trembles under her fingers.",
+  ],
+  SquareAxisVertical: [
+    "He was the office flagpole climber before the flag was retired, and he misses the height. So he keeps a pole through the middle of his booth and slides the walls aside to admire it.",
+    "First he tries the pole for give. Then he eases one wall back and the other follows. When they clap together again he gets one glorious ride to the top.",
+  ],
+  BadgeEuro: [
+    "A pastry seal from a border town bakery, pressed with the coin mark the day two currencies became one. It still counts change aloud in the old money first and finishes with a flourish.",
+    "The curl goes round to check the sums. A ripple travels through the pastry and the little bar slips across to put an end to the arithmetic.",
+  ],
+  BookUser: [
+    "The staff register holds one portrait on its cover, a clerk who left for the harbour forty winters ago. The book straightens his collar every night in case he walks back in asking for mail.",
+    "A crack of daylight gets in under the cover. He peers around the edge and lifts both shoulders. The register shuts with a start, leaving him an inch taller.",
+  ],
 };
