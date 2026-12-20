@@ -1,4 +1,5 @@
 import { carryHover, part, path, pose, pulse, ramp, set, wave, type Drawing } from "../runtime/art.js";
+import { weightedLine } from "../runtime/pen.js";
 
 export const Citrus: Drawing = root => {
   const pulp = part(root, "g");
@@ -197,8 +198,8 @@ export const Construction: Drawing = root => {
       const at = 12 + 5 * side;
       const blink = march * ramp(side * wave(t, .8), -.5, .77);
       const lift = march * Math.max(0, side * wave(t, 1.6, .17)) ** 2;
-      set(lamp, { d: `M${at} 6l${.83 * x + side * flash} ${-3 - 1.4 * near + 3 * blink + 1.44 * hold - .62 * flash}`,
-        "stroke-width": 2 + 1.48 * flash + .46 * (march - blink) });
+      weightedLine(lamp, at, 6, .83 * x + side * flash, -3 - 1.4 * near + 3 * blink + 1.44 * hold - .62 * flash,
+        1 + .74 * flash + .23 * (march - blink));
       set(leg, { d: `M${at} 14l${side * (.76 * near + 1.58 * lift)} ${7 - drop - 2.38 * lift}` });
     });
   };

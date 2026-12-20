@@ -143,7 +143,12 @@ export const Opacity: Drawing = root => {
     const snap = (1 - hold) * pulse(click, .1, .34, .8);
     const tug = .6 * near + .9 * h * wave(t, 1.86, -.36) - 2.17 * hold + .64 * snap;
     const billow = .87 * h * wave(t, 1.86, -.58) - .74 * hold;
-    set(edge, { d: `M${21 + .46 * x} ${6 - tug}L${21 + billow} ${19 + billow}a2 2 0 0 1-2 2L${6 - tug} ${21 + .46 * y}`, "stroke-width": 2 + .43 * tug + .49 * hold });
+    const weight = 1 + .215 * tug + .245 * hold;
+    const r = 2 / weight;
+    const hemEnd = (6 - tug) / weight;
+    const edgeX = (21 + billow) / weight;
+    set(edge, { d: `M${(21 + .46 * x) / weight} ${hemEnd}L${edgeX} ${edgeX - r}a${r} ${r} 0 0 1 ${-r} ${r}L${hemEnd} ${(21 + .46 * y) / weight}` });
+    pose(edge, { cx: 0, cy: 0, sx: weight });
     for (const { dot, u, v } of holes) {
       const row = (u + v - 9) / 6;
       const delay = row * .074 + .003 * u;
@@ -153,8 +158,9 @@ export const Opacity: Drawing = root => {
       const drift = (.72 - .36 * row) * near + .87 * h * wave(t, 1.86, .09 - row * .055) - .64 * pop - .56 * hold;
       // Keep the two end dots clear of the hem as the fabric billows.
       const hem = .5 * (near + h) + .5 * snap;
-      pose(dot, { x: drift + .68 * x - (u === 18 ? hem : 0), y: drift + .68 * y - (v === 18 ? hem : 0) });
-      set(dot, { opacity: (1 - .24 * hold) * (1 - fade * (1 - Math.max(0, pop)) * (1 - hold)), "stroke-width": 2 + .85 * pop - .58 * fade * (1 - hold) - .25 * hold });
+      pose(dot, { cx: u, cy: v, sx: 1 + .425 * pop - .29 * fade * (1 - hold) - .125 * hold,
+        x: drift + .68 * x - (u === 18 ? hem : 0), y: drift + .68 * y - (v === 18 ? hem : 0) });
+      set(dot, { opacity: (1 - .24 * hold) * (1 - fade * (1 - Math.max(0, pop)) * (1 - hold)) });
     }
   };
 };

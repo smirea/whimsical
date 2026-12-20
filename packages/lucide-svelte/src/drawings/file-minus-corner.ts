@@ -1,4 +1,5 @@
 import { carryHover, part, path, pose, pulse, ramp, set, wave, type Drawing } from "../runtime/art.js";
+import { weightedLine } from "../runtime/pen.js";
 
 // The folded corner stays pinned to both edges while its loose tip flutters.
 const header = "V4a2 2 0 0 1 2-2h8a2.4 2.4 0 0 1 1.706.706l3.588 3.588A2.4 2.4 0 0 1 20 8";
@@ -84,16 +85,18 @@ export const FileTextSparkles: Drawing = root => {
       const start = 8 + lean * (.65 - .2 * i);
       const end = i === 0 ? 10 + .65 * lean - .5 * near : i === 1 ? 16 - near : 13.5 - .95 * near;
       const length = end - start + (i === 0 ? .45 : .9) * shine;
-      set(lines[i], { d: `M${start} ${9 + 4 * i + drop * .48 - .4 * shine}h${length}`, "stroke-width": 2 + .52 * shine });
+      weightedLine(lines[i], start, 9 + 4 * i + drop * .48 - .4 * shine, length, 0, 1 + .26 * shine);
     }
     // Extend the rays independently of stroke weight so the stars keep a gap.
     const big = 2 + .25 * near * (1 - hold) - .32 * hold + .62 * flash + .65 * burst;
     const small = 1 + .1 * near * (1 - hold) - .04 * hold + .29 * echo + .5 * glint;
-    set(star, { d: `M18 ${20 - big}v${2 * big}M${18 - big} 20h${2 * big}`, "stroke-width": 2 - .23 * hold });
-    set(spark, { d: `M21 ${14 - small}v${2 * small}M${21 - small} 14h${2 * small}`, "stroke-width": 2 - .44 * hold });
-    pose(star, { cx: 18, cy: 20, x: .85 * near + .46 * x + .7 * flash, y: .38 * y - .28 * echo + .22 * near,
+    const main = 1 - .115 * hold, satellite = 1 - .22 * hold;
+    const a = big / main, b = small / satellite;
+    set(star, { d: `M18 ${20 - a}v${2 * a}M${18 - a} 20h${2 * a}` });
+    set(spark, { d: `M21 ${14 - b}v${2 * b}M${21 - b} 14h${2 * b}` });
+    pose(star, { cx: 18, cy: 20, sx: main, x: .85 * near + .46 * x + .7 * flash, y: .38 * y - .28 * echo + .22 * near,
       turn: 32 * near * (1 - hold) + 54 * flash + (67 - 22 * near) * burst });
-    pose(spark, { cx: 21, cy: 14, x: .36 * x + .36 * near, y: .35 * y - .57 * near - .26 * flash,
+    pose(spark, { cx: 21, cy: 14, sx: satellite, x: .36 * x + .36 * near, y: .35 * y - .57 * near - .26 * flash,
       turn: -22 * near * (1 - hold) - 46 * echo - (52 - 12 * near) * glint });
   };
 };

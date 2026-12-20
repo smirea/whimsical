@@ -1,4 +1,5 @@
 import { carryHover, part, path, pose, pulse, ramp, set, wave, type Drawing } from "../runtime/art.js";
+import { weightedLine } from "../runtime/pen.js";
 
 function loop(over: number, hold: number, click: number) {
   return over * (carryHover(hold, click) + (1 - hold) * ramp(click, .4, 1));
@@ -77,7 +78,7 @@ export const Cat: Drawing = root => {
     const focus = look - .39 * x * h;
     eyes.forEach((eye, i) => {
       const cx = 8 + 8 * i + focus, cy = 14.25 + gaze;
-      set(eye, { d: `M${cx - blink} ${cy - .25 * (1 - blink)}l${2 * blink} ${.5 * (1 - blink)}`, "stroke-width": 2 - .91 * blink });
+      weightedLine(eye, cx - blink, cy - .25 * (1 - blink), 2 * blink, .5 * (1 - blink), 1 - .455 * blink);
     });
     pose(nose, { x: .84 * focus + .53 * sniff, y: .69 * gaze - .66 * sniff });
   };
@@ -101,10 +102,7 @@ export const Cctv: Drawing = root => {
     pose(barrel, { cx: 9, cy: 15, x: dx, y: dy, turn: 11 * y - 5 * x - 6 * near + 12 * sweep + 22 * nod - 12 * hold - 18 * start });
     pose(hood, { cx: 16, cy: 13.5, turn: 9 * nod - 5 * start + 4 * h * wave(t, 1.3, -.12) });
     const pupil = 7 + .83 * x + .75 * sweep;
-    set(eye, {
-      d: `M${pupil - nod} ${9 + .5 * y}h${.01 + 2 * nod}`,
-      "stroke-width": 2 + .52 * near + .5 * hold + .54 * start - 1.38 * nod
-    });
+    weightedLine(eye, pupil - nod, 9 + .5 * y, .01 + 2 * nod, 0, 1 + .26 * near + .25 * hold + .27 * start - .69 * nod);
   };
 };
 

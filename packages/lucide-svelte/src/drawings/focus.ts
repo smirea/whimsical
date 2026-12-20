@@ -161,10 +161,13 @@ export const UserRoundX: Drawing = root => {
     pose(cross, { cx: 19, cy: 19, x: mix(-.47 * near + .4 * x - .06 * lean + .93 * nod, -1.33, hold),
       y: mix(-.37 * near + .48 * y + .65 * down - .47 * redraw + 1.02 * strike + .55 * nod, -1.72, hold),
       sx: mix(1 + .07 * near + .25 * strike - .1 * dip, 1.1, hold), turn: (1 - hold) * (9 * lean - 12 * strike + 5 * dip) });
-    set(cross, { "stroke-width": 2 + .55 * hold });
+    const weight = 1 + .275 * hold;
+    const extent = 2.5 / weight;
+    set(first, { d: `M${19 - extent} ${19 - extent}l${2 * extent} ${2 * extent}` });
+    set(second, { d: `M${19 + extent} ${19 - extent}l${-2 * extent} ${2 * extent}` });
     const free = 1 - hold;
-    pose(first, { cx: 19, cy: 19, sx: 1 + free * .25 * down });
-    pose(second, { cx: 19, cy: 19, sx: 1 + free * (.24 * redraw - .21 * lift), turn: free * (11 * lift - 5 * redraw) });
+    pose(first, { cx: 19, cy: 19, sx: weight * (1 + free * .25 * down) });
+    pose(second, { cx: 19, cy: 19, sx: weight * (1 + free * (.24 * redraw - .21 * lift)), turn: free * (11 * lift - 5 * redraw) });
   };
 };
 

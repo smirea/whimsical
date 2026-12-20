@@ -1,4 +1,5 @@
 import { carryHover, part, path, pose, pulse, ramp, set, wave, type Drawing } from "../runtime/art.js";
+import { weightedLine } from "../runtime/pen.js";
 
 function play(over: number, hold: number, click: number) {
   return over * (carryHover(hold, click) + (1 - hold) * ramp(click, .38, 1));
@@ -49,7 +50,7 @@ export const CarBattery: Drawing = root => {
     pose(plus, { cx: 16, cy: 13, turn: -7 * rock, x: -.15 * near, y: -.26 * near - .07 * surge });
     const sulk = h * wave(t, 1.8, -.22);
     const length = 2 + .55 * sulk + .16 * h - .6 * hold - .43 * surge;
-    set(minus, { d: `M${8 - length - .29 * h} ${13 + 1.14 * sulk + .5 * near}h${2 * length}`, "stroke-width": 2 - .32 * sulk });
+    weightedLine(minus, 8 - length - .29 * h, 13 + 1.14 * sulk + .5 * near, 2 * length, 0, 1 - .16 * sulk);
     posts.forEach((post, i) => {
       const spring = (1 - hold) * pulse(click, .07 + i * .12, .26 + i * .12, .7 + i * .16);
       const hop = h * (1 + (i ? 1 : -1) * wave(t, 1.8, .17)) ** 2;
@@ -79,7 +80,7 @@ export const CarFront: Drawing = root => {
       const wink = h * Math.max(0, side * wave(t, 1.72, .06)) ** 12;
       const cx = 12 + 5 * side + .78 * x + .28 * rock;
       const cy = 14 + y + .4 * bounce;
-      set(lamp, { d: `M${cx - .71 * wink} ${cy}h${.01 + 1.42 * wink}`, "stroke-width": 2 + .31 * near - 1.38 * wink });
+      weightedLine(lamp, cx - .71 * wink, cy, .01 + 1.42 * wink, 0, 1 + .155 * near - .69 * wink);
       const stamp = h * Math.max(0, side * wave(t, 1.72, -.08)) ** 4;
       set(tyre, { d: `M${12 + side * 7} 18l${-.66 * rock} ${2 - 1.45 * hold + .89 * lift + 1.15 * stamp - side * .72 * rock - bounce}` });
     }
@@ -198,7 +199,7 @@ export const CircleOff: Drawing = root => {
     const slip = .41 * (x + y) + saw - 1.41 * snap;
     const reach = 10 - .43 * near - .54 * hold - .19 * Math.abs(slip);
     pose(root, { x: .55 * x, y: .55 * y, turn: 7 * x - 5 * y + 7.3 * strain - 5 * snap });
-    set(plank, { d: `M${12 + slip - reach} ${12 + slip - reach}l${2 * reach} ${2 * reach}`, "stroke-width": 2 + .52 * hold });
+    weightedLine(plank, 12 + slip - reach, 12 + slip - reach, 2 * reach, 2 * reach, 1 + .26 * hold);
     const recoil = h * wave(t, .97, -.19);
     const pull = .71 * near + .76 * strain - .66 * hold + .64 * rattle + .28 * recoil;
     const angle = .374 - .07 * near - .11 * strain + .104 * hold - .026 * recoil + .08 * rattle;

@@ -1,4 +1,5 @@
 import { part, path, pose, pulse, set, wave, type Drawing } from "../runtime/art.js";
+import { weightedLine } from "../runtime/pen.js";
 
 // The inspector compares the two ruled strokes while the bottom of the file gives way.
 export const FolderX: Drawing = root => {
@@ -28,9 +29,9 @@ export const FolderX: Drawing = root => {
     const dx = reach - .94 * snip, dy = reach + .47 * snip;
     const cx = 12 + free * 1.5 * x + lean;
     const cy = (top + bottom) / 2 + free * .56 * y - .33 * sag;
-    const weight = 2 + .36 * hold;
-    set(falling, { d: `M${cx - dx} ${cy - dy}l${2 * dx} ${2 * dy}`, "stroke-width": weight });
-    set(rising, { d: `M${cx + dx} ${cy - dy}l${-2 * dx} ${2 * dy}`, "stroke-width": weight });
+    const weight = 1 + .18 * hold;
+    weightedLine(falling, cx - dx, cy - dy, 2 * dx, 2 * dy, weight);
+    weightedLine(rising, cx + dx, cy - dy, -2 * dx, 2 * dy, weight);
   };
 };
 
@@ -235,9 +236,9 @@ export const MessageSquareExclamationPoint: Drawing = root => {
     const baseline = bottom - 4 + .41 * hold - 1.09 * bounce;
     const end = baseline - 4 + .46 * hold + .41 * stamp;
     const height = 4 - 1.47 * hold + 1.68 * stretch - 1.17 * stamp + free * .48 * near;
-    set(bar, { d: `M${12 + 1.39 * lean} ${Math.max(top + 3.25, end - height)}L${12 + .64 * lean} ${end}`,
-      "stroke-width": 2 + .47 * hold + .21 * stamp });
-    set(dot, { d: `M${12 + .3 * lean} ${baseline}h.01`, "stroke-width": 2 + .25 * hold });
+    const tip = Math.max(top + 3.25, end - height);
+    weightedLine(bar, 12 + 1.39 * lean, tip, -.75 * lean, end - tip, 1 + .235 * hold + .105 * stamp);
+    weightedLine(dot, 12 + .3 * lean, baseline, .01, 0, 1 + .125 * hold);
   };
 };
 

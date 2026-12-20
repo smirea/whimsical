@@ -1,4 +1,5 @@
 import { clamp, mix, part, path, pose, pulse, set, wave, type Drawing } from "../runtime/art.js";
+import { weightedLine } from "../runtime/pen.js";
 
 const f = (n: number) => Math.round(n * 1000) / 1000;
 const pt = (x: number, y: number) => `${f(x)} ${f(y)}`;
@@ -310,7 +311,8 @@ export const Hotel: Drawing = root => {
       const facing = clamp(.5 * near + .5 * ((cx - 12) * x / 4 + (1 - 2 * row) * y));
       const half = Math.min(.78, .75 * light + .54 * facing * look * (1 - .65 * over));
       const height = cy - .55 * light - (.72 - .22 * row) * Math.max(0, lift);
-      set(node, { d: `M${pt(cx - half, height)}h${f(.01 + 2 * half)}`, "stroke-width": 2 - hold - .95 * play * loop(beat, 2.5, last + .16, last + .35, last + .58) });
+      weightedLine(node, cx - half, height, .01 + 2 * half, 0,
+        1 - .5 * hold - .475 * play * loop(beat, 2.5, last + .16, last + .35, last + .58));
     });
   };
 };
@@ -348,10 +350,7 @@ export const Building: Drawing = root => {
       const px = 12 + (cx - 12) * gather + look * .86 * x * side;
       const py = 10 + (cy - 10) * gather + look * .75 * y * rise - play * (.65 * relight + .95 * answer) - (floor === 2 ? 1.35 * pop + .48 * play * open : 0);
       const half = .76 * play * (relight + answer) + .45 * spring;
-      set(node, {
-        d: `M${pt(px - half, py)}h${f(.01 + 2 * half)}`,
-        "stroke-width": 2 - .6 * hold - 1.98 * play * blink,
-      });
+      weightedLine(node, px - half, py, .01 + 2 * half, 0, 1 - .3 * hold - .99 * play * blink);
     }
     const width = 3 + play * 2.15 * open - .8 * hold + 1.1 * pop;
     const top = 18 - play * 1.2 * open - .52 * near * look + 1.2 * hold - 1.55 * pop;

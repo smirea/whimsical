@@ -122,6 +122,13 @@ for (const [index, name] of batch.entries()) {
   const drift = difference(raster(upstream), raster(poses[0]));
   if (drift > maxDifference) { maxDifference = drift; maxName = name; }
   if (drift > .055) throw new Error(`${name}: rest differs by ${(100*drift).toFixed(2)}% of Lucide's ink.`);
+  // The static paths inherit the caller's pen. A forced width in a live part
+  // can cause a jump on first paint that the default two-unit pen hides.
+  for (const width of [1, 3.5]) {
+    const ink = (body: string) => raster(`<g stroke-width="${width}">${body}</g>`, 64);
+    const delta = difference(ink(upstream), ink(poses[0]));
+    if (delta > .055) throw new Error(`${name}: rest differs by ${(100 * delta).toFixed(2)}% at stroke width ${width}.`);
+  }
   if (difference(raster(poses[0]), raster(poses[2])) < .1) throw new Error(`${name}: approach is not visible at 18px.`);
   if (difference(raster(poses[6]), raster(poses[7])) < .1) throw new Error(`${name}: press and click are indistinguishable.`);
 

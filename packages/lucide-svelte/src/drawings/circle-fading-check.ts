@@ -7,20 +7,29 @@ function loop(over: number, hold: number, click: number) {
 // The four disconnected strokes run from the little fleck to the long bottom dash.
 function fadingRim(root: SVGGElement) {
   const rim = part(root, "g");
-  const arc = path(rim, "M12 2a10 10 0 0 1 7.38 16.75");
+  // Keep each dash on the same circle as its stroke swells and fades.
+  function arc(x: number, y: number, dx: number, dy: number, sweep = 0) {
+    const mark = path(rim, "");
+    return (weight: number, stretch = 1, opacity = 1) => {
+      const r = 10 / weight;
+      set(mark, { opacity, d: `M${x / weight} ${y / weight}a${r} ${r} 0 0 ${sweep} ${dx / weight} ${dy / weight}` });
+      const offset = 12 * (1 - stretch);
+      pose(mark, { cx: 0, cy: 0, x: offset, y: offset, sx: weight * stretch });
+    };
+  }
+  const shoulder = arc(12, 2, 7.38, 16.75, 1);
   const marks = [
-    path(rim, "M4.636 5.235a10 10 0 0 1 .891-.857"),
-    path(rim, "M2.5 8.875a10 10 0 0 0-.5 3"),
-    path(rim, "M2.83 16a10 10 0 0 0 2.43 3.4"),
-    path(rim, "M8.644 21.42a10 10 0 0 0 7.631-.38"),
+    arc(4.636, 5.235, .891, -.857, 1),
+    arc(2.5, 8.875, -.5, 3),
+    arc(2.83, 16, 2.43, 3.4),
+    arc(8.644, 21.42, 7.631, -.38),
   ];
   return (turn: number, glow: number, flex: number, ink: (i: number) => number) => {
     pose(rim, { turn, sx: 1 + flex, sy: 1 - flex });
-    set(arc, { "stroke-width": 2 + .65 * glow });
+    shoulder(1 + .325 * glow);
     marks.forEach((mark, i) => {
       const strength = ink(i);
-      set(mark, { opacity: 1 + .52 * Math.min(0, strength), "stroke-width": 2 + .63 * strength });
-      pose(mark, { sx: 1 + .045 * strength });
+      mark(1 + .315 * strength, 1 + .045 * strength, 1 + .52 * Math.min(0, strength));
     });
   };
 }

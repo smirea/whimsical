@@ -1,4 +1,5 @@
 import { carryHover, clamp, part, path, pose, pulse, ramp, set, wave, type Drawing } from "../runtime/art.js";
+import { weightedLine } from "../runtime/pen.js";
 
 // Decaying shake for release replies, zero at both ends of the timeline.
 const shake = (click: number, start: number, beat: number) =>
@@ -234,7 +235,8 @@ export const Factory: Drawing = root => {
     set(shed, { d: `M3 19a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V${a}a.5.5 0 0 0-.769-.422L15.769 10.922A.5.5 0 0 1 15 10.5V${b}a.5.5 0 0 0-.769-.422L9.77 10.922A.5.5 0 0 1 9 10.5L${9 + crane} ${5 - stack}a2 2 0 0 0-2-2H${5 + crane}a2 2 0 0 0-2 2z` });
     dots.forEach((dot, i) => {
       const blink = free * pulse(click, .06 + .1 * i, .16 + .1 * i, .34 + .1 * i);
-      set(dot, { d: `M${8 + 4 * i + .3 * x} ${16 - 1.1 * lit(i) + .3 * y + .3 * hold}h.01`, "stroke-width": 2 + 1.1 * lit(i) + 1.3 * blink - .3 * hold });
+      const glow = lit(i);
+      weightedLine(dot, 8 + 4 * i + .3 * x, 16 - 1.1 * glow + .3 * y + .3 * hold, .01, 0, 1 + .55 * glow + .65 * blink - .15 * hold);
     });
     pose(root, { x: .3 * x, y: .3 * y });
   };
@@ -262,6 +264,6 @@ export const Fan: Drawing = root => {
     pose(fold, { sx: 1 - .2 * hold, sy: 1 });
     pose(blades, { turn: spin + whip - 20 * hold + 12 * x - 6 * y });
     const beat = gossip * Math.max(0, wave(t, 1, .1)) ** 2;
-    set(hub, { d: "M12 12v.01", "stroke-width": 2 + .9 * beat + .6 * hold - .8 * wink });
+    pose(hub, { sx: 1 + .45 * beat + .3 * hold - .4 * wink });
   };
 };

@@ -162,7 +162,9 @@ export const Camera: Drawing = root => {
     // Close the iris inward without losing the outer diameter of the lens.
     const radius = 4 + .44 * near * free + .8 * focus - .82 * hold + .7 * kick + .5 * wide + .3 * recoil;
     const aperture = (radius - 2) * (1 - Math.min(1, shut));
-    set(lens, { cx: 12 + dx, cy: 13 + dy, r: (radius + aperture) / 2, "stroke-width": radius - aperture });
+    const weight = (radius - aperture) / 2;
+    set(lens, { r: (radius + aperture) / (2 * weight) });
+    pose(lens, { cx: 0, cy: 0, x: 12 + dx, y: 13 + dy, sx: weight });
     pose(flash, { cx: 17.9, cy: 2.6, sx: flare });
   };
 };
