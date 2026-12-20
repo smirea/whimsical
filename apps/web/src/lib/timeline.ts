@@ -5,6 +5,7 @@ export type Phase = "rest" | "near" | "hover" | "press" | "release" | "active" |
 export interface Chapter {
   id: Phase;
   after?: Phase;
+  opens: boolean;
   label: string;
   note: string;
   start: number;
@@ -19,7 +20,8 @@ export function sequence(story: Story) {
   const steps: Chapter[] = [];
   let start = 0;
   function add(id: Phase, label: string, note: string, duration: number, pose: number) {
-    steps.push({ id, after: steps.at(-1)?.id, label, note, start, duration, pose });
+    const opens = id === "release" && Boolean(story.active || story.selected);
+    steps.push({ id, after: steps.at(-1)?.id, opens, label, note, start, duration, pose });
     start += duration;
   }
   add("rest", "Rest", "At rest, the original Lucide silhouette.", restSeconds, 0);
@@ -60,9 +62,12 @@ export function sample(step: Chapter, progress: number, curve: Curve): Pose {
   if (step.id === "release") {
     pose.hold = Math.exp(-elapsed / .026);
     pose.click = u;
+    // The live specimen changes state on click. Waiting for the next
+    // chapter plays the closing gesture as the letter is meant to open.
+    if (step.opens) pose.open = 1 - Math.exp(-elapsed / .052);
   }
   if (step.id === "active") {
-    pose.open = ramp(u, 0, .1);
+    pose.open = 1;
     pose.x += .57 * Math.sin(2 * Math.PI * u);
     pose.y -= .64 * Math.sin(Math.PI * u);
   }
@@ -75,7 +80,8 @@ export function sample(step: Chapter, progress: number, curve: Curve): Pose {
     pose.y *= pose.near;
     if (step.after === "busy") pose.open = pose.sleep = 1 - settle;
     if (step.after === "active") pose.open = 1 - settle;
-    if (step.id === "selected" || step.id === "busy") pose.open = settle;
+    if (step.id === "selected") pose.open = 1;
+    if (step.id === "busy") pose.open = settle;
     if (step.id === "disabled" || step.id === "busy") pose.sleep = settle;
     if (step.id === "swap") pose.swap = ramp(u, .08, .39) - ramp(u, .59, .93);
   }

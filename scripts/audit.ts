@@ -87,7 +87,8 @@ for (const [index, name] of batch.entries()) {
     stepCount++;
     return result;
   }
-  const poses = samples.map(([, pose]) => render(pose));
+  const release = steps.find(step => step.id === "release")!;
+  const poses = samples.map(([, pose]) => render(pose.click === undefined ? pose : sample(release, pose.click, "ease-out")));
   const file = new URL(import.meta.resolve(`lucide-static/icons/${slug(name)}.svg`));
   const upstream = (await Bun.file(file).text()).split(/<svg[^>]*>/)[1].split("</svg>")[0];
   const drift = difference(raster(upstream), raster(poses[0]));
