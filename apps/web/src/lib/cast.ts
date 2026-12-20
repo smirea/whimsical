@@ -2471,4 +2471,164 @@ export const cast: Record<Name, string[]> = {
     "A wall gong with a small hammer on a spring, wired to the front door by an inventor who disliked knocking. It trembles a little before every strike, being ticklish.",
     "The striker cocks back, raps the dome three times in a hurry and the dome shivers while the sound arc flashes outward. Then the striker giggles in place and winds up again.",
   ],
+  BookA: [
+    "She taught the office mice their letters from this primer, one squeak at a time. The big letter on her cover still stands on tiptoe whenever anyone walks past, hoping to be read aloud first.",
+    "So the A walks in place. One foot lifts, then the other, the crossbar tipping like a little seesaw between them, and every so often it rises on both toes to be seen.",
+  ],
+  BookAudio: [
+    "Blind old Mr Pell from dispatch gets his mail read aloud, and this volume does the reading. It hums each sentence under its breath beforehand so the tall middle bar never cracks on a high note.",
+    "The middle bar swells first and holds the note. The left bar answers, then the right, like a small choir finding the key, and the page line ruffles under the sound.",
+  ],
+  BookCopy: [
+    "Twin ledgers, and the back one has spent eleven winters copying everything its sibling does a half beat late. It once got ahead by accident and has been ashamed of the smudge ever since.",
+    "The front ledger hops aside and tips. The outline behind it waits, then does the very same hop, a little stiffly. When the front one shuffles home, the back one shuffles after.",
+  ],
+  BookDashed: [
+    "Nobody has written this volume yet. It keeps its seat on the shelf with a chalk outline and counts its own stitches every hour, terrified one will wander off before the author finally turns up.",
+    "Counting means walking every stitch round the outline. They step clockwise in a ripple, the corner pieces a moment late, and on release one stitch on the right hiccups out of line.",
+  ],
+  BookDown: [
+    "Each dusk the night clerk lowers finished volumes to the cellar on a rope, and this one loves the drop. It practises the plunge in its sleep, arrow first, cover fluttering like a nightshirt.",
+    "The arrow drops onto the page edge with its shaft paying out like rope, and the page line gives way beneath it. Then it reels back up, and only afterwards does the cover sink, as if the rest of the book has just caught up.",
+  ],
+  BookHeart: [
+    "A love letter was pressed between its pages in the year of the flood and never collected. The book has kept it warm for him, and its cover thumps whenever footsteps sound like his.",
+    "The heart beats lub-dub, twice and then twice again, and each thump pushes the right edge of the cover out a little. The curl of pages at the bottom flutters like a held breath.",
+  ],
+  BookKey: [
+    "The diary of the postmistress, who lost the proper key in a card game. This one was cut from memory and fits badly, so it jiggles itself each night to stay in practice.",
+    "The key twists on its stem one way and the other, the tooth and bow narrowing as they turn. Twice it catches with a little hitch, and the page block rattles in sympathy.",
+  ],
+  BookSearch: [
+    "Somewhere in these pages is the footnote that proves the office owes nobody anything. The little glass has been hunting it for nine years and keeps losing its place at chapter four.",
+    "The glass sweeps left along the foot of the page with its handle dragging behind, and the bottom leaf curls up as it passes. Then it peers higher, loses the place, and starts again.",
+  ],
+  BookText: [
+    "It holds the minutes of every staff meeting, dictated by a secretary who talked in her sleep. The two lines on its cover still take turns, the short one always interrupting.",
+    "The short line flicks back and writes itself out again. The long line starts its own sentence, and the short one butts in before it is done. Then both scroll up a line and come back down.",
+  ],
+  BookType: [
+    "The office style guide, and insufferably proud of it. Its capital stands at attention all night with hat brim perfectly level, quietly judging the handwriting on every envelope carried past the shelf.",
+    "On duty the stem sways while the brim rocks the other way to stay level. Twice a loop the serifs kick up together like clicking heels, and a release ends with the foot stamping smartly.",
+  ],
+  BookUp: [
+    "Top shelf is where the prizewinners live, and this pamphlet has been petitioning for a place there since spring. Every night it stretches its arrow like a schoolchild with the answer, and every night the librarian walks straight past.",
+    "So it asks twice. A first eager stretch, then a taller one with the head waving side to side, while the bottom pages flap like a hand that cannot keep still.",
+  ],
+  BrushCleaning: [
+    "He swept the sorting floor for forty years and still cannot pass a crumb. After midnight he waltzes alone between the desks, bristles fanned out, humming the tune from his wedding.",
+    "You can count along. The skirt swings wide on every downbeat while the stick leans the other way, and the two bristle ticks kick out on two and three like a pair of polished shoes.",
+  ],
+  CalendarCheck: [
+    "The office picnic was cancelled four years running, so when a date finally holds this page ticks it off slowly, savouring the stroke, then peeks to be sure the ink stayed.",
+    "The long leg of the tick slides back to the elbow and is drawn out again at a leisurely pace. It ends with a flourish past the mark, the header nods to check and the rings jingle in relief.",
+  ],
+  CalendarDays: [
+    "Six dots, six night shifts, and the roster clerk taps each one with a pencil before clocking in. The dots have learned the rhythm and now count themselves whenever the room goes quiet.",
+    "They pop one at a time, along the top row and then the bottom, while the rings sway to the count. After the sixth they all dip together, as if the clock has punched their card.",
+  ],
+  CalendarFold: [
+    "Tomorrow is written on the next sheet and this page cannot bear not knowing. It has worn its bottom corner soft from lifting it, just a little, a hundred times a night.",
+    "A quick peek, the corner slaps down, then a longer higher peel with the fold curling out and the rings trembling at being caught. Down it slaps again before anyone looks up.",
+  ],
+  CalendarRange: [
+    "A fortnight of leave was promised to the telegraph boy and pencilled across two rows. The bars remember the pencil pulling them long and keep stretching toward the weekend out of habit.",
+    "They take turns like a slow tug of war. While the top bar creeps out and nudges its dot aside, the bottom one gives ground, then it pulls back and knocks the far dot in its turn.",
+  ],
+  CalendarRss: [
+    "The town crier retired and left his bell to a wall calendar. It now announces every appointment in rings that roll out of its corner, and it secretly wishes for bigger news.",
+    "So it rings twice. The first is dutiful, a small ripple and then the big arc. The second comes louder and wider, the page rings jump, and the whole sheet leans toward its corner, listening for applause.",
+  ],
+  CalendarSync: [
+    "Two clerks keep the same diary from opposite ends of the building and never agree on Thursdays. The arrows run notes between them all night, passing on the stairs without a word.",
+    "Twice each loop the pair winds up, then chases half a turn round the circle, drawing in close as they pass. At each landing both heads give a curt nod and the page leans along with the spin, first one way, then the other.",
+  ],
+  ChartArea: [
+    "A hill range drawn by a surveyor homesick for the coast. He inked the valley too deep, and for years the ridge has been heaving like a tide trying to fill it.",
+    "The swell surges in quickly from the left, lifting the valley above the sinking peaks, then drains slowly back. The axis corner rocks under it like a jetty taking the wave.",
+  ],
+  ChartBar: [
+    "Three couriers race along the corridor every night and the wall keeps score. The short one has never won, yet it lunges hardest at the bell, convinced tonight is different.",
+    "The bottom bar breaks first and the long one follows, but the short top bar throws itself far past its mark and wobbles there. Then all three crouch back to the axis in turn for the next heat.",
+  ],
+  ChartCandlestick: [
+    "Two candles were left burning on the exchange desk the night grain prices went mad. Their wicks still flinch at every whisper of news, one stretching up while the other ducks.",
+    "The bodies slide past each other along their wicks like nervous traders, the left wick jerks at a rumour and the right one answers late.",
+  ],
+  ChartColumn: [
+    "Three choirboys stand on the back bench, sorted badly by height. The small one on the left keeps rising on his toes during hymns, and the tall one in the middle slouches to be kind.",
+    "The small column wobbles on tiptoe while the tall one bends his way. Then they swap, the tall one straightens and the small one drops back onto his heels.",
+  ],
+  ChartLine: [
+    "A tightrope strung across the accounts room, walked nightly by an invisible mouse. You can follow her by the kinks, down the first slope, up the next, and a leap to the end.",
+    "A small sag travels along the line from left to right, each elbow dipping as she passes. At the far end the tip flicks up as she jumps off.",
+  ],
+  ChartPie: [
+    "One slice was cut for the night watchman and he never came for it. The pie holds the gap open hopefully, and the wedge keeps sliding out to check the door.",
+    "The wedge eases out and tips its head toward the corridor. A beat later the big arc turns after it to peek too, and both settle back to wait.",
+  ],
+  ChartScatter: [
+    "Five fleas escaped from the dog in parcels and took up residence on the wall chart. They refuse to line up for the census and trade places whenever the clerk looks down.",
+    "For a moment they behave. One by one they hop into a neat rising line and bob as they are counted. Then all five scatter home and the axis shrugs.",
+  ],
+  ChartSpline: [
+    "The postmaster's signature, practised so often on the wall that it became a graph. It still loops with a flourish at the top, vain about a curve nobody can forge.",
+    "The tail wipes back past the hump and the pen writes it out again, finishing with a curl. Between signings the hump sways like a wrist warming up.",
+  ],
+  ChevronFirst: [
+    "The usher who walks latecomers back to row one. He taps his cane against the wall twice when he gets there, proud that nobody has ever slipped past him to row zero.",
+    "The chevron knocks the bar twice, tap tap, and the bar rocks back from each knock. Then he straightens up, chest out, before winding up again.",
+  ],
+  ChevronLast: [
+    "She runs for the final tram every night and has never once caught it. The buffer at the end of the line knows her by the sound of her skid.",
+    "She crouches back, dashes, and skids to a stop a hair short of the bar, arms trailing. The bar leans away bracing for her, then straightens when she walks back.",
+  ],
+  ChevronsDown: [
+    "Two parcels go down the chute together, the heavy one first. The light one always dawdles at the lip, looks over, and drops only when it hears the thump below.",
+    "The lower chevron drops and lands with a squash. The upper one leans back, peers side to side, then falls onto it without touching, and both bounce up.",
+  ],
+  ChevronsLeft: [
+    "A pair of oars from the mail skiff, retired to the wall. They still pull in turn at night, rowing the whole office back upstream to yesterday's unanswered letters.",
+    "The front chevron opens wide and pulls, then feathers flat as the back one takes its stroke. Between pulls the pair glides a little to the left.",
+  ],
+  ChevronsUp: [
+    "Two swifts nest in the chimney above the sorting room. At dusk the fledgling follows its mother up the flue, wings beating twice as fast to keep the same distance.",
+    "The top chevron rises on slow wide strokes. The lower one flutters double time and closes the gap just as she climbs again.",
+  ],
+  CircleBounce: [
+    "A rubber ball confiscated from the messenger boy in the spring. It sits in a drawer remembering its best ricochet, off the floor and the ceiling fan, and rehearses the arc nightly.",
+    "The ball rolls back down its own trail, squashes at the bounce point and climbs again while the curve flexes underneath.",
+  ],
+  CirclePlay: [
+    "The projectionist at the office film night, forever threading the first reel. He rocks on his heels behind the lens, itching to start, and has never once waited for the lights.",
+    "The triangle rocks forward onto its toes and back, and each forward rock nudges the ring out on the right.",
+  ],
+  CircleStar: [
+    "Employee of the month, awarded once in a clerical error and never taken down. The star polishes each of its five points in order every night, in case someone finally checks.",
+    "She pokes each point out in turn, starting at the top. The ring makes room for every freshly polished tip.",
+  ],
+  ClipboardClock: [
+    "The shift foreman's board, with a stopwatch he clipped on after the great late delivery. The watch runs fast on purpose, and the clip up top flinches at every tick.",
+    "The minute hand races ahead in four quick ticks and whips back to twelve. Each tick shoves the face into the board and the clip jerks up.",
+  ],
+  ClipboardType: [
+    "Every notice in the building gets its heading from this board. It has lettered ten thousand of them and still clears its throat before each one, shuffling the capital into the middle.",
+    "The T rises, stamps down onto the page, and the foot skids off while the top bar sags and straightens.",
+  ],
+  ClipboardX: [
+    "The rejections board. It was once told its own application for the day shift was declined, and since then it crosses things out with real feeling and a small shudder.",
+    "Each stroke of the cross pulls back and slashes through again, and the board shivers after every cut.",
+  ],
+  ClockCheck: [
+    "The station clock was wrong for thirty years and the inspector finally passed it last March. It keeps the tick beside it like a medal and glances down at it between minutes.",
+    "The minute hand swings round to point at the tick, which swells with pride as the ring opens to show it off.",
+  ],
+  ClockFading: [
+    "Half this clock has been forgotten already. It belonged to a clerk who napped through every early hour, so only the afternoon side stayed solid and the morning drifts off in crumbs.",
+    "The dashes shrink to crumbs and float out one after another, from the bottom round to the top, while the hands nod.",
+  ],
+  CloudCheck: [
+    "A rain cloud that promised the roof menders a dry Saturday and kept its word. It has been unbearably pleased with itself all season, puffing out its chest and underlining the promise.",
+    "The cloud swells and floats on a slow breath while the tick hangs below and swings a beat behind.",
+  ],
 };
