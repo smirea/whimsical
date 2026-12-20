@@ -4231,4 +4231,164 @@ export const cast: Record<Name, string[]> = {
     "The surveyor's tripod stands on a chalk line he snapped himself. He cannot cross a floor without kneeling to check whether it is flat.",
     "He plucks the line from the middle and watches the tremor run out to the ends. Then he plants one foot, adjusts the other and waits for the little bar between them to lie level.",
   ],
+  Binoculars: [
+    "The harbour lookout once mistook a laundry line for the returning fleet. Now he checks everything twice, left eye first and then the right.",
+    "The left barrel takes a long look. The other edges away for a second opinion, and the little cups screw themselves round for one last check.",
+  ],
+  Blinds: [
+    "The pawnbroker's slatted shutters are worked by a widow who likes to see without being seen. She tilts them a finger's width at every footstep.",
+    "Her hand knows the length of the cord by heart. One tug sends a narrow opening down the shutters, and the brass pull keeps swinging long after the boots have passed.",
+  ],
+  Calendars: [
+    "Last year's almanac hides behind this year's and whispers the birthdays it remembers. The new one pretends not to listen and leans back anyway.",
+    "A corner slips out to pass on a name. The rings on the new book rattle in spite of themselves. Someone had better go and buy a card.",
+  ],
+  Camcorder: [
+    "The newsreel man cranked his camera through one coronation and two floods. His lens still swivels after anybody who walks past with a limp.",
+    "A glance through the little glass is usually enough. When the whole brass collar rolls round after it, even the heavy end of the camera dips in recognition.",
+  ],
+  Cap: [
+    "A jockey's cap won once at long odds on a muddy Thursday. Its peak still dips to the grandstand whenever anybody opens a door.",
+    "The peak goes down in a sweeping salute. The seam takes a moment to bend with it, as though the silk were still plastered to the rider's hair.",
+  ],
+  Captions: [
+    "The deaf doorman owns a slate on which a kind boy chalks whatever the others are saying. He is always two words behind.",
+    "He nods along as the chalk runs across the top line and starts again below. There is just time to fit in the last word before the boy needs the space.",
+  ],
+  Cast: [
+    "A boy in the corner flicks paper pellets at the big notice board. Each arcs higher than the last and he ducks before it lands.",
+    "His smallest shot barely clears the desk. The next two climb the board in great bounding curves. Even the frame has learnt to flinch when the boy winds up.",
+  ],
+  Cone: [
+    "A dunce's hat from the old schoolroom now marks the wet patch by the stairs. It wobbles with pride at being useful at last.",
+    "The point stands up to be counted and swings grandly from side to side. The sides hurry to catch up, sending a little ripple all the way round the brim.",
+  ],
+  Container: [
+    "A tea crate sat on the quay through three strikes and a regatta. Its ribs creak apart whenever it dreams of the open sea.",
+    "The ribs ease apart to let in the salt air. Up comes the lid at the seam and the near corner sinks with the long sigh of a ship riding a swell.",
+  ],
+  Cookie: [
+    "Somebody bit the shortbread and left it lying on the ledger. Its crumbs have been inching toward the table edge ever since, plotting escape.",
+    "One crumb makes a break for it. A second follows, then a third. A shiver runs along the scallops of the bite and even the chips still inside start packing.",
+  ],
+  Copyleft: [
+    "A printer's apprentice set the mark backwards and the pamphlet became free to all. He grins about it and still faces the wrong way.",
+    "Mind how he demonstrates the error. He sets the letter rocking on its back, opens it wide enough to admit the whole print shop and rolls the border the other way to throw the foreman off.",
+  ],
+  Crop: [
+    "Two carpenter's squares belong to a framer who trims every portrait down to the nose. They sidle closer together whenever nobody is looking.",
+    "Watch the bottom square sneak up first. Its partner comes down to meet it and the long ends stick out farther behind them. At the first hint of discovery they spring apart. There was a hat in that picture once.",
+  ],
+  Delete: [
+    "The censor's thumb is flat and inky and pushes back along the line. He once rubbed out a love letter in error and still winces.",
+    "First the point slips left. The rest of the thumb drags behind, marking the paper twice with a cross. Catch him at it and the cross goes quite flat before he can bring himself to strike again.",
+  ],
+  Disc: [
+    "A gramophone record holds one waltz, played at every office wedding. It warped a little on the radiator and limps round on the third beat.",
+    "The centre hole remembers the steps better than the rim does. It goes sailing round in a fine circle while the edge dips twice in time and takes a deep, late curtsey on three.",
+  ],
+  Divide: [
+    "The fence between two allotments has a prize marrow growing on either side. The neighbours peep over at each other and duck when caught.",
+    "The top grower goes first. By the time the bottom one ventures a look, the fence is positively listing. Both retreat to the far ends of their plots at a touch, then curiosity gets the better of them.",
+  ],
+  Ear: [
+    "The eavesdropper at the manager's keyhole has heard four proposals and one bankruptcy. She leans in harder for whispers and cups her hand.",
+    "She gets the wide rim into position and listens with the little curl inside. Even as she draws away, the lobe hooks back for the name of the lucky party. That bankruptcy still wants a name too.",
+  ],
+  Eclipse: [
+    "The astronomer's wife waited up for the moon and it came late with a bite gone. Its shadow slides guiltily back across each dusk.",
+    "The bite moves first. It steals across the bright face while the whole moon tips to see where it went. One touch sends the shadow creeping right up to the edge, where it hopes to pass for a seam.",
+  ],
+  Eject: [
+    "A jack in the box at the lost property hatch was sat on by a heavy ledger for years. The lid aches to fly.",
+    "Give him a finger of clearance and the pointed lid is already rising. The shelf underneath gives a little with each attempt. Once the weight comes off, even the shelf gets a kick out of it.",
+  ],
+  Engine: [
+    "The traction engine that hauled the fair uphill is retired to a shed. It coughs twice and shudders whenever boys shout from the lane.",
+    "Up comes the little valve, twice for a start. The handle on the side takes a long stroke and every bolt in the casing rattles. For a moment you can almost smell the hot brass.",
+  ],
+  Equal: [
+    "Two scale pans are kept honest by a chemist's widow with a feather. One always rises a hair before the other settles to match.",
+    "The upper pan tips to test the air. The lower one follows the tiniest bit late, and they pass through level so nearly together that only the widow can tell which way the draught came in.",
+  ],
+  Fullscreen: [
+    "A lantern slide of the seaside pier wants to fill the whole wall. Four ushers at the corners back away politely as it grows.",
+    "First the sea gets a little wider. Then the pier puts on such a spurt that the ushers have to pass the word round from corner to corner. Even the last chap gets out of the way in time.",
+  ],
+  Gpu: [
+    "The two ring stove in the caretaker's cupboard boils kettles for the whole night shift. Its left ring always catches first, with a whoomp.",
+    "The second burner takes a deal of coaxing. By the time it gets going the first is ready for a second match. Sometimes the whole stove walks an inch across the shelf.",
+  ],
+  Highlighter: [
+    "The exam marker loves one sentence in every hundred. She drags her fat nib beneath it twice, slowly, tongue between her teeth.",
+    "Her wrist knows the exact length of a wonderful sentence. The tip gets there a little ahead of the barrel. Back she goes for another pass, just to make sure the examiner sees it too.",
+  ],
+  Import: [
+    "The coal chute into the cellar is adored by the scullery boy, who sends his boots down first. The tray below jumps at every delivery.",
+    "The toes go over the lip together. Down comes the rest of the boot, a little late as usual. The boy particularly enjoys the way both sides of the tray jump up to tell him it arrived.",
+  ],
+  Lambda: [
+    "A stilt walker from the fair has one long leg and one short kick. He strides over puddles and flicks the short leg out behind.",
+    "Watch the curled toe feel for a patch of dry pavement. The other foot is already high in the air by the time the first has found one. His hat nods to the spectators on the kerb.",
+  ],
+  Letters: [
+    "Three children are stacked in one overcoat to get into the picture house. The top one does the talking while the bottom two squabble.",
+    "Every time A leans round to address the cashier, B takes a step and C has to take another one the other way. There is a very good reason they never ask for a seat in the balcony.",
+  ],
+  Ligature: [
+    "Two dancers at the typesetters' ball tangled hats during the polka. They have walked arm in arm ever since and bow as one.",
+    "The tall one sweeps a feather over his partner's head. Up she comes to meet it, and off go their shoes again. The feet still remember two quite different versions of the dance.",
+  ],
+  Lighthouse: [
+    "The keeper's daughter signals her sweetheart on the herring boats with the lamp. Long, long, short means the kettle is on and father asleep.",
+    "She can just make out a cap above the gunwale. The first glint is for him alone. Then she turns the lamp all the way round and even the stripes on the tower seem to dance.",
+  ],
+  Magnet: [
+    "A horseshoe from a cart horse who collected nails without meaning to. He still leans hopefully toward anything that jingles in a passing pocket.",
+    "The ends of the shoe creep out ahead of the bend. A pair of old iron bands gives a telltale twitch whenever he thinks he's found something. Even a pocketful of pennies will do it.",
+  ],
+  Microchip: [
+    "A centipede learned bookkeeping. He drums his six feet in order while adding, and stamps every one of them when the total comes out wrong.",
+    "He keeps the running total on three little ruled lines down his front. Each line gets a tick as the feet go by. If you hear six shoes go down together, give him a moment to start again.",
+  ],
+  Mosque: [
+    "The caretaker's grandson polishes the crescent above the dome each dusk. Then he climbs the tower stairs to see whether the first star is out.",
+    "He gets just high enough to have a good look when the dome takes a breath beneath him. From down in the courtyard his grandfather tips the little arch of the door in greeting.",
+  ],
+  Mouse: [
+    "A dormouse sleeps in the inkwell drawer and twitches one whisker at cheese and both paws at footsteps. It is mostly cheese.",
+    "A twitch of the wheel is usually enough to tell. Once in a while the whole round back comes up for a sniff, and the drawer has to stay open until the question is settled.",
+  ],
+  Mouth: [
+    "The office gossip never quite closes her lips. She holds a pin between them while hemming and the best secrets bend around it.",
+    "Watch the bow of her lip climb at the mention of a name. By the time the hem comes round again the news has travelled all the way from one corner of her mouth to the other.",
+  ],
+  Newspaper: [
+    "The morning edition arrives still damp and the porter irons it flat for the manager. The rolled edge keeps curling up behind his back.",
+    "The trouble starts in the fold on the left. A small curl there works its way into the headline and one line of type after another slips out from under the iron.",
+  ],
+  Nfc: [
+    "Four ripples spread from a pebble that a boy skimmed across the millpond at midnight. The widest one has not reached the bank yet.",
+    "There is a particular spot where he stands to watch. Each little arc swells as it passes him and goes pale just as the next one catches the light.",
+  ],
+  Omega: [
+    "The last horseshoe was hung over the smithy door when the forge went cold. It rocks on its nail whenever a cart rumbles past.",
+    "It knows every cart on the road by ear. The arch swings from the nail and the loose ends knock the door in time with the wheels, first one and then the other.",
+  ],
+  Opacity: [
+    "A lace curtain was eaten by moths on the left, where the sun comes in. The holes travel a little further across it each summer.",
+    "One little spot of light goes out near the fold. A draught carries the shade across the rest in slanting rows until even the heavy hem in the far corner stirs.",
+  ],
+  Parentheses: [
+    "The kitchen swing doors bulge from years of trays shouldered through backwards. They flap one after the other long after the cook has gone.",
+    "The left door always gets the first shove. Even on a quiet night its bottom edge swings past a little further than it means to and soon the right one is at it too.",
+  ],
+  Phi: [
+    "A coin spun on the counter to settle who buys the buns. It has turned on its edge since Tuesday and nobody dares touch it.",
+    "The upright stroke gives away the slightest wobble. Just when the rim has dwindled to a sliver and the baker reaches for a bag, the whole face of the coin comes round again.",
+  ],
+  Pickaxe: [
+    "A prospector's pick struck one flake of gold in a creek long ago. It has swung at every pebble since, entirely certain of the next.",
+    "It draws back at the smallest glint. Down comes the head with all the weight of a mountain behind it, and the two sharp ends go on ringing while the handle catches up.",
+  ],
 };
