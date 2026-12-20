@@ -3191,4 +3191,244 @@ export const cast: Record<Name, string[]> = {
     "The office nurse listens to the boiler pipes when no one is ill. She warms the little bell on her sleeve first and frowns at whatever she hears.",
     "The tubes swing from her shoulders as she bends an ear to the pipes. Up comes the bell for a second opinion. She presses it down to make quite sure.",
   ],
+  XLineTop: [
+    "A pair of crossed oars hangs beneath the lintel of the boathouse post room. On windy nights they knock against the beam and argue about who rowed harder.",
+    "One blade reaches the lintel first. The beam jumps clean off its pegs and the other blade takes that as an invitation to make a better noise.",
+  ],
+  Binary: [
+    "Two ones and two zeros play noughts against the wall once the tally is finished. The zeros gulp when beaten and the ones stand a little taller.",
+    "The top pair starts a round. A zero stretches up to catch the shot, swallows it sideways and hands the game downstairs with a stamp from its partner.",
+  ],
+  Brackets: [
+    "Twin bookends in the reference alcove hold nothing tonight and miss the weight. They shuffle inward hoping to meet, lose their nerve an arm's length apart and retreat.",
+    "One puts out a cautious little shelf. The other offers two. For a moment it looks as though a pamphlet might do, then both remember the size of the dictionary.",
+  ],
+  Clapperboard: [
+    "She marked every take of the office training film and kept the habit. Before any letter is sealed her striped arm rises, waits for quiet and comes down hard.",
+    "Her stripes creep along the raised arm while she waits for the last whisper to die. The clap lifts the whole slate off the counter and earns a much smaller second take.",
+  ],
+  Command: [
+    "Four looped bootlaces are knotted round a square by the overseer, who never unties anything. Each loop tightens in turn when he mutters an order under his breath.",
+    "He starts at the top left and works his way round. The square wrings itself out under the strain. By the fourth tug one lace has slipped his grasp.",
+  ],
+  Currency: [
+    "A foreign coin nobody could exchange sits in the till with four rays of pride. It tips itself onto its edge at midnight to see which country comes up.",
+    "The rays insist on coming along for the ride. Two duck in while the others fan out, a fraction behind the coin every time it changes its mind.",
+  ],
+  Drum: [
+    "The drum announced arrivals at the mail coach yard until bells replaced it. Its two sticks still practise the roll for a coach that is forty years late.",
+    "The left stick calls down the road and the right answers from the yard. The skin gives under each blow and the staves keep rattling long after the horses should have stopped.",
+  ],
+  Guitar: [
+    "A courier left his guitar behind the counter one winter and never came back. It hums the tune he was learning and bends its neck toward the door at closing.",
+    "One string still knows the first few bars. It pulls the body into song, the head nods along and the little bridge taps out the missing beat.",
+  ],
+  Hd: [
+    "The proofreader keeps both lenses polished and reads every stamp to the last perforation. His letters squint first and then come up crisp enough to cut paper.",
+    "He adjusts the little bar in his H until the print looks level. The D rounds out a moment later and he draws the frame in for a final inspection.",
+  ],
+  Kanban: [
+    "Three bell pulls hang from one rail and the short middle one envies its tall neighbour. It stretches downward whenever nobody looks while the others sway and pretend otherwise.",
+    "The middle cord makes a mighty reach and snaps back before it can be caught. The long cord obligingly dips a little lower. The one on the left whistles and looks away.",
+  ],
+  Loader: [
+    "Eight candle stubs ring the night desk and the watchman lights them one from another. He never gets round before the first gutters, so the circle keeps chasing itself.",
+    "He cups a hand round the nearest flame. A draught catches the whole lot together and eight bright tips stand up before the wind gets back in.",
+  ],
+  Locate: [
+    "A surveyor's peg ring lost its own position in a fog. Four little pegs creep inward to pin the centre down and jump back when it moves.",
+    "The east peg thinks it has the spot. By the time its point gets there the ring has slipped south and the next peg is already on the move.",
+  ],
+  Margin: [
+    "A fussy stamp sits in the middle of his envelope and wants equal room on every side. He elbows each wall away in turn and measures again.",
+    "His corners turn pink with the effort. Give him a good squeeze and he comes out shaking, with even more room to worry about.",
+  ],
+  Megaphone: [
+    "The yard foreman's horn has shouted the last collection time every evening for decades. It clears its throat down in the handle before any sound reaches the bell.",
+    "The grip tucks itself up for a breath. Watch the band slide up the barrel. By the time the call gets out he's nearly knocked himself backwards.",
+  ],
+  Option: [
+    "The points lever at the mail siding sends one track sailing on and drops the other away downhill. She likes the moment in between best and dawdles there.",
+    "One foot waits on the slope while the far rail teeters in the air. The mail train has never caught her at it yet.",
+  ],
+  Pi: [
+    "A garden table had one leg kicked crooked by the postmaster's goat. It keeps its top level out of stubbornness and paces the terrace counting without ever finishing.",
+    "The straight leg takes a high step. The bent one has to sweep a little circle to catch up, and a curl at the table's edge keeps time.",
+  ],
+  Piano: [
+    "The parlour upright in the staff room plays itself softly when the kettle is on. Its four keys dip in a tune only the tea lady remembers.",
+    "The first note always gets the lid up. By the fourth the whole keyboard is bobbing and the kettle can scarcely get a whistle in.",
+  ],
+  Signature: [
+    "The postmaster's signature has been practised on ten thousand receipts and still shows off. It loops high, dives through its own tail and expects the line underneath to applaud.",
+    "The nib goes round the big bend with a little extra speed. By the time it lifts off the paper even the ruling has started to bounce.",
+  ],
+  Signpost: [
+    "A crossroads sign outside the depot has pointed both ways so long he cannot choose. He swivels on his pole to follow whoever walked past last.",
+    "His hat of bare wood gives him away. Whenever one end goes down the little stub leans the other way and the whole post bends under the argument.",
+  ],
+  Speaker: [
+    "A wireless cabinet plays dance bands to the sorting floor after midnight. The big cone thumps out the beat while the small one above winks along.",
+    "The floorboards know the bass part by heart. Every few bars the box gives a little rattle and the tiny treble light nearly shuts its eye.",
+  ],
+  Strikethrough: [
+    "The editor of the office newsletter crosses out his own best sentences. His long rule slides in from the side and the poor letter flinches at either end.",
+    "He gives the rule one good shove. The hook throws its head back, the bowl ducks under the desk and both ends of the rule are still shaking when he puts his pencil down.",
+  ],
+  Tablet: [
+    "A wax slate carried on the delivery rounds wakes whenever a knuckle raps its button. The shiver climbs both sides and it tips back to be read.",
+    "The first knock travels halfway up the slate before the second catches it. By the time the news reaches the top, the little button has slipped over to the other side.",
+  ],
+  Variable: [
+    "Nobody at the counter knows what the mystery parcel holds. Two cupped hands rattle it between them and the little cross inside tumbles to a new guess each time.",
+    "A good guess needs a little room. The hands take turns tossing the parcel until somebody asks for an answer. Then they clap tight round it and let one last guess spin loose.",
+  ],
+  Voicemail: [
+    "An old reel recorder under the counter keeps messages for the day staff. Its two spools turn toward each other and the tape between them sags with long ones.",
+    "One spool takes up the news while its neighbour grows thin. Just when the tape pulls taut there's a pause, a little droop and another very important thing she forgot to say.",
+  ],
+  Waypoints: [
+    "Four relay riders stand at their posts round the district and pass one satchel between them. Each stretches toward the next before letting go and rocks back with empty hands.",
+    "The top rider starts the run. Each post grows round with the weight of the bag, reaches out and springs back. The long crossing in the middle keeps swinging after the rider has gone.",
+  ],
+  BatteryFull: [
+    "The porter has finished his third bowl of stew. He stands with his belt straining and three buttons rippling, and his little cap pops out when he breathes in.",
+    "The first button rises, the second strains and the third passes the whole problem on to his cap. One squeeze and off it goes, with the buttons doing their best to follow.",
+  ],
+  BatteryLow: [
+    "The dawn messenger has one biscuit left in his tin. He rattles it from end to end to make it sound like more and yawns through the cap.",
+    "He sends the biscuit skidding across the tin, tips the whole thing to fetch it back and gives it one hopeful little shake for crumbs. By then he's ready to lie down too.",
+  ],
+  BatteryMedium: [
+    "Halfway through the shift the stoker keeps two logs in the box and argues with himself about burning the second. They lean together and one always wavers.",
+    "Out goes the second log. The first starts to follow, there's a little nod from the end of the box and back they go. He's nearly made up his mind twice already.",
+  ],
+  BookCheck: [
+    "The examiner's manual was read cover to cover by one apprentice, who ticked the last page so hard the spine cracked. It still flexes its tick with satisfaction.",
+    "First comes the careful downstroke. Then the pen fairly runs away with him. The long arm reaches up, the cover fans out and even the last page curls with pride.",
+  ],
+  BookImage: [
+    "A holiday album from the staff trip to the lake. The sun rises over its hill every time the cover lifts and the hill leans to keep it in view.",
+    "The sun climbs in a bright arc and the cover lifts to give it room. The hill follows a moment late, still trying to get into the photograph when the page turns.",
+  ],
+  BriefcaseMedical: [
+    "The district midwife's bag has been dropped on every doorstep in the parish. Its cross beats like a pulse and the handle stands up ready before anyone calls.",
+    "The handle has heard the runner coming up the lane. Up it goes, and under it the little red cross takes a great sideways breath that even the straps can feel.",
+  ],
+  CarBattery: [
+    "A grumpy old cell in the delivery van only starts when flattered. His plus side perks up at once while the minus sulks and his two posts twitch.",
+    "A kind word to the right terminal sets the whole box rocking. The left one sticks out a long thin lip, then gives a little hop too, purely to keep the van level.",
+  ],
+  CarFront: [
+    "The postmaster's little motor waits in the yard with its mirrors pricked like ears. It blinks one headlamp at a time and rocks on its tyres hoping for a run.",
+    "First one mirror catches a sound, then the other. By the time a key turns in the office door the two back tyres have already taken a few impatient steps.",
+  ],
+  CheckLine: [
+    "A tightrope tick trained in a travelling fair before the office hired him. He lands both feet on the wire, bows deeply and makes the wire hum.",
+    "He still gets a little way along the rope before remembering he's at a desk. Out goes the long arm for balance and down goes the wire under his bow.",
+  ],
+  CircleDivide: [
+    "Two peas were split by the cook's knife and never forgave it. They peer over and under the blade at each other and roll along it looking for a gap.",
+    "The nearer one gets to the end, the higher the knife lifts that end. By the time his brother rolls round to help, the whole arrangement has tipped the other way.",
+  ],
+  CircleEqual: [
+    "The weighing clerk's twin rules lie level and insist every parcel costs the same. When one twitches the other copies it a breath later, slightly annoyed.",
+    "It's always the upper rule that starts it. One end lifts to let a parcel through, the other reaches out to measure it and downstairs comes the same performance a fraction late.",
+  ],
+  CircleGauge: [
+    "The boiler dial in the basement loves an audience. Her needle creeps to the danger mark, trembles there for effect and sinks back with a sigh of steam.",
+    "She knows just how much of a pause the room can stand between ticks. The brass ends draw in to watch. Even the little rivet at her centre starts to shake.",
+  ],
+  CircleOff: [
+    "A porthole was boarded shut after the flood with one plank nailed across. The glass behind still tries to open and the plank bears down harder each time.",
+    "There's a sliver of daylight at either end of the board. The loose half noses out towards it, the nailed half tugs back and the plank saws from corner to corner.",
+  ],
+  CirclePercent: [
+    "The discount stamp from the remnants counter rolls her two eyes at every bargain. One goes up, one goes down, and her slash seesaws between them.",
+    "First she looks down the ticket for the old price, then up again for the new one. Each eye goes just a shade too far and has to bounce back.",
+  ],
+  CirclePile: [
+    "Six oranges were stacked by the fruit boy who was told not to. The top one teeters whenever a door slams and the row beneath shuffles to catch it.",
+    "A little lean to the left sets three oranges moving on the counter. Just as they've made a comfortable hollow for their friend he decides he'd prefer the right.",
+  ],
+  CircleSmall: [
+    "A dropped collar stud the size of a pea rolled under the counter in the founder's day. It still rolls a little whenever boots pass, hoping to be found.",
+    "One good run gets him right to the wall. His leading edge sticks there for an instant while the rest of him catches up. Back he goes with a wobble.",
+  ],
+  ClipboardPaste: [
+    "The copy clerk slides each finished line off his board with a thumb. The clip on top nips his cuff every time and he has stopped complaining.",
+    "He draws his thumb in for a run at it. The board opens its jaws, the arrow shoots through and down comes the clip, a fraction too late to catch the line.",
+  ],
+  CloudDrizzle: [
+    "A fussy cloud waters the window boxes with a dropper. She counts six drops out in two careful rows and tuts when one lands on the sill.",
+    "She tips the spout, dips a shoulder and works her way across. By the time the last three drops patter down she's already leaning over the first pot again.",
+  ],
+  CloudFog: [
+    "The oldest cloud on the roster came down to the yard one night and stayed. He drags two long scarves along the ground and forgets where he left them.",
+    "He lowers one cheek to feel for the wool. One scarf slips past him to the left, the other goes right, and by the time he turns around they've traded places.",
+  ],
+  CloudHail: [
+    "A foul tempered cloud throws gravel at the skylight. Three stones leave three chutes, crack on the slates and jump, and he shakes after each volley like a wet dog.",
+    "He sights along the first chute. By the time the third stone comes rattling back up, the whole cloud is shaking hard enough to dislodge the next load.",
+  ],
+  CloudLightning: [
+    "The dramatic one of the family holds her breath until her sides ache. Then she hurls a single crooked spear at the weathervane and gasps at her own nerve.",
+    "She fills up so slowly you can watch the point drawing back. Then the elbow gives, the spear strikes and a shudder runs all the way up to her crown.",
+  ],
+  CloudMoon: [
+    "A night nurse of a cloud tucks the moon in at the end of each shift. The moon keeps peeping round her shoulder to see who is still awake.",
+    "She shuffles the blanket across and lifts a corner. For a moment there's very little moon showing. Then it rolls back on its pillow for another good look at you.",
+  ],
+  CloudSnow: [
+    "A quiet cloud sifts flour over the yard for the baker's boy. Her six flakes take the slow way down, swinging left and right like falling feathers.",
+    "She rocks the sieve just enough to set the top three drifting one way and the bottom three the other. The last flake catches a draught and up they all go again.",
+  ],
+  Columns2PlusLeft: [
+    "The night carpenter adds a bay to the pigeonholes whenever the post outgrows them. He knocks on the left wall first, and the wall opens just enough.",
+    "At the first knock a crack opens. At the second the whole cabinet leans over and the partition scoots along to let him bring his tools through.",
+  ],
+  Columns2PlusRight: [
+    "A stowaway plus has ridden the right side of the cabinet since Tuesday, hanging on by one arm. Whenever the divider looks away it hauls a leg inside.",
+    "It reaches in, swings its foot up and feels the wood give under its hand. Here comes the divider for a look. Down goes the foot again.",
+  ],
+  DatabaseBackup: [
+    "The strongroom keeps a second set of tins and a boy who winds the clock backward over them each night. He reaches yesterday and winds a bit further to be safe.",
+    "The little arrow gets there first. The rest of the spring takes another moment to catch up, by which time the lid is dancing on its rim.",
+  ],
+  DatabaseCheck: [
+    "The auditor's tins have been counted, recounted and chalked. The chalk tick kicks up its long leg as the lid settles and the bands sigh shut one by one.",
+    "He could put the chalk away now. Instead he takes a step back, finds the top of the mark a little short and gives it one glorious extra stroke.",
+  ],
+  DatabaseZap: [
+    "Somebody stored a jar of eels in the archive tins. Every so often one thrashes, the lid jumps and a crooked spark escapes out the side.",
+    "The clerk has taken to keeping a thumb on the lid. That works for a while. Then the bottom tin gives a wriggle and the whole shelf hears about it.",
+  ],
+  EyeClosed: [
+    "The doorman sleeps standing with four lashes down and swears he is listening. His lid twitches at every footstep and the lashes fan out one after another.",
+    "A visitor once waited through an entire shift to see him open one eye. All she got was a little parade of lashes, left to right, and a tremendous sigh.",
+  ],
+  EyeDashed: [
+    "A ghost haunts the keyhole and is only partly there. His outline arrives in pieces, never all at once, while the pupil in the middle looks about calmly.",
+    "The bits that got here early make a circuit of inspection. Just as the last few float into place he gives a long, rather surprised blink.",
+  ],
+  FolderArchive: [
+    "The winter coats folder has a zip down its front and a brass pull at the bottom. The pull climbs by itself in the night to see what is packed inside.",
+    "Somewhere in there is a boiled sweet from last December. The brass ring takes a long run at the teeth, slips and swings at the hem for another try.",
+  ],
+  FolderBox: [
+    "A crate of marmalade arrived for the postmaster and was filed under M. It shifts its weight in the corner and lifts one lid flap to breathe.",
+    "The jars are packed so close that a deep breath must be taken in two instalments. First one flap goes up, then the other, and the shelf takes the weight.",
+  ],
+  FolderCheck: [
+    "The approved folder had her tick embossed by the superintendent himself. She puffs her chest so the tick sits forward and lifts her tab like a raised chin.",
+    "She knows exactly where to stand to catch the light. With each breath the edges of the mark spread a little farther until the very tip trembles.",
+  ],
+  FolderInput: [
+    "A hungry folder by the door swallows whatever is handed in. The arrow walks through the gap in its side and the back wall bulges a moment later.",
+    "The first few steps are quite polite. Then the whole envelope disappears past the lips and you can see the exact spot where it landed on the other side.",
+  ],
+  FolderKey: [
+    "The confidential folder hides her key under her own corner like a doormat. She pats it every few minutes, and the key turns once to say it is there.",
+    "She has worn a round place in the mat from all that checking. The little brass ring rolls across it and back, giving the tooth a chance to wave.",
+  ],
 };
