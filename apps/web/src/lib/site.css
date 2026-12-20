@@ -102,6 +102,8 @@ main { display:grid; grid-template-columns:minmax(0, 1.49fr) minmax(345px,1fr); 
 .search kbd { min-width:19px; padding:2px 5px; text-align:center; background:var(--soft); border:1px solid var(--line); border-radius:5px; font:11px var(--mono); }
 .search .tool { width:22px; height:22px; }
 .field { display:grid; grid-template-columns: repeat(auto-fill,minmax(max(10%,var(--tile)),1fr)); align-items:center; margin:0 -7px; }
+/* Scrubbing either control updates the field once, even with the full catalog mounted. */
+.cell > svg { width:var(--glyph-size); height:var(--glyph-size); stroke-width:var(--glyph-stroke); }
 .cell { display:grid; place-items:center; position:relative; min-height:44px; width:100%; aspect-ratio: 1.095; border-radius: 14px;
   color:var(--ink); transition:color .14s; isolation:isolate; }
 .cell::before { position:absolute; inset:4px 6px; z-index:-1; content:""; border-radius:14px; background:transparent; transition:background .14s,scale .16s; }

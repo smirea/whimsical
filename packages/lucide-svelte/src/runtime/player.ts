@@ -23,6 +23,7 @@ interface Actor {
   node: Element;
   owner: Element;
   paint: Paint;
+  pending: boolean;
   busy: boolean;
   alwaysBusy: boolean;
   glance?: { start: number; x: number; y: number };
@@ -51,17 +52,26 @@ export function zoom({ near, over, hold, click }: Pose) {
 }
 
 export function illustration(draw: Drawing, center = 12, busy = false) {
-  return (svg: SVGSVGElement) => {
-    const lens = part(svg, "g", { "pointer-events": "none" });
-    const paint = draw(part(lens, "g"));
-    const stop = register(svg, state => {
-      pose(lens, { cx: center, cy: center, sx: zoom(state) });
-      paint(state);
-    }, busy);
-    return () => {
-      stop();
-      lens.remove();
-    };
+  return (svg: SVGSVGElement) => mountDrawing(svg, draw, undefined, center, busy);
+}
+
+// Adapters with prerendered artwork can keep it until first visibility.
+// A bare SVG still needs a drawing immediately.
+export function mountDrawing(svg: SVGSVGElement, draw: Drawing, ready?: () => void, center = 12, busy = false) {
+  let lens: SVGGElement | undefined;
+  let paint: Paint;
+  const stop = connect(svg, state => {
+    if (!lens) {
+      lens = part(svg, "g", { "pointer-events": "none" });
+      paint = draw(part(lens, "g"));
+      ready?.();
+    }
+    pose(lens, { cx: center, cy: center, sx: zoom(state) });
+    paint(state);
+  }, busy, !!ready);
+  return () => {
+    stop();
+    lens?.remove();
   };
 }
 
@@ -91,8 +101,12 @@ export function finishGesture(node: HTMLElement) {
 }
 
 export function register(node: Element, paint: Paint, busy = false) {
+  return connect(node, paint, busy, false);
+}
+
+function connect(node: Element, paint: Paint, busy: boolean, defer: boolean) {
   player ??= createPlayer();
-  const cleanup = player.add(node, paint, busy);
+  const cleanup = player.add(node, paint, busy, defer);
   return () => {
     if (cleanup()) player = undefined;
   };
@@ -205,11 +219,15 @@ function createPlayer() {
       if (entry.isIntersecting) {
         const { left, top, width, height } = entry.boundingClientRect;
         actor.rect = { left, top, width, height };
-        readControl(actor);
-        if (reduced) settle(actor);
+        if (actor.pending) start(actor);
+        else {
+          readControl(actor);
+          if (reduced) settle(actor);
+        }
         visible.add(actor);
+        sizes.observe(actor.node);
       } else {
-        visible.delete(actor);
+        if (visible.delete(actor)) sizes.unobserve(actor.node);
         settle(actor);
       }
     }
@@ -572,29 +590,35 @@ function createPlayer() {
     attributeFilter: ["aria-expanded", "aria-pressed", "aria-checked", "aria-selected", "aria-busy", "aria-disabled", "aria-valuenow", "disabled", "inert", "open", "data-icon-active", "data-icon-busy"],
   });
 
-  function add(node: Element, paint: Paint, busy: boolean) {
-    const owner = node.closest(control) ?? node;
-    const state = { ...rest };
-    const actor: Actor = { node, owner, paint, busy, alwaysBusy: busy, state, goal: { ...state }, disabled: false, open: false, active: false };
+  function start(actor: Actor, handoff?: Pose) {
+    const { state, owner } = actor;
+    actor.pending = false;
     readControl(actor);
     state.sleep = Number(actor.disabled);
     state.near = state.over = Number(actor.active);
     state.open = Number(actor.open);
-    const handoff = swaps.get(owner);
     if (handoff && !reduced) {
       const release = releases.get(owner);
       const click = release ? clamp((performance.now() - release.at) / release.duration) : 1;
       Object.assign(state, handoff, { click, swap: 1 - handoff.swap });
       swaps.delete(owner);
     }
-    paint(state);
+    actor.paint(state);
+  }
+
+  function add(node: Element, paint: Paint, busy: boolean, defer: boolean) {
+    const owner = node.closest(control) ?? node;
+    const state = { ...rest };
+    const actor: Actor = { node, owner, paint, busy, alwaysBusy: busy, state, goal: { ...state }, pending: defer, disabled: false, open: false, active: false };
+    // Swaps must catch the departing pose in the same turn.
+    const handoff = swaps.get(owner);
+    if (!defer || handoff) start(actor, handoff);
     actors.set(node, actor);
     observer.observe(node);
-    sizes.observe(node);
     return () => {
       // Carry a continuous gaze through both halves of a swap, including
       // Check reverting to Copy long after the release has played.
-      if (owner !== node && (state.near || state.open || state.swap || state.click < 1 || owner.hasAttribute("aria-expanded") || owner.hasAttribute("aria-busy"))) {
+      if (!actor.pending && owner !== node && (state.near || state.open || state.swap || state.click < 1 || owner.hasAttribute("aria-expanded") || owner.hasAttribute("aria-busy"))) {
         swaps.set(owner, state);
         queueMicrotask(() => swaps.delete(owner));
       }

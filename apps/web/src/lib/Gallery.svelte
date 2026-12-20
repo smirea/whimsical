@@ -207,6 +207,7 @@
         </div>
         <div class="field" bind:this={field} role="toolbar" tabindex="-1" aria-label="Lucide icons. Use arrow keys to move and Enter to inspect."
           style:--tile={Math.max(51, options.size * 1.42 + 10) + "px"}
+          style:--glyph-size={options.size + "px"} style:--glyph-stroke={options.stroke}
           onpointermove={showRing} onpointerleave={() => { if (ring) ring.style.visibility = "hidden"; }}>
           {#each filtered as name, index (name)}
             {@const Glyph = icons[name]}
@@ -218,7 +219,7 @@
               onfocus={e => { focused = name; if (e.currentTarget.matches(":focus-visible")) pointing = name; }}
               onblur={() => pointing = undefined}
               onkeydown={e => move(e, index)} onclick={e => choose(name, e.currentTarget)}>
-              <Glyph size={options.size} strokeWidth={options.stroke}/>
+              <Glyph/>
               {#if measuring === name}
                 <span class="radius sample" aria-hidden="true" style:width={(options.size + options.reach) * 2 + "px"}
                   out:fade={{duration: reduced ? 0 : 180}}></span>

@@ -3,6 +3,7 @@
 import assert from "node:assert/strict";
 import { parseHTML } from "linkedom";
 import * as drawings from "../packages/lucide-svelte/src/drawings.ts";
+import { mountDrawing } from "../packages/lucide-svelte/src/runtime/player.ts";
 import { attend, configure, part, pose, proximity, register, rest, zoom, type Pose } from "../packages/lucide-svelte/src/runtime.ts";
 
 const { window, document } = parseHTML("<!doctype html><html><body></body></html>");
@@ -52,6 +53,7 @@ document.elementFromPoint = () => hit;
 const icons = Object.values(drawings);
 const visible = icons.length;
 const offscreen = 1000;
+let activated = 0;
 for (let i = 0; i < visible + offscreen; i++) {
   const button = document.createElement("button");
   const node = document.createElementNS("http://www.w3.org/2000/svg", "svg");
@@ -63,11 +65,24 @@ for (let i = 0; i < visible + offscreen; i++) {
   node.getBoundingClientRect = () => { reads++; return rect; };
   button.getBoundingClientRect = () => rect;
   entries.push({ target: node, isIntersecting: i < visible, boundingClientRect: rect });
+  if (i >= visible) {
+    const still = part(node, "path", { d: "M4 12h16" });
+    cleanup.push(mountDrawing(node, root => {
+      const paint = icons[i % visible](root);
+      return state => {
+        hiddenPaints++;
+        paint(state);
+      };
+    }, () => {
+      activated++;
+      still.remove();
+    }));
+    continue;
+  }
   const lens = part(node, "g");
   const paint = icons[i % visible](part(lens, "g"));
   cleanup.push(register(node, state => {
-    if (i < visible) paints++;
-    else hiddenPaints++;
+    paints++;
     states[i] = state;
     pose(lens, { sx: zoom(state) });
     paint(state);
@@ -76,6 +91,7 @@ for (let i = 0; i < visible + offscreen; i++) {
 await Promise.resolve();
 intersect!(entries);
 settle();
+assert.equal(activated, 0, "Offscreen icons should keep the prerendered paths");
 paints = reads = hiddenPaints = 0;
 
 function input(type: string, x: number, y: number, pointerType = "mouse") {
@@ -151,6 +167,18 @@ assert(states[0].hold > .9);
 input("pointercancel", 30, 30, "touch");
 settle();
 assert.deepEqual(states[0], rest);
+// Scrolling an icon into view builds its drawing exactly once.
+const last = entries[entries.length - 1];
+assert.equal(last.target.firstElementChild?.localName, "path");
+intersect!([{ ...last, isIntersecting: true }]);
+settle();
+assert.equal(last.target.firstElementChild?.localName, "g");
+assert.equal(activated, 1);
+assert.equal(hiddenPaints, 1);
+intersect!([last]);
+intersect!([{ ...last, isIntersecting: true }]);
+settle();
+assert.equal(activated, 1);
 configure({ motion: "reduced" });
 input("pointermove", 30, 30);
 controls[0].setAttribute("aria-expanded", "true");

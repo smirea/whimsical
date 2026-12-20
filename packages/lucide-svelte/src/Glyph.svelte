@@ -2,7 +2,7 @@
   import type { Snippet } from "svelte";
   import type { LucideProps } from "./types.js";
   import type { Drawing } from "./runtime/art.js";
-  import { illustration } from "./runtime/player.js";
+  import { mountDrawing } from "./runtime/player.js";
 
   let {
     draw, names, still, size = 24, width = size, height = size,
@@ -20,8 +20,7 @@
   // Keep the static paths until the live drawing has painted its first frame.
   function mount(svg: SVGSVGElement) {
     if (!animate) return;
-    const stop = illustration(draw)(svg);
-    mounted = true;
+    const stop = mountDrawing(svg, draw, () => { mounted = true; });
     return () => {
       stop();
       mounted = false;

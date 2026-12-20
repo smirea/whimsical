@@ -35,7 +35,7 @@ The first release is web-only. Native iOS and Android support is planned for a l
 
 - [Drawings](packages/lucide-svelte/src/drawings) create their SVG parts once. A paint function updates those parts from a [pose](packages/lucide-svelte/src/runtime/art.ts). Give each gesture a physical cause. Keep input listeners, layout reads and framework state out of the paint function.
 - [The player](packages/lucide-svelte/src/runtime/player.ts) owns one set of input listeners and at most one scheduled frame for all mounted drawings in the document. It caches rectangles, observes visibility and size, samples the visible set after input, then paints only moving drawings. A steady near pose costs no frames. When the final actor leaves, release observers and listeners.
-- [The Svelte adapter](packages/lucide-svelte/src/Glyph.svelte) owns props, prerendered markup and lifecycle. Keep interaction logic in the web runtime and artwork independent of Svelte. A future web adapter should be able to reuse both without a second implementation of any icon.
+- [The Svelte adapter](packages/lucide-svelte/src/Glyph.svelte) owns props, prerendered markup and lifecycle. Offscreen icons keep their static SVG until the shared visibility observer first sees them. A control swapping icons mid-gesture takes over the outgoing pose immediately. Keep interaction logic in the web runtime and artwork independent of Svelte. A future web adapter should be able to reuse both without a second implementation of any icon.
 - [The gallery](apps/web/src/lib/Gallery.svelte) uses the public components, once each, with the inspector sampling the same drawing functions. Keep its stories, fonts, development tools and full catalog out of the library's runtime dependency graph.
 
 ## Performance checks
