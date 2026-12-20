@@ -2,25 +2,233 @@ import type { Name } from "./guide.ts";
 
 // The night shift at a little message office. Each story gives the drawing
 // something to act out using the lines it already has.
-export const cast: Partial<Record<Name, string[]>> = {
-  WifiOff: [
-    "Every night at closing, the keeper of the valley line sends three rings to the next station. Every night, three come back. Last Tuesday a branch came down across the wire.",
-    "The keeper knows perfectly well what a broken line means. Still, at closing time, there’s the windup from the heel, the three rings thrown with everything it’s got, and that long, hopeful lean around the branch.",
+export const cast: Record<Name, string[]> = {
+  Smile: [
+    "Smile looks after the drawer where the faces are kept. It’s seen every one of them. It has a favourite. It’s sworn to keep that part quiet.",
+    "Come closer and the mouth goes round with the effort of keeping it in. Two laughs escape before you’ve told a joke. A quick look round to see if anyone heard. Three laughs. Ask which face it likes best and all you’ll get is a wink.",
+  ],
+  Paperclip: [
+    "One slow afternoon a junior clerk hooked forty paperclips into a chain that reached from the counter to the door. It was taken apart by five o’clock. Paperclip remembers every link.",
+    "That’s why the loose end comes out when you pass, open and hopeful, feeling for something to catch. It swings a little, the way a link swings. And when a page does arrive it bites down and hangs on with all the pride of a chain of two.",
+  ],
+  ArrowUp: [
+    "The youngest carrier on the roof has never been trusted with anything heavier than a postcard. It practises before the office opens. Two flaps, a hop, a careful landing with both wings out.",
+    "Hand it a real message and it’s gone before you’ve let go. A moment later it hops back onto the perch, slightly out of breath, pretending it was never away.",
+  ],
+  Headphones: [
+    "For nine winters on the late switchboard a dance band came faintly down a crossed line from the hotel across the square. Nobody ever reported the fault.",
+    "Headphones will lift one ear for you the moment you come over, all attention. The other ear stays exactly where it was, keeping time. Before long the band across the top is nodding too, and the lifted ear creeps back.",
+  ],
+  Camera: [
+    "Every portrait on the staff board is Camera’s work, and every one is very slightly crooked. It knows. It has known since the first print dried.",
+    "These days there’s a routine. Tip left to check the frame, tip right to check it again, one small button raised for quiet. The lens narrows. You find you’re standing up straighter without being asked.",
   ],
   Bell: [
     "Bell was cast for a harbour and sold by weight to a little counter inland. It has a voice built for fog. These days it announces parcels.",
     "A parcel is still news. At the rumour of a footstep Bell gives two magnificent peals, then tries to look as if nothing happened. The rim is still quivering. The clapper has never once kept a secret.",
   ],
-  Ellipsis: [
-    "The three sisters on the bench have been asked to sit still until their number comes up. The eldest lasts two seconds. The middle one turns to hush her and finds herself in the air halfway through the shush.",
-    "The youngest was looking out of the window. By the time she catches on, she has to jump twice as high to make up for it. Down she comes on the end of the bench. Up go her sisters.",
+  Sparkle: [
+    "Sparkle arrived on the lid of a biscuit tin somebody brought in for the Christmas shift. The biscuits lasted an hour. Sparkle got itself stuck above the photograph board and took that as a promotion.",
+    "A new face going up is its cue. It strikes a tall pose, then a wide one, then throws one arm out and holds. If nobody claps it pulls itself in very small and has another think.",
   ],
   Mail: [
     "Somewhere on the second night of a long journey, Mail read the first line. Only the first line. It happens to be very good news, and it belongs to somebody else.",
     "Now whenever a customer comes near, the letter inches up all by itself. Just as the first line clears the fold, Mail stuffs it back in, presses the flap flat and turns away. There’s a corner sticking up.",
   ],
-  Smile: [
-    "Smile looks after the drawer where the faces are kept. It’s seen every one of them. It has a favourite. It’s sworn to keep that part quiet.",
-    "Come closer and the mouth goes round with the effort of keeping it in. Two laughs escape before you’ve told a joke. A quick look round to see if anyone heard. Three laughs. Ask which face it likes best and all you’ll get is a wink.",
+  Pencil: [
+    "Pencil is half the length it was in January. The missing half went, one shaving at a time, into a single notice for the office door. BACK SOON, it reads. The first draft ran to four lines.",
+    "Leave it alone for a moment and it writes a little something, tips back to judge it, and then round it comes, rubber end first, to take the whole lot off again.",
+  ],
+  Trash2: [
+    "Trash once swallowed the postmistress’s reading glasses along with the morning’s envelopes. It was turned upside down and shaken in front of the entire office. The glasses were fine. Trash has never been quite the same.",
+    "Now it asks. The lid comes up on its hinge and stops halfway, tipped toward you, and waits. Then it asks again, a little wider. Only a firm hand gets the proper clap of a lid coming down for good.",
+  ],
+  Bot: [
+    "On its first night somebody told Bot to look both ways before crossing the sorting floor, where the trolleys come through fast. It was a joke.",
+    "Bot has looked both ways before every task since, including the ones done sitting down. Left, right, a blink to file the result. Then it turns to you, bright as a lamp, with the little aerial still catching up from the second look.",
+  ],
+  UserRound: [
+    "The photograph on the staff board was taken on a Tuesday, without warning, and shows mostly the top of a head. Every night since has been practice for the retake.",
+    "Shoulders back. Chin up. Hold it, hold it. The pose lasts about as long as anyone can stand on tiptoe, then everything lets go at once and you get the real person, a little rounder, glancing up to see if you noticed.",
+  ],
+  UserRoundPlus: [
+    "There’s a bench by the stove with room for four and, most nights, one person on it. That person has views about this.",
+    "By the time you’re through the door they’ve slid along to the cold end and started patting the warm spot beside them, twice, firmly, with a look that has already poured your tea. It is very hard to keep walking.",
+  ],
+  SmilePlus: [
+    "Smile’s small cousin is in for the holidays and has been trusted with the sheet of gold stickers. One per message, they said, and only when asked.",
+    "The trouble is the one already peeled and riding on a fingertip. It keeps drifting up past the corner of an eye. Both eyes go after it, the mouth falls open, and whatever you were saying will have to be said again.",
+  ],
+  MessageSquarePlus: [
+    "The blank pad by the door has started more letters than anyone in the building and finished none of them. It always knows exactly how the first word should go.",
+    "You’ll see it draw a big breath and put one finger up, ready. Then the finger comes down, slowly, and the little tail tucks under. Give it a moment. Here comes the finger again.",
+  ],
+  Building2: [
+    "The room under the roof was let years ago to a man who mends clocks. He works when the place is quiet, which is to say now.",
+    "Every night the office draws its blinds floor by floor and settles onto its foundations like a hen. A moment later one window upstairs comes back on. The roof lifts a little on that side, as if it had nothing to do with it.",
+  ],
+  Copy: [
+    "The sheet in front is the original and hasn’t looked behind it in years. The one at the back was made from it at four in the morning, in a hurry, and has wondered ever since whether anything got left out.",
+    "So when the office is quiet it slides out for a look. It lines itself up along the top edge, checks the corners, and is back in place before the front sheet can turn one of its own.",
+  ],
+  Reply: [
+    "Years ago a question came in at closing time and sat in the tray until Monday. It was a proposal of marriage. The couple are very happy now and keep a dog, but Reply has never quite got over it.",
+    "These days it waits with its tail drawn down like the cord of a blind. Let go, and the point is off to the left with the answer, generally a little further than the counter allows.",
+  ],
+  Download: [
+    "The christening cake for the mayor’s granddaughter came by parcel post one spring. It left the tray’s care in two pieces. All the mayor said was, “Well, that saves us the first cut.”",
+    "Tray has lined up every catch since with terrible seriousness, a shuffle left, a shuffle right, lips up, ready. Arrow knows all this and finds it very funny. Watch for the little dip that’s only a tease, and the flinch underneath.",
+  ],
+  Share: [
+    "Share lent out the office umbrella once, on a wet Thursday, to a gentleman who promised to bring it straight back. It had a duck’s head for a handle.",
+    "Giving things away has been harder since. The arrow strains to be off, the two sides of the tray close round its tail, and for a moment it’s anyone’s guess. Then the grip opens, away it goes, and Share stands there with both hands empty, watching.",
+  ],
+  Plus: [
+    "Plus is the coat stand by the door. On the night shift nobody stays long enough to take a coat off, and the pegs have been empty since October.",
+    "It keeps offering all the same. One arm goes out toward whoever walks in, dips politely and waits. Then the other. When a coat does finally land, the whole stand sinks an inch under the surprise and comes up looking a good deal taller.",
+  ],
+  X: [
+    "X is the folding stool behind the counter, and it has been ready to go home since about ten past nine.",
+    "Any hint of closing time and the legs start to come together. Halfway up it remembers the hour, lets out its breath and sinks back wider than before. One foot taps. Say the word, though, and it’s flat against the wall before you’ve finished saying it.",
+  ],
+  Ellipsis: [
+    "The three sisters on the bench have been asked to sit still until their number comes up. The eldest lasts two seconds. The middle one turns to hush her and finds herself in the air halfway through the shush.",
+    "The youngest was looking out of the window. By the time she catches on, she has to jump twice as high to make up for it. Down she comes on the end of the bench. Up go her sisters.",
+  ],
+  Menu: [
+    "Forty years of receipts went across the floor in about a second and a half. Somebody had opened Menu too quickly. It took three people until morning to put everything back in order.",
+    "Since the Great Spill, Menu opens with care. It breathes in first, top and bottom bowing out like ribs, and holds everything tight. Then comes the sigh, and three neat lines, and nothing on the floor.",
+  ],
+  Settings: [
+    "Settings is the dial on the office safe. The manager who set the combination retired to the coast and took the third number with her. The first two it knows by heart. Seventeen, then four.",
+    "So most nights go the same way. Two clicks one way, a long turn back, and a hopeful little push at the middle to see whether anything gives. Nothing gives. Still, there are only so many numbers, and the shift is long.",
+  ],
+  Hash: [
+    "The channel sign was painted in a hurry by someone with a train to catch. Four strokes, done in under a minute, and the two tall ones leaning like a man in a wind.",
+    "Hash has been trying to stand up straight ever since. When company comes it pulls itself up tall and square and holds its breath. It lasts about as long as a breath does. Then down it comes, crossbars sagging, further over than before.",
+  ],
+  Check: [
+    "On the night of the great storm every message in the building got through. Check ticked them off one by one, a full column without a single gap, and looked up to find the room empty.",
+    "It has finished each tick the same way ever since. A short step down, then the long arm thrown up as high as it will go and held there, trembling a little, for as long as it takes a person to clap.",
+  ],
+  CheckCircle2: [
+    "The brass seal has pressed its mark into nine thousand documents and remembers the best of them. A birth notice in blue wax. A treaty about a hedge.",
+    "Down it comes, square and firm. Then it lifts away and tips back to admire the edge, turning a little so the scallops catch the lamp. The tick inside stands very straight. Somebody ought to look pleased, and it has volunteered.",
+  ],
+  Clock3: [
+    "Eleven years ago the mail van left without the sack because the clock over the out-tray was four minutes slow. Nobody said a word about it. The clock has run a touch fast ever since.",
+    "While something waits to go, it counts in a hurry, two ticks squeezed into the space of one, and then stands there drumming its short hand until headlamps swing into the yard.",
+  ],
+  History: [
+    "History keeps the day book and can walk you back through every notice the office has ever pinned up. The dull years go by at a trot.",
+    "On the very first afternoon, the whole staff signed the book and somebody brought plums. The hands slow right down there. Each time the little arrow has to give a tug to get things moving again.",
+  ],
+  ArrowRight: [
+    "The fastest arrow on the night shift also holds the office record for false starts. It hears a starting pistol in a dropped pencil, a closing drawer, the kettle.",
+    "It will crouch, go a beat too soon and shuffle back with its head down. When you really do say go, it’s halfway down the hall before its own tail finds out.",
+  ],
+  ArrowLeft: [
+    "The return courier knows the way back by heart. Third floorboard creaks. Mind the coat stand. Don’t wake the cat.",
+    "So it goes on tiptoe with its shoulders up around its ears, and freezes mid-step at the smallest sound. Give the word and all that caution evaporates. It bolts for the last room, and its tail has to run to keep up.",
+  ],
+  ArrowLeftRight: [
+    "Two couriers share one narrow corridor and have met in the middle of it every night for eleven years. Each steps aside for the other. Both pick the same side.",
+    "They try again and pick the other one. There’s a small bow, a longer pause, and then they squeeze past with their tails tucked in, already rehearsing who goes first tomorrow.",
+  ],
+  ArrowDown: [
+    "It’s a long way down to tonight’s newest message, and this little arrow has made the trip more often than anyone. You’d think it would have stopped looking first.",
+    "It hangs from its cord over the drop, dips one cautious toe and snatches it straight back. Then you say go, and it lands flat on both arms like someone who meant to do exactly that.",
+  ],
+  ChevronRight: [
+    "The guide knows every corridor in the building by name. It would love to introduce you if you’d only keep up.",
+    "It strides two paces ahead, stops and waits with its whole body pointed at the next door. One heel starts to tap. Follow and it’s off again at once, pleased as anything, both heels flying out behind.",
+  ],
+  ChevronDown: [
+    "Ask the keeper of the lists for anything and it has nodded before you reach the end of the sentence. Twice, usually, and once more for luck.",
+    "Then it ducks under the lid, rolls onto its shoulders and holds the whole list open above its head for as long as you care to browse. Its arms shake a little. It would never mention that.",
+  ],
+  ChevronsUpDown: [
+    "Two arrows and one very unreliable memory make up the office lift. It sets off for the attic, gets halfway and recalls something important in the basement.",
+    "You can watch it change its mind. Up goes one arrow while the other hangs back on a slack cable, and then both come rattling down together. Press the button and it finally commits, trading top for bottom with a clank.",
+  ],
+  ExternalLink: [
+    "The office has one window that never quite shuts, up in the corner where the wall runs out. The arrow that lives there has spent whole nights leaning out of it.",
+    "Up on its toes it goes, one heel hooked inside for safety, craning to see where the road ends. Then its nerve fails and it ducks back in. One of these nights somebody will say the word, and it will simply let go.",
+  ],
+  LogOut: [
+    "The last clerk to leave has never managed a short goodbye. Coat on, hat on, one foot over the step, and there’s always one more thing it meant to say.",
+    "The door has learned to help. It waits through the first farewell and the second, then swings round and gives a gentle push. The latch catches a moment after the tail is through.",
+  ],
+  RefreshCw: [
+    "The old duplicator in the back room has a crank that never catches first time. The operator knows this. Everybody knows this.",
+    "First comes a run-up, a heave, a slip and a short, dignified silence. Then it squares up and goes again, and this time the whole wheel swings clean round and comes up exactly where it started, as though nothing had ever been wrong.",
+  ],
+  File: [
+    "Somebody turned down the corner to keep their place and never came back for it. That was a long time ago. File would very much like to look new.",
+    "So before anyone arrives it presses the corner flat and holds it there, stiff as a board, hardly breathing. For one lovely second the page is perfect. Then the corner springs up again, larger than ever, and File pretends that was the plan all along.",
+  ],
+  FileText: [
+    "It is a letter, and it has been ready to post since March. The middle was never the problem. Two good solid lines, hardly a word changed.",
+    "The ending is another matter. Yours. Yours ever. Yours, with a great deal more than that. The last line runs right out to the margin and is cut back to almost nothing. And every so often, very quietly, the first line tries on Dearest.",
+  ],
+  CodeXml: [
+    "The last wire sent from this office was a birthday greeting. MANY HAPPY RETURNS STOP. That was some years ago, and the telegraph key has kept its hand in ever since.",
+    "Anything that comes near gets tapped out in code, asked for or otherwise. Short, short, long. The bar rocks, the right-hand contact jumps at every knock, and the left one leans in to hear how it sounded.",
+  ],
+  PanelRightOpen: [
+    "Something is going on behind the partition. The hinges can feel it. There are pages back there, people say, whole stacks of them.",
+    "The little latch sidles up and leans on the door to listen. It eases the top open a crack. A floorboard creaks, and it’s back in the middle of the frame in one bound, studying the ceiling.",
+  ],
+  PanelRightClose: [
+    "There’s a draught. The latch felt it the moment the side door opened, and nobody else seems to mind in the slightest.",
+    "It puts a shoulder to the panel and pushes until the seam sits true. Lovely. Then, very slowly, the door slides back a finger’s width all by itself, and the latch turns round to give it a look.",
+  ],
+  Maximize2: [
+    "The office sprawler shares a desk with a very tidy neighbour and has been sitting with its elbows in since nine o’clock.",
+    "Lean close and you’ll catch the stretch it has been saving up. Both arms go out to the far corners, fingers spread, with a little shiver right at the top. Then one elbow creeps an inch further, just to see whether anyone minds.",
+  ],
+  Minimize2: [
+    "The tidiest clerk in the office folds things. Maps, napkins, the evening paper, a coat somebody left on a chair. It has shared a desk for years with someone who sprawls, and it has opinions about that.",
+    "When the room gets too big it draws both corners in toward the middle and pats the crease flat. Twice. Then it parts them a crack to check the fold is square.",
+  ],
+  Play: [
+    "Play is a scrap of sail with nowhere to go, and it treats every passing hand as a change in the weather.",
+    "Come near and it fills from your side, strains forward twice and is hauled back by its own hem. The loose edge shivers while it waits. Say the word and it splits down the seam with joy, which is embarrassing, and pulls itself together.",
+  ],
+  Pause: [
+    "Two brothers share the job of stopping things. While they wait, they hold their breath. Neither will say who is winning.",
+    "They swell and stand taller, cheeks out, perfectly level. The one on the right always goes first. He lets out the smallest gasp, sags half an inch and straightens again at once, hoping it didn’t count.",
+  ],
+  Square: [
+    "Square is the block of printer’s lead that sits on the finished stack so the draught from the yard door can’t lift a page. One job, never once late for it.",
+    "Sitting still all night takes more character than people think. When the room goes quiet it rocks up onto one corner, hangs there like a child tipping a chair, and comes down flat with a small proud thump.",
+  ],
+  Mic: [
+    "Mic took down telegrams by ear for years, good news and bad, most of it arriving half a word at a time. What that teaches you is how to wait.",
+    "Come close and it draws itself up. A small tilt your way, a little higher on the stand. It would hate to miss the very first syllable. The instant you speak, the sound climbs the capsule like mercury.",
+  ],
+  MicOff: [
+    "The perfect remark came to it about one second after the bar went across. It was a really good one, short, with a turn at the end.",
+    "It’s still in there. Now and then you can see it rise, pushing one side of the capsule out past the bar. Then comes a swallow, all the way down the stand, and a look of great patience.",
+  ],
+  PhoneOff: [
+    "Phone’s mother rang every Sunday from a call box on the coast, and neither of them could bear to be the one who put the receiver down. They would count to three together and then both stay on, laughing.",
+    "That’s how it still leaves. Down it goes, nearly to the hook, then up again for one more thing. Press and it finally lets go.",
+  ],
+  BellOff: [
+    "A kitten has claimed the bottom drawer of the night clerk’s desk. So after nine the old harbour bell wears a ruler through its loop and takes a vow.",
+    "Silence is hard work for that much brass. It creeps about on its rim, wincing at itself. When the clapper swings loose anyway, the whole bell freezes against the ruler and listens for a mew.",
+  ],
+  WifiOff: [
+    "Every night at closing, the keeper of the valley line sends three rings to the next station. Every night, three come back. Last Tuesday a branch came down across the wire.",
+    "The keeper knows perfectly well what a broken line means. Still, at closing time, there’s the windup from the heel, the three rings thrown with everything it’s got, and that long, hopeful lean around the branch.",
+  ],
+  CirclePause: [
+    "“Just resting my eyes,” says the round face to nobody at a quarter past three.",
+    "The lids come down by slow degrees, one a little ahead of the other, and the whole round face sinks with them. Then a chair scrapes somewhere and both eyes fly open, taller than before. It was awake the entire time. Ask it anything.",
+  ],
+  LoaderCircle: [
+    "Somebody sent the office runner to fetch the answer, and it has been running ever since. Round the corridor it comes, scarf flying, calling that it won’t be a moment.",
+    "The far corner catches it out on every lap. Its heels skid, the scarf bunches up behind, and then it’s away down the straight with everything streaming. Nobody has seen it arrive. It’s always just about to.",
   ],
 };

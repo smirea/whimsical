@@ -212,12 +212,10 @@
       <p>{#if step && (single || !playing)}<b>{step.label}.</b> {step.note}{:else if pinned}{story.active ?? story.selected}{:else}<b>{story.use}.</b> {story.release}{/if}</p>
     </div>
     {#key name}
-      {#if cast[name]}
-        <details>
-          <summary>Meet {name} <ChevronDown size={14}/></summary>
-          {#each cast[name] as paragraph}<p>{paragraph}</p>{/each}
-        </details>
-      {/if}
+      <details>
+        <summary>Meet {name} <ChevronDown size={14}/></summary>
+        {#each cast[name] as paragraph}<p>{paragraph}</p>{/each}
+      </details>
     {/key}
   </div>
 </section>
