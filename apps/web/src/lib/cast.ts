@@ -3631,4 +3631,124 @@ export const cast: Record<Name, string[]> = {
     "The footnote clerk lives in a small box at the bottom of everything. He waves three crossed arms at readers who skip him and spins a little when someone finally looks.",
     "He gets one arm out first and the others rush to catch up. Even the corners of his box have taken to turning a little after he does.",
   ],
+  SquareBookmark: [
+    "The archivist marks her place with a ribbon she pressed herself in a flower book. Its forked tail swishes when a draught comes through, and she smooths it with a thumb.",
+    "The weight of the ribbon makes a hollow in the top of the book. She tucks it up under her thumb and out it falls again, kicking both heels.",
+  ],
+  SquareCode: [
+    "Two cipher clerks sit back to back in a booth and argue in chevrons. One leans away, the other leans away harder, and the booth creaks between them.",
+    "Watch the left clerk try a short sharp jab. His neighbour takes a longer run at it and nearly puts a shoulder through the wall. They both duck back inside.",
+  ],
+  SquareDimensions: [
+    "The tailor for envelopes carries two set squares and measures every parcel from opposite corners. They creep apart along the diagonal, agree on the figure and click back.",
+    "One square gets a head start by letting out both arms. The second reaches just a fraction further. The parcel stretches to oblige, then remembers its proper size.",
+  ],
+  SquareDivide: [
+    "The paymaster splits every tip jar down the middle with a ruler and two beans. The beans hop the line when he is not looking, and the totals never match.",
+    "Each bean waits for the other to come down before taking off. He pins them close on either side of his ruler and they shoot straight out of his hands.",
+  ],
+  SquareDot: [
+    "A single full stop was left in the composing tray after the type was melted. It rolls quietly from corner to corner, listening at each wall for a sentence to end.",
+    "The right wall gives a little and passes the news round the tray. Back in the middle the stop makes itself very small indeed. Someone might need it any minute.",
+  ],
+  SquareEqual: [
+    "The scales officer balances two brass bars on nothing at all. When one slips ahead he sighs, nudges the other after it, and they finish exactly level every time.",
+    "The upper weight has a dreadful head start. By the time the lower one catches up, its partner is already sliding the other way. A little daylight between the two helps him judge.",
+  ],
+  SquarePercent: [
+    "The discount clerk juggles two peas over a slanted ruler and promises a tenth off anything. The peas trade ends whenever he talks fast, which is always.",
+    "He can send one down as the other comes up without breaking his patter. A nod of the till and both peas are back in their own corners.",
+  ],
+  SquareRadical: [
+    "The actuary digs under every number looking for its root, like a terrier under a fence. His hooked spade goes down sharply and the long handle shakes above.",
+    "Two digs usually do it. On the first he puts his whole weight on the blade. On the second the handle still shivers in his hands.",
+  ],
+  SquareSlash: [
+    "The corridor sweeper leans her broom across the cupboard doorway when she naps. It slips slowly down the frame and she props it back without opening her eyes.",
+    "The bottom corner knows its part by heart. Just as the broom is about to lie down altogether, the corner gives it a good shove. She sleeps through the rattle.",
+  ],
+  SquareSparkles: [
+    "The window dresser polishes one corner of the display so hard it wore through. A big gleam hangs in the gap and a shy little cross waits below for notice.",
+    "The loose ends of the window reach after the turning star. Only when it dwindles does the apprentice dare a proper twinkle. Give them a polish and the little one spins with delight.",
+  ],
+  SquareSquare: [
+    "The inkwell sits in its tray and the tray believes it is the inkwell. They breathe in opposite directions all night, one swelling as the other shrinks, neither giving way.",
+    "The tray makes a point of leaving just enough room for the well. The well turns a little to see if that includes the corners.",
+  ],
+  SquareStack: [
+    "Three coasters from the canteen have been stepping down the desk since closing. The top one shuffles first, the others follow like ducklings, and nobody admits who started it.",
+    "The leader takes a little skipping step. The second coaster has just got both feet down when the third comes sailing up behind it.",
+  ],
+  SunDim: [
+    "The pilot light in the boiler room keeps itself low out of manners. Eight motes drift round it like gnats, and it only brightens for someone who whispers.",
+    "One mote swells up and drifts out of earshot. Its neighbour follows suit. By the time the news gets round the boiler, the little flame has taken two careful breaths.",
+  ],
+  SunMedium: [
+    "Mid morning comes to the night office as a rumour. This one stretches eight short arms like a cat on a sill, one after another, and turns to warm the other side.",
+    "One paw reaches out, then the next. A proper stretch takes all eight paws and a slow roll from one warm cheek to the other.",
+  ],
+  SunMoon: [
+    "At shift change the day clerk and the night clerk share one stool for a minute. He beams over her shoulder while she leans away, yawning politely into her sleeve.",
+    "She rocks back far enough to give him an inch. Up comes his forehead, then three bright fingers waving to the next customer.",
+  ],
+  SunSnow: [
+    "The weather desk was merged in the cuts and one clerk now does both. Her left side beams, her right side frosts, and she sneezes whenever the two meet.",
+    "First a flush of warmth spreads down one cheek. Then the ice crystals on the other cheek begin to twitch. You can tell exactly when she loses the fight.",
+  ],
+  TableDictionary: [
+    "The glossary keeper lists every word down a narrow left column and its meaning at length beside. Her finger runs down the entries and the rows hop to attention.",
+    "The column widens for a particularly long word. The top entry ducks under her fingertip, the next one ducks too, and the whole page leans over to read along.",
+  ],
+  TableProperties: [
+    "The inventory clerk writes every item out fully and its count in a cramped margin on the right. He widens that margin by a hair each night and hopes.",
+    "The bottom entry makes room first. The one above follows. Just as he starts the last zero in a hundred, the margin snaps back and claims it.",
+  ],
+  TableTennis: [
+    "The canteen champion has not lost since the roof leaked. He keeps the ball dancing on the bat between shifts and twists his wrist for a spin nobody returns.",
+    "He lets you see the ball leave the rubber. The trick is in the handle, already swinging the other way while your eye follows the ball.",
+  ],
+  ToolCase: [
+    "The repairman's case is latched but the wrench never quite fits inside. It pokes its head over the lid like a nosy dog, and the hammer tries to follow.",
+    "The wrench cranes out to see who needs a hand. Up comes the hammer for a look too. The lid bobs under the pair of them and the latch slides crossly across.",
+  ],
+  TrainTrack: [
+    "The mail line runs past the back window and the sleepers count every train aloud. When the express is due they tremble in order, from the far end to the near.",
+    "The rails take up the hum between them. The last sleeper is so pleased to have got the number right that it kicks both heels up.",
+  ],
+  TreeDeciduous: [
+    "The courtyard oak has outlived four postmasters and keeps their gossip in its leaves. It shakes its three round shoulders when it laughs and drops nothing, out of pride.",
+    "The left side usually gives way first. By the time the laugh gets to the other side the trunk is doing its best to look the other way.",
+  ],
+  TreePalm: [
+    "A postcard palm that somebody potted by the radiator as a joke. It believes in the sea completely, and fans its two fronds at any warm draught from the corridor.",
+    "One fan goes up as the other comes down. The whole trunk bends out to sea and a little leaf paddles furiously to help.",
+  ],
+  TreePine: [
+    "The pine in the yard stands at attention through every season like an old sergeant. Snow slides off its three skirts one tier at a time, and it never flinches.",
+    "The point gives the order. Three crisp little shrugs run down the branches. Only when the lowest boughs have cleared does the sergeant permit himself a nod.",
+  ],
+  UndoDot: [
+    "The eraser boy runs backward down the corridor to fetch what was said by mistake. His pebble rolls along behind and usually gets there after he has already left.",
+    "He can catch a careless word on the very corner of his elbow. The pebble has to take a little run in the wrong direction first.",
+  ],
+  VideoOff: [
+    "The newsreel camera was barred after filming the mayor asleep. It still pans its lens toward anything interesting, and the bar slides over to block the view each time.",
+    "First a tilt of the lens, then a shuffle of the box. The censor knows this routine and brings the bar across before the mayor can even yawn.",
+  ],
+  WandSparkles: [
+    "The conjurer from the Friday social never returned his deposit and left his wand behind. It still rehearses the big finish alone, flicking its tip while glints argue about timing.",
+    "The handle plants its heel, the cuff slips and the tip cracks through the air. Each little light is quite sure it was first.",
+  ],
+  ZapOff: [
+    "The generator's spark was struck off for scaring the pigeons. It crouches behind the rail with its elbows in, and a crackle still runs down one half and jumps the gap.",
+    "The spark starts high and runs straight into the bar. A moment later the other end kicks as if somebody had stepped on its toe.",
+  ],
+  ArrowBigUpDash: [
+    "The lift operator announces every floor by standing on his toes. His footstool stays below and scuffs after him, a half step behind for the whole ride.",
+    "He bends his knees just before the call and stretches the last syllable all the way up. Below him the stool takes a flying jump and lands a little wider.",
+  ],
+  ArrowDownAZ: [
+    "The filing sergeant lines the alphabet up shortest first and marches down the row with a pointer. The last letter always tries to sneak up front and gets tapped back.",
+    "A gives a smart nod on the way past. Z edges up the file until the very point of the pointer comes down beside it.",
+  ],
 };
