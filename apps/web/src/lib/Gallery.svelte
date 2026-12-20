@@ -28,7 +28,8 @@
     const compactName = normalize(alias);
     if (!bySlug.has(compactName)) bySlug.set(compactName, name);
     bySlug.set(slug(alias), name);
-    terms.set(name, terms.get(name)! + compactName);
+    // Keep matches inside one label. "Latest" plus "ArrowDown" otherwise matches "star".
+    terms.set(name, terms.get(name)! + " " + compactName);
   }
   let options = $state<Options>({ ...base });
   let current = $state<Name>("Smile");
