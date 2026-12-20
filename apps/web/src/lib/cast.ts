@@ -4551,4 +4551,84 @@ export const cast: Record<Name, string[]> = {
     "A balloon that slipped its string and met the ceiling. It bumps along the plaster all night looking for the skylight it remembers.",
     "It drifts from one side to the other, trying the ceiling in two different places. Each knock flattens its top a little and sends a ripple along the plaster.",
   ],
+  ArrowUpWideNarrow: [
+    "A wedding cake baker stacks tiers smallest on the bottom by mistake. She holds her breath and steadies the top with one finger.",
+    "The wide tier goes first. The middle slides the other way to catch it. For one dreadful moment everything holds still, then her finger shoots up and the cake shivers all the way down.",
+  ],
+  AzerbaijaniManat: [
+    "A carpet merchant sits under his tent arch with one pole through the middle. He taps the pole whenever a price pleases him.",
+    "A little tap gets the canvas moving. The two feet shuffle for a better purchase, the whole roof sinks low and up goes that pole with a price he can live with.",
+  ],
+  BadgeQuestionMark: [
+    "The quiz night host wears a frilly rosette and has forgotten the answer card. He scratches his head and stalls with a drumroll.",
+    "He sends a ripple all the way round his ribbon. The dot keeps time beneath the hook. Just as the hook winds itself into a knot, up pops the dot with a very good guess.",
+  ],
+  BangladeshiTaka: [
+    "A river ferryman with a hooked pole and a curled toe. He hums crossing songs and trails one foot in the water on slow nights.",
+    "The tune travels from the nodding hook down to a toe that curls around the current. He balances on the crosspiece, draws his foot in and sweeps it out on the long note.",
+  ],
+  BelarusianRuble: [
+    "A potato farmer with a round belly and a wide belt. He loosens it one notch after supper and pats his stomach contentedly.",
+    "The bar slips out to one side. He rocks on his heels, sucks in his belly and tries the old notch. The belt springs free so smartly his whole middle bounces.",
+  ],
+  BookOpenText: [
+    "A bedtime reader who mouths every word. She licks a finger before turning and always falls asleep two lines from the ending.",
+    "Her place skips from line to line. One page lifts, then the other. Both droop as her eyes close until a sudden turn of the right page sends the words jumping back into focus.",
+  ],
+  BoxesLinked: [
+    "Two crates fell in love across the warehouse and strung a line between them. They tug it gently to say goodnight.",
+    "The top crate takes up the slack on one side. The other line straightens in reply. They squeeze as close as the packing allows, then a tug from below sends a ripple home.",
+  ],
+  BrainCog: [
+    "An insomniac inventor whose best idea arrives at three in the morning. One small gear behind his forehead never stops ticking it over.",
+    "One tooth catches and the wheel starts going. The idea passes from side to side until he squeezes his eyes shut to remember it. The wheel whirs back to life just as he lets go.",
+  ],
+  BuildingComplexPlus: [
+    "A landlord who cannot stop adding wings. He promised his mother a tower with a ballroom and is currently on annex number nine.",
+    "The little plus twists like a rubber stamp. First one roof rises, then the other. Even the windows blink at the plans. One firm stamp and the doorway stretches to welcome the musicians.",
+  ],
+  ChartBarBig: [
+    "Two weightlifting brothers lie on a bench comparing reach. The upper one always wins by a hand and the lower one stretches anyway.",
+    "The lower brother gets a head start. The corner of the bench bends as each takes a turn. They both pull in tight, and the upper one shoots ahead before his brother can catch him.",
+  ],
+  ChartBarDecreasing: [
+    "A storyteller whose tales get shorter as the candle burns. The last one is three words and the listeners clap hardest for it.",
+    "One elbow on the counter, the storyteller leans in for the long opening sentence. By the third line there's barely room for a flourish. Somehow that gets an encore.",
+  ],
+  ChartBarIncreasing: [
+    "A fisherman whose catch grows with each retelling. He spreads his hands wider down the list and nobody at the desk corrects him.",
+    "Watch the first modest estimate creep out over the counter. By the third telling the thing has grown a tail with a mind of its own. Even the shelf gets a knock.",
+  ],
+  ChartBarStacked: [
+    "Two layered sandwiches rest on a shelf. Each has a filling line the cook checks by squeezing, and the lower one always squirts.",
+    "The cook gives the top slice a firm pat and checks the one underneath. The filling is halfway out already. Both sandwiches puff right up again the moment the cook lets go.",
+  ],
+  ChartBellCurve: [
+    "A camel who believes she is perfectly average. She walks the dune with her single hump held high and curtsies at both ends.",
+    "She crosses the sorting desk on long rolling strides. Every time she meets her reflection in a brass letter scale she tries to make herself small. It lasts about a second.",
+  ],
+  ChartColumnBig: [
+    "Father and son measure themselves against the pantry doorframe. The boy stands on tiptoe every single time and the father slouches kindly.",
+    "The boy has learned to get both heels clear of the floor just as the pencil comes out. His father inclines his head to read the new mark. A record again.",
+  ],
+  ChartColumnDecreasing: [
+    "Three candles lit at dusk burn down in a row. The last stub flickers bravely and the tall one pretends not to watch.",
+    "A draught works its way along the windowsill. Each candle bows a little lower than its neighbour until a speck of flame at the end turns round and lights up the whole row.",
+  ],
+  ChartColumnIncreasing: [
+    "Three bamboo shoots race for the skylight after rain. The littlest one keeps a tally of each fingerwidth gained and announces it.",
+    "First a little tug, then a tremendous reach from the far end of the pot. The smallest shoot gets so excited at the result that both its roots leave the soil.",
+  ],
+  ChartColumnStacked: [
+    "Two thermos flasks stand filled to different marks. The night clerk shakes each to guess what is left and the tea sloshes.",
+    "One ear against the short flask, the clerk tips them apart and listens. A wave rattles up the taller one in reply. There's enough in there for the whole late shift.",
+  ],
+  CircleLetterB: [
+    "A baker with two round loaves under one arm. He puffs both out when praised and the bottom loaf always rises a little more.",
+    "At the first kind word he tucks the bottom loaf out in front. Then he stands tall and gives each crust a turn in the light, letting out his belt a notch.",
+  ],
+  CircleLetterC: [
+    "A crescent moon nibbled a biscuit once and kept her mouth open for more. She turns toward any rustling packet in the office.",
+    "She's learned the difference between a letter being opened and a wrapper coming undone. Even so she swings round twice to be certain, taking a hopeful little bite of air on the way.",
+  ],
 };
