@@ -1831,4 +1831,84 @@ export const cast: Record<Name, string[]> = {
     "Somebody left a list of dance tunes pinned by the switchboard, with a single note drawn beside it for luck. List Music took the note seriously.",
     "The note taps its round foot on the floor and its tall stem leans into the beat. The three lines sway after it like a row of people who do not quite know the words. The longest one always comes in late.",
   ],
+  MailClock: [
+    "An envelope who promised to wait for the dawn coach and has never once been early. He keeps a pocket watch against his side and checks it so often the hands have grown dizzy.",
+    "So the minute hand never rests. It whips once round the dial while the hour hand drags after it, and both flap lines tap at his side like a boot on a platform.",
+  ],
+  MailMinus: [
+    "A tidy widow of an envelope who gives one letter away each night to keep her drawer light. She draws the line slowly, pats the flap closed and never asks where it went.",
+    "Her dash takes the slow walk out along the bottom and comes home thinner. Only after it turns back does the flap give its long, unhurried nod of approval.",
+  ],
+  MailPlus: [
+    "The newest envelope in the rack, she is stuffed so full she crackles, yet she waves at every passing postcard to climb in. Her plus is a little flag she cannot hold still.",
+    "Watch the flap. It pops wide open like a greedy mouth while the whole envelope puffs up, and the little plus waves back and forth below, calling the next one in.",
+  ],
+  MailSearch: [
+    "A retired customs envelope keeps a monocle on a string and suspects every parcel of smuggling pepper. He sweeps the glass over his own flap first, just to be thorough, then squints at yours.",
+    "The lens leads the inspection up along the flap, the handle dangling behind like a string, and the flap lifts one guilty corner as the glass passes over it.",
+  ],
+  MailSend: [
+    "An envelope who folds a paper dart from every stamp margin and launches it off the sorting table. She once reached the far window in a single throw and has been chasing that distance since.",
+    "Each throw starts with a draw back toward the corner. The dart glides out along its nose and the flap ripples a moment later, caught in the draught.",
+  ],
+  MailX: [
+    "A grumpy envelope returned unopened from nine addresses, he now refuses everything on principle. He crosses his own corner before anyone else can, then peeks to see whether somebody minds.",
+    "His cross shakes no with its whole head, squashing as it turns. Meanwhile the flap sinks in a sulk and lifts again for a quick look at who is watching.",
+  ],
+  MapMinus: [
+    "An old survey sheet who lost a village to a flood and now rubs out one lane each night so the paper matches the land. He folds himself smaller with every honest subtraction.",
+    "The right panel folds in first and the dash shrinks to match the narrower sheet. The middle crease bends late, then everything opens out slowly again.",
+  ],
+  MapPlus: [
+    "A restless chart drawn by a girl who never finished a coastline, it begs each courier for news of new roads. It unfolds a fresh panel at the smallest rumour of a bridge.",
+    "A ripple runs through the panels from west to east, each one lifting as the last settles, and when it reaches the corner the plus flips over like a coin.",
+  ],
+  MonitorDot: [
+    "The watchroom screen has one firefly that settled on her corner during a storm. She keeps perfectly still so it will stay, though she cannot help rocking when it glows.",
+    "The dot pulses as it circles its little patch of corner. Each glow tips the screen toward it, and the stand sways a moment later under the weight.",
+  ],
+  PhoneLog: [
+    "A receiver who writes down every caller in two short lines, because he once forgot a name and a wedding was missed. He rocks in his cradle, reciting the list under his breath.",
+    "The handset rocks while the two lines rewind together and write out again, the top one first, the shorter one a beat behind.",
+  ],
+  PlayOff: [
+    "The projectionist was asked to stop the reel during a funeral telegram and has kept one hand on the shutter since. He leans toward the lamp whenever the room goes quiet and catches himself.",
+    "PlayOff is both halves of the arrow and the bar between. The upper piece creeps forward, the slash swings across and shoos it back, and the lower body lets out a long sigh. Nobody gets to play.",
+  ],
+  SendHorizontal: [
+    "A paper dart folded by the dispatch boy, who throws every note down the long counter and counts the bounces. His best throw reached the stamp drawer and he tells it nightly.",
+    "The crease is the arm of the throw. It reaches forward first and the nose hurries after it, while the wings flap loose at the back and the tail notch tucks in for the run.",
+  ],
+  ShieldCog: [
+    "The gatehouse engineer oils the portcullis wheel at every bell, convinced the hinges gossip when dry. She once kept a duke waiting an hour while she replaced one stubborn pin.",
+    "She works the wheel the way you work a stiff lock. Two firm notches forward, the shield wall bracing at each, then a long roll back while a ripple of oil runs round the teeth.",
+  ],
+  ShieldUser: [
+    "The night doorman stands inside his own coat of arms and greets each caller by their grandmother's name. He ducks behind the crest when strangers arrive, then peers over to check.",
+    "His head is the whole show. It sinks down behind the shoulders, bobs up for a better look, and the shield shivers on its point as if the door had just been knocked.",
+  ],
+  SmartphoneCharging: [
+    "The pocket telephone naps on the windowsill during storms, hoping to catch a stray flash. It woke once with a full belly and a ringing headache and has chased that feeling ever since.",
+    "A jolt runs down the bolt one bend at a time, top to bottom, and the case swells a little with each one. At the end of the run the bolt flickers, still hungry.",
+  ],
+  SquareActivity: [
+    "The infirmary clerk logs the pulse of the telegraph line in a small framed chart. He held his breath through the great outage and still gasps a little when the needle jumps.",
+    "A pulse runs through the line from left to right. When it reaches the tall spike the spike leaps up, and a moment later the frame flinches as if the clerk had jumped too.",
+  ],
+  SquareKanban: [
+    "Three queues of envelopes hang on the sorting board and each believes it is the shortest. The middle one cheats by passing letters to its neighbours when the foreman looks away.",
+    "The middle bar shrinks and leans right, and the right bar grows as if handed something. The left bar stretches in jealous answer, and the middle sneaks back to shrink again.",
+  ],
+  SquarePlay: [
+    "The lantern show operator keeps one slide loaded behind the little window and bounces on her stool before every showing. She has run the same harbour picture nine hundred times, delighted.",
+    "The triangle is the operator on her stool. It bounces forward, the right side of the frame bulges out to make room, and then the triangle rocks back to try again.",
+  ],
+  SquareUser: [
+    "A staff portrait hangs by the punch clock and its sitter never liked the angle. Each night he straightens his collar, shifts within the frame, and tries the other cheek.",
+    "The head leads. It slides to one side and turns its cheek, the shoulders shrug along after it, and then it tries the other side. The frame never moves an inch to help.",
+  ],
+  TextPen: [
+    "The copy editor cannot leave a short line alone. She once extended a farewell telegram by four words out of pity, and the sender married the recipient the following spring.",
+    "The pen scribbles at the bottom line and it grows a little longer under the nib. Meanwhile the middle line wriggles, quite sure it deserves the attention more.",
+  ],
 };
