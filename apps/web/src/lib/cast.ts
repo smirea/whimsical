@@ -391,4 +391,84 @@ export const cast: Record<Name, string[]> = {
     "Dot fell off a nib in the middle of somebody's address and dried on the blotter. It has watched a great many letters go by since, and the ones it likes best have a little dot floating on top.",
     "So it practises. A squat, a spring, a moment hanging in the air exactly where the dot of an i would be. It lands flat and has another go.",
   ],
+  Folder: [
+    "Folder has been relabelled four times. Invoices, then Returns, then Miscellaneous, then Returns again in a different hand. It no longer trusts its own tab.",
+    "So it checks. The tab slides along the top edge to see whether it sits better over there, the body leans after it, and then everything shuffles home. It is Returns. It was always going to be Returns.",
+  ],
+  FolderOpen: [
+    "One night the yard door blew in and FolderOpen was lying on the counter with everything showing. A single page went out into the rain. It was a receipt for eleven shillings and it has not been seen since.",
+    "Now the front flap works as a windbreak. It tips forward to let you look, then fans up again quickly, one corner always a little behind.",
+  ],
+  FolderPlus: [
+    "FolderPlus is the spare from the stationery cupboard. Nothing has ever been written on its tab. It carries a plus in its pocket so that it feels like the start of something.",
+    "Every so often the plus floats up toward the tab to see how it would look as a label. The tab stretches to meet it. Then the plus drops back and bounces on the bottom.",
+  ],
+  Save: [
+    "Save has the key to the strongbox and has never lost a single thing. It would still like to make sure.",
+    "The little shutter at the top slides across and back, the way you rattle a handle on your way out. Then the drawer at the bottom lifts a fraction to prove it is shut too. On a busy night it checks both again before the kettle has boiled.",
+  ],
+  Upload: [
+    "A brass tube runs from the counter to the roof, and a little canister rides it with the urgent dockets. Upload is the canister and the cradle it lands in.",
+    "The cradle dips to get a good throw. Up goes the canister, further than it needs to. It comes down slower, and the cradle sags when it catches, exactly as it did the first time in 1931.",
+  ],
+  FilePlus: [
+    "FilePlus is the top sheet of a fresh ream and has been for nine days. It has decided where the first word ought to go and marked the place with a cross.",
+    "It keeps fussing with the mark. The two bars slide apart, look at the space, and cross again a touch firmer. Each time they meet the folded corner gives a little flap, like someone clearing their throat.",
+  ],
+  FilePen: [
+    "FilePen proofreads the outgoing telegrams. In thirty years it has let one mistake through, a birthday greeting sent to a man called Harlod.",
+    "Before every correction the pen backs up along its own slant, like a runner. Then two quick scratches. The page flinches at the corner both times, because it knows what red ink means.",
+  ],
+  SquarePen: [
+    "SquarePen writes the first line of other people's letters for a penny. It is very good at first lines. It takes a long while to choose one.",
+    "The nib lifts off the sheet and goes round in a small circle in the air, hunting for the word. Then one decisive dab. The two loose ends of the page reach up after it, wanting to know what it said.",
+  ],
+  PenLine: [
+    "PenLine signs for the parcels that come after midnight. Its signature is nothing special. The line underneath is another matter.",
+    "It practised that line on the back of a customs form all one winter. The pen rocks down, the line creeps over to meet the nib, then runs out long to the right with a flick at the very end. The flick took the longest.",
+  ],
+  Clipboard: [
+    "Clipboard holds the rota. Years ago it snapped shut too hard and tore the list clean across, and for a whole week nobody knew who was working Thursday.",
+    "Since then it tests its grip first. The clip lifts and opens, the board shrugs up underneath, and then come two soft bites to be sure of the paper before the proper one.",
+  ],
+  Pin: [
+    "Pin holds up the notice for a staff picnic that happened a very long time ago. Nobody has had the heart to take it down, and Pin considers this a personal achievement.",
+    "It still likes to show how it is done. Up on the needle, a tilt to take aim, then straight down into the board. The wide collar goes on trembling a moment after the rest has stopped.",
+  ],
+  PinOff: [
+    "PinOff was pulled out of the board in the spring clean and left on the sill. The notice it held was only about the coal delivery, but still.",
+    "With nothing to stand in, its needle swings loose like a leg off the edge of a chair. The two halves of the head shuffle along the bar that crosses them. They are trying to get comfortable.",
+  ],
+  Tag: [
+    "Tag went all the way to the coast tied to a trunk and came home again with nothing written on it. The string is long gone. The habit of hanging from it has stayed.",
+    "It swings from its little hole with the pointed corner dragging behind. At the top of the swing it turns its blank side up, hopeful, in case somebody has a pencil.",
+  ],
+  List: [
+    "List calls the register at the start of every shift. Three names, three answers, in order. The first two are sharp about it.",
+    "Each dot hops when it is called and its line gives a tug to say present. The bottom row is always late. It has been late every night for six years, and it always answers twice to make up for it.",
+  ],
+  ListFilter: [
+    "ListFilter decides which letters go in tonight's bag and which wait for morning. It was a tailor's apprentice once and still cuts everything a little shorter than the piece above.",
+    "The top line draws in to the width of the one below, and that one draws in too, right down to a stub. Then it lets them all back out, bottom first, having made its point.",
+  ],
+  Funnel: [
+    "Funnel fills the inkwells before the clerks come in. It has not spilled since the night of the thunderstorm, and that was hardly its fault.",
+    "It tilts its wide rim from side to side under the bottle, catching every drop. Then the narrow neck gives a swallow you can follow all the way down, and the spout kicks at the end to shake off the last one.",
+  ],
+  SlidersHorizontal: [
+    "The office has three gas lamps and SlidersHorizontal sets them at dusk. It has never once got them right the first time.",
+    "The top knob goes across, so the middle one has to come back to balance it, and then the bottom one wants a nudge. By then the top looks wrong again. It comes back in two fussy little steps and the whole business begins again.",
+  ],
+  LayoutGrid: [
+    "Four pigeonholes hang by the door, one for each street on the round. LayoutGrid is all four. The top left one serves the street with the hotel and is always the fullest.",
+    "It swells with importance and shoulders its neighbours a little thinner. The neighbours get their turn. The swell goes right round the four of them like gossip, each one giving way a moment late.",
+  ],
+  Layers: [
+    "Every receipt is written in triplicate, and Layers is the top sheet with its two carbons underneath. The carbons have never seen a customer.",
+    "So when the top sheet lifts to look, the middle one rises after it, and the bottom one after that, each trying to see over the one above. They come down in the opposite order, and the top sheet bounces softly.",
+  ],
+  PanelLeft: [
+    "There is a sliding hatch between the counter and the back room, and PanelLeft has run in the same groove since the office opened. The groove is worn smooth as a spoon.",
+    "It slides too easily now. The divider glides out wide, the frame gives a little on that side, and on the way back it always overshoots and has to shuffle out again to find its mark.",
+  ],
 };
