@@ -40,6 +40,8 @@ The original 57 used five trials drawn by Astra and reviewed by Neon and Opus. R
 
 For catalog expansion, Fable writes each backstory and directs the gestures. Opus at high effort draws the icons against the pinned artwork, then checks them at button size. Astra at high effort reviews every icon against the source, story and rendered sequence. Record a verdict per icon. Correct flagged poses and check the new frames before counting a drawing. The coordinator inspects at least one in every twenty independently, rotating through sizes and types of movement.
 
+When the five-hour allowance runs low, let Opus finish its current drawings and give new briefs to Astra at high effort. Neon reviews those drawings independently. Keep each drawing with its original reviewer through the handoff. Switch new work back to Opus and Astra once the allowance has reset.
+
 Keep at most five concurrent streams across all stages. Give each group its own draft and sheets. Only the coordinator adds reviewed drawings to the published source and gallery. Check remaining allowances at handoffs and at least every fifteen minutes. Shorten batches as the reserves approach and leave enough for work in flight. Report progress after every hundred accepted drawings, counting each canonical ID once.
 
 Give each reviewer the baseline, the new drawing, the smallest real use and the state after activation. Ask which part leads, where the intent reads most clearly and which exact frame loses it. Compare the answers against the rendered motion. Record the decision, revise the instructions where a lesson transfers, and repeat the affected checks.
@@ -57,6 +59,7 @@ In live demos and inline comparisons, disable text selection on the interactive 
 ## Review each result
 
 - Compare rest directly with the pinned Lucide SVG. Look at 12, 16, 18, 24, 32 and 64 px, thin and thick strokes, and both themes. Check the negative space between strokes.
+- Check both sides of a gap. When ImageUp climbs, the frame needs to lift with its right wing. When a grid leans, the uprights still need room for every cell. Count distinct strokes and enclosed spaces in small renders to find suspect frames. Inspect them enlarged and again at button size. A deliberate impact can close a gap for a beat.
 - Move in slowly from four directions. Look for a readable early reaction, a stronger close pose, smooth exits and no jump when hover takes over. Cross a button edge slowly and watch the surrounding icons for a sudden change in gaze or expression. Fly across a crowded row and park for twelve seconds. Watch the whole cycle at button size. The final beats should be as legible as the first. Select Hover in the inspector to study the loop in isolation.
 - Compare press with release. Try a brief tap, a long hold, five quick clicks, drag away, cancel, switch tabs and return. Confirm that a glyph never becomes another command.
 - Trigger a release directly with `celebrate` while the loop is moving. At the same pressure, gaze and loop phase, `click: 0` must paint the same pose as `click: 1`. Ease the current gesture out as the reply takes over.
