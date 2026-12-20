@@ -94,7 +94,9 @@ main { display:grid; grid-template-columns:minmax(0, 1.49fr) minmax(345px,1fr); 
 .intro p { margin:21px 0 0; line-height:1.52; font-size:clamp(15px,1.4vw,18px); color:var(--muted); letter-spacing:-.018em; }
 .catalog { margin:17px 0 0; }
 .catalog-header { justify-content:space-between; margin-bottom:13px; min-height: 32px; }
-.catalog-header b { font-weight:610; font-size:14px; letter-spacing:-.015em; overflow:hidden; text-overflow:ellipsis; white-space:nowrap; }
+.catalog-header b { flex:1; margin-right:8px; font-weight:610; font-size:14px; letter-spacing:-.015em; overflow:hidden; text-overflow:ellipsis; white-space:nowrap; }
+.catalog-header b[data-pointing]::before { content:attr(data-pointing); }
+.catalog-header b[data-pointing] span { display:none; }
 .search { border-radius:8px; gap:7px; color:var(--muted); font-size:13px; min-height:30px; }
 .search input { color:inherit; text-align:right; font-size:inherit; width:113px; border:0; background:none; border-radius:5px; padding:3px; }
 .search input::placeholder { color:var(--faint); }

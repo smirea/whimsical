@@ -198,7 +198,10 @@
       <Controls bind:options {systemReduced} {measure} name={current}/>
       <div class="catalog">
         <div class="catalog-header">
-          <b>{pointing && matches.has(pointing) ? pointing : (filter ? filtered.length + " of " + names.length : "All " + names.length) + " icons"}</b>
+          <!-- Changing a text node on each pointer crossing invalidates every cached icon position. -->
+          <b data-pointing={pointing && matches.has(pointing) ? pointing : undefined}>
+            <span>{filter ? filtered.length + " of " + names.length : "All " + names.length} icons</span>
+          </b>
           <div class="search">
             <input type="text" aria-label="Filter icons" placeholder="Filter icons" bind:value={filter} bind:this={input}
               onkeydown={e => {
