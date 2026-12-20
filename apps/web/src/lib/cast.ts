@@ -2151,4 +2151,84 @@ export const cast: Record<Name, string[]> = {
     "A dispatch that insists on travelling by the pneumatic tube. It was sucked up to the fourth floor in two seconds as a memo and has refused the stairs since.",
     "The arrow dips as if the tube is opening, then its stem stretches up and the tail follows, the head flares and slims, and the sheet and dog-ear shiver in the draught.",
   ],
+  FlagOff: [
+    "The pennant over the sorting desk was lowered the night the telegraph wire went quiet. It still practises a brave flutter behind its sash, hoping someone will ask it to announce good news again.",
+    "Ripples run out from the pole twice a lap and then a gust throws the cloth at the slash. The slash barely bows, the cloth bounces back and the pole sways on.",
+  ],
+  FolderKanban: [
+    "This satchel carries three job tickets of different lengths and cannot rest until each has moved one peg along. At dawn it likes to report exactly how far the night shift got.",
+    "Each bar hands its height to the next column in turn and lands a little long. The tab dips once for every step, like a clerk ticking off a list.",
+  ],
+  FolderPen: [
+    "A relabelling clerk who once misspelled the mayor's name on a dossier and has double checked every tab since. Its pencil hovers a breath above the cover, rehearsing the letters before committing.",
+    "The nib loops along the lower edge in quick cursive while the folder shuffles under it. Then the pen lifts, comes down with one firm dot and starts the word over.",
+  ],
+  HeartPlus: [
+    "She keeps a jar of spare kindness under the counter and tucks one extra into every parcel bound for the hospital ward. Nobody has ever caught her doing it, which pleases her enormously.",
+    "The heart beats twice a lap and after each beat the plus does a quick quarter turn, drifting into the gap of the heart and back out as if nothing happened.",
+  ],
+  ImageDown: [
+    "A framed postcard of a hill and a low sun, forever being asked for copies. It lowers each one to the basement on a little rope, counting the knots so none arrive creased.",
+    "The arrow drops three small notches as its rope pays out and the sun sets toward the hill. At the bottom the hill shrugs, then everything hauls back up with a little overrun.",
+  ],
+  LayoutList: [
+    "Two pigeonholes and their four address strips live on the wall by the kettle. The upper one fills first every night and brags about it, so the lower one has started practising speed.",
+    "A square throbs and its two lines erase and retype in letter steps. The pulse drops to the lower square, then the lower pair goes first and hands it back up.",
+  ],
+  ListCheck: [
+    "The night roster had three chores and this fellow finished the last one early, a first in his career. He keeps glancing at the tick beside it to make sure it stayed.",
+    "The tick tips back, shrinks toward its first stroke and redraws itself a little long. The upper lines nod in turn, and when the short line reaches over the tick wiggles proudly.",
+  ],
+  ListCollapse: [
+    "A pair of hinged drawer pulls guarding three shelves of ledgers. They learned from a retired librarian that anything worth reading should be opened slowly, with a small flourish and a clean thumb.",
+    "Each pull tips first, then swings down past its stop with a flourish while its shelves slide out. The shelves tuck back, the pull closes, and the other one takes its turn.",
+  ],
+  ListMinus: [
+    "Every midnight the supervisor asks for the manifest to be one item lighter, and this tidy porter obliges. He pulls the middle crate with a bow and sweeps the gap before anyone notices.",
+    "The minus tugs away and the middle line shrinks after it a beat late. The outer lines close ranks, then everything eases back with a smaller second tug.",
+  ],
+  ListVideo: [
+    "The projectionist's cue sheet, pinned beside the reels for the break room picture show. It taps its little wedge against the next title all evening, desperate for the lights to dim on time.",
+    "The wedge throbs twice a lap and each time the short lines shuffle toward it like a queue at the door. Above them the top line slides back and forth like a ticker.",
+  ],
+  ListX: [
+    "A stern little customs stamp who strikes the contraband entry from every cargo sheet. He apologises to the crossed item each time, having once been a rejected parcel himself in a colder port.",
+    "The cross chops at the short line twice, and each time it flinches shorter while the long lines above and below lean out of the way. Then the stamp tilts back and dips its head to it.",
+  ],
+  MailBadge: [
+    "An envelope that won second prize for neatest handwriting at the county fair and has worn the rosette on its corner ever since. It turns that corner toward every visitor, quite by accident.",
+    "The medal swings out on its knot as you come close. On hover it sways while the ribbon tails swing late the other way, the flap puffs twice and the whole envelope tips to show its corner.",
+  ],
+  MailCheck: [
+    "Delivered, signed for and home before the frost. This letter crossed four counties in a leaking mailbag and now signs its own receipt with a flourish, mostly to prove the ink survived.",
+    "So it keeps signing. The long stroke of the check pulls back halfway and writes itself out again with an extra flick, and the flap dips a bow twice while the envelope rocks.",
+  ],
+  MonitorDown: [
+    "The office terminal collects the overnight bulletins the way a gutter collects rain. It holds its glass very still while each one drops in, afraid a wobble might spill a headline.",
+    "It never quite manages. Each arrow plunges in and spreads its head on landing, the screen sags under the weight and catches itself, and the neck bows like a knee before standing up again.",
+  ],
+  MonitorPause: [
+    "Halfway through the training reel the night clerk always leaves to refill the stove. This patient screen holds the exact frame for her, two fingers raised, sometimes for an hour.",
+    "Holding still is tiring work. The two bars breathe apart and together, the right one a beat behind the left, the glass blinks once when it nearly nods off, and the stand sways on its foot.",
+  ],
+  MonitorPlay: [
+    "A lobby screen that has shown the same welcome film nine hundred times and still gets butterflies before the opening shot. It clears its throat by rocking once on its foot.",
+    "The triangle thumps forward on every beat and the glass bulges a moment after it. Between beats the screen rocks and the foot taps its toe, ready for a curtain that is already up.",
+  ],
+  MonitorSpeaker: [
+    "The tall one sings and the short one mouths the words. They have announced closing time together since the flood year, and the short one still hopes to get a solo.",
+    "The big cone thumps and the little one chirps after it, so the speaker box bounces on every beat. The monitor half leans in toward the music the whole time, hoping.",
+  ],
+  MonitorStop: [
+    "When the broadcast runs long, somebody has to plant a foot. This screen learned the trick from a level crossing gate it admired as a youngster and holds firm until the track clears.",
+    "The square winds up and stamps down again and again, flattening on each landing. The glass shudders after every stamp and the foot spreads wider to brace for the next one.",
+  ],
+  MonitorX: [
+    "Poor thing lost its signal during the storm of the green lightning and has kept its eyes scrunched shut ever since. It peeks whenever footsteps pass, then scrunches again in embarrassment.",
+    "Two quick peeks, a shiver and a sideways scuff of the foot. One more look, just to make sure.",
+  ],
+  NotebookPen: [
+    "The duty log, spiral bound and vain about its handwriting. It makes the pencil warm up with three loops in the margin before any entry, a ritual inherited from a ship's purser.",
+    "So the pen loops three times as it travels across the page, then glides back. The rings jiggle one after another with every loop and the cover corner lifts to watch.",
+  ],
 };
