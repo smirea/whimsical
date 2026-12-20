@@ -6871,4 +6871,124 @@ export const cast: Record<Name, string[]> = {
     "Three choirboys on risers, the tallest at the right holding the final note while the other two gasp for air.",
     "The smallest has to stand on a dictionary to see the conductor. He gets the first note all to himself. By the time he's ready for another breath the high note is trembling in the rafters.",
   ],
+  ChefHat: [
+    "A hat with the soul of a cheese puff, swelling with pride whenever the soup is praised and sagging at any criticism.",
+    "Word comes back from the dining room one spoonful at a time. Each little cloud takes its own bow. By the time the last compliment arrives there's a ripple all the way down to the brim.",
+  ],
+  ChevronsDownUpOffset: [
+    "Two seesaw partners who never match weights, one landing with a thump just as the other squeals upward into the dark.",
+    "At the top of the long ride there's time to see the roof beams. Then comes a second little bump that always shakes a stone loose. They have to start measuring all over again.",
+  ],
+  ChevronsFromAxisHorizontal: [
+    "A sleeper stretching in a narrow bunk, yawning upward and pointing her toes downward, slow as the tide going out.",
+    "The mattress gives first. By the time the stretch gets all the way down to the foot of the bed, her pillow has begun to sink again. Another yawn seems inevitable.",
+  ],
+  ChevronsFromAxisVertical: [
+    "Twin cymbals just after the crash, flung wide by a gleeful percussionist and ringing on and on in fast fading shivers.",
+    "He's been asked to practise silently while the office is open. He can manage the big sweep quite well. It's the trembling in the rims afterward that gives the game away.",
+  ],
+  ChevronsRightLeftOffset: [
+    "Two fencers in a narrow corridor, lunging and parrying past each other in quick staccato thrusts until the candle gutters.",
+    "The upstairs champion leads with a feint. Her opponent knows the first two passes by heart and always has a neat little answer ready. It's the third that sends him skidding down the hall.",
+  ],
+  ChevronsToAxisHorizontal: [
+    "A nutcracker working through a winter bowl of walnuts, jaws closing in three patient squeezes before the one happy crack.",
+    "A small test of the shell, a firmer one, then the whole weight of both hands. The last walnut went off so beautifully that the postmaster came down to see who was applauding.",
+  ],
+  ChevronsToAxisVertical: [
+    "Two rams on a mountain ledge, each backing up a long way for the charge and meeting with a satisfying knock.",
+    "One likes a running start. The other waits a hair longer, which is why the thin post between them still quivers long after they've picked themselves up and gone back for another go.",
+  ],
+  CirclePersonArmsSpread: [
+    "A lighthouse keeper doing her morning exercises on the gallery, windmilling both arms and hopping while the lamp circles overhead.",
+    "She can get four good hops in while the light sweeps past the harbour. When a ship answers she folds down for a moment, then flings out every limb in greeting.",
+  ],
+  CirclesSmall: [
+    "A juggler's two hoops, the little one orbiting its bigger sister in a wobble she pretends very hard not to notice.",
+    "The little hoop keeps trying to see over her sister's shoulder. Each time she swings round for a better look the big one must lean the other way, very casually, to keep them both aloft.",
+  ],
+  ClefAlto: [
+    "A violist tuning up before rehearsal, plucking two thick strings and curling her fingers around the note in the middle.",
+    "She has the concert pitch tucked safely between two fingers. Each time a string sounds she closes them to compare the notes, then lets a little more of the tune escape.",
+  ],
+  ClefBass: [
+    "The office's sleepy baritone hums under the teleprinters all night, and still hopes someone will request the lullaby his grandmother taught him.",
+    "He lets the round end of his curl sink into the tune. Two sleepy little voices take turns coming in above him. By the time they know the words he's nearly folded himself up.",
+  ],
+  ClefTreble: [
+    "She sorts singing telegrams by pitch and practises one soaring high note in the stairwell whenever the supervisor steps out for tea.",
+    "Up goes the little loop on tiptoe. A trill shakes it from side to side and travels all the way down to the foot, which sneaks in an ornament of its own.",
+  ],
+  ContactRound: [
+    "The night receptionist keeps every caller's face in his address book and nods politely at each one before closing the cover.",
+    "Sometimes a caller nods back. Then his shoulders go up to his ears and the rings at the top of the book rattle like the little bell over the door.",
+  ],
+  CopyMinus: [
+    "A duplicating clerk who once copied a love letter by mistake now quietly removes one carbon from every stack, just in case.",
+    "He slides the back sheet out at an angle. A short black dash slips across the top copy like a line of type trying to get off the page before anyone can read it.",
+  ],
+  CopyPlus: [
+    "The eager apprentice believes every message deserves a spare and stamps out extras with a little hop she learned from the mimeograph.",
+    "Even the little plus has picked up the hop. It twists in the air and comes down squarely enough to send the spare sheet flying up behind it.",
+  ],
+  CopyX: [
+    "He guards the misprint bin and remembers the night two identical telegrams started a feud, so he crosses out twins on sight.",
+    "He works a pair of scissors so briskly that the paper behind them shudders. One good shake of the top sheet sends the last of the offending scraps into the bin.",
+  ],
+  CpuAi: [
+    "The office's newest sorter reads addresses faster than anyone and secretly wishes to compose one good limerick before the morning bell.",
+    "A promising first line runs clockwise round the pins. The A nods approval, the I tries out the metre and by the time they get to the last word the whole chip has drawn in for a think.",
+  ],
+  CreativeCommons: [
+    "Twin sisters share one desk and one bicycle, and they leave the biscuit tin open for anyone who wanders through at midnight.",
+    "They can take a bend so neatly together that the rim barely wobbles. Then one catches sight of a friend and they part just enough to make room at the desk.",
+  ],
+  DiamondPlus: [
+    "A lapidary's daughter who files urgent cables, she adds one tiny sparkle to each envelope and tilts to check it under lamplight.",
+    "She rolls the stone from corner to corner, looking for the angle that will catch the reader's eye. The little flash inside travels across the arms of the plus and up its stem.",
+  ],
+  DiscAlbum: [
+    "The break room record keeps spinning the supervisor's wedding waltz and dreams of being flipped to the side nobody has played.",
+    "Round goes the groove on a slightly crooked spindle. The sleeve knows all three steps by heart, but there's a hopeful wobble every time a finger comes down on the label.",
+  ],
+  EarOff: [
+    "He wore earmuffs through the great teleprinter jam and kept them on afterwards, enjoying the first peace of his long career.",
+    "Every so often a particularly promising clatter gets him to lean in. The muff slips across just in time. He tucks his lobe away and lets the noise play itself out on the strap.",
+  ],
+  EqualApproximately: [
+    "Two tired waves estimate postage by guessing, and they have been close enough for thirty years without anyone ever complaining once.",
+    "One weighs the envelope on a crest while the other tries to remember the rate. They spread a little way apart to think, then wash back together with much the same answer.",
+  ],
+  EqualNot: [
+    "The sternest auditor in the office once found a ledger out by a single penny and has refused to let it go.",
+    "He slips his ruler between the entries and works it back and forth. Each pass sends the figures a little further out of line. He brings the ruler down hard enough to shake both rows.",
+  ],
+  FastForward: [
+    "Two courier brothers race the dawn train every night, the younger always nudging the elder's heels on the very last corner.",
+    "The elder gets a good flying start. Then comes the familiar poke in the back, just as he takes the bend. They duck low together and the elder shoots away with a little extra speed.",
+  ],
+  GapHorizontal: [
+    "Two bookends keep a respectful space on the shelf for the ledger that was borrowed in spring and never came home.",
+    "They take turns looking down the aisle. One steps back to make room and the other follows, a little too optimistically. Even squeezed up together they leave a place for the spine.",
+  ],
+  GapVertical: [
+    "A drawbridge keeper lifts the counter flap for the tea trolley each night and bows as the cups rattle through.",
+    "He hoists the upper half well in advance. The bottom half takes rather more persuasion. By the time he has both clear, every teaspoon in the middle is dancing in its cup.",
+  ],
+  LayersMinus: [
+    "An archivist who thins the pile of yesterday's cables, he always apologises to the bottom sheet before lifting anything away.",
+    "He eases the minus out to one side before peeling back a corner. A small sigh travels down the remaining sheets. The one he meant to remove hovers for a moment in his hands.",
+  ],
+  LayersPlus: [
+    "A pancake cook in a former life, she flips fresh forms onto the pile and counts aloud under her breath.",
+    "She gets a little bounce going in the bottom sheet. It travels up the stack and sends the top one sailing. Her little plus flicks round on the side like a wrist working a pan.",
+  ],
+  LetterC: [
+    "A crescent moon who took the night desk to stay near the window, she keeps turning to catch the streetlamp.",
+    "A thread of light creeps across the sill. She tries to catch it with one tip and then the other. For an instant she has it cupped inside her curve, until it slips out again.",
+  ],
+  LetterD: [
+    "The office doorstop with a proud belly, he remembers holding the door through a storm and still leans into every draught.",
+    "He plants his straight side and puts his weight into the curve. Even after the wind dies away, that magnificent waistcoat takes a while to settle. A fresh gust brings him smartly upright.",
+  ],
 };
