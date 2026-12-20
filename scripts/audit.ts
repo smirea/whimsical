@@ -1,3 +1,4 @@
+import { existsSync } from "node:fs";
 import { mkdir } from "node:fs/promises";
 import { parseHTML } from "linkedom";
 import { Resvg } from "@resvg/resvg-js";
@@ -9,6 +10,14 @@ import { part, pose, pulse, releaseMs, rest, zoom, type Pose } from "../packages
 
 const { document } = parseHTML("<!doctype html><html><body></body></html>");
 const output = "out/review";
+// Resvg scans the whole system font library for every page by default.
+// Pick one face for sheet labels where available. Ink checks need no fonts.
+const labelFont = [
+  "/System/Library/Fonts/Supplemental/Arial.ttf",
+  "/usr/share/fonts/truetype/dejavu/DejaVuSans.ttf",
+  "C:/Windows/Fonts/arial.ttf",
+].find(path => existsSync(path));
+const sheetOptions = labelFont ? { font: { loadSystemFonts: false, fontFiles: [labelFont] } } : {};
 const requested = process.argv.slice(2);
 for (const key of requested) {
   if (!names.includes(key as Name)) throw new Error(`Unknown drawing ${key}. Use a gallery name, e.g. bun run audit Smile Paperclip.`);
@@ -196,7 +205,8 @@ for (const [index, name] of batch.entries()) {
     sheet.push(...samples.map(([title], j) => `<text x="${205 + 92*j}" y="25" text-anchor="middle">${title}</text>`));
   }
   const y = 85 + (index % 6)*rowHeight;
-  sheet.push(`<rect x="0" width="1270" height="44" y="${y+32}" fill="#18202e"/><text x="14" y="${y}">${name}</text>`);
+  const fit = name.length > 20 ? ' textLength="144" lengthAdjust="spacingAndGlyphs"' : "";
+  sheet.push(`<rect x="0" width="1270" height="44" y="${y+32}" fill="#18202e"/><text x="14" y="${y}"${fit}>${name}</text>`);
   for (const [i, body] of poses.entries()) {
     for (const size of [48, 18]) {
       const color = size === 18 ? "white" : "#18202e";
@@ -241,7 +251,7 @@ for (const [index, name] of batch.entries()) {
     const page = Math.floor(index / 6) + 1;
     const svg = `<svg xmlns="http://www.w3.org/2000/svg" width="1270" height="${32 + rowHeight*((index%6)+1)}" font-family="sans-serif" font-size="13">
       <rect width="100%" height="100%" fill="white"/>${sheet.join("")}</svg>`;
-    const png = new Resvg(svg).render().asPng();
+    const png = new Resvg(svg, sheetOptions).render().asPng();
     await Bun.write(`${output}/${String(page).padStart(2,"0")}-${batch[index - index%6]}.png`, png);
     sheet.length = 0;
   }
