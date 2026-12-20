@@ -6711,4 +6711,164 @@ export const cast: Record<Name, string[]> = {
     "A cellar steward counting bottles from the top stair, tapping zero and then one as he descends with his lantern.",
     "The point of his arrow feels for the next step. A round glint swings down after it, then a thin one. He hunches over his tally and drops the last stair with a bounce that rattles both figures.",
   ],
+  ArrowDown10: [
+    "A retired rocket announcer who still counts backward under his breath, dropping his voice a little lower with every number.",
+    "One leans close to the microphone. Zero rolls up underneath him and down goes the long arm of the gantry. Just once he'd like to get all the way to liftoff without flinching.",
+  ],
+  ArrowUp01: [
+    "A beanstalk sprout that measures itself against the doorframe each night, stretching on tiptoe past the pencil mark from yesterday.",
+    "Zero has taken to holding its breath while the stem goes up. By the time One stands up straight to take the reading, the mark is already out of reach.",
+  ],
+  ArrowUp10: [
+    "A diver surfacing from the deep end, shaking bubbles loose as the biggest breath comes first and the smallest last.",
+    "His feet still trail a long way behind him when his head clears the water. One shakes off a drop. Zero makes a lovely round bubble and takes it right on the chin.",
+  ],
+  ArrowsFromAxisDashedHorizontal: [
+    "Two swimmers pushing off the same lane rope in opposite directions, toes lingering on the line before each long glide.",
+    "Watch the feet. Even as one swimmer kicks clear, the other is already folding up for a push. The little waves have all the length of the pool to sort themselves out.",
+  ],
+  ArrowsToAxisDashedHorizontal: [
+    "Two woodpeckers sharing one telegraph wire, tapping it from above and below in a duet only they find truly musical.",
+    "The upper bird knows a little grace note that fits in just before the bass comes in. You can tell which end of the wire the concert's on by the way it hops.",
+  ],
+  BookUp2: [
+    "A hymnal that floats its favourite page toward the choir loft, cover fluttering, whenever the organist plays something bright and brisk.",
+    "The double arrow has the high part. The spine keeps time and the loose front cover flaps twice to a bar. On the very top note the whole binding comes off the pew.",
+  ],
+  CalendarCheck2: [
+    "A pensioner who crosses off each day at breakfast with one stubby pencil, proud of an unbroken streak since spring.",
+    "He plants the short stroke first, then takes the long way up to the right. The page lifts in the draught from his sleeve and both little rings keep swinging long after he's finished.",
+  ],
+  HardDriveUpload: [
+    "A pearl boat whose crew hauls each basket up hand over hand while the hull rocks and the lantern blinks.",
+    "A short tug takes up the slack. A second heave brings the catch clear of the gunwale, at which point the man with the lantern remembers he was supposed to be signalling.",
+  ],
+  StickyNoteMinus: [
+    "A dieting memo who peels off one promise every night and tucks the scrap behind his curled corner, feeling lighter.",
+    "The narrow strip works itself loose a little at a time. With every pull the paper gives up another fraction of an inch. Sometimes he fishes the promise back out again before morning.",
+  ],
+  StickyNotePlus: [
+    "A magpie memo collecting every shiny reminder she overhears, sticking each one on with a satisfied pat of her corner.",
+    "She gives each new treasure a little twist to see how it catches the light. Then she leans over, pats it twice with the fold and makes room for just one more.",
+  ],
+  StickyNoteX: [
+    "A grumpy memo who crumples at any mention of the errand from yesterday and crosses his arms until somebody apologises. The milk is still not bought.",
+    "His cross snips like small angry scissors while the dog-ear folds deeper and the whole note shudders. Lean on him and he scrunches tight, then the cross snaps wide and the corner flaps back out.",
+  ],
+  AlignHorizontalDistributeCenter: [
+    "Two paper lanterns threaded on their own poles, bobbing up and down in opposite time as the festival porters march past.",
+    "The tall one lifts as the short one sinks, each tilting on its string while the poles sway under them. A press draws both lanterns small, and letting go bounces them apart, one high and one low.",
+  ],
+  AlignHorizontalDistributeEnd: [
+    "Two sleepy commuters leaning on tram poles to their right, slumping and jerking awake again at every single imagined stop.",
+    "Each one slides down his pole with his feet drifting out, then jolts upright. They take turns, so somebody is always nodding off. Push and they press into the poles until the poles bow, then they peel away.",
+  ],
+  AlignHorizontalDistributeStart: [
+    "Two flags hanging off their masts in a lazy harbour, catching the breeze one after the other and snapping taut.",
+    "The tall flag swings out from its top corner, the short one follows a beat later, and the masts bend with each gust. Hold them and they furl up against the masts, then crack open hard.",
+  ],
+  AlignHorizontalJustifyCenter: [
+    "Two gossiping aunts with a garden fence between them, leaning in to whisper and rearing back in delighted mock horror.",
+    "One tips toward the fence while the other hops back gasping, then they trade. The fence quivers through all of it. Squeeze them and they huddle close, then both rear back at once.",
+  ],
+  AlignHorizontalJustifyEnd: [
+    "Two late passengers shoving toward the closing lift door on the right, the rear one always stepping on tender heels.",
+    "The back bar leans in and shoves, the front bar lurches forward a moment later, and the door line rattles each time. Pressed, both crush narrow against the door, then stagger back and rock.",
+  ],
+  AlignHorizontalJustifyStart: [
+    "Two schoolboys lined against the left wall for measuring, each stretching taller than the other whenever the tired teacher blinks.",
+    "First the tall one rises on tiptoe, then the short one shoots up as his rival sinks. The wall line tips away from them. Press and they shrink sheepishly, then both shoot up together.",
+  ],
+  AlignHorizontalSpaceAround: [
+    "A portrait hanging alone between two curtains that part and close around it during one endless and rather bashful bow.",
+    "The curtains drift apart and sway back in, and the portrait dips its head each time they open. Hold it and the curtains close in close. Let go and they swing wide.",
+  ],
+  AlignHorizontalSpaceBetween: [
+    "Two bookends keeping an empty shelf tidy, shuffling apart to make room for a thick novel that never quite arrives.",
+    "Each bookend shoves its edge line outward as the gap between them breathes, and they tilt inward one after the other. A press squeezes them toward the middle, and release slides them wide.",
+  ],
+  AlignVerticalDistributeCenter: [
+    "Two plump kebabs turning on separate skewers over one fire, each rolling the opposite way so both sides brown evenly.",
+    "The top kebab shuttles one way along its skewer while the bottom one goes the other, both thinning as they roll and the skewers wobble. Hold them and they bunch up, then they shoot past each other.",
+  ],
+  AlignVerticalDistributeEnd: [
+    "Two tired hens roosting on their rungs, fluffing up and sinking down in turn as the coop grows cold overnight.",
+    "The little hen goes round as an egg. As she sinks into the wood her neighbour borrows the trick, and the two perches take turns carrying the extra weight.",
+  ],
+  AlignVerticalDistributeStart: [
+    "Two bats hanging under their rafters, swaying gently and stretching one wing each before the first flight of the evening.",
+    "The big bat tests the air with a long sideways reach. Up above, her sister swings the other way. They can share a ceiling if they take turns with the wings.",
+  ],
+  AlignVerticalJustifyCenter: [
+    "Two pancakes flipped over one griddle line, landing above and below in the steady rhythm of a short order cook.",
+    "The cook has a pan for each hand. One cake turns thin in the air while its mate lands broad and soft. A ripple runs along the hot iron between them.",
+  ],
+  AlignVerticalJustifyEnd: [
+    "Two stacked crates on a wobbly floorboard, the upper one hopping in alarm whenever the lower one shifts its weight.",
+    "The heavy crate slides a little to one side. The light one takes off at a ridiculous angle, lands on a corner and barely gets its balance before the board gives again.",
+  ],
+  AlignVerticalJustifyStart: [
+    "Two icicles under an eave, the lower one dripping and stretching longer while the upper one clings on and shivers.",
+    "A bead of thaw works its way down from the eave. The little icicle shakes with the effort of hanging on. Its neighbour draws out to a fine long drop and snaps short again.",
+  ],
+  AlignVerticalSpaceAround: [
+    "A tightrope walker between floor and ceiling, arms held out, inching sideways while both planks tilt to keep her level.",
+    "She takes one long sliding step and leans away from the fall. The floor tries to catch her. The ceiling, anxious to help, makes exactly the opposite correction.",
+  ],
+  AlignVerticalSpaceBetween: [
+    "An accordion player squeezing out a slow waltz, bellows opening wide on the long notes and closing with a wheeze.",
+    "He saves most of his breath for the first beat. Two short puffs chase it out of the bellows, just in time for the next great armful of air.",
+  ],
+  BotCheck: [
+    "A trainee robot who finally passed the stamp exam and keeps glancing at the tick beside him to make sure.",
+    "He tries to stand very still for his certificate. His aerial gives him away, wagging right through a solemn blink. The check gets a fresh stroke just to be certain.",
+  ],
+  BotOff: [
+    "An unplugged robot playing statues behind a broom handle, antenna drooping, one side still twitching with a few unfinished thoughts.",
+    "The handle rocks in his grip. He lets the aerial sink a little farther, but every time he almost gets to sleep a stray thought gives his right ear a tug.",
+  ],
+  BracesSigma: [
+    "A bookkeeper squeezed between two tall ledgers who adds up every single column by folding and unfolding her sharp elbows.",
+    "She keeps her place with one elbow while she reaches across for the next figure. The books lean over her shoulders by turns. Even the last little sum needs room to stretch.",
+  ],
+  BugOff: [
+    "A beetle caught under a ruler by the night clerk, legs paddling politely while it waits for somebody kinder to pass.",
+    "Every time the wood bears down, out go two little feet in search of purchase. One antenna keeps signalling for assistance. At the first hint of daylight the whole row kicks at once.",
+  ],
+  BugPlay: [
+    "A beetle with a clockwork key on its hip that it loves hearing whirr before scuttling off across the blotter.",
+    "His feet will run on the spot quite happily for hours if the key is turning. Give it that last little twist and he shoots off before the spring has finished singing.",
+  ],
+  BugStop: [
+    "A beetle carrying a tiny suitcase who halts at every kerb, sets it down carefully and looks both ways twice.",
+    "There's a china cup in there, wrapped in yesterday's racing page. He takes a few quick steps, puts the case down on its flat side and swings both feelers across the road.",
+  ],
+  CamcorderOff: [
+    "A wedding videographer asleep behind his lens cap, snoring so deeply the viewfinder flaps while the party carries on without him.",
+    "He's got the rhythm of the waltz in his breathing. Up comes the long black strap, down goes his chin, and the little flap at the far end rattles on its hinge.",
+  ],
+  CaptionsOff: [
+    "A mime with a sealed speech bubble, mouthing whole sentences behind a strip of tape and shrugging at the silence.",
+    "There's an entire apology in those two short lines, complete with an account of what happened to the paste pot. When nobody answers, up go both shoulders and he swallows the last word.",
+  ],
+  CaseLower: [
+    "Two mice in the skirting board who roll and bow to each other before nibbling crumbs from under the desk.",
+    "They've been sharing this patch of floor for years and still insist on introductions. The round one rolls a little too far. The tall one bends nearly double to say how do you do.",
+  ],
+  CaseSensitive: [
+    "A grandmother teaching her grandchild to dance, the little one copying each step half a beat late and much smaller.",
+    "Grandmother learnt this step on the sorting room floor when they still had a gramophone. She dips her sash to give the signal. Two small feet leave the floor just after hers.",
+  ],
+  CaseUpper: [
+    "Two brass band captains who stand to attention, puff out their chests and compete over who can salute more sharply.",
+    "The A has the advantage of a splendid arm that reaches right across his uniform. The B has two rows of medals and can stick out one row at a time. The floorboards know them both.",
+  ],
+  ChartNoAxesColumnDecreasing: [
+    "Three candles at the end of a long vigil, each burning lower than the last and guttering quietly in its turn.",
+    "The tall one by the window catches every draught under the sill. The middle one gutters in sympathy and the short one, with hardly a wick left, still manages a very respectable flare.",
+  ],
+  ChartNoAxesColumnIncreasing: [
+    "Three choirboys on risers, the tallest at the right holding the final note while the other two gasp for air.",
+    "The smallest has to stand on a dictionary to see the conductor. He gets the first note all to himself. By the time he's ready for another breath the high note is trembling in the rafters.",
+  ],
 };
