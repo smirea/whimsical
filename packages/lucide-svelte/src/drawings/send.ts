@@ -13,9 +13,15 @@ export const ArrowUp: Drawing = root => {
     const motion = over * (1 - pulse(click, .22, .7, .98));
     const open = motion * (pulse(phase, 0, .12, .28) + pulse(phase, .27, .43, .61));
     const beat = motion * (.85 * pulse(phase, .11, .27, .44) + pulse(phase, .43, .61, .9));
-    const lift = motion * (.7 * pulse(phase, .12, .35, .66) + pulse(phase, .39, .68, 1));
+    const lift = motion * (.7 * pulse(phase, .12, .35, .66) + 1.25 * pulse(phase, .39, .68, 1));
     const land = motion * pulse(phase, .88, 1.03, 1.28);
     const glide = motion * wave(t, 1.1);
+    // After landing it stretches tall with the wings pinned, shakes out
+    // each wingtip in turn, then folds and settles for the next practice.
+    const practice = motion * (1 - sleep);
+    const stretch = practice * pulse(phase, 1.08, 1.32, 1.62);
+    const shake = practice * pulse(phase, 1.42, 1.56, 1.84) * wave(t, .1);
+    const settle = practice * pulse(phase, 1.72, 1.92, 2.2);
 
     // A keyboard send can disable the button immediately. Let the incoming
     // arrow inherit that change, keeping the outgoing arrow awake.
@@ -31,24 +37,29 @@ export const ArrowUp: Drawing = root => {
     const draw = 1 - free - launch;
     const aim = x * (free + .4 * draw);
 
-    const point = 5 + near * (1.5 - 2 * over) + y * (.85 - .5 * over) + .56 * glide + 1.2 * open - 2 * lift + 1.6 * land;
+    // The replacement brakes on arrival with its wings flung wide, then
+    // sags a little, out of breath.
+    const brake = (1 - hold) * pulse(click, .6, .72, .9);
+    const sag = (1 - hold) * pulse(click, .76, .86, 1);
+    const point = 5 + sag + near * (1.5 - 2 * over) + y * (.85 - .5 * over) + .56 * glide + 1.2 * open - 2 * lift + 1.6 * land - 2.6 * stretch + .8 * settle;
     const tip = mix(point + 2 * droop, 2.6, wake) * free + 8.6 * draw + 3.4 * launch;
-    const tail = (19 + .55 * near + .45 * y - .45 * glide + .55 * open - 2.6 * lift + .6 * land - 2.1 * hop) * free
+    const tail = (19 + .55 * near + .45 * y - .45 * glide + .55 * open - 2.6 * lift + .6 * land + .3 * stretch + .5 * settle - 2.1 * hop) * free
       + 20.25 * draw + 20 * launch;
 
     // Rotate each seven-by-seven arm about the point without changing its
     // length. A little flex at midspan lets the wingtips trail the hinge.
-    const sweep = 10 * near - 15 * open + 11 * beat - 14 * land + 10 * droop - 12 * wake;
+    const sweep = 10 * near - 15 * open + 11 * beat - 14 * land - 16 * brake + 9 * stretch - 8 * settle + 10 * droop - 12 * wake;
     const angle = (sweep * free - 7.5 * draw + 18 * launch) * Math.PI / 180;
     const span = 7 * (Math.cos(angle) - Math.sin(angle));
     const depth = 7 * (Math.cos(angle) + Math.sin(angle));
     const flex = (1.2 * droop + .8 * beat - open) * free - .6 * draw;
     const elbow = span / 2 + flex;
     const joint = tip + depth / 2 - flex;
-    const wing = 1.25 * aim;
+    const wing = 1.25 * aim + 2.2 * shake;
+    const sway = .9 * stretch * wave(t, .44);
     function silhouette(dy: number) {
       return `M${12 - span} ${tip + depth + dy + wing}Q${12 - elbow} ${joint + dy} 12 ${tip + dy}Q${12 + elbow} ${joint + dy} ${12 + span} ${tip + depth + dy - wing}
-        M12 ${tip + dy}Q${12 + 2.8 * aim} ${tail - 4 + dy} ${12 - aim} ${tail + dy}`;
+        M12 ${tip + dy}Q${12 + 2.8 * aim + sway} ${tail - 4 + dy} ${12 - aim - sway} ${tail + dy}`;
     }
 
     // Two passes of the same stroke trade places in the window. A second

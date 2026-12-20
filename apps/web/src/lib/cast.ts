@@ -177,7 +177,7 @@ export const cast: Record<Name, string[]> = {
   ],
   PanelRightOpen: [
     "Something is going on behind the partition. The hinges can feel it. There are pages back there, people say, whole stacks of them.",
-    "The little latch sidles up and leans on the door to listen. It eases the top open a crack. A floorboard creaks, and it’s back in the middle of the frame in one bound, studying the ceiling.",
+    "The little latch sidles up to listen. Two knocks from the other side. It eases the top open a crack. A floorboard creaks, and it’s back in the middle of the frame in one bound, studying the ceiling.",
   ],
   PanelRightClose: [
     "There’s a draught. The latch felt it the moment the side door opened, and nobody else seems to mind in the slightest.",
@@ -197,7 +197,7 @@ export const cast: Record<Name, string[]> = {
   ],
   Pause: [
     "Two brothers share the job of stopping things. While they wait, they hold their breath. Neither will say who is winning.",
-    "They swell and stand taller, cheeks out, perfectly level. The one on the right always goes first. He lets out the smallest gasp, sags half an inch and straightens again at once, hoping it didn’t count.",
+    "They bob on their toes, cheeks out, trying to stand taller than each other. The one on the right always goes first. He lets out the smallest gasp, sags half an inch and straightens again at once, hoping it didn’t count.",
   ],
   Square: [
     "Square is the block of printer’s lead that sits on the finished stack so the draught from the yard door can’t lift a page. One job, never once late for it.",
