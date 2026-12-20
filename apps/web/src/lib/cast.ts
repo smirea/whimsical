@@ -5431,4 +5431,204 @@ export const cast: Record<Name, string[]> = {
     "A square who tipped onto one corner during a sneeze and found it liked the view. It balances there, wobbling proudly like a tightrope walker.",
     "Its top corner tilts toward you before anything else moves. On hover it teeters on its point while the side corners swing the other way to keep balance. A press squats it low and wide, and release springs it tall with a shiver.",
   ],
+  Dices: [
+    "Two brothers banned from the card room for arguing. The tilted one keeps nudging the square one, daring him to roll for the last biscuit, and the square one pretends not to notice.",
+    "So the tilted die leans in and shoulders his brother, the square one rocks on a corner and blinks his pips, and on a click the tilted one finally tumbles back laughing.",
+  ],
+  Diff: [
+    "A fussy bookkeeper who weighs every message twice. Her plus hops with each gain while the line below sinks lower, grumbling about what was lost.",
+    "The plus tips its crossbar like a balance pan and the stem bobs with each entry. Down on the ledger line the minus slides back and forth, keeping the tally honest.",
+  ],
+  Dna: [
+    "A ladder twisted by a spiral staircase it once loved. It climbs itself all night, rung by rung, hoping to reach the same landing.",
+    "The long strand ripples like a handrail under a running hand, the short strand twists past it, and the rungs flick one after another as if someone were really climbing them.",
+  ],
+  Dock: [
+    "A patient harbour master for ships that are only buttons. It slides its little shelf along the quay, keeping one berth warm for a favourite.",
+    "The shelf glides from end to end like a gangplank being moved along, the top bar dips when it passes and the whole frame leans a touch to watch it go.",
+  ],
+  Dog: [
+    "Adopted by the night clerks after following a postman home. Its ears lift at every rustle of paper, certain that one is a sandwich wrapper.",
+    "When someone comes close the ears go up together. Then they flop one after the other, the nose twitches at the counter and the eyes dart about for whoever has the paper bag.",
+  ],
+  Doghouse: [
+    "Home to nobody since the office hound retired. It keeps its doorway swept and raises its brow at every footstep, hoping for claws on tile.",
+    "The brow above the door goes up at a footstep. The doorway widens as if to show it is clean, the roof gives a little shrug and the brow keeps wiggling, waiting.",
+  ],
+  Dome: [
+    "A small observatory that never got its telescope. It tips its spire at the skylight anyway, cataloguing ceiling stains as constellations with complete seriousness.",
+    "The spire sweeps the ceiling slowly, the dome swells as it breathes in, the pillars sway underneath and the little door leans out to peer along.",
+  ],
+  Donut: [
+    "Bitten once by the night manager, then forgotten beside the kettle. It spins its remaining ring proudly, showing the missing bite like a duelling scar.",
+    "It rolls the ring round so you can admire the scar from every side, the hole wanders off centre as it goes and the bite takes another tiny nibble wider.",
+  ],
+  Drama: [
+    "Twin understudies who never got their cue. The cheerful one keeps upstaging its gloomy sibling, who retaliates by sighing loudly across the entire sorting room.",
+    "The two masks lean one way and then the other, never at the same time. The smile widens whenever the front one gets the light and the frown behind sinks a little deeper.",
+  ],
+  Drill: [
+    "A handyman who hung one crooked shelf in 1987 and never forgave himself. He revs his nose at every bare wall, itching for redemption.",
+    "The bit jabs forward in short bursts, the chuck shudders behind it, the handle kicks like a nervous foot and the battery jiggles underneath with every rev.",
+  ],
+  Drone: [
+    "Four rotors raised on a pigeon loft, it still circles the sorting room twice before landing because the old birds taught it manners.",
+    "Drone tilts toward you and lets its props flutter one after another while the body bobs between the arms. On release the props fling out with a shiver and the body makes its little courtesy lap.",
+  ],
+  Droplet: [
+    "Last survivor of a leaky skylight, it rehearses the perfect plop every night and hopes someday to land in the inkwell with applause.",
+    "Droplet tests its weight like a diver on the board. The belly swells, the stretch climbs into the tip and the tip wags. Released, it springs tall, then lands in a jiggle it hopes nobody saw.",
+  ],
+  Drumstick: [
+    "Left over from the postmaster's retirement supper, it twirls like a majorette's baton, convinced the parade it missed is still forming outside.",
+    "Drumstick keeps time on its own. The knob spins about the bone so it flattens and opens again, the meat swings round the joint, and on release the whole stick flips end over end like a majorette's baton.",
+  ],
+  Duck: [
+    "She floated in the stamp sponge tray for years and believes every envelope is a pond lily she is personally obliged to inspect.",
+    "Duck glances first and dabbles after. Her bill dips, her tail wags in quick little shakes and her body rocks on the water. Released, she quacks twice and shakes her tail dry.",
+  ],
+  Dumbbell: [
+    "He lifts himself between telegrams, counting in a whisper, saving strength for the day someone finally posts an anvil to the fourth floor.",
+    "Dumbbell hoists his upper plates first and the lower ones follow late, trembling. The bar bends with the effort. Released, the plates snap level and the little caps ring like a bell.",
+  ],
+  Egg: [
+    "Nobody knows who left it in the pigeonhole. It keeps very still, then rocks a little whenever it dreams of flying airmail.",
+    "Egg rocks on its round bottom, and with each lean something taps the top from inside, twice. Pressed, it hunkers down. Released, it hops, then wobbles until it stands upright again.",
+  ],
+  Elevator: [
+    "The lift operator's cage has memorised every floor's smell and hums the brass band tune from the grand opening while its doors dither.",
+    "Elevator can never quite decide. The seam slides apart into two doors, hesitates and closes, the cab shudders as they meet and the chevrons take turns. On release the cab hops and the up chevron dings.",
+  ],
+  Ellipse: [
+    "A hula hoop confiscated one summer and never collected, it practises slow waist rolls at night in case its owner returns.",
+    "Ellipse rolls round an invisible waist. The rim swings side to side and tilts, the near edge dipping and opening as it passes in front. On release it springs nearly round, then wobbles flat again.",
+  ],
+  Factory: [
+    "It manufactures rubber stamps one at a time and is vain about its sawtooth roof, which it combs flat before every inspection.",
+    "Factory works in order. The window dots light one after another, the roof teeth ripple after them and the chimney gives a puff. Pressed, the roof is combed flat. Released, the chimney toots and the windows blink.",
+  ],
+  Fan: [
+    "Retired from a ship's radio room, she still turns to face whoever is talking and spins faster when the gossip gets good.",
+    "Fan turns her face toward you first. Then the blades whirl, slow down to listen, and surge again as the hub beats along. Released, the blades whip forward and the hub winks.",
+  ],
+  Faucet: [
+    "He weeps a little at sad postcards and blames the plumbing, tightening both handles afterwards so nobody on the shift will notice. The worst was a seaside view addressed to nobody in particular.",
+    "Near you the handles tip like a seesaw. On hover the stem bobs, the spout nods and sniffles and a single drop slips out. Press and he clamps everything level, then spins the handles and shakes the spout dry.",
+  ],
+  Feather: [
+    "Plucked from a clerk's hat during a famous sneeze, it itches to tickle the stern night supervisor and has nearly managed twice. It still smells faintly of pepper.",
+    "The feather leans toward your hand as if it has found its target. Hovering, the vane curls and flicks while the barb ruffles and the shaft sways. Press and it goes stiff and innocent. Let go and the tip darts upward with a flutter.",
+  ],
+  Fence: [
+    "Three pickets from a demolished cricket ground stand guard over the parcel cage, and the middle one is always first to gossip. The outer two pretend they aren't listening and lean in anyway.",
+    "The middle picket peeks toward you first. Hovering, all three lean in a travelling wave while the rails flex to keep up. Press and they brace stiffly together. Let go and the middle hops while the outer two jostle.",
+  ],
+  Fish: [
+    "It was wrapped in yesterday's headlines and read every word, so now it blows opinionated bubbles about the shipping forecast all night. Its favourite word is Fastnet.",
+    "Its eye rolls to find you before anything else moves. Hovering, the tail swishes, the fins scull in turn and the gill pumps as the body weaves. Press and the fins clamp flat. Let go and the tail slaps while both fins flare.",
+  ],
+  Flashlight: [
+    "The night watchman's torch is afraid of the dark stockroom and clicks its switch twice for courage before looking round any corner. The battery is fine. The nerves are not.",
+    "It swivels its head toward you to check who it is. Hovering, the switch clicks twice, then the head sweeps the corners while the barrel trembles. Press and the switch sinks as the head ducks. Let go and the head snaps up with the switch popping.",
+  ],
+  Folders: [
+    "Twin sisters who finish each other's filing, the back one sulks whenever the front one gets opened first and peeks over her shoulder. They have never once been opened together.",
+    "The back folder edges out toward you. Hovering, the front tab flaps while the back slides out and the front shoves her back again. Press and both squeeze together. Let go and the back pops up while the front shimmies.",
+  ],
+  Football: [
+    "Kicked through the office window in a cup final celebration, it never went home and still flinches at the sound of boots. Someone wrote the score on it in biro and it has never quite rubbed off.",
+    "Its seams turn to watch you come. Hovering, the panels roll back and forth under the rim as the ball dribbles in small bounces. Press and the rim squashes flat. Let go and it rebounds while the seams spin most of a panel, then recoil a little past rest as it lands.",
+  ],
+  Footprints: [
+    "Left by a courier who tiptoed out without signing, the pair keeps retracing those last two steps hoping to learn where he went. The left print always hesitates a moment longer.",
+    "The heel nearest you lifts as if to set off. Hovering, the soles tiptoe in turn, heel bars peeling and toes creeping forward. Press and both soles plant flat. Let go and the right print skips ahead with the left close behind.",
+  ],
+  Forklift: [
+    "She has loved the top shelf since her first day and stretches her mast toward it between pallets, tyres quietly on tiptoe. Nobody has told her there is nothing up there.",
+    "The fork twitches toward you. Hovering, it climbs the mast as the cab leans back and the wheels roll to and fro. Press and the fork drops as the tyres squash. Let go and the fork jolts up while the cab nods.",
+  ],
+  Frame: [
+    "Four rulers who once cropped a duchess out of a wedding photograph, they now slide about nervously measuring everything twice before committing. The duchess has never forgiven them.",
+    "The left ruler shifts first when you come near. Hovering, the verticals slide apart with the horizontals following late while the overhangs scissor past each other. Press and they crowd in. Let go and they spring square with a twang.",
+  ],
+  Fuel: [
+    "The old pump keeps the motorbike couriers fed and likes to sling her hose over her shoulder like a scarf between customers. She still has the brass key to the night tank on a string.",
+    "When someone pulls in, the nozzle perks up first. Between customers the hose swings out and loops home, the window bar gulps and the cabinet sways along to a tune only she hears.",
+  ],
+  Galaxy: [
+    "It fell through the skylight as a speck of glitter and now stirs itself slowly, embarrassed that its two stars keep wandering off. It counts them under its breath, one, two, and one is always missing.",
+    "The bright core pulses and the arms swirl around it, flicking out at the tips. The two stars drift along behind and twinkle in turn, and the whole disc tips as if leaning to look for them.",
+  ],
+  Gamepad: [
+    "Confiscated from the mailroom boy, it plays imaginary levels with its own thumbs and has been stuck on the same boss since spring. It still mutters the button combos the boy wrote on its back.",
+    "The cross rocks up, right, down and left as the two buttons mash in turn, and the case leans into every move. A win sends the buttons popping and the cross flipping round on the spot.",
+  ],
+  Gavel: [
+    "A failed auctioneer who never once said sold, he practises tiny decisive taps on the blotter and loses his nerve each time. He keeps a list of every lot he nearly knocked down.",
+    "He taps once with conviction, then lifts the head and wavers with a trembling handle, and finally gets two brave quick taps in. A real verdict sends him bouncing up and ringing.",
+  ],
+  Gem: [
+    "Pried from a dowager's lost brooch, she turns to catch the desk lamp and counts her facets aloud whenever she feels overlooked. She remembers every ball the brooch attended.",
+    "Her table tips toward the light and the inner facets slide across as if she were turning. The girdle tips with her, and the point sways a beat later like a held skirt.",
+  ],
+  Germ: [
+    "It arrived on a sneezed-upon parcel from abroad and only wants to be invited to the staff party, waving all its feelers hopefully. Nobody has told it the party was cancelled for exactly this reason.",
+    "Feelers reach toward whoever comes close and wave in a ripple around the body. The nucleus roams about inside, the little dots blink and the whole body squirms with excitement.",
+  ],
+  Ghost: [
+    "The former telegraph boy haunts the dead letter bin, too polite to scare anyone, so he just drifts up and apologises with his hem. He still knows the morse for sorry by heart.",
+    "His eyes follow you about. While he waits the hem scallops ripple from side to side, he bobs gently upward and blinks once, as if he had something to say.",
+  ],
+  Glasses: [
+    "They belonged to a proofreader who caught every typo for forty years, and they still slide down an invisible nose mid-sentence. They read the margins first, always.",
+    "The lenses scan side to side and slowly slip downward until the bridge pushes them back up. The temples waggle after each push, as if settling behind ears that are no longer there.",
+  ],
+  Goal: [
+    "A golf flag stolen as a prank and planted in the outgoing tray, it salutes every letter that lands dead centre beside it. It has never once seen grass.",
+    "The pennant waves and the pole sways while the rings turn underneath, the inner one always a little behind the outer. A hit snaps the flag out and sends the rings rippling.",
+  ],
+  Grape: [
+    "Eight cousins on one stalk bicker about who is ripest, and the lowest one keeps trying to drop off and see the world. The others hold on to it by habit.",
+    "The berries jostle in turn down the bunch while the stem swings the whole lot. The lowest cousin dangles further than it should, then gets pulled back in.",
+  ],
+  Grip: [
+    "Nine rivets from the strongroom door who learned semaphore from a sailor, they pass rumours along the rows faster than any telegram. The corner rivets always hear last and act most surprised.",
+    "The rivet nearest you swells to listen. Then a whisper swells from corner to corner while the rows lean apart to gossip. Press and they huddle close, let go and they scatter with the corners settling last.",
+  ],
+  Groceries: [
+    "The canteen's delivery crate fancies itself a window box and fluffs its one head of lettuce whenever a visitor walks past. It once held geraniums for an afternoon and has never got over it.",
+    "Lettuce perks up from the rim when you come near. Hovering, its frills fluff twice while the side leaf nods, the label slides along and the crate shimmies. Press and the greens duck in. Let go and the lettuce springs up as the leaf waves.",
+  ],
+  Group: [
+    "Two trays that were stapled together by accident decided they liked it, and now they shuffle about inside their brackets like dance partners.",
+    "The brackets lean in when you approach. Hovering, the trays trade sides in two neat steps and back, lifting apart as they pass while each corner bracket breathes out in turn. Press and they stack. Release and they slide apart as the brackets snap out.",
+  ],
+  Ham: [
+    "Carved thin every midnight for the sorters' sandwiches, it puffs itself back up proudly and insists it has not lost an ounce.",
+    "When you come near the cut face widens to show off its marbling. In hover the rind swells and slims while the ham tilts and the bone nods twice in approval. Press and the rind shrinks. Let go and it puffs out plump and the bone waggles.",
+  ],
+  Hamburger: [
+    "Stacked by a cook who whistled sea shanties, its layers still rise and fall like a concertina whenever the radiator starts to sing.",
+    "The top bun lifts and leans as you come near. Hovering, the stack stretches and squeezes while the cheese corner flaps and the patty slides. Press and the buns clamp shut. Let go and the top bun pops up while the cheese flops.",
+  ],
+  Handbag: [
+    "Left on the counter by a countess before the war, she holds her handle high and refuses to open for anyone without gloves.",
+    "Her handle rises the moment you approach. Hovering, it arches tall and tips, the bag sways from it and the base swings a beat behind. Press and the handle lies flat. Let go and it flips up proud while the body dips a curtsy.",
+  ],
+  Handshake: [
+    "Two rival branch managers shook on a truce decades ago and neither will let go first, so they keep pumping politely.",
+    "Both cuffs edge in as you approach. Hovering, the clasp pumps twice while the cuffs lag behind and tug apart, and a finger drums impatiently. Press and the grip clenches. Let go and they shake hard before the finger finally relaxes.",
+  ],
+  Haze: [
+    "The sun overslept behind the depot's smoke and now tries to climb in quietly while two fog lines pretend not to notice.",
+    "The top ray pokes up as you come near. Hovering, the sun creeps higher and the rays stretch one by one from left to right while the fog lines slide opposite ways. Press and the sun ducks flat. Let go and it pops up with every ray flaring.",
+  ],
+  Heater: [
+    "The office radiator has a crush on the kettle and sighs two long ribbons of warmth whenever somebody mentions making tea.",
+    "The steam leans your way as you come near. Hovering, the two curls snake out of step, the fins glow up one after another and the feet tap. Press and the steam shrinks. Let go and it billows as the heater hops and stomps down.",
+  ],
+  Helicopter: [
+    "He flew the mayor once and tells everyone, tilting his rotor at a rakish angle and hovering an inch above his skids.",
+    "His rotor tilts as you approach. Hovering, the rotor seesaws and the cabin bobs above the skids, which follow a beat late, while the tail rotor flicks round twice. Press and the cabin sinks. Let go and the rotor whips round level as the tail wags.",
+  ],
 };
