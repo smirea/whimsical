@@ -1031,4 +1031,84 @@ export const cast: Record<Name, string[]> = {
     "FileSpreadsheet kept the ledger for the stamp drawer and was never out by a single penny. It lines its four small dashes up every evening like shoes by a door.",
     "One of them will not stay. The bottom right drifts off toward the margin whenever it thinks nobody is counting, and has to be walked back along the row.",
   ],
+  Contact: [
+    "Contact hangs on two brass pegs beside the switchboard and has every name in the district. It also has the birthdays, which nobody asked for, and which street each of them grew up on.",
+    "When a visitor comes it swings out from the wall on its pegs and the little figure on the page straightens up, ready to be introduced to itself.",
+  ],
+  PhoneIncoming: [
+    "The telephone in the back room rang for the first time on a Thursday and nobody knew what to do. It has rung perhaps thirty times since and treats each one as the first.",
+    "The arrow arrives in a rush from the corner. The receiver rattles in its cradle. Then both hold very still to see whether anyone is coming.",
+  ],
+  UserPlus: [
+    "UserPlus runs the Friday card table and has never once had enough players. It keeps a chair pulled out and a hand dealt for whoever comes through the door next.",
+    "The head turns toward the empty place before anyone has said a word. The little cross gives a wave, tall stroke first, and the shoulders shift over to share the bench.",
+  ],
+  UserMinus: [
+    "UserMinus has the job of saying goodnight at closing. It does it gently, holding the door with one long flat arm and looking somewhere near your shoes.",
+    "It has never got used to it. The head dips, the bar draws back a little to let you by, and the shoulders stay low for a moment after the latch clicks.",
+  ],
+  UserCheck: [
+    "UserCheck spent one summer checking tickets on the ferry and loved every stamp of it. Now it approves the office visitors' book, which has far fewer names and no gulls.",
+    "It still does the full routine. A glance at the face, a glance at the tick, and then the tick is drawn with a flourish that ends slightly higher than it needs to.",
+  ],
+  UserX: [
+    "UserX once let a man in who said he had come about the clock. He left with the clock. Since then it stands with its arms folded and asks no questions at all.",
+    "The crossed strokes tighten when you approach and the head turns away by a careful inch. It can hold that pose until morning and has.",
+  ],
+  UserRoundCheck: [
+    "UserRoundCheck was asked for proof of who it was on its first day and had nothing but a library card with the corner chewed. It was let in on trust.",
+    "The trust still surprises it. It looks down at the small tick by its shoulder, finds it there, and the big round head tips back a little with the pleasure of it.",
+  ],
+  IdCard: [
+    "The photograph on IdCard was taken halfway through a sneeze. It has been on the card for six years. Everybody at the office has been very kind about it.",
+    "When the card is handed over, the face slides a little toward the edge of its frame, and the two lines of print stretch out long to give you something better to read.",
+  ],
+  MessageSquareText: [
+    "MessageSquareText wrote to the lighthouse keeper to say thank you for the kippers. Three lines. It has been on the middle line since nine o'clock, because warmly looked too warm and kindly looked too cool.",
+    "So the middle line is drawn back, tried again longer, and trimmed. The top and bottom lines wait on either side, shifting a little, being patient.",
+  ],
+  MessageCircleQuestionMark: [
+    "MessageCircleQuestionMark arrived as a trainee and asked where the string was kept. Then why it was kept there. Then who had decided. The string is now kept somewhere better.",
+    "A question starts as a lean. The hook cranes over, the dot underneath hops to catch up, and the little tail of the bubble lifts like a hand in class.",
+  ],
+  Coins: [
+    "The two coins in the tea tin settle every small question in the office. Who fetches the coal, who takes the late window, whether the cat is allowed on the counter.",
+    "The back one calls and the front one answers. It tips over on its edge, shows a thin side, and comes down flat while the other rocks in its place trying to see.",
+  ],
+  DollarSign: [
+    "DollarSign was painted on the cash drawer by a signwriter who charged by the curve. He put in two and ran one bold stroke through the middle to hold them up.",
+    "The stroke takes that duty seriously. It stands stiff as a doorman while the curves on either side sway like a coat on a hook, and it clears its throat by growing slightly taller.",
+  ],
+  Wallet: [
+    "Wallet has carried the same tram ticket for nine years, folded in four behind the clasp. It was a very good evening. The rest of what it holds comes and goes.",
+    "So the clasp is opened with care. The tab slides out a little, the top flap lifts to let in light, and then everything is closed again with the stub still safe.",
+  ],
+  Receipt: [
+    "Receipt comes off the till warm and a little curled, already worried it has left something off. Four stamps, a ball of twine, postage to the island.",
+    "It runs itself through again from the top. The zigzag edges ripple down its length like a list being read under the breath, and the figure in the middle gets a small firm tap.",
+  ],
+  Percent: [
+    "The two rings of Percent are market twins who have haggled across the same plank since they could talk. One sells plums and the other pretends not to want any.",
+    "They lean in over the plank to make an offer, lean out to be shocked by it, and the plank between them tips with whoever is winning.",
+  ],
+  Ticket: [
+    "Ticket is good for one seat at the Saturday concert in the sorting hall, second row, behind the pillar. It has waited all week in a waistcoat pocket and is nearly beside itself.",
+    "The stub keeps trying to leave early. It bends out along the dotted line, the three little stitches stretch to hold it, and the big half tugs it back.",
+  ],
+  Banknote: [
+    "Banknote came from the press on a Monday and has been ironed twice since by a clerk who likes things flat. It has no creases and intends to keep it that way.",
+    "It shows off by rippling end to end like a flag, the centre seal riding the wave, the two small marks bobbing after. Then it lies down perfectly flat and waits for compliments.",
+  ],
+  Landmark: [
+    "The bank across the square has four columns and one of them has been tired since the flood. The others know. They have been quietly taking a little extra for thirty years.",
+    "From the pavement you see only a slight shifting, pillar to pillar, as the weight is passed along. The roof dips a hair on one side and is put right again.",
+  ],
+  BadgeCheck: [
+    "BadgeCheck was pressed from the lid of a cocoa tin by the postmaster's daughter and awarded to the best sorter of nineteen parcels. It has eight scallops and is proud of each one.",
+    "It turns them a little way to the lamp and back so every edge gets a turn. The tick in the middle stays level throughout, like the cocoa.",
+  ],
+  Trophy: [
+    "Trophy was won at the district sorting trials by a margin of one postcard. The engraver spelled the office name wrong and nobody has had the heart to send it back.",
+    "It lifts its two handles like someone about to be carried round the room. Then it remembers the spelling, and the cup rocks on its stem while the handles come slowly down.",
+  ],
 };
