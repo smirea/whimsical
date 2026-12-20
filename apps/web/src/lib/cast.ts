@@ -6311,4 +6311,164 @@ export const cast: Record<Name, string[]> = {
     "After blowing a fuse over a misfiled postcard he now crosses his own name off the rota and sulks, eyes shut.",
     "The x scissors open and shut while his head slumps lower and the antenna sags. His eyes stay shut, flickering open only to check if anyone noticed. Press and he hunches. Release snaps the x and zaps the antenna.",
   ],
+  BriefcaseConveyorBelt: [
+    "He has circled the baggage loop since a missed transfer in Lisbon and has learned to enjoy the rollers tickling. Nobody has come for him, and lately he hopes nobody will.",
+    "So he rides. The rollers tip over one after another under him, the case rocks on each bump and the loose handle flops a moment late, like a giggle he cannot hold.",
+  ],
+  BugX: [
+    "A beetle who was evicted from the filing cabinet twice and now plays dead theatrically whenever the cross comes near. He has never once been fooled into believing it himself.",
+    "Feelers twitch first. Then the legs fold up tight, the body rolls over with great ceremony and the cross hangs there waiting. When it finally stamps, every leg flies out at once.",
+  ],
+  CarTaxiFront: [
+    "She drives the night stamps home for free, flicking her roof sign on with pride even when the back seat is empty.",
+    "Her headlights wink left then right like she is checking both lanes, the body rocks on its springs and the sign nods along. Lean on her and she crouches, then the sign pops up proudly.",
+  ],
+  CassetteTape: [
+    "He holds a love letter read aloud in 1994. He rewinds to the same sigh nightly, one reel always a beat behind, the tape between them gone soft from wanting.",
+    "The reels trade sizes as if winding back and forth, the right one answering late. The tape slides between them and the little window dips at the sigh. Press, and the reels pinch tight.",
+  ],
+  ChartNoAxesCombined: [
+    "Five tellers stacking coins while a kite string climbs above them. The shortest teller dreams of holding the kite once, and keeps a stool under the counter in case.",
+    "The bars rise one after another like coins going on a stack, and the string ripples above them in the wind. On release the kite tip soars and the smallest bar leaps right off the ground.",
+  ],
+  ChevronsLeftRight: [
+    "Twin ushers holding the hall doors apart. They inhale together before each crowd and privately compete over who stretches farther.",
+    "Both draw in for a breath, then the left one pushes out, and the right pushes out a little farther. Their points sharpen with the effort. Lean on them and they brace wide together.",
+  ],
+  ChevronsRightLeft: [
+    "Two gossips who cannot finish a whisper without bumping their noses. The collision delights them and they schedule it hourly.",
+    "They shuffle closer in two little steps, the tips meet in a bump, and they recoil crookedly with one tipped up and one down. Pressed, they lean in nose to nose and keep a hair of gap.",
+  ],
+  CircleArrowUpLeftExit: [
+    "A porthole with a loose hinge. The night breeze taught his arrow to slip out the gap and whistle home.",
+    "The arrow slides out through the opening at the corner, wags its head in the breeze and comes back, and the ring swivels round after it a little late. Press, and the ring cinches shut around him.",
+  ],
+  CircleFadingArrowUp: [
+    "An old lighthouse lamp whose rim is flaking away. She keeps sending her arrow up, certain the ships still look.",
+    "The flaking dashes chase one another up around her rim as the arrow climbs and its head flares like a beam. Press, and the arrow sinks. Let go and it leaps while the flakes scatter outward.",
+  ],
+  CircleSpeedLines: [
+    "A marble who once outran the pneumatic tube. He replays that dash nightly, three breaths streaming behind him in order.",
+    "He surges ahead and the middle line whips out first, then the upper and the lower. Held back, he strains against the lines and they bunch up short. Let go and he shoots off with the lines trailing.",
+  ],
+  ClosedCaption: [
+    "A lip reader for the deaf night porter. Her two letters mouth every word exactly a half beat after hearing it, and the porter swears he can tell the right one is always a little behind.",
+    "So the left c opens first as you come near. On hover the letters gape in turn like a word passed along, and the frame nods with the phrase. Hold and both clamp shut. Let go and they pop wide together.",
+  ],
+  CloudMoonRain: [
+    "Moon naps behind a leaky cloud and has learned to pull it up like a blanket whenever the drops begin.",
+    "She peeks out when someone comes close. On hover the two drops drip one after the other and the cloud is hauled up over her while she rocks back to sleep. Hold and the cloud sags heavy. Let go and she pops up as the drops splash apart.",
+  ],
+  CloudRainWind: [
+    "A hurried cloud late for a storm appointment across town. His rain leans so hard it arrives before he does.",
+    "He tips forward when anyone looks his way. On hover he lurches west and his three rain lines slant harder one after another. Hold and the rain shrinks into short diagonal stubs along its own slant. Let go and he skids to a stop while the rain swings upright and back.",
+  ],
+  CloudSunRain: [
+    "Sun insists on working the wet shift, fanning her rays over the cloud's shoulder to coax a rainbow from somewhere.",
+    "Her rays spread as you approach. On hover they sweep back and forth like a fan and flick out one by one while the drops patter and the cloud shrugs her off. Hold and the rays tuck in close. Let go and they burst out as the drops skip aside.",
+  ],
+  DiagramSankey: [
+    "A river guide who splits every parcel stream in two and secretly favours the lower channel because it passes the bakery.",
+    "The lower band thickens as you come near. On hover the trunk ripples and the two branches spread apart while their ends flick in turn. Hold and the trunk narrows to a trickle. Let go and both branches gush open, then the top end curls back.",
+  ],
+  EighthNote: [
+    "A lone whistler on the fire escape whose flag is a scarf his mother knitted, fluttering whenever he holds a tune.",
+    "The scarf lifts as you come near. On hover his head sways with the melody, the stem leans after it and the scarf streams and flutters behind. Hold and his head squashes as the stem bows. Let go and he bounces up while the scarf snaps forward.",
+  ],
+  EighthNotes: [
+    "Two sisters on a tandem bicycle. The back one never pedals and the beam between them creaks with her laziness.",
+    "The beam tips as you approach. On hover the front head pumps, the back one just bumps along after, and the beam seesaws with a little creak. Hold and both heads sink together. Let go and the back one pops first while the front sister hops late.",
+  ],
+  ExclamationMark: [
+    "A night watchman who dropped his lantern once. The dot rolled away and he has stood rigidly over it since.",
+    "The dot drifts off when you come near and he leans to stay over it. On hover he stretches tall while the dot bounces lower each time, his stem shuddering. Hold and he pins it flat. Let go and the dot ricochets sideways as he jolts upright.",
+  ],
+  FlagTriangleLeft: [
+    "A pennant from the losing regatta crew. She still waves at the west window where the boats went down the river.",
+    "Her tip droops as you come near. On hover ripples run west along both edges while the pole leans against them and the tip curls. Hold and she pulls taut and long. Let go and the tip cracks like a whip before falling still.",
+  ],
+  FlagTriangleRight: [
+    "A surveyor's marker who claimed the whole corridor for nobody in particular. He plants himself afresh hourly, grunting with ceremony.",
+    "The pole lifts as you approach. On hover he hoists himself, rams the pole home with a thud, his pennant jolts stiff and then sags. Hold and the pole is driven down shorter. Let go and the pennant snaps up proud.",
+  ],
+  FunnelPlus: [
+    "A jam maker who cannot resist one more berry. She catches each plus on her rim and swallows with a gulp, and there is always a drop of syrup left hanging from the spout.",
+    "She tips her rim toward the plus before it has quite decided to jump. It hops onto the lip and sinks, the gulp rolls down her neck, and a single drip falls from the spout.",
+  ],
+  FunnelX: [
+    "A picky tea strainer who spits out every pip. The cross is a seed he rejected in March, and he still resents it for trying to come back.",
+    "He leans away from it before anything happens. Then a cough climbs his neck, the pip is flung out, the rim shudders with disgust, and the pip creeps slowly back to its corner anyway.",
+  ],
+  GamepadDirectional: [
+    "Four tap dancers sharing one very small stage. They rehearse a clockwise shuffle, top, right, bottom, left, and the south one always lands late.",
+    "Each pad steps out, slides half a step clockwise and lands back on its mark. The south pad comes in just behind the count, so the circle never quite closes on time.",
+  ],
+  GitPullRequestCreateArrow: [
+    "A gardener grafting a new branch onto the family tree. He bows to the old trunk before offering each cutting, the way his grandfather did.",
+    "The arrow curls over toward the old node and the node nods back. Only then does the plus swell like a bud, and the branch reaches down a little to meet it.",
+  ],
+  GraphHub: [
+    "A mother hen of the switchboard with her chicks on strings. She counts them over and over, clucking down the lines, and always loses the middle one for a second.",
+    "Her big head swings left and right as she counts, dipping with each cluck. The outer chicks swing on their strings in turn while the lines go slack and taut beneath her.",
+  ],
+  GraphRing: [
+    "Three monks walking a cloister in silence. The top one sets the pace, and the ring bends slightly under his vow when the others fall behind.",
+    "The top node starts each slow step around the ring and the other two follow a breath later. Where two of them close up, the arc between them bows outward.",
+  ],
+  GraphStar: [
+    "A juggler who trained with dandelion clocks. He lets the seeds drift to the very end of their threads and reels them home before the wind can notice.",
+    "One outer node at a time floats outward and wanders off line, and its spoke stretches after it. The core swells and eases as each seed is reeled back.",
+  ],
+  Grid3X3Off: [
+    "A crossword compiler who retired mid puzzle. His slash is the pencil he laid across the grid, and he still taps it twice whenever he thinks of a clue.",
+    "The pencil's upper end lifts off the page and comes down tap tap. The lines beyond it flinch at each tap, and then the whole grid shrugs along the pencil.",
+  ],
+  GuitarElectric: [
+    "She played one encore at the staff party and has been bending the same note toward the ceiling ever since.",
+    "The neck tips slowly upward and holds there while the headstock shakes out a vibrato. Underneath, the body swings its hips, and then the note comes back down.",
+  ],
+  HalfNote: [
+    "A patient cellist who holds every breath twice as long as asked. His hollow head slowly swells with the waiting until the conductor finally looks away.",
+    "The head fills like a lung while the stem leans back to make room. At the top it trembles a little, and then all the air goes out at once.",
+  ],
+  HeadphoneOff: [
+    "An eavesdropper who took a vow of quiet after overhearing her own surprise party. She still had to act astonished, and the guilt never left her ears.",
+    "So she eases the cups away from her head and lays the slash across her lips like a finger. When pressed she clamps them tight, and when let go she wags that finger at herself.",
+  ],
+  HouseArrowLeft: [
+    "A cottage that calls its ginger cat home at dusk. The arrow is the cat, sauntering in whenever it pleases and never a minute sooner.",
+    "The roof tips to look for him first. He strolls in with small steps, stops on the doorstep to flick his tail, and the wall leans out to welcome him before he drifts off again.",
+  ],
+  HouseArrowRight: [
+    "This house sends its teenager off to night school with a shove, then watches from the eaves until the corner.",
+    "The right wall bulges and pushes, the arrow stumbles out onto the path, and the roof cranes after it long after the door has shut. Pressure winds the arrow back in for one more shove.",
+  ],
+  HouseCrackGround: [
+    "Built over the old telegraph tunnel. She feels every late train in her foundations and braces her roof like a hat in a gale.",
+    "Each train shakes the ground and widens the crack beneath her. She tilts with it and pulls the roof down tight. Pressed, she hunkers low, and when it passes she rights herself with a jolt.",
+  ],
+  KeyboardMusic: [
+    "A music box maker's apprentice who practises one sleepy lullaby with two fingers. He always stumbles at the third black key and never skips it.",
+    "The keys dip one by one up the tune and the third catches twice. The dots hop like notes leaving the box and the frame rocks along. Press mashes every key at once.",
+  ],
+  KeyboardOff: [
+    "A typist on strike since the comma shortage. He lies under his own picket line and drums one key in protest.",
+    "The lone key taps three times and once more, and the slash bounces after every tap. The top of the frame slumps with the effort. Pressed, the picket line pins him flat.",
+  ],
+  LayoutPanelLeft: [
+    "A landlady with two lodgers stacked next door. She leans on the shared wall every evening to hear which one is practising tuba.",
+    "The tall panel tilts its top toward the upper room as it swells, then shifts low to catch the lower room answering. Pressed, the lodgers huddle together, and on release she stands up straight.",
+  ],
+  LetterA: [
+    "A stepladder who dreams of the top shelf. He spreads his feet, tests the middle rung and climbs nowhere contentedly.",
+    "His feet slide apart, the crossbar steps up one end at a time and bounces once to test it, and the apex stretches for the shelf. Then all of it comes back down without regret.",
+  ],
+  LetterJ: [
+    "A fishing hook dangling in the ink well for decades. She is certain something bit long ago and jerks hopefully at every ripple.",
+    "So she swings on her line. The curl twitches twice like a nibble and the stem dips after it. Pressed, the curl draws up tight, and when let go she yanks the line and flicks her curl.",
+  ],
+  LetterP: [
+    "A proud trumpeter with one enormous round cheek. He puffs it before every announcement and deflates with a small whistle.",
+    "The bowl swells as he breathes in and the stem rocks back on its heel. He holds it a moment, then lets it out in a wobbling hiss and leans forward. Pressed, the cheek squashes flat.",
+  ],
 };
