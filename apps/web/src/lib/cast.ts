@@ -551,4 +551,84 @@ export const cast: Record<Name, string[]> = {
     "Shield stood at the castle gate in a school play for two nights. Nothing attacked on either. It has kept the stance ever since in case there is a third night.",
     "The shoulders square and the chest swells. It steps across to block the left, then across to block the right, with the bottom point always a pace behind. It has never once been in the right place.",
   ],
+  GitBranch: [
+    "GitBranch grew from a cutting of the fig on the windowsill. The main stem is content. The side shoot leans a little further toward the desk lamp every night and believes nobody has been measuring.",
+    "Somebody has. There are pencil marks on the wall behind it. When the lamp clicks on the shoot stretches out with its bud held high, and the stem sways the other way to keep them both upright.",
+  ],
+  Terminal: [
+    "Terminal took dictation for a postmaster who paused a full minute between sentences. It learned to wait with the pencil already on the line.",
+    "It still waits like that. The little line taps twice, the way a foot taps under a desk. The arrow leans over to see if anything has been said yet. Then the line dashes off a word it has guessed, thinks better of it and takes it back.",
+  ],
+  Code: [
+    "The two halves of Code were bookends until the books were sold. They still stand a careful distance apart, holding the shape of the shelf.",
+    "One edges outward to make room for a volume that is never coming. The other hurries to match. Then one leans in to look at the gap, and the other leans in too, and they both straighten up and say nothing.",
+  ],
+  FolderGit2: [
+    "FolderGit keeps the office family tree, which is one clerk, her aunt and a great many crossings out. A new twig gets pencilled in most weeks.",
+    "It is very proud of the newest one. The tab lifts like a lid and the twig comes stretching out of the corner, far end first, to be admired. Then it is folded away again before the ink can smudge.",
+  ],
+  Server: [
+    "The two shelves of Server have been stacked since the office opened and have never seen each other. They talk with their lamps.",
+    "One long wink from the top means the kettle is on. Two short ones from below means bring me one. Then the top shelf lifts a little, which is how it laughs, and the bottom shelf gets bounced.",
+  ],
+  Cpu: [
+    "Cpu does the nightly sums on its twelve little legs. It taps them out in order from the top left and gets to twelve without any trouble.",
+    "Thirteen is the difficulty. The square in the middle goes very small while it thinks. Then every leg flicks at once, the square pops back, and Cpu starts again from one as though that had been the plan.",
+  ],
+  Braces: [
+    "Braces are a pair of old parcel tongs. They have carried hatboxes, a cello and once a sleeping cat, which they have not forgotten.",
+    "Between jobs they keep their arms round an empty space the size of whatever came last. They open wide for the cello. They close in small for the cat, left arm first and the right one after, and hold that a little longer.",
+  ],
+  Bug: [
+    "Bug lives behind the stamp drawer and comes out at night for crumbs. It has been reported nine times. It has read every report and finds them unkind about its legs.",
+    "Come near and the feelers part to get a look at you. The legs paddle, three and three, and it scuttles a step. Then it holds perfectly still and hopes to be taken for a button. One feeler keeps going.",
+  ],
+  Wrench: [
+    "In its first week Wrench tightened every bolt in the building, including the hinges on the biscuit tin. The lid has not opened since.",
+    "It cannot pass a bolt without checking. The jaw settles on and bites, the handle hauls down, then back in two small clicks, then down again to be sure. There are clerks here who have never tasted those biscuits.",
+  ],
+  Workflow: [
+    "Workflow is two pigeonholes joined by a length of brass tube from the old pneumatic post. A note goes in at the top with a thump.",
+    "You can follow it by the bend in the tube, which swings wide as the note comes round. It lands in the lower box with a smaller thump and a hop. The top box springs back up a moment later, already wanting another.",
+  ],
+  Navigation: [
+    "Navigation was folded from a misprinted timetable and thrown from the gallery on a dare. It landed pointing at the door and took that as a calling.",
+    "It has pointed at things ever since. The nose swings a little left, a little right, a little less each time, with the tail feathers catching up. Then it settles, gives one small push forward, and is absolutely certain.",
+  ],
+  Compass: [
+    "Compass has pointed the same way since the ironmonger opened next door with a yard full of stoves. It has private doubts about north.",
+    "It checks when it thinks you are busy. The needle swings off to see what else is out there, hurries back, overshoots, and trembles itself still. The ring pretends not to have noticed. Then one more quick look, to be sure.",
+  ],
+  Flag: [
+    "Flag was sewn for a royal visit that was cancelled for rain. It dried on the radiator and has been folded in the second drawer ever since.",
+    "It practises all the same. A ripple starts at the pole and runs the whole length of the cloth, and the far edge gives a crack at the end like a clap. The pole leans back and bears it. One day somebody important will come.",
+  ],
+  Award: [
+    "Award was given for the neatest counter in 1931. There were two counters. It has worn the ribbon every day since and still stands straighter when the other counter comes up.",
+    "It tries to be modest. The medal swings away as if to say oh, this old thing, and the two ribbon ends do a small shuffle underneath that gives the game away.",
+  ],
+  ShoppingCart: [
+    "Cart has one wheel that pulls to the left. At Christmas it fetched forty sacks from the station and arrived at the wrong door with every one of them.",
+    "It sets off well. The handle takes the shove, the basket rolls, and then the front wheel swings out wide on its own business and the whole cart has to be coaxed round again. The basket rocks. Cart says the floor slopes.",
+  ],
+  CreditCard: [
+    "Card signs for every parcel that comes over the counter. Its signature is one short dash.",
+    "The very first one came out crooked and is still on file, in the green ledger, where anyone could see it. So Card practises. The dash goes out long and comes back, out and back, while the stripe drifts across behind. It has been straight ever since and Card is taking no chances.",
+  ],
+  Gift: [
+    "Gift was wrapped in October and nobody has called for it. It has been on the shelf so long that it no longer remembers what is inside.",
+    "Some nights it gives itself a small shake, left and right, with the bow flopping about on top. Then it goes quite still with one corner of the lid lifted and listens. Something in there rattles. It is nearly sure it is something nice.",
+  ],
+  TrendingUp: [
+    "Trending Up draws the line on the office chart of letters carried. Most of it climbs nicely. There was one bad week in February and the dip is still there in the middle.",
+    "It hurries past that part. The tail lifts, the dip gets pushed along and smoothed over, and the arrow at the top reaches a little higher than the figures allow. Then February settles back exactly where it was.",
+  ],
+  ChartNoAxesColumn: [
+    "The three bars were measured against the door frame every birthday. The short one has not grown since the second pencil mark.",
+    "It stands at the left and tries. Up on tiptoe, wobbling, as tall as it can make itself. The tall one in the middle stoops a little to be kind and the other one leans across to see. Then the heels come down and everybody looks straight ahead.",
+  ],
+  Gauge: [
+    "Gauge came off the boiler in the cellar, where it spent thirty winters reading just under the red. It misses the warmth and it misses the worry.",
+    "Up here there is nothing to measure but visitors. So the needle creeps round for each one, shaking a little as it nears the top, and the ends of the dial spread as if something might burst. Nothing does. The needle drops back and bounces.",
+  ],
 };
