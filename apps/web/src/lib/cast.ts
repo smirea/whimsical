@@ -7711,4 +7711,124 @@ export const cast: Record<Name, string[]> = {
     "The stove fire in the corner tells ghost stories to the crossed logs, growing taller at every frightening part.",
     "One log edges closer while the other sidles away. The storyteller sinks almost out of sight for the quiet bit. Both logs know the ending and both jump anyway.",
   ],
+  FlashlightOff: [
+    "The watchman's torch is afraid of the dark it should chase, so it stays switched off and hopes nobody asks.",
+    "Someone has asked. Up goes the great square head for a furtive look each way. The switch slips down the handle of its own accord. When the watchman reaches for it the whole torch tries to crawl up his sleeve.",
+  ],
+  FlaskRound: [
+    "The ink chemist's flask swirls a new shade of blue each night, hunting the exact colour of a remembered sea.",
+    "The chemist tips the bulb until the blue climbs one wall, then lets it wash right back across. The narrow lip is still wobbling when the next swell comes in.",
+  ],
+  FootballHelmet: [
+    "The mailroom's old helmet remembers one glorious tackle and still charges the swing doors head down whenever the bell rings.",
+    "It drops the guard first. Then the whole shell gives a series of impatient nods, each one setting the bars rattling. Under the padding a pulse has started up again.",
+  ],
+  GalleryHorizontal: [
+    "A proud portrait hangs between two velvet ropes in the lobby and shuffles sideways to see who hangs next door.",
+    "The portrait has learnt to take a little sideways step inside its ropes. One attendant draws back to let it pass. By the time he looks again the other attendant is doing the same.",
+  ],
+  GalleryThumbnails: [
+    "The office projector shows holiday slides to an empty room while four small ones wait underneath, fidgeting for their turn.",
+    "The little slide at the left has been waiting since Tuesday. It hops up for a better look, the others copy it in order and the big screen nods each one through.",
+  ],
+  GalleryVertical: [
+    "This framed certificate rides between floor and ceiling like a lift, stopping to show itself off at every single storey.",
+    "It slows at the middle floor just long enough to let the gold lettering catch the light. The ceiling and floor are always a fraction late arriving. They make up for it with applause.",
+  ],
+  GermOff: [
+    "A sneeze germ got banned from the canteen and wiggles its feelers at the window, pleading to be let in.",
+    "It tries each little feeler in turn to see which one the cook will notice. A speck inside darts about looking for a way round the ban. At the first sign of a sneeze everything draws in.",
+  ],
+  GlassWater: [
+    "The glass on the telegraphist's desk trembles at every key tap and keeps a tiny tide for the moon outside.",
+    "The base holds on to the desk while the rim tries to keep time. A rounded crest travels across the glass, disappears into one wall and comes bobbing back out of the other.",
+  ],
+  GolfBall: [
+    "The manager's golf ball rolls out of his drawer each night and practises putting itself into the wastepaper basket.",
+    "The dimples set off first, rolling away across the face of the ball. The rest rocks after them on the blotter. One good squash for luck and the whole lot spins off towards the bin.",
+  ],
+  GripHorizontal: [
+    "Six night clerks at two long benches pass one whispered joke down the row and try desperately not to laugh.",
+    "The clerk at the far left leans over first. Three shoulders go up in succession. A moment later the joke comes all the way back along the opposite bench, considerably improved in the telling.",
+  ],
+  HandsFolded: [
+    "The oldest sorter presses her palms together before opening each sack and whispers thanks for letters that arrive dry.",
+    "Watch the tips rise together. She weighs the sack from one wrist to the other, gives it a firm squeeze and lets a little flutter of relief escape between her fingers.",
+  ],
+  HardHat: [
+    "The hard hat on the peg survived a falling typewriter in the great shelf collapse and taps its crown proudly.",
+    "It still remembers how the keys went down in a row. The brim tips in salute and the dome does a double nod. That last key always sticks up a little longer than the others.",
+  ],
+  HatGlasses: [
+    "A private detective lodges above the office in a low hat and round spectacles, reading everybody's postcards over their shoulders.",
+    "One eye catches the address, the other wants to know what happened on Thursday. Down comes the hat. The spectacles sneak out sideways for the last line while the bridge tries to hold them together.",
+  ],
+  HikingStick: [
+    "The walking stick by the door belonged to the mountain route postman and taps impatiently for one last summit.",
+    "The point knows the first few steps by heart. It marks them out on the floor while the grip swings up the path. Give it something to lean on and it can clear the highest stile.",
+  ],
+  HockeyStick: [
+    "The night porters play corridor hockey with an inkwell lid, and the stick has scored against the lift doors twice.",
+    "One porter stands guard at the bell. The other draws the blade back by inches, watching the lid slide into place. Even the tape creeps up the handle before the shot.",
+  ],
+  HopOff: [
+    "The brewer next door lost his licence, so this lonely hop cone sulks behind a bar and rustles its petals.",
+    "It can still pick out the rumble of a dray in the next street. A stir runs down the rows of petals. The cone folds in on itself and gives a long, disappointed shiver.",
+  ],
+  IceSkate: [
+    "When the canal freezes the youngest clerk skates her deliveries, carving one long curve past the sleeping lamplighter's window.",
+    "The trick is to bend both knees at the last bridge. Her boot pitches forward, the laces pull tight and the runner rocks up at the toe. One kick carries her all the way to the letter box.",
+  ],
+  InspectionPanel: [
+    "The hatch in the ceiling is held by four screws who take turns loosening themselves to spy on the room.",
+    "They've agreed on one corner at a time, starting at the top left. The hatch lists towards each little lookout. A knock from below sends all four heads popping out of their seats.",
+  ],
+  IterationCcw: [
+    "The apprentice rewinds the ticker tape backwards every night to reread the one message that ever mentioned his name.",
+    "A tug on the arrow frees a few inches. He winds in two uneven pulls, feeding the loose end back through his fingers. At the first letter of his name the head springs ahead of him.",
+  ],
+  IterationCw: [
+    "An old postmistress stirs her cocoa once round before each shift and tastes it from the tip of the spoon.",
+    "The round part traces the rim while the tip dips for the sugar at the bottom. Up comes a careful spoonful. A quick clockwise twirl catches the last drop before it can spot the ledger.",
+  ],
+  IvBag: [
+    "The office fern gets its plant food from a borrowed drip bag that counts every bead aloud to stay awake.",
+    "Once in a while the water gets ahead of the count. The tube wriggles twice with each sway of the bag, then gulps so hard its far end kicks up.",
+  ],
+  LampCeiling: [
+    "The ceiling lamp above the sorting table swings whenever the night train passes and pretends it is a trapeze artist.",
+    "By the third carriage the cord is well out of plumb. The shade goes sailing across the table with the little bulb scrambling along the rim to keep up.",
+  ],
+  LampDesk: [
+    "The desk lamp bends over the smallest clerk's shoulder to help read faded addresses and straightens up embarrassed if noticed.",
+    "The elbow folds twice over a troublesome number. One more inch and the shade could touch the envelope. Then somebody looks up and the lamp is suddenly studying the ceiling.",
+  ],
+  LampFloor: [
+    "The tall lamp in the waiting room thinks itself a heron and stands on one leg beside the umbrella stand.",
+    "A drop falls off a wet umbrella. The shade turns to follow it and the long leg bows, one end of the foot already lifting for a step.",
+  ],
+  LandPlot: [
+    "The surveyor's son planted a flag on the last vacant lot and checks it nightly, dreaming of a kite shop.",
+    "For now he can tell how well a kite would fly by the tip of that little flag. Even the two paths across the lot seem to stir in a good wind.",
+  ],
+  LassoSelect: [
+    "A retired rodeo roper now rounds up runaway paperclips, whirling her loop overhead before the pointer shows where they hid.",
+    "The loose end gives a telltale twitch before she throws. Round goes the knot, down comes the loop and up jumps the pointer with a paperclip to its name.",
+  ],
+  LeafyGreen: [
+    "The canteen lettuce fluffs its frills every evening, sure that tonight it will be chosen for the stationmaster's sandwich.",
+    "The bread comes out at ten. A minute beforehand a ripple goes all the way round the lettuce, and the centre vein gives one last twist to straighten the collar.",
+  ],
+  LensConcave: [
+    "The thin spectacle lens makes everybody look smaller and kindly shrinks the overdue pile so the clerks can sleep.",
+    "Every time another envelope lands, the glass draws its waist in a little further. The two broad ends creep together until the whole stack might fit in a pocket.",
+  ],
+  LensConvex: [
+    "The magnifier's fat lens swells with self importance over every stamp, convinced each one is a lost royal treasure.",
+    "It rolls its weight from cheek to cheek to catch the light on the watermark. The moment it spots a promising speck both cheeks puff out at once.",
+  ],
+  LifeBuoy: [
+    "The lifebuoy on the canal wall has saved one hat and two sandwiches and spins hopefully at every splash.",
+    "The outer hoop is always halfway to the water before the inner one has made up its mind. Between the two, the four ties pull slantwise like little arms braced for a catch.",
+  ],
 };
