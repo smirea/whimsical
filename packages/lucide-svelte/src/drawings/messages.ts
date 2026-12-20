@@ -231,7 +231,7 @@ export const Mail: Drawing = root => {
     const beat = t % 2.52;
     const { hold, free, action: deliver } = release(pressure, click, .16, .74);
     // Rejoin the current hover beat only as the seal settles.
-    const live = free * over * ramp(1 - open, .85, 1) * ramp(click, .76, 1);
+    const live = free * over * ramp(1 - open, .85, 1) * (1 - ramp(click, 0, .16) + ramp(click, .76, 1));
     const peek = live * (ramp(beat, .08, .45) - ramp(beat, .96, 1.17));
     const tuck = live * (ramp(beat, 1.03, 1.26) - ramp(beat, 1.82, 2.52));
     const snap = live * pulse(beat, 1.13, 1.27, 1.43);

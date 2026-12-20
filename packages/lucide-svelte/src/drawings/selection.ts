@@ -9,6 +9,11 @@ function frame(box: SVGRectElement, w: number, h: number, radius: number) {
   set(box, { x: 12 - w, y: 12 - h, width: 2 * w, height: 2 * h, rx: radius });
 }
 
+// Carry the current loop into a quick click until the reply takes over.
+function loop(click: number, resume: number) {
+  return 1 - ramp(click, 0, .12) + ramp(click, resume, 1);
+}
+
 // Keep both slopes even when the short arm dips and the long arm is tucked in.
 function tick(mark: SVGPathElement, x: number, y: number, down: number, up: number) {
   set(mark, { d: `M${x - down} ${y - down}L${x} ${y}l${up} ${-up}` });
@@ -20,7 +25,7 @@ export const SquareCheck: Drawing = root => {
   const mark = path(root, "");
   return ({ near, x, y, t, over, hold, click, open }) => {
     const free = 1 - hold;
-    const play = free * ramp(click, .38, 1);
+    const play = free * loop(click, .38);
     const selected = open * play;
     const live = over * (1 - open) * play;
     const look = play * (1 - open) * (1 - .72 * over);
@@ -47,7 +52,7 @@ export const SquarePlus: Drawing = root => {
   const vertical = path(root, "");
   return ({ near, x, y, over, hold, click, t }) => {
     const free = 1 - hold;
-    const play = free * ramp(click, .42, 1);
+    const play = free * loop(click, .42);
     const live = play * over;
     const look = play * (1 - .68 * over);
     const tall = live * beat(t, 1.7, -.18, .32, .88) + free * pulse(click, .11, .34, .66);
@@ -75,7 +80,7 @@ export const SquareMinus: Drawing = root => {
   const bar = path(root, "");
   return ({ near, x, y, over, hold, click, t }) => {
     const free = 1 - hold;
-    const play = free * ramp(click, .4, 1);
+    const play = free * loop(click, .4);
     const live = over * play;
     const look = play * (1 - .57 * over);
     const pack = live * beat(t, 2.2, -.25, .64, 1.53);
@@ -100,7 +105,7 @@ export const SquareX: Drawing = root => {
   const right = path(root, "");
   return ({ x, y, near, t, over, hold, click }) => {
     const free = 1 - hold;
-    const play = free * ramp(click, .45, 1);
+    const play = free * loop(click, .45);
     const live = play * over;
     const look = play * (1 - .8 * over);
     const close = live * (ramp(t % 1.9, 0, .39) - ramp(t % 1.9, .85, 1.06));
@@ -128,7 +133,7 @@ export const CheckCheck: Drawing = root => {
   const small = path(root, "");
   return ({ x, y, near, t, over, hold, click }) => {
     const free = 1 - hold;
-    const play = free * ramp(click, .41, 1);
+    const play = free * loop(click, .41);
     const live = play * over;
     const look = play * (1 - .55 * over);
     const fold = live * beat(t, 1.6, -.14, .23, .55);
@@ -155,7 +160,7 @@ export const ListChecks: Drawing = root => {
   const blank = path(root, "");
   return ({ near, x, y, t, over, hold, click }) => {
     const free = 1 - hold;
-    const play = free * ramp(click, .5, 1);
+    const play = free * loop(click, .5);
     const live = over * play;
     const look = play * (1 - .6 * over);
     const makeRoom = live * beat(t, 2.1, 1.24, 1.58, 1.96);
@@ -194,7 +199,7 @@ export const CircleDashed: Drawing = root => {
   });
   return ({ near, x, y, over, hold, click, t }) => {
     const free = 1 - hold;
-    const play = free * ramp(click, .51, 1);
+    const play = free * loop(click, .51);
     const live = play * over;
     const look = play * (1 - .76 * over);
     const sweep = .12 * live * wave(t, 2.3, -.1);
@@ -225,7 +230,7 @@ export const SquareDashed: Drawing = root => {
   }));
   return ({ near, x, y, t, over, hold, click, open }) => {
     const free = 1 - hold;
-    const play = free * ramp(click, .55, 1);
+    const play = free * loop(click, .55);
     const live = play * over * (1 - open);
     const look = play * (1 - .69 * over) * (1 - open);
     for (const [i, { dx, dy, corner }] of corners.entries()) {
@@ -271,7 +276,7 @@ export const Triangle: Drawing = root => {
   const wedge = path(root, "");
   return ({ x, y, near, over, t, hold, click }) => {
     const free = 1 - hold;
-    const play = free * ramp(click, .41, 1);
+    const play = free * loop(click, .41);
     const live = play * over;
     const look = play * (1 - .72 * over);
     const left = live * beat(t, 2.2, -.23, .39, .95);
@@ -302,7 +307,7 @@ export const OctagonExclamationPoint: Drawing = root => {
   const dot = path(root, "");
   return ({ near, x, y, t, over, hold, click }) => {
     const free = 1 - hold;
-    const play = free * ramp(click, .43, 1);
+    const play = free * loop(click, .43);
     const live = play * over;
     const look = play * (1 - .69 * over);
     const brace = live * beat(t, 1.75, -.27, .03, .28);

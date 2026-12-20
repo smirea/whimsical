@@ -129,6 +129,15 @@ for (const [index, name] of batch.entries()) {
       }
     }
     const point = { ...gaze(1), over: 1, t: story.period * i / 8 };
+    // A programmatic click can arrive without a press. Resetting the release
+    // clock must preserve the pose even halfway through a squeeze.
+    for (const hold of [0, .5, 1]) {
+      const start = { ...point, over: i ? 1 : 0, open: i === 7 ? 1 : 0, hold };
+      const idle = render(start, false), first = render({ ...start, click: 0 }, false);
+      if (idle !== first && difference(raster(idle), raster(first)) > .03) {
+        throw new Error(`${name}: release jumps at ${i * 45}° with pressure ${hold}.`);
+      }
+    }
     approach.push(close);
     held.push(render({ ...point, hold: 1 }));
     released.push(render({ ...point, click: (i % 2 ? 120 : 70) / releaseMs }));

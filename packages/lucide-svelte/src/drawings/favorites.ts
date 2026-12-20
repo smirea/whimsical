@@ -6,7 +6,7 @@ function gesture(pressure: number, click: number) {
   const free = 1 - pressure;
   const pop = free * pulse(click, 0, .16, .48);
   const settle = free * pulse(click, .38, .62, .96);
-  const hold = pressure + free * (1 - ramp(click, 0, .1));
+  const hold = pressure + free * (ramp(click, 0, .04) - ramp(click, 0, .1));
   return { hold: clamp(hold), pop, settle, play: 1 - clamp(hold) - pop };
 }
 

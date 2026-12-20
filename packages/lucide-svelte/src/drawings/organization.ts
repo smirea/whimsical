@@ -358,7 +358,7 @@ export const LayoutGrid: Drawing = root => {
       const others = reach.reduce((sum, r, j) => sum + (j === i ? 0 : r), 0) / 3;
       // Pressed tiles shrink as they huddle so daylight stays between them on both axes.
       const grow = 1.6 * swell[i] - .9 * giveWay + 1.5 * reach[i] - .7 * others - 1.1 * hold;
-      const step = go * pulse(click, .3 + .12 * i, .45 + .12 * i, .66 + .12 * i);
+      const step = go * pulse(click, .3 + .12 * i, .45 + .12 * i, .64 + .12 * i);
       const shift = -.8 * hold + 1.8 * burst - .6 * step + .9 * reach[i];
       set(box, {
         x: left - grow / 2 + dx * shift + .8 * x * look, y: top - grow / 2 + dy * shift + .8 * y * look,

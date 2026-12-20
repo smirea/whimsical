@@ -54,7 +54,7 @@ export const Bell: Drawing = root => {
     });
     strike(rim + .5 * bow, offset, -.4 * y * look - .55 * hold - .09 * Math.abs(offset));
 
-    const sound = (knock + .12 * tick * ring) * ramp(click, .84, 1) + strikeBack + .78 * peal * pulse(click, .78, .86, .99);
+    const sound = knock + .12 * tick * ring + strikeBack + .78 * peal * pulse(click, .78, .86, .99);
     const side = Math.sign(sound);
     const size = Math.abs(sound);
     set(echo, { d: `M${12 + 10.35 * side} ${7 - 2.65 * size}q${2.2 * sound} ${2.65 * size} 0 ${5.3 * size}`, opacity: ramp(size, .12, .5) });
