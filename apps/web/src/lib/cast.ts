@@ -7351,4 +7351,84 @@ export const cast: Record<Name, string[]> = {
     "A fussy concierge closes the lobby hatch twice, once for the rules and once for the sheer pleasure.",
     "One diagonal slams into place and the other comes down on top of it. The shutter drops, goes up and obligingly does it all again. A good hard snap sends the little panes scurrying along the rail.",
   ],
+  BanknoteArrowDown: [
+    "A pawnbroker's last banknote watches its own value sink each night and waves goodbye with one frayed corner.",
+    "First the arrow slips out of its pocket. The little seal follows as far as the paper will let it. Even as the two watchmen blink, that loose corner keeps waving.",
+  ],
+  BanknoteArrowUp: [
+    "A grandmother's birthday note grows a little each year in the envelope and floats upward, proud of every raise.",
+    "Grandma makes two pencil marks for every birthday. The arrow climbs to the first, takes a breath and reaches the second. The seal puffs out so proudly that the whole bill floats.",
+  ],
+  CircleSlash2: [
+    "A porthole with a broom jammed across it. The cabin boy insists the ship is closed to draughts.",
+    "He gives the handle a testing rattle. It slides back and forth as the round window rolls under it, then sticks fast. One good tug makes the whole handle sing.",
+  ],
+  DoorClosedCog: [
+    "The vault door hired a tiny clockmaker who lives by the hinge and winds the lock every quarter hour.",
+    "Two turns of the winding key will usually do it. The great door shivers in its frame and the knob dances on its pin. Sometimes he gives it one last click for luck.",
+  ],
+  HardDriveDownload: [
+    "A cellar trunk swallows every parcel dropped down the chute and blinks twice to say it tasted good.",
+    "Watch the lid. It dips just in time to let the arrow down and heaves back up for the next parcel. One lamp signals a good catch and the other asks for seconds.",
+  ],
+  Heading1: [
+    "The front page headline stands tallest in the building and clears its throat before every single morning edition.",
+    "One raises a hand to the compositors and draws up to his full height. The uprights plant themselves farther apart. Even the bar between them hums with the effort of that first syllable.",
+  ],
+  Heading2: [
+    "A deputy headline curls her tail like a swan and glides beside the letter, forever rehearsing a promotion speech.",
+    "She knows exactly where to pause for applause. Down goes her long neck, out slides a foot and the bar inclines in appreciation. She practises that part twice.",
+  ],
+  Heading3: [
+    "Third in line, a subheading with two round bellies who laughs at her own jokes until both wobble.",
+    "She tries to keep the laughter upstairs. It escapes into the lower bowl, bounces straight back up and sets the whole letter swaying. The crossbar always gets the joke a little late.",
+  ],
+  Heading4: [
+    "A surveyor's assistant carries a folding chair everywhere and sits down the instant the tall letter stops walking.",
+    "He measures the road in chair lengths. At each pair of strides the little seat folds in, swings wide and settles under him. By then the letter is already walking away.",
+  ],
+  Heading5: [
+    "Fifth billing suits him fine. He wears a flat cap and tips it at anyone who reads that far.",
+    "His greeting starts at the very tip of the brim. A pleased little roll travels round his waistcoat and the tall letter nods back, taking its own sweet time about it.",
+  ],
+  Heading6: [
+    "The smallest footnote heading spins a yo-yo on a curved string while waiting for somebody to scroll down.",
+    "The trick is to get the little six wound tight under its hook. One good throw and it drops past the feet of the H, which leans back to keep its toes out of the way.",
+  ],
+  ReceiptPoundSterling: [
+    "A haberdasher's till roll remembers every button ever sold and ripples its edges when the total pleases it.",
+    "One little shiver runs across the teeth at the top. By the time it comes back along the bottom the pound has bent double to read the figure, sliding a finger along the line.",
+  ],
+  RectangleHorizontalPlus: [
+    "An empty picture frame keeps a nail ready in its middle, hoping the postmaster will finally hang a portrait.",
+    "It tries the nail first one way, then the other. The frame opens its arms to guess the width of the photograph. At the sound of the hammer it squeezes its eyes shut.",
+  ],
+  Repeat2: [
+    "Two porters carry the same trunk around the courtyard in opposite directions and never admit they are lost.",
+    "One hitches up a shoulder and points. His partner answers from the far end with a nod of equal conviction. They take the corners at a run, each quite sure the other knows the way.",
+  ],
+  StickyNoteCheck: [
+    "A shopping reminder waited eleven days on the fridge and nearly wept when someone finally bought the milk.",
+    "It has been rehearsing that tick every evening after supper. Now the long stroke goes sailing up, a corner flutters and the whole little square stands at a very proud angle to the fridge.",
+  ],
+  StickyNoteOff: [
+    "The note that said do not disturb got crossed out itself and has been sulking in a drawer since.",
+    "Every so often it tries to edge out from under the great black line. The line follows. The note shrugs, curls one corner over its ear and goes back to ignoring the stationery.",
+  ],
+  AirVent: [
+    "A ceiling grille with two curling moustaches exhales whenever the clerks argue, cooling tempers one sigh at a time.",
+    "The left whisker always stirs first. A long breath lifts the casing, then the right whisker unfurls over the counter. By the second puff the clerks have generally forgotten whose turn it was.",
+  ],
+  Axis3d: [
+    "A cricket lives in the corner of the graph paper and hops the dotted diagonal nightly chasing depth.",
+    "First a test of the spring in the corner, then a hop to the middle dash. The far dash bolts for the top of the page. The cricket lands just in time to try for one inch more.",
+  ],
+  BaggageClaim: [
+    "A trolley has been circling the hall since Tuesday with a suitcase nobody claims, growing fond of its passenger.",
+    "It slows for the cracks between tiles. The little wheels run on ahead, the handle dips and the suitcase bobs just above the rack. Even a sudden stop gets a lovely soft landing.",
+  ],
+  BallWave: [
+    "A lost striped ball has floated past the same lighthouse four times and waves a stripe at the keeper.",
+    "Up on the crest it rolls its stripe as far as it can, just in case the keeper is looking. Down in the trough it practises the return wave. There will be another chance in a minute.",
+  ],
 };
