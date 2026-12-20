@@ -4951,4 +4951,84 @@ export const cast: Record<Name, string[]> = {
     "A boiler room mechanic wedged between two bunk beds. He winds his one gear all night and both sleepers blink along.",
     "He can just reach the top bunk with his knuckles. One turn wakes the upstairs sleeper, the next wakes the downstairs one, and he starts all over again.",
   ],
+  SquareArrowDownEnter: [
+    "A coin dropped into a wishing well by a hopeful clerk. It falls straight through the open top and the walls shiver.",
+    "The clerk counts the rings on the water as change. One deep plunge earns a handsome return. The rim opens wide, the bottom dips and a little shudder comes all the way back up the stones.",
+  ],
+  SquareArrowDownRight: [
+    "A tobogganer who knows one slope. He tucks his elbows, aims for the bottom corner and brakes hard with both heels.",
+    "He has worn a hollow in that corner. Watch his heels spread at the end of the long run. The bank takes his weight and rolls him back uphill for another go.",
+  ],
+  SquareArrowRightEnter: [
+    "A cat squeezing through the flap after a rainy walk. Her whiskers go first and the door frame flexes around her.",
+    "One good wriggle gets the front half through. Then comes the delicate business of getting the back half indoors without shaking a single drop onto the mat. The far wall gets a wet nose.",
+  ],
+  SquareArrowRightExit: [
+    "A commuter who leaves one minute early every night. He leans out of the doorway testing the air before he bolts.",
+    "His coat is already halfway out when he remembers to look both ways. There's a long, very innocent shuffle and then a dash that leaves the door swinging on its hinges.",
+  ],
+  SquareArrowUpExit: [
+    "Toast in a patient toaster. It rises a crumb at a time, sniffing the kitchen, then jumps when the spring lets go.",
+    "The first two little lifts are for a look around. On the third the whole slice clears the slot. Even the heavy toaster gets a moment off the counter when breakfast is ready.",
+  ],
+  SquareArrowUpLeft: [
+    "A kite caught in the attic corner. It tugs toward the rafters and its string elbow jerks whenever a draught passes.",
+    "The paper nose catches every puff. The string takes a moment to hear about it and then whips across the attic so hard the rafters go crooked. A steady pull leaves it singing.",
+  ],
+  SquareDashedBottom: [
+    "A bathtub with a loose plug chain. Two links dangle underneath and drip in turn while the tub pretends nothing is leaking.",
+    "First one link lets a drop go and then the other follows suit. The rim bows under the effort of looking perfectly respectable. Catch both links up and the whole bath quivers with indignation.",
+  ],
+  SquareDashedPlus: [
+    "A hopscotch court chalked for a newcomer. The chalk marks shuffle round the edge and the middle cross waves her in.",
+    "Nobody remembers which foot goes first. The cross tries one way and then the other while a hop travels around the chalk boundary. One big jump sends chalk flying to all four sides.",
+  ],
+  SquareDashedSearch: [
+    "A detective combing a fenced garden for one dropped button. The lens roams the corner while fence posts crane to look.",
+    "Each circuit takes the glass past the same two curious posts. They lean in for a better view until a glint in the grass stops the search. The glass jumps and both posts stand up straight.",
+  ],
+  SquareDashedXCorner: [
+    "A bouncer at a rope line that never fills. He crosses his arms at the corner and the rope posts back away.",
+    "He's been practising that forbidding gesture in the window all evening. Each time his elbows spread the two nearest posts give him more room. Even the rope at the far end gets restless.",
+  ],
+  SquareLetterB: [
+    "A bumblebee in a matchbox. She inflates her two round segments one after the other and the box walls drum back.",
+    "The night clerk saves her the empty ones. A low note fills the bottom half, a high one strains the lid, and for a moment the whole little drawer is buzzing in harmony.",
+  ],
+  SquareLetterC: [
+    "A crescent moon napping in a window frame. It opens its mouth for one wide yawn and rolls toward the sill.",
+    "Someone at the counter is shutting up shop. One horn lifts, the other drops and the pane goes crooked. By the time the latch clicks the little moon has rolled right back into bed.",
+  ],
+  SquareLetterD: [
+    "A drum major's bass drum strapped to a crate. Each beat bulges its skin outward and the crate skids a step.",
+    "The porter has stopped trying to lift it. He whistles a double time passage and waits for the skin to kick the whole outfit another inch across the tiles.",
+  ],
+  SquareLetterE: [
+    "A comb with three teeth owned by a bald barber. It combs the air anyway, with the shortest tooth always arriving late.",
+    "Every night the barber holds it up to the draught under the door. The two long teeth get a head start. The short one catches up just as the whole shop leans into the next stroke.",
+  ],
+  SquareLetterF: [
+    "A flag on a mast planted in a sandbox. The top banner snaps in the wind while a smaller pennant copies it badly.",
+    "The office fan reaches this corner on every second sweep. A billow runs the full length of the flag, the mast bends and somewhere down below a rather rumpled imitation gets under way.",
+  ],
+  SquareLetterG: [
+    "A garden snail carrying a small shelf inside her shell. She draws the shelf in when startled and offers it out slowly.",
+    "The first stamp she carried took three nights to deliver. These days she lets customers collect their own. She slides the shelf across the opening and the shell curls up behind it.",
+  ],
+  SquareLetterI: [
+    "A candle in a lantern. Its flame end leans from every draught while the foot stays planted and the glass hums.",
+    "One drop of wax stuck it to the counter last winter. Now a letter slipping under the door can bend it nearly double at the wick and still the base never budges.",
+  ],
+  SquareLetterK: [
+    "A karate student in a practice booth. One arm blocks high, one leg kicks low and the walls flinch at each shout.",
+    "The night porter built the booth to keep the noise in. Now he can tell which exercise comes next from the way the right wall jumps after the low kick.",
+  ],
+  SquareLetterL: [
+    "A lounge chair folded into a closet. It stretches its foot rest out whenever nobody is looking and sighs against the wall.",
+    "The night watchman knows better. He leaves an inch of room behind the chair so that once the footrest is out the back can sink into the soft old wood.",
+  ],
+  SquareLetterM: [
+    "Two mountain climbers roped together in a snow cave. When one stands the valley between them dips and the other rises.",
+    "They've agreed to take turns testing the roof. One head goes up, the rope sags with the weight of a boot and the whole ledge tips under the next climber.",
+  ],
 };
