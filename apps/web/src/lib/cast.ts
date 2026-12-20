@@ -7231,4 +7231,124 @@ export const cast: Record<Name, string[]> = {
     "A stowaway asleep in the corner of a crate who rolls with the ship and always ends against the same wall.",
     "A long swell sends his bunk sliding to starboard. His blanket takes a moment to catch up. They arrive back at the wall together, and the blanket keeps rolling for a bit.",
   ],
+  SquareTextAlignBottomRight: [
+    "A tired proofreader sweeps loose crumbs of type into the corner drawer, tucking the shortest ones underneath for luck.",
+    "One last sweep before bed. The long line slides in, the little one vanishes nearly to a crumb and the drawer sags under the weight. He lets go and out it springs again.",
+  ],
+  SquareTextAlignMiddleCenter: [
+    "The choirmaster stands dead centre humming one long note while a small echo answers below, always a breath behind him.",
+    "He can stretch a vowel wide enough to bow the walls. When he stops for air the whole room goes narrow, and out of that hush comes a small clear note. Then another.",
+  ],
+  SquareTextAlignMiddleLeft: [
+    "A ferryman ties up at the left bank each dusk and lets a little dinghy bob against the same post.",
+    "The ferry drifts a good way out before the rope pulls taut. Two small bobs tell him the dinghy is still there. At the first light he casts the big boat out again.",
+  ],
+  SquareTextAlignMiddleRight: [
+    "Two commuters queue at the right-hand door. The tall one leans on it while the small one counts coins behind.",
+    "Every nudge of the door sends the coins sliding about in his palm. He counts two in quick succession, holds quite still to keep his place and hops up to pay.",
+  ],
+  SquareTextAlignTopCenter: [
+    "A weathervane keeper hangs his banner from the rafters, then a smaller pennant below that never stops fluttering in drafts.",
+    "He reads the weather by watching the little one. Three quick flutters while the great cloth swings across and back mean he ought to haul both up tight. He does love letting the big one fly.",
+  ],
+  SquareTextAlignTopLeft: [
+    "The night editor starts every page in the top corner and stalls after three words, chewing her pencil.",
+    "The first line comes easily. The next starts twice, shrivels, and tries again to the sound of small teeth on cedar. The trick is to let go of the pencil. Out comes the sentence.",
+  ],
+  SquareTextAlignTopRight: [
+    "A lamplighter climbs to the top right shelf nightly to check his postmark stamp still sits where he left it.",
+    "He stretches one arm along the shelf in the dark. There it is. His arm flies back and the shelf shivers. One good firm impression before he comes down, just to be sure.",
+  ],
+  StepBack: [
+    "A projectionist rewinds one frame at a time hunting the moment his late wife waved at the camera.",
+    "His fingers know the length of that second. One tap on the stop, a softer one, and the film eases back. Sometimes he lets the lever kick free just to see her hand rise again.",
+  ],
+  StepForward: [
+    "The telegraph boy advances exactly one doorstep per knock, having promised his mother never to run indoors again.",
+    "First comes a sharp rap high on the door. Then one great high step and a pause while the knocker catches up. His mother has never said how long a step can be.",
+  ],
+  StickyNotes: [
+    "Two reminders share one corkboard. The rear one keeps lifting its dog-ear to read what the front one says.",
+    "Up goes the back corner. The front sheet curls a much bigger ear in reply and slowly smooths it flat. Pin them down together and the front one flicks up as soon as your finger leaves.",
+  ],
+  StrokeWidth: [
+    "Three sign painters share a ladder. The thinnest dreams of thunderous headlines and inflates his chest when nobody watches.",
+    "Up on the last rung he takes in enough air to stretch from margin to margin. His colleague makes room. A low rumble comes up the ladder from the fellow holding it steady.",
+  ],
+  TicketMinus: [
+    "A conductor docks one stop from every fare he punches because his own village was struck off the timetable.",
+    "His punch travels the length of the ticket looking for the missing name. The paper draws in at the waist. For a moment the little dash is a whole platform again.",
+  ],
+  TicketPlus: [
+    "The raffle seller adds a free chance for anybody who compliments her hat, then twirls to show it off.",
+    "Watch the brim. She tips it one way and rolls the ticket the other, so you can admire the trimming from both sides. At the slightest encouragement the whole thing comes into flower.",
+  ],
+  TicketSlash: [
+    "A retired usher still tears stubs along the diagonal with a flourish he practised before a hallway mirror.",
+    "He starts low, brings the cut up to the right and lets the two halves slip past one another. He still listens for the little clap when the edges meet.",
+  ],
+  TicketX: [
+    "The opera's doorman once let in a pickpocket. Now he crosses out forged tickets twice with visible relish.",
+    "He has developed a very particular pair of scissors. One blade has a good long go at the forgery, then the other insists on equal time. The ticket flinches at each snip.",
+  ],
+  TrashLeaf: [
+    "A dustbin grew a seedling from a discarded apple core and now refuses every collection day, lid politely shut.",
+    "The first time a green tip waved over the rim, the bin tipped its lid in greeting. Now they have a whole conversation in nods. On collection mornings the lid jumps at the knock.",
+  ],
+  TrashOff: [
+    "The archive's bin took a vow never to swallow another letter after eating a wedding invitation by mistake.",
+    "It has put a stout bar across its mouth. Every so often the lid tries the fastening, first at one end and then at the other. The bar sings under the strain.",
+  ],
+  TriangleRight: [
+    "A doorstop wedge holds the sorting room open all night and privately believes it is a ski slope.",
+    "With one heel planted against the floorboards it builds a great high summit. A little hollow runs down the face and out to the toe. By morning the door hasn't moved an inch.",
+  ],
+  TvMinimal: [
+    "A lobby screen showing nothing dreams of the weather forecast and practises sweeping gestures on its single flat foot.",
+    "It can cover the entire coast in one lean. The foot slides the other way to keep the forecast on the air. Even the little bow at the end has had weeks of rehearsal.",
+  ],
+  UtilityPole: [
+    "An old pole counts sparrows on its crossarm every evening and tightens its guy wires when one goes missing.",
+    "One little insulator stretches up for each bird. The arm tips to help the old pole see past the first pair, and the braces go taut. Here comes the fourth, late as usual.",
+  ],
+  VibrateOff: [
+    "A phone promised the librarian absolute stillness and now holds its breath, trembling only faintly around the edges.",
+    "The case stands stock still behind its sash. One little zigzag folds flat, the other gets the giggles and it takes both hands to tuck them in. Then the whole phone sneezes.",
+  ],
+  WarehouseWaves: [
+    "The harbour shed floods at every spring tide. Its keeper stopped bailing years ago and learned to hum shanties.",
+    "One rolling line takes the tune. The other comes in twice as fast from the far end of the pier. Even the beam above the door keeps time, dipping low on the chorus.",
+  ],
+  WebhookOff: [
+    "A switchboard hook swore off gossip after connecting two rival bakers and now keeps its arms carefully apart.",
+    "The top hook strains for a better connection. Down below a long arm feels for the socket and flinches away. One sharp twang from the line across the board reminds everybody of the promise.",
+  ],
+  WholeWord: [
+    "Two letters hold hands inside a bracket so no stranger can cut between them during the midnight sort.",
+    "The bracket knows the drill. It hoists them over the sorting teeth while they tap out their secret signal, one short stem and one tall. They bounce apart just long enough to clear the last tooth.",
+  ],
+  ZodiacGemini: [
+    "Twin pillars hold up the roof together. Each secretly believes the other is slacking and straightens to prove otherwise.",
+    "The left one gets tall first. A moment later the floor tips the other way and the right one finds another inch. Squeeze the two beams together and for once the twins agree on when to jump.",
+  ],
+  ZoomIn: [
+    "A stamp collector leans so close to every postmark that her nose leaves a tiny cross on the glass.",
+    "The glass looms over the date. A little plus grows in its wake and the handle gives her another push. Press her nose flat and up comes the clearest impression of the lot.",
+  ],
+  ZoomOut: [
+    "The cartographer steps back from his map each hour, hoping distance will make the coastline look less like his mistakes.",
+    "The handle pulls him away from the page first. The glass dwindles and a fine little dash drifts across the bay. Whenever he spots another crooked inlet he gives the handle a much harder yank.",
+  ],
+  AppWindowMinus: [
+    "A ticket window clerk lowers her shutter one notch whenever anyone in the queue mentions the weather again.",
+    "The little minus ducks out of reach before the shutter comes down. Two narrow panes blink at the queue. For a passenger who sticks to the timetable she slides the ticket straight back across the counter.",
+  ],
+  AppWindowPlus: [
+    "The kiosk keeper nails up one more shelf every night for parcels that have not been invented yet.",
+    "The little plus works in sets of three. Each tap jolts the tabs above it and by the third the walls have made room for another shelf. The empty frame rings like a tuning fork.",
+  ],
+  AppWindowX: [
+    "A fussy concierge closes the lobby hatch twice, once for the rules and once for the sheer pleasure.",
+    "One diagonal slams into place and the other comes down on top of it. The shutter drops, goes up and obligingly does it all again. A good hard snap sends the little panes scurrying along the rail.",
+  ],
 };
