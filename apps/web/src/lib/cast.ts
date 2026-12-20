@@ -3991,4 +3991,164 @@ export const cast: Record<Name, string[]> = {
     "A boy with a ball broke the same corner pane three summers running. The caretaker stopped replacing it and nailed two laths across, which he tests with his fist.",
     "The two strips sound quite different. One kicks up, the other knocks back, and the sound goes rattling round the frame long after his fist has come away.",
   ],
+  HourglassCog: [
+    "The egg timer was fitted with a clockwork wheel by a clerk who wanted his tea brewed to the second. It grinds a tooth forward for every grain and frets over the count.",
+    "The little wheel gets three teeth ahead before the spring pulls it back. Even the top rail keeps count, tipping the glass from one side to the other.",
+  ],
+  ImageExclamationPoint: [
+    "A portrait photographer's plate on which somebody blinked. The frame has been pointing out the flaw to every visitor for a year, jabbing a finger at its own corner.",
+    "The dot jumps to attention. Two good pokes make the sun flinch and the hillside heave. By the time you look up, somebody's blinked again.",
+  ],
+  LayoutGridCircles: [
+    "Four jam jars sit on the windowsill catching the drips from the roof. Each fills at its own pace, and the porter empties them in a round, clockwise, whistling.",
+    "The fullest jar elbows its neighbour and shrinks away with a little whistle. Gather all four in your hands and they'll hop back onto the sill in the order he taught them.",
+  ],
+  ListXCorner: [
+    "The grocer's order for the canteen always ends with something struck off, usually the sardines. The cook writes them in hopefully and the bursar crosses them out on his way past.",
+    "Two decent lines of groceries go down without incident. The third steals out under cover of the second. A sharp little cuff from the cross sends it right back.",
+  ],
+  MailQuestionMark: [
+    "An envelope arrived addressed only to the tall man with the dog. The sorter turns it over and over, lifts the flap a crack, and scratches his head with his hook.",
+    "The question keeps changing shape as the crease sinks lower. Once the dot bobs up with an answer, the whole flap gives a magnificent shrug.",
+  ],
+  MapPinHouse: [
+    "The district nurse marks her own cottage on the round sheet so the relief postman can find her at night. She leaves the door on the latch and the lamp lit.",
+    "At the first footfall the roof perks up. The pin leans over to see who's there, the lamplight swells and the latch comes up all by itself.",
+  ],
+  MapPinMinus: [
+    "One address on the round was washed away with the riverbank. The postman pulls its flag from the map each spring and smooths the hole with his thumb.",
+    "He lifts the pin by its shrinking ring. The dash draws in under his thumb, slides to one side and comes back to smooth the paper once more.",
+  ],
+  MapPinOff: [
+    "A cartographer was paid to leave the smugglers' cove off the survey. He ruled one line through the spot and has looked the other way so long his neck sticks.",
+    "The line slips to and fro between two halves of the coast. Both pieces edge away from it and even the broken ring turns its back.",
+  ],
+  MapPinPlus: [
+    "The new estate past the gasworks gets another street each month. The route clerk keeps a jar of fresh flags and plants one with a little hop of triumph.",
+    "The plus gets there first. Up goes the staff and out goes the crossbar. The open lip of the pin stretches after it, keen to claim the new ground.",
+  ],
+  MapPinX: [
+    "A customer moved away owing eleven months on a post box. The route clerk struck her address off with relish and folds his arms beside the pin whenever her name comes up.",
+    "One arm folds in and the other comes firmly across it. Even the pin draws back and narrows its eye. It takes a proper jolt to get those arms apart.",
+  ],
+  MessageCircleCheck: [
+    "A speech bubble blown by a glassblower's daughter who answers every question with yes before hearing the end. Her tick arrives early and she has to hold it there, beaming.",
+    "She gets as far as the little downstroke and remembers to wait. One beat is all she can manage. Up goes the long stroke and the glass fills with breath.",
+  ],
+  MessageCircleCode: [
+    "The cipher clerk speaks only in brackets since the week he was sworn to secrecy. He cups both hands round his mouth, glances left and right, and whispers.",
+    "His left hand slips out first to check the corridor. His right checks the stairs. Only when both are safely back does the little curl under his chin give him away.",
+  ],
+  MessageCircleDashed: [
+    "A thought the night clerk nearly said to the girl at the tobacco kiosk. It has hung over his desk in pieces for six winters, going round and round.",
+    "One scrap picks up a little courage and passes it on to the next. By the time it gets all the way round, the end of the sentence is swinging loose again.",
+  ],
+  MessageCircleDashedCheck: [
+    "The foreman nods at a plan before anyone has finished explaining it. His approval is real enough but the rest of the sentence is still being chalked in around it.",
+    "He dips his chin so hard the chalk skips. The pieces take turns catching up with him round the rim and the little point at the bottom taps out a second yes.",
+  ],
+  MessageCircleMore: [
+    "The stammering messenger knows the whole telegram by heart and gets stuck on the third word. He drums three fingers on the counter while it comes.",
+    "The first two fingers come down right on time. The third stays planted so long that the envelope starts to twitch. Then up it flies with the missing word.",
+  ],
+  MessageCircleReply: [
+    "A parrot was left at the counter overnight and repeats everything back a moment late. The clerks have started asking it questions on purpose and it turns its head to answer.",
+    "The beak is quicker than the bird. It points back at whoever spoke and waits for the long bend of the neck to catch up. The tail feathers know the answer too.",
+  ],
+  MessageSquareCheck: [
+    "The proofreader's slip, square and stern. She was wrong exactly once, about the spelling of rhubarb, and now presses each tick down with the flat of her ruler.",
+    "She lays out the short line first. Then she rules the long one so firmly that the corners of the paper square themselves and the bottom point stands to attention.",
+  ],
+  MessageSquareCode: [
+    "The telegraph key operator thinks in dots and brackets and talks with her elbows. When the line is busy both elbows jab outward at once and the whole booth rattles.",
+    "A busy night sounds like a loose shutter. One elbow hits, the wall gives, the other elbow takes over. Even the little flap below the window keeps time.",
+  ],
+  MessageSquareMore: [
+    "The telegram form with three blanks left to fill. The sender paces outside the hatch counting words on his fingers, and the form holds its breath one blank at a time.",
+    "The count travels along the line and each place floats up on a breath. The paper takes in a little more air each time the sender gets to three and starts again.",
+  ],
+  MessageSquareQuote: [
+    "The town crier retired into a notice board and quotes the old mayor word for word. He raises both eyebrows before each quotation and lowers them gravely after.",
+    "He still allows exactly one beat between the two eyebrows. At the grandest part of the speech their ends curl under and the whole board draws itself up to its full height.",
+  ],
+  MessageSquareReply: [
+    "The complaints desk answers every grumble by return of post. She learned the knack from a grandmother who curtsied backwards out of rooms.",
+    "She backs the point of her reply towards the door. The long train of the arrow dips in a curtsy and the corner of the envelope sweeps the floor.",
+  ],
+  MidiPort: [
+    "An old organ socket in the chapel wall still hums the wedding march it carried once. Its five pins take turns remembering their note.",
+    "The pin on the left pipes up first. Down the curve and up the other side they go, with the notch at the top beating time for the choir.",
+  ],
+  PanelTopDashed: [
+    "A hatch planned for the counter and never cut. The carpenter chalked four marks, went for his dinner, and the marks still shuffle about waiting.",
+    "One tries a step to the right. The others fall in behind it and even the lintel rises on its toes for a look down the road.",
+  ],
+  PowerOff: [
+    "The lamplighter's son hates the dark and is paid to bring it. He draws his pole across the last flame with both eyes shut.",
+    "The long diagonal sweeps over the lamp. Its bowl hangs heavy and the wick ducks down, then peeks right back up when the pole springs loose.",
+  ],
+  RectangleEllipsis: [
+    "The password slot in the strongroom door has been tight lipped since the robbery. It mouths three secret syllables and swallows each one immediately.",
+    "A dot goes down for each syllable. The brass lips purse around the last one and let all three bob back up for another attempt.",
+  ],
+  RefreshCcwDot: [
+    "The night watchman walks his round backwards so he can keep one eye on the stove. The stove, a small red glow, never moves.",
+    "He takes a great backwards stride with both arrows, draws his feet in close to the heat and winds up for another round. The fire gives a little blink.",
+  ],
+  Rows4: [
+    "A four drawer cabinet was filled alphabetically by a clerk with hiccups. Every shelf still jumps a little, from the top one down.",
+    "The clerk takes a deep breath. A jolt gets past the first drawer, rattles down the next two and comes out through the bottom of the cabinet.",
+  ],
+  ShieldExclamationPoint: [
+    "The gatekeeper's breastplate has one dent, from a snowball in the hard winter. He thumps it twice whenever a stranger whistles in the lane.",
+    "The upright draws itself up to its full height, then hammers twice just above the dot. With each knock the gatekeeper sticks his chest out a little further.",
+  ],
+  ShoppingCartMinus: [
+    "A greengrocer's barrow grows lighter by one cabbage each time the urchin passes. It counts the loss aloud and rolls on, sighing over cobbles.",
+    "The minus slips out to the right. Relieved of the weight, the nose of the barrow floats up and the wheels roll backwards over a particularly lumpy stone.",
+  ],
+  ShoppingCartPlus: [
+    "The hamper boy wants a pineapple on top of every order he packs. He stands on tiptoe to drop each in, grinning at the thud.",
+    "Up goes the plus on tiptoe. It drops squarely into the gap above the basket, bowing the bottom with its weight and sending both wheels trundling forward.",
+  ],
+  SquareArrowUpRight: [
+    "The office kite has lain folded in a drawer since one gusty Easter. Every draught under the door makes its nose strain for the corner.",
+    "The point has found the way out. It pulls so hard that the stick behind it grows longer and the whole corner of the drawer comes up with it.",
+  ],
+  SquareDashedKanban: [
+    "Three stops of a harmonium the tuner left half built. He presses them in order every midnight, listening for the notes that are missing.",
+    "There's a little draught from the bellows even on the silent notes. Watch the gaps round the case grow as each stop goes down, then listen for the stops coming back up.",
+  ],
+  SquareDashedText: [
+    "A letter dictated by a man who fell asleep in the third sentence. The stenographer pencilled a box round it and waits, pencil raised.",
+    "She practises the last word while she waits. Two tidy lines go down without a hitch. On the third the pencil doubles back, tries another letter and runs out of nerve.",
+  ],
+  SquareDashedX: [
+    "Here the fountain was cancelled. A surveyor's two crossed ribbons still flutter between the pegs, and children hop the gaps on their way home.",
+    "One ribbon catches the breeze broadside. The other answers with a bow of its own, and soon the pegs are hopping too. A good sharp pull sets the whole lot jumping.",
+  ],
+  SquareKanbanPlus: [
+    "The rota board gains a fresh chore whenever the matron sneezes. She pins each card at the bottom corner and the old ones shuffle nervously.",
+    "The pin goes in with a little kick. All three cards make room at once, then edge back one by one in the faint hope of being overlooked.",
+  ],
+  SquareLetterA: [
+    "Ambrose the sign painter naps beneath his folded stepladder between jobs. He wakes whenever somebody treads on the middle rung and it creaks.",
+    "The ladder knows the weight of a boot. Its feet slide apart, the top jabs the air and the middle rung bends with a creak. Ambrose can sleep through anything else.",
+  ],
+  SquareLetterH: [
+    "Hester vaults the turnstile bar every evening, having missed the county hurdles final by one shoelace. The bar rattles after her down the passage.",
+    "Her heels barely clear it. Up goes the bar between the posts, one end a little higher than the other. By the time the uprights stop shaking she's ready for another go.",
+  ],
+  SquareLetterJ: [
+    "Juniper the office cat sleeps in a pigeonhole with only her tail hanging out. It curls slowly whenever she dreams of the fishmonger.",
+    "First comes the smell of herring. The very end of her tail feels it, winds up into a question and slips loose again. A twitch travels all the way back into the pigeonhole.",
+  ],
+  SquareLetterP: [
+    "Percival runs the pennant up the roof pole whenever the mail coach is sighted. He hoisted it once for a hay cart and blushed.",
+    "He keeps the flag just shy of the top while he listens for a second wheel. One good clatter and the pennant races up the pole, pulling the very top over in the wind.",
+  ],
+  SquareLetterT: [
+    "Tamsin drives tent pegs for the travelling post office each spring. She cannot see a nail standing proud without wanting to finish the job.",
+    "She sights along the head and gives it two brisk taps. Then she stands back for the third. The last blow makes even the floorboards jump, which she considers a good sign.",
+  ],
 };
