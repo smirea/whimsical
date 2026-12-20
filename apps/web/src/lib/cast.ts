@@ -791,4 +791,164 @@ export const cast: Record<Name, string[]> = {
     "GraduationCap passed the postal exam on the fourth try and has worn the hat to work every day since. It practises the throw when the office is empty.",
     "A dip, a short toss, and the board tilts in the air while the tassel swings out wide. It always catches itself. The tassel takes longer to calm down.",
   ],
+  Sunrise: [
+    "The day clerk's relief is due at six. Sunrise turns up at a quarter to, every single morning, and waits behind the counter edge with only its forehead showing.",
+    "It cannot help peeking. The little arrow gives a tug, the dome creeps higher, and its rays unfold one after another like fingers counting down the last minutes of somebody else's shift.",
+  ],
+  CloudSun: [
+    "Somebody on the night shift is planning a surprise picnic for the postmistress, and Cloud was told to keep the weather quiet until Friday.",
+    "So it stands squarely in front of the sun and tries to look casual. The sun keeps leaning out over its shoulder to wave. Cloud shuffles across. A ray pokes out the other side.",
+  ],
+  CloudRain: [
+    "There is a tin bucket under the skylight in the sorting room, and Cloud Rain has been aiming at it since October. Left, right, then the long one down the middle.",
+    "It has never hit the bucket three times running. You can watch it gather itself, hold its breath and let go, then lean over to see where the last drop landed.",
+  ],
+  Wind: [
+    "It comes in under the back door every night around two and goes straight for the loose forms. Wind has turned over every page in the building and never finished a single one.",
+    "Watch the three curls. Each one rolls up tight like a finger licking itself, then flicks a page and hurries on. The middle gust always gets there first and pretends it was waiting.",
+  ],
+  Droplets: [
+    "Two blots fell off the same pen onto the same ledger, one a breath after the other. The page was thrown away. The blots stayed on and took up with the inkwell.",
+    "The small one still leads. It rocks forward on its point to see what you want, and the big one comes rolling after, slow and round, bumping its little sister along.",
+  ],
+  Coffee: [
+    "Coffee gets poured at the start of every shift and found again, full and stone cold, at the end of it. It has watched four hundred urgent telegrams go past its handle.",
+    "So when a hand finally comes its way the steam stands up in three eager wisps, and the whole cup tips forward on its heel as if a sip were about to happen at last.",
+  ],
+  Flame: [
+    "Flame used to be a whole stove in the back room before the radiators came. These days it lives on one candle stub at the stamp desk and melts sealing wax a drip at a time.",
+    "The old appetite shows anyway. Its tip licks sideways at any sleeve that passes, the inner curl rears up after it, and then it remembers itself and stands very straight.",
+  ],
+  Battery: [
+    "Battery belongs to the night watchman's torch, which has been dim since spring. Every evening he shakes it by his ear, says there's a bit left in there, and drops it back in his pocket.",
+    "Battery has come to believe him. It draws itself up, pushes its little cap out as far as it will go and holds the pose, trembling, for as long as anyone is looking.",
+  ],
+  BatteryCharging: [
+    "You can hear it from the corridor, a small fizzing by the skirting board where the handheld scanner sleeps. Battery Charging takes its supper through a wire and cannot sit quietly through it.",
+    "The bolt in its middle jigs from foot to foot. The two halves of its jacket ease apart to make room, clap shut again, and the little cap ticks like a spoon on a bowl.",
+  ],
+  Power: [
+    "By the door at knee height there is a brass switch that has ended every shift since the office opened. Power takes the job seriously and has never gone home early.",
+    "Before it will let anything go dark it looks along the room once. The ring opens its collar a little wider, the stem leans out through the gap for a last look, and then it drops home.",
+  ],
+  Map: [
+    "Map has hung behind the counter since the district had four villages. It has two creases worn soft as cloth and a tea ring over the reservoir that everyone takes for an island.",
+    "Ask it the way and it starts unfolding before you finish. One panel swings out, the next lifts to look over it, and the whole sheet ripples flat with the pride of a thing consulted.",
+  ],
+  Route: [
+    "The delivery boy's round ought to take an hour. Route has it down as two and a quarter, because of the canal, the bakery window and a dog on Mill Lane that needs greeting.",
+    "Look how it gets from one ring to the other. It sets off, doubles back along the bend as though it forgot something, and arrives with a little skid that makes the far ring jump.",
+  ],
+  Car: [
+    "Out in the yard, under a tarpaulin, the office van is being talked to. The postmaster does this every cold night before he turns the key, and Car listens to every word.",
+    "It shudders once to show willing. The back end sits down, the nose comes up, both wheels plant themselves, and then the whole body rocks forward as if the handbrake were only a suggestion.",
+  ],
+  Plane: [
+    "Plane was folded from a blue airmail form by a clerk who should have been counting stamps. It flew the length of the sorting room once and landed in the outgoing tray.",
+    "It has been insufferable ever since. The nose tips up along its line, one wing dips to bank for an audience, and the tail swings round late like a scarf it wants you to notice.",
+  ],
+  TrainFront: [
+    "Twice a night the mail train stops outside for ninety seconds. I have timed it. Train Front waits at the platform edge with both lamps lit and its brow lowered, counting.",
+    "If the sacks are slow it starts to fidget. The lamps tilt down at the clerks, the big windscreen dips, and it rises on its two stilts as though it might leave without them.",
+  ],
+  PersonCycling: [
+    "Telegram boys are paid by the message, so Cyclist has never in its life sat on the saddle. It stands on the pedals from the office steps to the last gate on the round.",
+    "Catch it waiting and it's still racing someone. Head down over the bars, back wheel skipping, front wheel pawing at the road, and one glance over the shoulder to check the lead.",
+  ],
+  Hotel: [
+    "Across the square the Commercial Hotel keeps one lamp burning for the late train, and the night clerks set their watches by which windows are still awake.",
+    "Hotel likes to be looked at. It lifts its arched canopy like an eyebrow as you cross, and the windows come on in pairs up the front, first floor then second, a house clearing its throat.",
+  ],
+  Building: [
+    "Nine windows face the message office from the insurance block opposite. On slow nights the clerks bet matchsticks on which light will go out next.",
+    "Building knows about the matchsticks and plays to the crowd. A window blinks off on the top row, another answers below, a wave runs down the floors, and the door slides open on nobody at all.",
+  ],
+  Store: [
+    "Every morning at the end of the night shift a shopkeeper two doors along cranks out a striped awning, and the clerks know they can go home.",
+    "Store has the crank by heart. The scallops along its front shake out one after another like a cloth being aired, the roof gives a little above them, and the door opens inward to show it means business.",
+  ],
+  BriefcaseBusiness: [
+    "The inspector comes once a quarter, and his case arrives a full step ahead of him. It contains a sandwich, a timetable and a novel with the cover folded back.",
+    "Briefcase guards all three like state papers. The handle stands to attention, the strap pulls itself in a notch, and the little clasp gives one sharp click to say the matter is closed.",
+  ],
+  ArrowDownRight: [
+    "There is a brass banister from the telegraph room down to the counter, polished along one side only. Arrow Down Right is the reason.",
+    "It leans out over the top step, lets go and rides the slope the whole way with its heels up. At the bottom corner it lands square, both arms flung out, and looks about to see who was watching.",
+  ],
+  ArrowDownLeft: [
+    "Everything that reaches the office after midnight comes in through a low hatch by the coal store, and Arrow Down Left is who brings it. It was told once that it slammed the hatch.",
+    "Now it arrives backwards and careful. It reaches a long way out for the parcel, draws it in close, and tucks itself into the corner with its two arms folded round whatever it has brought.",
+  ],
+  ArrowUpLeft: [
+    "You will want the form you filled in first. Everybody does, about an hour later, and it's Arrow Up Left that goes back for it.",
+    "It has a way of asking the top drawer. The point taps twice at the corner like a knuckle on wood, the shaft climbs up behind to listen, and then it pushes in with one shoulder as far as the drawer allows.",
+  ],
+  ArrowRightLeft: [
+    "The corridor to the sorting room is one clerk wide. Two porters work it in opposite directions with a tray apiece and have never yet collided.",
+    "Arrow Right Left is both of them. The top one steps out and the bottom one answers, each tips its head going by, and at the far ends they turn their points down a moment as if setting something on a shelf.",
+  ],
+  ArrowDownToLine: [
+    "The parcel shelf under the counter has a dip in the middle the size of a hatbox. Arrow Down To Line made it, one delivery at a time, over about thirty years.",
+    "It doesn't lower things. It lets go. The point drops straight, the shelf bows under it and springs back, and the arrow rides the bounce with great satisfaction.",
+  ],
+  ArrowUpFromLine: [
+    "A loose floorboard by the outgoing chute will throw a mail sack clean onto the top hook if you step on the far end. The clerks found out by accident.",
+    "Arrow Up From Line found out on purpose. It bends its knees, the board dips under it, and up it goes with its wings spread, hanging at the top a beat longer than seems fair.",
+  ],
+  Move: [
+    "The big oak sorting table has been in every corner of the room and is currently where it began. Move supervised all of it and lifted nothing.",
+    "It thinks with its arms. One point reaches out to try a wall, then the next one round, then the next, a slow lap of the room. The crossing in the middle never shifts an inch.",
+  ],
+  Maximize: [
+    "When the Christmas rota goes up it covers the staff board from edge to edge, and it is Maximize who holds the corners while somebody finds the pins.",
+    "It stretches like a man in a doorway first thing. One corner pushes out, the one opposite follows, then the other pair, until all four are braced wide and quivering very slightly with the effort.",
+  ],
+  Minimize: [
+    "The office keeps one very small drawer for things too important to leave out. A spare key. A button. The postmistress's good pen. Minimize packed it.",
+    "Its four corners come together like fingertips round a pinch of salt. They close, check the fit, give one more little squeeze to be certain, and open again only as far as manners require.",
+  ],
+  Expand: [
+    "On the second Friday of the month the sorting table gets a clean cloth. Two clerks take a corner each and Expand takes all four.",
+    "It gives the snap they can never manage. The four long arms shoot out from the middle, the corner pieces fly after them and catch, and a shake runs round the edge until everything lies flat.",
+  ],
+  CircleArrowUp: [
+    "A dumbwaiter runs from the counter to the telegraph room, and its brass button has been pressed so often the arrow on it is nearly worn smooth.",
+    "Circle Arrow Up thinks of itself as the lift. The arrow rises till its point bumps the rim, the whole ring stretches tall to let it through, and a cup of tea arrives upstairs with only a little in the saucer.",
+  ],
+  CircleArrowRight: [
+    "Who decides the queue is moving? At the parcels window it's a wooden turnstile with one arm, and Circle Arrow Right has worked it since before the counter was varnished.",
+    "It never hurries anyone. It simply leans. The arrow slides to the edge and points at the door, the ring tips after it as if a coin were about to roll, and somehow you find you've stepped through.",
+  ],
+  CircleArrowLeft: [
+    "The returns stamp sits in a round tin of red ink, and every envelope that comes back gets it once, firmly. The clerk who wields it walks every parcel back to its sender in her head.",
+    "Circle Arrow Left has her manner. It backs up politely, heels against the rim, glances over its shoulder to make sure of the way, and only then goes, taking the ring with it.",
+  ],
+  CircleArrowDown: [
+    "Upstairs in the telegraph room there is a round hole in the floor with a canvas chute under it. Finished messages go down it. So, once, did a clerk's lunch.",
+    "Circle Arrow Down runs the chute and adores the drop. The arrow hangs over the hole, lets go, and the ring sags like a hammock catching it, swinging a little while the point finds its feet.",
+  ],
+  CircleChevronDown: [
+    "The stamp drawer sticks. Every clerk learns the trick in their first week, which is to press the round brass pull down a little before drawing it out.",
+    "Circle Chevron Down is that pull. Its small chevron flattens as if taking a breath, dips with a nod, and the ring drops its jaw after it so you can see how deep the drawer goes.",
+  ],
+  CircleChevronUp: [
+    "At ten to six the blinds go up on the square, one window at a time, each with a brass ring on its cord. The junior does it and cannot resist a flourish.",
+    "Circle Chevron Up has the flourish. The chevron hops once to take up the slack, hops again higher, and the ring rises on its toes behind it until the whole thing has tucked itself neatly out of the way.",
+  ],
+  CircleChevronLeft: [
+    "The night ledger is as heavy as a paving stone, and the clerk who keeps it reads backwards more than forwards, hunting the last time a name appeared.",
+    "She wets one finger and turns a leaf. Circle Chevron Left does the same with its single crease. The point sharpens, slides to the left edge to lift the corner, and the ring tilts over like a page going with it.",
+  ],
+  CircleChevronRight: [
+    "I have watched the old commissionaire at the hotel door for nine winters. He never pushes it. He swings it wide with two fingers and stands aside with a small bow.",
+    "Circle Chevron Right learned the trick from across the square. Its chevron swings open like that door, steps to the right to clear the way, and the ring dips its head as you pass.",
+  ],
+  CircleUser: [
+    "The enquiries hatch is a round window cut in frosted glass. Customers see whoever is on duty from the collar up and nothing more.",
+    "Circle User has practised the angle. The head pops into the clear patch, ducks to one side to look past you down the queue, and the shoulders come up in a shrug that says the lady with the parcels was first.",
+  ],
+  CircleDot: [
+    "For years the office has settled arguments with a glass marble in a saucer. Whichever side of the saucer it rolls to wins, and nobody is allowed to tilt.",
+    "Everybody tilts. Circle Dot rocks its rim a hair one way and the marble rolls out toward the edge, circles, thinks better of it, and comes back to sit dead centre looking innocent.",
+  ],
 };
