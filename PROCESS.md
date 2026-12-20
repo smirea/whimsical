@@ -35,6 +35,8 @@ For this pass Fable writes the individual character studies. Astra at medium eff
 
 Give each reviewer the baseline, the new drawing, the smallest real use and the state after activation. Ask which part leads, where the intent reads most clearly and which exact frame loses it. Compare the answers against the rendered motion. Record the decision, revise the instructions where a lesson transfers, and repeat the affected checks.
 
+In live demos and inline comparisons, disable text selection on the interactive surfaces and their labels with `-webkit-user-select: none` and `user-select: none`. Leave stories, code and text fields selectable. Try dragging off an icon and scrubbing across the gaps between controls.
+
 ## Build one drawing
 
 1. Choose a reviewed Lucide export name from the inventory. Add a named `Drawing` in [src/drawings](packages/lucide-svelte/src/drawings). Keep private helpers unexported. Use the 24-unit coordinate system, round caps and joins. Set up parts once with `part` and `path`.

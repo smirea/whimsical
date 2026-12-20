@@ -53,6 +53,11 @@
 *, *::before, *::after { box-sizing:border-box; }
 body { margin:0; overflow-x:clip; }
 ::selection { background: var(--tint); color: var(--blue); }
+.catalog, .controls, .plate, .states, .play, summary, .prompt {
+  -webkit-user-select:none;
+  user-select:none;
+}
+input[type=text], textarea, .curve small, .install .full { -webkit-user-select:text; user-select:text; }
 button, input, textarea, output { font: inherit; }
 button, a { color: inherit; touch-action:manipulation; -webkit-tap-highlight-color: transparent; }
 button { border:0; background:none; cursor:pointer; padding:0; }
@@ -78,7 +83,7 @@ svg[data-icon] { overflow:visible; }
 .theme .night { transform: rotate(180deg); }
 .theme:hover span { rotate:-21deg; }
 .install { --copy-bg:var(--soft); --copy-padding:10px 13px; --copy-border:1px solid var(--line); font:12px var(--mono); letter-spacing:-.03em; }
-.prompt { color:var(--faint); user-select:none; }
+.prompt { color:var(--faint); }
 .short { display:none; }
 main { display:grid; grid-template-columns:minmax(0, 1.49fr) minmax(345px,1fr); gap: clamp(46px,6.25vw,94px); margin: clamp(40px,6vh,96px) 0 60px; align-items:start; }
 .desktop { position:sticky; top:28px; min-width:0; }

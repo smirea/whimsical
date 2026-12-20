@@ -253,7 +253,7 @@
   .states { display: grid; grid-template-columns: repeat(var(--count),minmax(0,1fr)); margin: 0 -4px; gap: 4px; }
   .states button { display:grid; justify-items:center; flex: 1; font-size: 12px; font-weight: 520; gap: 7px; color: var(--muted);
     padding: 11px 0 0; border-radius: 12px 12px 0 0; transition: background .14s, color .14s;
-    touch-action:pan-y; user-select:none; -webkit-user-select:none; }
+    touch-action:pan-y; }
   .states button::after { content:""; width:100%; height:2px; margin-top:4px; border-radius:2px;
     background:linear-gradient(to right, var(--blue) var(--fill),var(--line) var(--fill)); }
   .states button:active { cursor: ew-resize; }
