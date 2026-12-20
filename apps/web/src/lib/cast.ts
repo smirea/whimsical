@@ -5951,4 +5951,124 @@ export const cast: Record<Name, string[]> = {
     "A hedge clipped into a ball by a gardener it adored. It puffs its leaves back out a little whenever she is away, then sucks them in when the gate creaks.",
     "Shrub swells one lobe at a time, right, then top, then left, as the trunk sways under it and the little branch fork wiggles. A click bursts it bushy before it remembers to tidy up.",
   ],
+  Shuttlecock: [
+    "Airmail goes across the room by toss on her watch. She still rehearses the soft feathered landing that won a village trophy.",
+    "So she dips her cork nose at anyone nearby, ruffles each feather down the skirt, and on a tap she pops forward and fans out wide for the judges.",
+  ],
+  Skull: [
+    "Old Mortimer guards the dead letter drawer and chatters his teeth whenever a forgotten parcel finally gets claimed, which thrills him every time.",
+    "His sockets swing toward anyone at the counter. Hovering sets the jaw clicking while one eye then the other goes wide, and a tap makes the jaw drop open in delight.",
+  ],
+  Slash: [
+    "A retired fencing foil who divides dates on the rota. It salutes before every cut and holds the lunge slightly too long.",
+    "The salute is a little lift of the tip. Then a quick lunge, a proud quivering pause, and a slow step back. Pressed, the blade bows like it has met a guard.",
+  ],
+  Slice: [
+    "The canteen breadknife moonlights on parcel string. It saws in threes like a waltz and admires each clean edge for a beat afterward.",
+    "Its point never leaves the board. The handle rocks out and back three times, the heel notch trailing, then the blade tips up for a proud look before the next bar.",
+  ],
+  Snail: [
+    "He carries overnight telegrams and has never once hurried. His proudest moment was arriving before a pigeon that had stopped for crumbs.",
+    "His feelers reach out to check who is there. Under a hover a slow wave rolls along his foot while the shell turns its coil, and a poke sends his head tucking down.",
+  ],
+  Snowflake: [
+    "A paper cutout from the winter party, taped to the sorting window. She shivers one arm at a time to count the draughts.",
+    "The arm facing you stretches first. On hover a shiver travels around her six arms with their twigs twitching after, while the little hexagon in the middle stays perfectly calm.",
+  ],
+  Sofa: [
+    "The waiting room couch remembers every dozing courier. It plumps its own cushions at midnight, hoping the postmaster will finally sit down.",
+    "An arm leans out to welcome you. While you linger the back cushions puff one after the other, the seam sways between them, and both arms close in for a hug.",
+  ],
+  Soup: [
+    "The night cook's broth keeps three ribbons of steam going like a tiny choir, each one rising late to its own verse.",
+    "The steam bends toward whoever comes near. Hovering starts the round, left wisp first, while the bowl rocks and the spoon stirs. A press flattens the choir and letting go sends it whooshing up.",
+  ],
+  Spade: [
+    "A cardsharp's lucky suit, now franking mail for the gambling parlour. It tips its point like a hat and taps its stem.",
+    "Its point tips your way as a greeting. Hovering, the lobes shrug one shoulder then the other while the stem taps out time. A press puffs the lobes and squats the stem.",
+  ],
+  Speech: [
+    "The switchboard operator repeats each message aloud to check it. Her two echoes always arrive late, the far one fashionably later still.",
+    "She lifts her chin to speak up for you. Her jaw keeps a chatty rhythm, the near wave swells with each syllable and the far wave answers a beat behind.",
+  ],
+  Spline: [
+    "A tightrope walker's old rope, slung between two pegs. It practises the sag of a perfect crossing and bounces where her feet landed, still counting the steps she took on the last night of the season.",
+    "Spline sags under invisible footsteps and swings as they travel along. The top peg bobs with each landing, and when the act is over the rope twangs while both pegs jiggle.",
+  ],
+  Split: [
+    "Twin brothers who shared one bicycle until the fork in Miller's lane. They still lean apart, each insisting his road was shorter, and neither will say it first.",
+    "Split argues with both arrowheads. The branches lean out together and back, each pecking twice at the air while the trunk squats to hold them both.",
+  ],
+  Spool: [
+    "She winds red string for parcels and hums while turning. Her dream is to unroll completely just once and see the floor, so she keeps one loose end ready.",
+    "Spool turns with her shoulders. The flanges rock against each other while the wraps slide down the core and spring back, and the loose thread whips along to her hum.",
+  ],
+  Spotlight: [
+    "A dismissed theatre lamp hunting for one misdelivered letter. He sweeps the floor, stops dead on a suspect and narrows his beam, the way he once picked out a forgotten line.",
+    "Spotlight swings across in one hard sweep and halts with a jolt. While he holds still his three rays stretch one after another to search the spot.",
+  ],
+  Sprout: [
+    "Sprung from a seed packet lost in the mail, she stretches toward the desk lamp, one leaf first, like a sleepy clerk easing out of a chair.",
+    "Sprout yawns upward. The stem lengthens and the big leaf reaches over, the small top leaf follows a beat later and the soil dips under the push.",
+  ],
+  Squircle: [
+    "A river pebble who wanted to be a stamp. He practises corners by tensing each shoulder in turn, then sighs back round, a little smoother every time.",
+    "Squircle works clockwise. Each corner squares up with a shiver and leans the whole shape that way, then all four melt into a soft round sigh.",
+  ],
+  Squirrel: [
+    "She hoards return addresses in her cheeks and checks over her shoulder constantly. Her tail gives the game away by twitching first.",
+    "Squirrel flicks her tail twice before her head darts back to look. The ear pricks with the glance, then she turns forward again and nibbles fast with her paw.",
+  ],
+  Stamp: [
+    "The chief validator, heavy and proud. He lifts himself with a little wheeze, hovers for suspense and lands with a satisfied wiggle.",
+    "Stamp trembles as he rises and keeps everyone waiting at the top. The drop is sudden, the block squashes, the paper line jumps and he wiggles in place.",
+  ],
+  Stethoscope: [
+    "The office nurse listens to suspicious parcels for ticking. Her earpieces sway thoughtfully while her chest piece pats around like a careful hand.",
+    "Stethoscope pats four times as the chest piece drifts along a parcel. The tube sways behind it and the earpieces tilt together like a listening head.",
+  ],
+  Sticker: [
+    "A gold star reward who peels his own corner to peek underneath. He winks at tidy envelopes and grins when stuck down again.",
+    "Sticker lifts his corner slowly while his eyes slide up to look, then reseals it with a quick pat. One eye blinks, then the other, and the grin widens.",
+  ],
+  Stone: [
+    "The paperweight was skipped across a lake seven times in her youth. She rocks from facet to facet reliving every glorious hop, and she still counts them on a quiet afternoon.",
+    "Stone rolls onto one bottom facet and then the other, her ridges sliding a moment late. Press and she sits down wide and heavy. Let go and she skips three shrinking hops across the desk.",
+  ],
+  Sword: [
+    "A ceremonial letter opener knighted by accident at a ribbon cutting. He draws himself slowly, gleams down his blade, then taps his pommel like clearing a throat.",
+    "Sword takes his time. The blade lengthens out of the guard while the crossguard rocks a beat behind, and the pommel knocks twice before the next slow draw. Under pressure he chops down. On release he flourishes and the guard rings.",
+  ],
+  Swords: [
+    "Two rival clerks who settle filing disputes by duel. They clash three times, slide hilt to hilt, then bow and forget why.",
+    "Swords works in quick triplets. The blades snap closer three times while both guards rattle and the pommels swing the other way. Then the hilts slide together. A press locks the cross, and letting go springs them apart into a small bow.",
+  ],
+  Syringe: [
+    "The inkwell filler, squeamish about her own needle. She draws up slowly, counts the marks under her breath and squirts with her eyes shut.",
+    "Syringe pulls the plunger back in a long breath while the barrel mark ticks forward one step at a time. Then the plunger drops in a hurried squirt and the needle trembles. Pressing pushes it right down, and release snaps the plunger back up.",
+  ],
+  Tablets: [
+    "Two peppermints from the postmaster's tin, one whole and one scored. They roll around each other like dancers avoiding the last waltz.",
+    "Tablets keeps a polite distance. The pair swings around the middle while each score line turns, one clockwise and one against it. A press squeezes them shoulder to shoulder. On release they bump apart and roll back to their places.",
+  ],
+  Tags: [
+    "A pair of luggage labels who travelled to Lisbon and back unclaimed. The back one keeps peeking round to read the front's address.",
+    "Tags swings on its eyelet like a label in a draught, and the back tag leans out late every time for another look. A press stacks them tight. Let go and they fan wide, the front swinging one way and the back the other.",
+  ],
+  Tangent: [
+    "An acrobat's plank balanced on a barrel. It touches at exactly one spot and slides along the curve, thrilled never to dig in.",
+    "Tangent rolls back and forth around the curve while the two end circles trail a fraction behind. Pressing flattens the plank onto the barrel. On release it seesaws and each end circle hops off in turn.",
+  ],
+  Telescope: [
+    "The night watchman scans rooftops for the mail balloon. He extends section by section, gasps at a moth and steadies his trembling tripod.",
+    "Telescope sweeps slowly while the eyepiece slides out and the far end follows. Then a sudden jerk upward and a shiver runs down the tripod legs. A press lowers the tube as the legs splay. On release he jerks up to look again.",
+  ],
+  Tent: [
+    "A scout camp veteran pitched in the parcel yard. Her flaps part for every breeze and she sucks them shut when owls call.",
+    "Tent breathes through her door. The flaps billow open and bow outward, then snap shut for a moment as the crossed poles sway. Pressing makes the peak duck low with the door pulled to a slit. On release the flaps fling wide.",
+  ],
+  Theater: [
+    "Velvet curtains from a closed playhouse, now framing the counter window. They sweep open with a flourish for anyone, even the cleaner.",
+    "Theater can't stop performing. The left curtain sweeps open while the right swings in, then they trade places. The tiebacks swing after them and the two seats lean in to watch. A press closes the curtains together, and letting go whisks them open.",
+  ],
 };
