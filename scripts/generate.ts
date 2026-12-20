@@ -52,7 +52,7 @@ for (const file of (await readdir(join(dir, "drawings"))).sort()) {
   const names = Object.keys(parts).sort();
   drawings.push(`export { ${names.join(", ")} } from "../drawings/${family}.js";`);
   for (const name of names) {
-    if (!/^[A-Z]\w*$/.test(name) || typeof parts[name] !== "function" || entries.has(name + ".svelte")) {
+    if (!/^[A-Z]\w*$/.test(name) || typeof parts[name] !== "function") {
       throw new Error(`Invalid or duplicate drawing ${file}#${name}`);
     }
     const icon = byName.get(name);
@@ -60,7 +60,9 @@ for (const file of (await readdir(join(dir, "drawings"))).sort()) {
     ready.set(icon, name);
     const aliases = byIcon.get(icon)!;
     const classes = [...new Set([icon, ...aliases.map(kebab)])].map(id => "lucide-" + id).join(" ");
-    entries.set(name + ".svelte", `<script lang="ts">
+    // Canonical IDs keep LetterS and Letters distinct on case-insensitive filesystems.
+    const component = icon + ".svelte";
+    entries.set(component, `<script lang="ts">
   import Glyph from "../Glyph.svelte";
   import type { LucideProps } from "../types.js";
   import { ${name} as draw } from "../drawings/${family}.js";
@@ -74,7 +76,7 @@ ${markup(icon)}
 </Glyph>
 `);
     const bindings = aliases.flatMap(n => [n, n + "Icon", "Lucide" + n]);
-    exports.push(`export { ${bindings.map(n => "default as " + n).join(", ")} } from "./${name}.svelte";`);
+    exports.push(`export { ${bindings.map(n => "default as " + n).join(", ")} } from "./${component}";`);
   }
 }
 

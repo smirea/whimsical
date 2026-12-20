@@ -4791,4 +4791,164 @@ export const cast: Record<Name, string[]> = {
     "Twin reeds at the edge of a canal. One always leans first to gossip and the other pretends not to listen.",
     "The left reed curls its tip around a particularly good secret. A moment later the right one bends exactly the same way. Try pressing them and see which one gives itself away.",
   ],
+  HdmiPort: [
+    "A wide mouthed mailbox with tucked in elbows. It loves long letters and swallows once, slowly, before murmuring thanks through its narrow slit.",
+    "Once somebody sent a whole novel through in one envelope. Ever since, the little box has worked each corner of a letter into place before letting the middle go down.",
+  ],
+  HousePlusCenter: [
+    "A cottage that always has room for one more. The lamp in its middle window is a cross the owner hung for travellers.",
+    "On wet nights the keeper turns the wick so high that light spills across the rafters. The roof has learned to make a little extra headroom when it sees the lamp swell.",
+  ],
+  IndianRupee: [
+    "A spice trader with two shelves balanced on her head. She pivots on one heel through the market and never spills cardamom.",
+    "There's a turn just past the tea stall where the alley narrows to a single stride. One foot swings out, the bowl catches up and two shelves rock the pods back into their places.",
+  ],
+  JapaneseYen: [
+    "A paper crane perched on a ladder with two rungs. He opens his wings to check the weather and folds them neatly before sleep.",
+    "He can tell the wind by the tug at each paper tip. Even his little ladder gets a turn, slipping a rung each way as he tests the air and bends his knees.",
+  ],
+  KazakhTenge: [
+    "A felt tent pole wearing two stacked hats. Wind off the steppe tries to steal the top one and it bows deeply.",
+    "His mother stitched the two brims together with a length of red wool. Watch how the second hat tips against the first just as the pole begins to give under the strain.",
+  ],
+  LaptopMinimalCheck: [
+    "A proud student opens her slate to show a finished lesson. She traces the tick again with one finger just to enjoy it.",
+    "Her teacher used to hold the slate up to the light to check the long stroke. She still tips it back that way, even at midnight with only a candle for company.",
+  ],
+  LayoutArrowDown: [
+    "A stage hand lowering scenery flats on a rope. He lets them down one beneath another and whistles while the line runs.",
+    "He learned on a seaside show with a painted sky and a strip of sea. The sky still comes down a shade too fast. The sea steps sideways to let it pass.",
+  ],
+  LayoutArrowRight: [
+    "A baker sliding trays along a counter toward the window. Each tray bumps the next and the last gets a proud little shove.",
+    "The first tray is always empty. He uses its cool rim to push the hot one along, waits for the buns to slide into view and gives them a final nudge for luck.",
+  ],
+  LayoutPanelTop: [
+    "A long banner over two market stalls. The stallkeepers below bicker cheerfully while the banner stretches out to shade them both.",
+    "By noon each stall has sneaked a good foot into its neighbour's patch. A single tug on the awning sends them smartly back to their own ends, ready to start all over again.",
+  ],
+  LetterS: [
+    "A river eel who teaches calligraphy. She writes her own name every night and is never satisfied with the second curve.",
+    "She keeps a little pool of still ink for a mirror. First the nose goes in, then the long bend of her back. Just when the reflection looks perfect, her tail puts in a flourish.",
+  ],
+  ListChevronsDownUp: [
+    "An accordion player packing up after the last song. She squeezes the bellows shut and three sleepy notes line up beside her.",
+    "She can never resist one more little squeeze. The notes nod off on the way in and come tumbling out again the minute she lets go.",
+  ],
+  ListChevronsUpDown: [
+    "A stretching cat on a bookshelf. It arches at both ends every evening and the three shelves beside it creak wider apart.",
+    "One paw reaches the good spot just ahead of the other. A little tremor runs through the middle shelf where the saucer of milk lives.",
+  ],
+  ListIndentDecrease: [
+    "A tidy usher sweeping latecomers back toward the aisle. She taps her fan left and three rows shuffle over without complaint.",
+    "She learned the trick at a crowded matinee. Two brisk strokes keep the whole house moving, even the gentleman still unfolding his programme in the back.",
+  ],
+  ListIndentIncrease: [
+    "A gardener pressing seedlings deeper into their beds. He pokes each row along with his trowel and steps back to admire them.",
+    "Every third poke he checks his work against the handle. The springy little beds keep undoing his tidy edge as soon as he lifts the blade.",
+  ],
+  LockKeyholeOpen: [
+    "A night watchman with one eye and a hat tipped back. His shift has ended and he whistles while the gate stays open.",
+    "There's a blackbird in the hedge who can finish the tune. The watchman rocks on his heels and rolls his eye along the branches to find him.",
+  ],
+  MapPinCheck: [
+    "A lighthouse keeper who finally found the right rock. She ticks her chart, winks her lamp and tells every gull about it.",
+    "Even on a clear night she goes over the long stroke twice. The point of the rock swings under the light as she leans out to wave.",
+  ],
+  MapPinMinusInside: [
+    "A balloon letting out one careful sigh. It has decided to leave this meadow and flattens its mouth while sinking politely.",
+    "The ribbon still wants to stay. It trails a little behind each sideways drift while the balloon purses its lips and tries to land without bending a daisy.",
+  ],
+  MapPinPlusInside: [
+    "A tent peg carrying a tiny red cross kit. She plants herself wherever campers gather and thumps twice so they can find her.",
+    "Her first visitor was a boy with a blister and a torch that kept going out. Now she practises her signal long after the tents go dark.",
+  ],
+  MapPinXInside: [
+    "A treasure hunter's marker that guessed wrong. It crosses its arms over the empty hole and shakes its head at the map.",
+    "The ink on the chart is still wet. Each time the marker gives an indignant shake, its point comes a little further out of the sand.",
+  ],
+  MicAudioLines: [
+    "A choir master with a row of tall and short singers behind him. He hums a note and they rise in a wave.",
+    "The smallest singer stands on a box and insists on taking it along. Watch the whole row rise in turn, each keeping exactly the same height.",
+  ],
+  NavigationVerticalOff: [
+    "A weathervane retired after pointing the fleet wrong once. It wears a sash across its chest and refuses every breeze with a sniff.",
+    "Even a light puff pulls that sash taut. There goes the old instinct in the trembling point. The wings take turns giving in until the whole bird ducks behind its colours.",
+  ],
+  NepaliRupee: [
+    "A mountain porter carrying a rolled blanket behind her shoulder. She shifts the bundle at every switchback and taps her single hat brim.",
+    "Watch the loose end of the roll. It starts the climb before her shoulder does. A dip of the brim marks each change of footing and off goes that long leg again.",
+  ],
+  NigerianNaira: [
+    "A zigzag road crossed by two railway tracks. Its night guard swings both gates in turn and salutes the long train through.",
+    "He can tell a goods train by the sway it puts in the posts. He plants his feet square for the engine and lets his elbows go loose for the wagons.",
+  ],
+  Package2: [
+    "A hatbox from a grandmother's attic. Its paper tape has loosened and it keeps patting its lid shut so the feathers stay in.",
+    "One corner comes up as soon as the other goes down. The tape bends double trying to keep up and the whole seam gets the hiccups.",
+  ],
+  PanelBottomDashed: [
+    "A row of ants carrying crumbs along the kitchen skirting board. They march left to right and pause for the slowest one.",
+    "The first ant has a rather grand high step. It travels down the line and reaches the tail just as the floor gives under the weight of lunch.",
+  ],
+  PanelLeftDashed: [
+    "A bead curtain in a tailor's doorway. It parts with a soft clatter and each strand swings back at its own speed.",
+    "The top bead always catches a sleeve. A little tug there sets the whole doorway swinging, right down to the big heavy bead that brushes the threshold.",
+  ],
+  PanelRightDashed: [
+    "A zip on a sleeping bag, half undone. Its owner is a restless camper and the teeth chatter upward whenever he turns over.",
+    "It starts with a kick at the foot of the bag. Each tooth passes the news to the one above and the canvas swells with a great sleepy breath.",
+  ],
+  PanelTopBottomDashed: [
+    "Two tightropes above a circus ring where sparrows practise. The upper flock hops one way and the lower flock answers the other way.",
+    "The top left sparrow calls the step. Down below, her brother insists on starting from the right. The ringmaster has given up trying to make them meet in the middle.",
+  ],
+  PanelTopClose: [
+    "A roll top desk owned by a secretive clerk. He tugs the shutter up over his papers whenever footsteps come near.",
+    "The little brass handle gets there first. The slats follow in quick jerks, taking the bottom of the desk with them until the clerk remembers to let go.",
+  ],
+  PanelTopOpen: [
+    "A window blind in a bakery at four in the morning. It yawns downward to let the smell of bread out.",
+    "The pull cord sinks under the weight of a very long stretch. The hem follows, lowest in the middle, and the bottom of the window goes down a little further to make room.",
+  ],
+  PhilippinePeso: [
+    "A jeepney driver with two long roof racks. He leans into every corner and the racks slide a little before catching up.",
+    "He knows this bend by heart. His round cab is halfway around it before the first rack shifts. A tap on the brakes brings both racks smartly into line.",
+  ],
+  PoundSterling: [
+    "A swan with a ribbon tied at her waist. She dips her neck toward the water and glides on a long flat foot.",
+    "There's a crust just beyond the counter. She makes a little hollow of her neck to scoop it up. One stroke of the foot takes her past it again.",
+  ],
+  RefreshCwOff: [
+    "Two carousel horses told to stop circling. They paw at the floor behind a painted barrier and dream of one more lap.",
+    "They've agreed to stand absolutely still from the knees up. Each time the tune comes round, one hoof scrapes ahead and the other has to catch it.",
+  ],
+  RotateCcwSquare: [
+    "A card dealer who flips every tile leftward. She licks one thumb first and the table tilts with her for luck.",
+    "Her thumb gets a head start. The long edge follows it over and the last little bit of the top edge catches up just before she deals again.",
+  ],
+  RotateCwFadingClock: [
+    "An old station clock whose past keeps crumbling behind it. It hurries its hands forward to stay ahead of the falling pieces.",
+    "Three chips hang on under the dial. Each tick shakes one loose, starting with the one nearest the arrow. He gives the rim another tug before the last one can fall.",
+  ],
+  RotateCwSquare: [
+    "A potter's apprentice turning a square lump on the wheel. He nudges one corner clockwise and blows on it between pushes.",
+    "He works in pairs of little shoves. The second always goes a bit too far. The soft corners keep turning under his thumb after he lifts it.",
+  ],
+  RussianRuble: [
+    "A samovar with a single towel rail. It puffs its round cheek when the water sings and the towel swings below.",
+    "The first kettle of the night takes forever. He rocks on his base until his cheek is fit to burst. The towel gives away the very first note.",
+  ],
+  SaudiRiyal: [
+    "Four palm fronds bent by the same desert wind. The tallest remembers a storm and leans into it before the others notice.",
+    "The short one always asks how he knows. By the time he's ready to answer, the gust is halfway down the crown and the last little leaf is dancing.",
+  ],
+  SendToBack: [
+    "A shy understudy slipping behind the lead actor. She shuffles to the rear corner and peeks around his shoulder all night.",
+    "She has two entrances and hasn't settled on either. A corner comes forward to shield her, a square slips in behind it, and out she comes on the opposite side.",
+  ],
+  ServerCog: [
+    "A boiler room mechanic wedged between two bunk beds. He winds his one gear all night and both sleepers blink along.",
+    "He can just reach the top bunk with his knuckles. One turn wakes the upstairs sleeper, the next wakes the downstairs one, and he starts all over again.",
+  ],
 };
