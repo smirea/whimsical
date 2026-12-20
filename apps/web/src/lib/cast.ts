@@ -1431,4 +1431,84 @@ export const cast: Record<Name, string[]> = {
     "It hangs on the third nail by the back door with a paper tag gone blank. Nobody recalls the cupboard it belongs to.",
     "Key practises anyway, in case the lock turns up. The shaft eases forward, the teeth fold flat and come out the other side as if something gave, and the ring at the top rocks with the small satisfaction of it.",
   ],
+  Leaf: [
+    "It blew in under the door one October from the plane tree across the road and was pressed flat in the ledger by mistake. Eleven months between two pages of sums.",
+    "It has been out a while now and still listens for weather. Open anything nearby and the tip lifts to catch it, flutters twice, and the stalk bows the other way to keep its balance.",
+  ],
+  Notebook: [
+    "The postmaster draws customers' hats in the lunch hour and keeps them shut under an elastic band. The notebook holds forty one hats and a rather good umbrella.",
+    "It is getting full. The band bows out a little whenever someone looks, as if the pages were breathing in, and the rings down the side tick one after another like fingers on a desk.",
+  ],
+  Redo: [
+    "Every night somebody takes the kettle off the stove, and every night the same clerk puts it straight back on. They have never once been wrong about the tea.",
+    "Redo has that clerk's shoulders. The tail winds up tight behind, the way an arm goes back with a full kettle, and the point goes forward and down to the exact ring it left.",
+  ],
+  Shapes: [
+    "A child left three wooden blocks on the counter while a parcel was weighed and never came back for them. They have been trying to build a tower ever since.",
+    "The ball always starts it. It rolls into the square, the square scoots over with a bump, and up above the triangle wobbles on its edge and has to be talked back down.",
+  ],
+  Table: [
+    "The sorting rack by the window has twenty four pigeonholes and has held twenty five parcels more than once. It never said how.",
+    "Table knows the trick. One shelf dips to make a taller slot, the one below follows to keep things fair, and the upright in the middle steps to one side with the air of someone holding a door.",
+  ],
+  Undo: [
+    "There was a morning when four hundred letters went into the bag for the wrong town. One clerk carried them back up the stairs in their socks so the postmaster would not wake.",
+    "Undo still moves that way. The point tiptoes backward, the long curve goes slack like a rope being let out, and the corner takes one look over its shoulder.",
+  ],
+  Wand: [
+    "The hotel band leader left his baton on the counter the night the telephone line was mended. No one has told it that it is a baton.",
+    "It gives a downbeat to anything that comes near. The stick draws back and flicks, and the little rays around the tip go off one after another in a ring, which surprises it every single time.",
+  ],
+  ArchiveX: [
+    "The bottom shelf holds a box marked with a cross, for things that were filed and then wanted after all. A wedding telegram came out of it once, forty years late and perfectly crisp.",
+    "The box likes giving things back. Its lid lifts at one end for a look, the cross on the front shivers apart and joins up again, and the lid drops with a pat.",
+  ],
+  AudioLines: [
+    "Six umbrellas hang in the lost property cupboard and on windy nights they hum. The staff call it the choir and leave the door open.",
+    "The three on the left always start. The three on the right answer a beat later, and the tallest one, who has the lowest voice, comes in behind everyone and holds the note a little too long.",
+  ],
+  CloudUpload: [
+    "A brass tube runs from the counter to the room upstairs where the ledgers are kept. Messages go up it with a thump and somebody above shouts thank you.",
+    "The arrow has ridden it a thousand times and still crouches first. Down, then up into the soft underside, and the whole cloud puffs out round the bump like a pillow taking a head.",
+  ],
+  FolderX: [
+    "Cancelled orders go in the grey folder, and each one is struck out with two ruled lines before it is filed. The folder has opinions about lines that wobble.",
+    "It checks its own every time you pass. The tab cocks up like an eyebrow, the two strokes narrow to be compared and open out again, and the body sags a little with relief.",
+  ],
+  PackagePlus: [
+    "The packer on the late shift slips one ginger biscuit into every parcel before the string goes on. Head office has written twice about the crumbs.",
+    "The little cross beside the box is the biscuit. It hops over, taps the corner, and the lid seam lifts just enough to let it think about going in. Then it hops back to wait for the next one.",
+  ],
+  VolumeOff: [
+    "The wireless in the corner was asked to hush during the night shift after it sang through a whole delivery of eggs. It agreed at once.",
+    "It still knows the tune. The cone fills as if for a big note, the scraps of sound beside it give one small twitch, and the bar across the front stays exactly where it was put, firm as a finger on lips.",
+  ],
+  ArrowUpDown: [
+    "The tall window by the stairs runs on two iron weights hidden in its frame. Push the sash up and one of them sinks in the dark with a soft knock.",
+    "These two learned from the weights. One rises exactly as far as the other drops, as if a cord ran between them, and at each end of the trip the heads flare out to say they have arrived.",
+  ],
+  CalendarArrowUp: [
+    "The wall calendar by the clock gets torn a day early at least once a week. The culprit is a small arrow in the corner that cannot bear waiting.",
+    "You can see it working up to it. The arrow climbs and nudges the page from underneath, the top rule lifts, and the two rings hop one after the other as the sheet nearly comes away.",
+  ],
+  ClockExclamationPoint: [
+    "The clock over the parcel hatch has run five minutes slow since a pigeon sat on the long hand in 1971. Everyone allows for it except the clock.",
+    "It tries to catch up when it thinks you are checking. The long hand jerks forward, gets hauled back, and beside it the mark of alarm gives a hop with its dot landing just behind.",
+  ],
+  MessageSquareExclamationPoint: [
+    "The telegram clerk learned to read from the wire and has never met a small letter. A birthday greeting and a warning about floods come out at the same volume.",
+    "The mark inside the bubble is how it clears its throat. Up it stretches, tall as it will go, then stamps down so hard the dot jumps and the little tail kicks out behind.",
+  ],
+  MessageSquareOff: [
+    "At half past two the counter window comes down and a card goes up that says closed. The clerk behind it keeps talking for a while out of habit.",
+    "You can watch the words not getting through. The two halves of the bubble breathe apart along the bar and draw near again without ever joining, and the little tail gives a wag nobody answers.",
+  ],
+  AlarmClockOff: [
+    "For thirty years it rang at four for the milk train. Then the milk train was cancelled and someone kindly switched it off.",
+    "It has not got the hang of rest. The one bell it can still feel gives a muffled twitch, the round body rocks up against the bar and sinks back, and a foot shuffles on the shelf. No sound comes out, and it checks.",
+  ],
+  CloudOff: [
+    "It set out for work heavy with messages and met a hill. By the time it reached the office it was in two pieces with a clear stripe of sky between.",
+    "It keeps trying to pull itself together. The top puffs up, the pieces slide a hair along the stripe in opposite directions, and then both let go with a sigh. The stripe stays clear.",
+  ],
 };
