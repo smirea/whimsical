@@ -233,8 +233,8 @@ export const MonitorActivity: Drawing = root => {
   };
 };
 
-// Both brass knobs have eight identical teeth. Start the release one tooth
-// behind, so it can end at zero without reversing through the last click.
+// The quick turn and slow return both start from a locked wheel. A new
+// press can brake even a half-finished turn without re-indexing the teeth.
 function brassKnob(root: SVGGElement, cy: number) {
   part(root, "circle", { cx: 18, cy, r: 3 });
   const teeth = path(root, "");
@@ -242,8 +242,8 @@ function brassKnob(root: SVGGElement, cy: number) {
     const angle = (i + .5) * Math.PI / 4;
     return { x: Math.cos(angle), y: Math.sin(angle) };
   });
-  return (turn: number, length: number, click: number) => {
-    const angle = (turn - 45 * (1 - ramp(click, 0, .34))) * Math.PI / 180;
+  return (turn: number, length: number, click: number, go: number) => {
+    const angle = (turn + 45 * go * pulse(click, 0, .28, .86)) * Math.PI / 180;
     const c = Math.cos(angle), s = Math.sin(angle);
     let d = "";
     for (const axis of axes) {
@@ -269,7 +269,7 @@ export const MonitorCog: Drawing = root => {
     const beat = t % 1.9;
     const clickUp = pulse(beat, .07, .24, .46);
     const clickBack = pulse(beat, .88, 1.03, 1.32);
-    const notch = over * (ramp(beat, .04, .27) - ramp(beat, .88, 1.11));
+    const notch = play * (ramp(beat, .04, .27) - ramp(beat, .88, 1.11));
     const flare = play * (clickUp + clickBack) + go * pulse(click, .01, .24, .54);
     const lean = play * (pulse(beat, .12, .38, .93) - pulse(beat, .96, 1.25, 1.9));
     const foot = play * wave(t, 1.9, -.103);
@@ -280,7 +280,7 @@ export const MonitorCog: Drawing = root => {
     const dx = -.16 * tilt - .45 * foot - .23 * x * look;
     pose(tv, { cx: 12, cy: 17, x: dx, y: dy, turn: tilt, sx: 1, sy: 1 - .14 * hold });
     dial(45 * notch + (19 * x + 9 * y) * look + 7 * play * (clickUp - clickBack),
-      1 + .21 * near * look - .31 * hold + .28 * flare, click);
+      1 + .21 * near * look - .31 * hold + .28 * flare, click, go);
     const toe = 12 - 1.68 * foot - .94 * x * look - 1.23 * rock;
     set(leg, { d: `M${f(12 + dx)} ${f(17 + dy)}L${f(toe)} 21m-4 0h8` });
   };
@@ -328,7 +328,7 @@ export const UserCog: Drawing = root => {
     const play = over * free;
     const look = free * (1 - .52 * over);
     const beat = t % 2;
-    const crank = over * (ramp(beat, .08, .39) - ramp(beat, 1.23, 1.83));
+    const crank = play * (ramp(beat, .08, .39) - ramp(beat, 1.23, 1.83));
     const lift = play * (ramp(beat, .14, .5) - ramp(beat, 1.13, 1.67));
     const nod = play * (pulse(beat, .49, .83, 1.19) + .75 * pulse(beat, 1.48, 1.77, 2));
     const lean = play * wave(t, 2, .044);
@@ -346,6 +346,6 @@ export const UserCog: Drawing = root => {
     const clearance = 4 + 3 + teeth + 2 + 1.4;
     const limit = 18 - Math.sqrt(Math.max(0, clearance ** 2 - (15 - cy) ** 2));
     set(head, { cx: Math.min(cx, limit), cy });
-    wheel((18 * x + 8 * y) * look + 45 * crank + 6 * play * pulse(beat, .27, .41, .63), teeth, click);
+    wheel((18 * x + 8 * y) * look + 45 * crank + 6 * play * pulse(beat, .27, .41, .63), teeth, click, go);
   };
 };
