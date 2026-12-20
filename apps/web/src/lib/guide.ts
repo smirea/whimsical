@@ -8958,7 +8958,7 @@ export const stories = {
   NotepadText: story("View meeting notes", "I kept the bit where you said thank you.", 2.1,
     "The first line glints up at the end as the pad tilts.",
     "Lines write themselves in turn, the rings tick and the page nods along.",
-    "All three lines draw back toward the left margin.",
+    "The rings sink into the pad as all three sentences shrink.",
     "Three quick scribbles run down the page and the rings flick back."),
   OctagonMinus: story("Deny access", "Was there a chain of office under that scarf?", 1.84,
     "The bar stiffens and lengthens as the doorman turns.",
