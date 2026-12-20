@@ -3031,4 +3031,164 @@ export const cast: Record<Name, string[]> = {
     "A silver dollar from the tip saucer who stands on his edge to seem taller. He twirls the cane through his middle when the till rings and hopes somebody is counting.",
     "The two bends of his S swing in opposite directions as the cane slips through his grip. He can keep that up all evening without falling flat.",
   ],
+  CircleDollarSignOff: [
+    "The bad cheque came back from the bank with a line through it and lives in the drawer of shame. Pieces of his old flourish still twitch behind the stroke.",
+    "He tries to take up his old width, one little curl at a time. The two sides of the seal heave a sigh. That great black line has the last word.",
+  ],
+  CircleLetterS: [
+    "The initial on the sealing stamp belongs to a postmistress named Sidonie who retired to the coast. It curls like the road to her cottage and unwinds whenever the wax is warm.",
+    "Sidonie knew the road by feel. First the high bend by the orchard, then the long low sweep down to the sea. Even the brass rim rolls a little on the way down.",
+  ],
+  CirclePoundSterling: [
+    "He served behind the brass grille at the money order window and still tips his hooked hat to ladies. The little shelf at his waist is where he rests the pen.",
+    "The hat comes off so smartly you might miss what goes on below. Out comes the shelf, out goes one polished shoe, and the whole window gives a courteous nod.",
+  ],
+  CircleUserRound: [
+    "The porter's face fills the round hatch in the front door. He nods to everyone he knows and raises his shoulders to his ears for everyone he does not.",
+    "At first you get half a nod on the chance that you're his cousin. Then up come both shoulders, carrying the hatch a little way with them.",
+  ],
+  ClockArrowDown: [
+    "The old regulator winds down toward morning and admits it. She lets her hands droop, drops a small weight on its chain and watches it sink to the floorboards.",
+    "The weight has a good long fall in it yet. First it pulls the long hand off the hour. Then the brass lip of the case gives a little under the strain.",
+  ],
+  ClockArrowUp: [
+    "A cuckoo clock without a cuckoo. He promised the office an early start and hoists a little flag up his side to show how far ahead of himself he is.",
+    "One tug gets the flag halfway there. Another gets it well above the sill. The short hand comes up to salute it and the lip of the case curls up too.",
+  ],
+  CloudExclamationPoint: [
+    "The thunderhead over the yard holds one bolt and has for weeks. He swells and mutters and warns the washing line, and still cannot quite let go of it.",
+    "The warning travels down his middle and stops just shy of the ground. The dot makes a dash for shelter. By then the two banks of cloud have gathered themselves for another try.",
+  ],
+  FileExclamationPoint: [
+    "This summons has a folded ear and a very loud middle. He was slipped under the wrong door on Michaelmas and still shouts his contents through the paper at whoever walks past.",
+    "He draws himself up to read the charge. Down comes the long loud syllable, up hops the full stop, and the very tip of the paper flaps with the racket.",
+  ],
+  FilePenLine: [
+    "The copy clerk's pen has signed for nine thousand parcels and still pauses before the dotted line. It hovers, circles for courage and comes down with a little dash.",
+    "Watch the few inches of ink behind the point. They run on ahead while the clerk is still working up the nerve to put the next letter down. His page curls in sympathy.",
+  ],
+  FileSearchCorner: [
+    "A mouse got into the deeds box and the archivist knows it. She keeps her glass at the bottom corner of every page, where the nibbling always starts.",
+    "Round goes the glass, close to the margin. Its handle trails the turn, the paper lifts and one ear pricks up. There was a sound suspiciously like a crumb landing.",
+  ],
+  ListFilterPlus: [
+    "The tea strainer hangs above three shelves of leaves, each narrower than the last. Cook lets her add one more pinch at the top and she has never refused.",
+    "The pinch drops with a bounce. Each shelf draws in a little as the leaves come through, and the last one has to shake off a few stubborn specks.",
+  ],
+  MapPinPen: [
+    "The surveyor's apprentice redraws the parish boundary whenever a hedge moves. She steadies the marker with one hand and corrects its foot with a pencil stub held in the other.",
+    "Three little scratches will do it. The open rim flinches with each one, and her eye follows the pencil right to the end of the hedge.",
+  ],
+  MapPinSearch: [
+    "A truffle hound of a marker. He was dropped in the wrong county one autumn and now sniffs the ground under his own point with a small round glass before settling.",
+    "His nose goes round in a little circle, handle trailing behind. The eye above makes the same inspection from a safe height.",
+  ],
+  MessageCircleExclamationPoint: [
+    "The town crier's balloon is round with urgent news and stands on its little tail to be seen. It lifts its bell arm so high that the full stop swings underneath.",
+    "The news comes out in two peals. Each time the arm goes up, the dot swings past it, and the tail reaches down for the cobbles.",
+  ],
+  MessageCircleOff: [
+    "She took a vow of silence after reading a telegram aloud to the wrong family. Her mouth is taped corner to corner and she answers every question with a slow sway.",
+    "Her two cheeks draw apart to let a word through. The tape holds, the tail turns under, and the word goes back where it came from.",
+  ],
+  MessageCirclePlus: [
+    "The gossip at the sorting bench always has one more thing to add. She puffs up, plants her little cross in the middle of your sentence and waits for you to ask.",
+    "First the upright stretches, then the crossbar gets its turn. By the time her tail taps the bench again she has already leaned across it.",
+  ],
+  MessageCircleText: [
+    "A letter writer for hire who speaks in three tidy lines, long, longer and short. He has dictated proposals and apologies in the same calm voice and nods at each full stop.",
+    "His pen pushes the whole page along a little with each line. The tail sweeps back to the margin just as he taps out the last few words.",
+  ],
+  MessageCircleX: [
+    "The heckler in the gallery has a raspberry ready for every announcement. He was promised a pension in a speech long ago and puffs his cheeks at speeches now.",
+    "His mouth screws up very small. Out comes a long rattling raspberry that shakes the cross from side to side and sets the tip of his tail fluttering.",
+  ],
+  MessageSquareDiff: [
+    "The editor's margin note keeps two columns, what goes in above and what comes out below. She weighs each change on her palms like a grocer with plums.",
+    "The two marks trade places across the page, each staying on its own line. The heavier one pulls the corner down and her tail braces against the desk.",
+  ],
+  MessageSquareLock: [
+    "A confession passed under the grille and sealed before the ink dried. The little padlock sits on its corner like a cat on a windowsill and will not be coaxed down.",
+    "The shackle gives two testing tugs without once letting go. The paper curls around its guest and takes a moment to stop trembling after the latch comes down.",
+  ],
+  MessageSquareShare: [
+    "The gossip pane cannot keep a thing to herself. Every note pinned on her gets walked to the corner window and flung to the night porter before the ink dries.",
+    "She draws the note right back inside for a good throw. By the time her tail has finished wagging, she's halfway through telling him the next one.",
+  ],
+  MessageSquareX: [
+    "A cancelled telegram who took it personally. He folds his arms across his chest whenever anyone comes near and has practised the refusal in the washroom mirror since April.",
+    "He does the whole thing twice to check the effect. The second refusal puts such a shiver through his envelope that he has to tuck a corner under.",
+  ],
+  RotateCwClock: [
+    "The night clerk winds the office clock forward each time the supervisor dozes, hoping dawn comes sooner. Her corner arrow tugs first and the hands hurry guiltily behind.",
+    "Two little catches of the key ought to do it. Then comes the awful slow business of letting the spring back without making a sound.",
+  ],
+  Rows2: [
+    "Two bunks share one frame in the porters' dormitory. The upper sleeper rolls over heavily, the slat between them sags, and the lower one shoves it back up.",
+    "The whole bed lists under the weight of that turn. Just when the top bunk looks likely to become the bottom one, up comes a pair of determined knees.",
+  ],
+  SearchExclamationPoint: [
+    "A customs inspector's glass found a beetle in a parcel years ago and expects another every night. Her mark stands on end the moment anything smells wrong.",
+    "She swings the rim slowly from seam to seam. Each time she changes tack the little upright stiffens, and the speck below it appears to jump of its own accord.",
+  ],
+  ShieldCogCorner: [
+    "The strongroom guard keeps a pocket watch movement on his hip and winds it while he stands. He trusts gears more than people and listens for a slipping tooth.",
+    "At every catch he lifts the hem of his coat to hear better. Two ticks and a longer turn back, and he knows the strongroom is safe for another minute.",
+  ],
+  SquareArrowDown: [
+    "A dumbwaiter operator lowers supper trays to the cellar sorters. He lets the rope run a little too fast because he likes hearing the crockery gasp.",
+    "He pays out two lengths of rope, letting the shaft slip first each time. At the second catch even the floor gives a little under the tray.",
+  ],
+  SquareArrowLeft: [
+    "The returns clerk walks every misaddressed parcel back the way it came, heels dragging. She sighs at the wall, taps it twice with her nose and waits.",
+    "She takes two weary steps with the trailing end still a pace behind. The two taps are a courtesy. She knows perfectly well nobody will answer.",
+  ],
+  SquareArrowRight: [
+    "An eager usher points customers to the next window before they have finished asking. His sleeve shoots out so quickly that the rest of him arrives late.",
+    "First the fingertips, then the cuff, then the entire window leans in the direction he means. He points again in case you missed the first time.",
+  ],
+  SquareArrowUp: [
+    "The pneumatic tube boy stuffs a canister and thumps the lid. He stands on tiptoe to watch it climb and dreams of riding one to the roof.",
+    "He folds himself down as small as the canister will go. For one glorious instant at the top, with the lid high and his wings spread, he's over the chimneys.",
+  ],
+  SquareChevronDown: [
+    "A window blind with a weak spring hangs in the counter hatch. It droops open by itself whenever someone lingers and is privately pleased to be asked.",
+    "Down goes the middle of the cord. The two ends try to catch it, the sill gives way a little and the whole thing swings past the customer.",
+  ],
+  SquareExclamationPoint: [
+    "The fire notice by the stove was framed after the incident with the toast. It rattles its glass on the nail whenever kettles boil, dot bouncing in alarm.",
+    "The first knock is a warning. The second is for anyone who missed the first. By then the whole frame is dancing around its top corner.",
+  ],
+  SquareLetterS: [
+    "The S key from the old telegraph typewriter still hisses when touched. She uncoils a little each time and fancies herself a garden snake asleep in a biscuit tin.",
+    "Her nose tests the air above the top bend. A wiggle works its way down her spine, nudging the tin wider until the tail has room for a flourish.",
+  ],
+  SquareUserRound: [
+    "A staff portrait in the corridor straightens whenever footsteps pass. He was photographed in the middle of a sneeze and has spent every night since trying to look composed.",
+    "A small intake of breath, a second much worse one, then down goes his chin. Even the frame takes a moment to get straight again.",
+  ],
+  TableOfContents: [
+    "The ledger's index knows where everything is and resents being asked. Three long fingers run along the entries while three page dots wait at the margin to be called.",
+    "The top finger slides out first. Its page number jumps to attention, and before it can land the next finger is already halfway along the line.",
+  ],
+  TextAlignJustify: [
+    "Three choirboys from the sorting room sing every hymn at exactly the same length. Whoever runs short of breath gets stretched back into line by the other two.",
+    "The middle boy gives out first. The others pull him back to length and the bottom boy promptly runs out of air. Up goes the tune again.",
+  ],
+  UserQuestionMark: [
+    "The new temp has lost the stationery cupboard again. He scratches his head and the question floats up by his shoulder, growing a longer hook the longer he waits.",
+    "The curl grows taller each time he thinks of another place to look. His head goes the other way and one shoulder comes up in a helpless shrug.",
+  ],
+  UserRoundGroup: [
+    "The front one took the minutes at the staff outing and the two behind her never forgave the seating. They lean in over each shoulder to read what she writes.",
+    "First one reader edges in, then the other. She ducks over the page to keep the last line to herself. The shoulders just keep coming.",
+  ],
+  UserRoundKey: [
+    "The night caretaker wears the cellar key on a cord and twirls it round one finger while he walks. He dropped it down a drain once and still checks.",
+    "He rolls the ring, lets the tooth fly out and dips a shoulder to count it on the way back. The slightest tug brings it close against his coat.",
+  ],
+  UserRoundStethoscope: [
+    "The office nurse listens to the boiler pipes when no one is ill. She warms the little bell on her sleeve first and frowns at whatever she hears.",
+    "The tubes swing from her shoulders as she bends an ear to the pipes. Up comes the bell for a second opinion. She presses it down to make quite sure.",
+  ],
 };
