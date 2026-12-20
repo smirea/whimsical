@@ -358,7 +358,8 @@ export const PenLine: Drawing = root => {
   const pen = path(root, "M21.174 6.812a1 1 0 0 0-3.986-3.987L3.842 16.174a2 2 0 0 0-.5.83l-1.321 4.352a.5.5 0 0 0 .623.622l4.353-1.32a2 2 0 0 0 .83-.497z");
 
   return ({ near, x, y, over, hold, t, click }) => {
-    const go = 1 - hold;
+    // A second press pins the nib before the long handle changes direction.
+    const go = (1 - hold) * (1 - hold * hold);
     const shoot = go * pulse(click, 0, .22, .6);
     const kick = go * pulse(click, .05, .25, .55);
     const settle = go * pulse(click, .45, .7, 1) * wave(click, .25);

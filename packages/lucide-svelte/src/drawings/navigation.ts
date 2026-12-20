@@ -108,7 +108,8 @@ export const Dot: Drawing = root => {
   const dot = part(root, "circle", { cx: 12, cy: 12, r: 1 });
 
   return ({ x, y, over, hold, t, click }) => {
-    const go = 1 - hold;
+    // Catch the dot against the floor before a rapid second tap relaunches it.
+    const go = (1 - hold) * (1 - hold * hold);
     const pop = go * pulse(click, 0, .18, .42);
     const flat = go * pulse(click, .36, .5, .64);
     const bounce = go * pulse(click, .58, .74, .92);
