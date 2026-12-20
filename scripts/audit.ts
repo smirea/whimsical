@@ -63,7 +63,7 @@ function difference(first: Uint8Array, second: Uint8Array) {
 }
 
 const hover = { near: 1, over: 1, x: .3, y: -.2 };
-const rowHeight = 248;
+const rowHeight = 284;
 const samples: [string, Partial<Pose>][] = [
   ["Rest", {}], ["Approach", { near: .45, x: -.4, y: .2 }], ["Close", { near: .93, x: .8, y: -.4 }],
   ["Hover .2s", { ...hover, t: .2 }], ["Hover .6s", { ...hover, t: .6 }], ["Hover 5s", { ...hover, t: 5 }],
@@ -135,15 +135,23 @@ for (const [index, name] of batch.entries()) {
   // Zoom can make a motionless glyph pass the single approach sample. Look
   // along the axes and diagonals, including both sides of any change in sign.
   const still = raster(poses[0]);
-  const approach: string[] = [], held: string[] = [], released: string[] = [];
+  const early: string[] = [], approach: string[] = [], held: string[] = [], released: string[] = [];
+  let entryAngle = 0, closestToRest = Infinity;
   for (let i = 0; i < 8; i++) {
     const angle = i * Math.PI / 4;
     const gaze = (near: number, offset = 0) => ({
       near, x: near * Math.cos(angle + offset), y: near * Math.sin(angle + offset),
     });
     const close = render(gaze(.92), false);
-    if (difference(still, raster(render(gaze(.45), false))) < .02 || difference(still, raster(close)) < .05) {
+    const notice = render(gaze(.45), false);
+    if (difference(still, raster(notice)) < .02 || difference(still, raster(close)) < .05) {
       throw new Error(`${name}: weak approach at ${i * 45}° without zoom.`);
+    }
+    // A delayed first beat can let go of the approach too soon. Show the
+    // direction that comes closest to resting as hover takes over.
+    for (const t of [.06, .12, .18]) {
+      const distance = difference(still, raster(enter(angle, t)));
+      if (distance < closestToRest) { closestToRest = distance; entryAngle = angle; }
     }
     // A snapping clock hand can be a tiny fraction of the total ink. Look for
     // a local change across the boundary, allowing for rasterisation noise.
@@ -171,9 +179,15 @@ for (const [index, name] of batch.entries()) {
         throw new Error(`${name}: release jumps at ${i * 45}° with pressure ${hold}.`);
       }
     }
+    early.push(notice);
     approach.push(close);
     held.push(render({ ...point, hold: 1 }));
     released.push(render({ ...point, click: (i % 2 ? 120 : 70) / releaseMs }));
+  }
+
+  function enter(angle: number, t: number) {
+    // Hold the pointer at the icon edge and follow the player's 52 ms response.
+    return render({ x: Math.cos(angle), y: Math.sin(angle), near: 1, over: 1 - Math.exp(-t / .052), t }, false);
   }
 
   // Scrubbing back from a release should recover the same part of the loop.
@@ -249,11 +263,16 @@ for (const [index, name] of batch.entries()) {
     <text x="845" y="${y + 105}">Quietest · ${(8 + quietest / 10).toFixed(1)}s</text>`);
   strip(166, parked.slice(0, cycle), 665 / cycle);
   strip(984, parked.slice(quietest, quietest + 7), 42);
+  sheet.push(`<text x="14" y="${y+141}">Early</text>
+    <text x="434" y="${y+141}">Hover entry · ${Math.round(entryAngle * 180 / Math.PI)}°</text><g transform="translate(0 36)">`);
+  strip(134, early, 36);
+  strip(602, Array.from({ length: 13 }, (_, i) => enter(entryAngle, i / 30)), 52);
+  sheet.push("</g>");
   // At large offsets the pointer, gesture and release can all pull the same
   // stroke into its neighbour. Show those combinations at real button size.
   for (const [i, [label, frames]] of ([["Approach", approach], ["Pressure", held], ["Release", released]] as const).entries()) {
     const x = 14 + 420 * i;
-    sheet.push(`<text x="${x}" y="${y+141}">${label}</text><g transform="translate(0 36)">`);
+    sheet.push(`<text x="${x}" y="${y+177}">${label}</text><g transform="translate(0 72)">`);
     strip(x + 120, frames, 36);
     sheet.push("</g>");
   }
@@ -267,7 +286,7 @@ for (const [index, name] of batch.entries()) {
       if (j) hold = Math.max(hold * Math.exp(-1000 / (120 * 26)), .56 * pulse(click, 0, .04, .12));
       return render({ ...sample(release, click, "ease-out"), hold });
     });
-    sheet.push(`<text x="${x}" y="${y+177}">${label}</text><g transform="translate(0 72)">`);
+    sheet.push(`<text x="${x}" y="${y+213}">${label}</text><g transform="translate(0 108)">`);
     strip(x + 120, frames, 32);
     sheet.push("</g>");
   }
