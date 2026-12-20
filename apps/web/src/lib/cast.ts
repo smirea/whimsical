@@ -7431,4 +7431,164 @@ export const cast: Record<Name, string[]> = {
     "A lost striped ball has floated past the same lighthouse four times and waves a stripe at the keeper.",
     "Up on the crest it rolls its stripe as far as it can, just in case the keeper is looking. Down in the trough it practises the return wave. There will be another chance in a minute.",
   ],
+  BeachBall: [
+    "Inflated for a retirement party that got rained off, it rolls round the stockroom looking for a beach.",
+    "Each time a bit of light comes under the door the stripe goes round for a look. The ball rolls right up to the crack and tries to squeeze through sideways.",
+  ],
+  BeanOff: [
+    "One bean swore it would never be soup and hides behind a wooden ruler whenever the kettle whistles.",
+    "There's a knot in the ruler just wide enough to look through. Every so often the bean screws up its little dimple and risks a peek round the end instead.",
+  ],
+  BedDouble: [
+    "Two pillows who have shared a headboard forty years still argue nightly over who has the cool side.",
+    "An inch of linen changes hands under cover of darkness. One pillow swells with satisfaction. By the time the mattress has taken the weight the other pillow has stolen it back.",
+  ],
+  BedSingle: [
+    "The night watchman's narrow cot has never once been slept in and practises looking inviting by fluffing itself.",
+    "Just before the watchman comes round it lifts its one big pillow and takes a long, slow breath. If he so much as sits down to tie a lace the little cot goes weak at the knees.",
+  ],
+  BeefOff: [
+    "A butcher's daughter turned the shop sign over, drew a line through it and opened a flower stall.",
+    "On damp mornings a curl of marbling shows through the paint. She gives the board a brisk swipe with her chalk and the old cut shrinks away to make room for the roses.",
+  ],
+  BeerOff: [
+    "The landlord's own tankard has stayed empty since he took the pledge, though its foam still daydreams upward.",
+    "One bubble gets away with it and then a whole bank rises to join it. Down comes the lid. The handle gives a guilty little wiggle as the landlord turns round.",
+  ],
+  BicepsFlexed: [
+    "A parcel porter measures his arm against the oak door frame each midnight, certain it grew since supper.",
+    "He curls his fist and makes two attempts at the same pencil mark. The second effort puts such a crease in the crook of his elbow that he has to let the whole arm go slack.",
+  ],
+  BigWave: [
+    "A surfer's postcard wave has been about to break since nineteen sixty and still enjoys the suspense enormously.",
+    "There's a stamp's worth of sea left before the edge of the picture. The crest leans out over it, draws a tight blue curl and lets the little waves below go on ahead.",
+  ],
+  BluetoothConnected: [
+    "Two tin cans on a string finally heard each other across the yard and cannot stop saying hello.",
+    "A tug from the left can gets a tug back from the right. Sometimes they both lean in to speak at once and the whole length of string sings between them.",
+  ],
+  BluetoothOff: [
+    "A radio operator cut his own antenna after hearing bad news and whittles the stump on quiet nights.",
+    "The top still stretches up at the hour of the shipping forecast. The bottom droops under the weight of the silence and the operator gives the wood another pass with his knife.",
+  ],
+  BluetoothSearching: [
+    "A night fisherman casts one line into the dark and jiggles the cork float, sure something is nibbling.",
+    "He puts an ear right down to the water. A ripple spreads, the cork ducks once and he reels in fast. Up comes the cork with a terrific splash and no fish at all.",
+  ],
+  BoneFracture: [
+    "A juggling dog dropped his favourite prop mid-show and the two halves still flinch at any loud applause.",
+    "The big round ends try to take a bow. The teeth at the break are chattering too hard. He coaxes the pieces close for the finale and off go four little sparks.",
+  ],
+  BottleWine: [
+    "Laid down the year the postmistress was born, it waits for her retirement and polishes its label meanwhile.",
+    "The paper curls up at one edge. A long tilt works the crease out and the neck nods over the date. At the sound of a farewell speech the whole neck pops up.",
+  ],
+  BowArrow: [
+    "A valentine archer with terrible aim keeps a tally of near misses and draws again with a hopeful wobble.",
+    "The limbs bend back together. Down by his elbow the feathers have started trembling, and the point is describing little doubts in the air. He lets fly before he can change his mind.",
+  ],
+  BowlChopsticks: [
+    "Midnight noodles for the telegraph clerk. The sticks duel politely over the last dumpling while steam minds its business.",
+    "Each stick offers the other the first bite and they cross in the middle of the invitation. The bowl rocks with suppressed laughter. One firm pinch sends supper straight up in the air.",
+  ],
+  BoxDashed: [
+    "A parcel that has not arrived yet rehearses its own shape in the air so the shelf knows.",
+    "One corner remembers where to stand and whispers to the next. By the time the message gets back to the top, the post down the middle is almost tall enough. A sneeze scatters the lot.",
+  ],
+  BoxingGlove: [
+    "A retired prizefighter's glove now stamps passports at the border desk and still feints left before every thump.",
+    "The thumb slips inside and the knuckles bob twice over the visa page. The cuff takes a moment to catch up. There's a whole career behind that one last punch.",
+  ],
+  BrainCircuit: [
+    "A crossword addict wired her left hemisphere to the telegraph and solves seven across in dots and dashes.",
+    "A thought puckers the soft side of her head. Out along the wires it goes, lighting the terminals one at a time. When she gets the last letter they all flash together.",
+  ],
+  BrainOff: [
+    "After the annual audit the head clerk hangs up his thoughts like a wet coat and watches moths.",
+    "The folds slide down a little farther with every breath. Even the line through the middle swings sleepily on its hook. Pluck it and it hums for a moment before the quiet comes back.",
+  ],
+  BrickWall: [
+    "A bricklayer's ghost keeps tapping one loose brick back into place before dawn. It works out by supper.",
+    "He slides the middle joint across with a spectral thumb. The courses above and below politely make room, then knock against it in turn. One good thump and the whole wall jumps in its frame.",
+  ],
+  BroomSparkles: [
+    "The caretaker sweeps stardust off the skylight sill each night and pockets the brightest three for her grandchildren.",
+    "The biggest star always gets away on the first pass. Watch her spread the broom wide against the glass and give it one last push. All three go off like fireworks.",
+  ],
+  BusFront: [
+    "The last night bus waits with its mirrors perked like ears, listening for one running pair of shoes.",
+    "First the kerbside ear goes up. Then the other catches something across the road. The engine is ticking over, the lamps are blinking sleepily and the driver has already lowered the step.",
+  ],
+  CableCar: [
+    "A mountain postman's little gondola is afraid of heights and counts the two birds above to keep calm.",
+    "It's a long way to the next tower. The birds keep changing places along the wire, and every time the cabin gets its count straight, off they go again.",
+  ],
+  CakeSlice: [
+    "The last slice from the stationmaster's farewell party guards its cherry and edges away from every passing fork.",
+    "There's a knack to travelling with precious cargo. Let the cherry roll first, slip one layer past the other and lean away. If the fork comes down, toss the cherry clear.",
+  ],
+  CanSoda: [
+    "Shaken by a careless courier in June, this can has held its fizz ever since and trembles at footsteps.",
+    "A little shiver runs through the label. The two bands creep towards each other as the can sucks in its breath. The rims give a tremendous pop. Somehow the tab stays shut.",
+  ],
+  CandyCane: [
+    "A shepherd's crook retired to the sweet jar and still tries to hook stray peppermints back into line.",
+    "Old habits last longer than the sugar coating. The bent head dips to count the flock, the foot swings out to round up a straggler and the stripes hurry uphill to help.",
+  ],
+  CandyOff: [
+    "A dentist's receptionist confiscates every sweet at the door and rustles the wrappers in her drawer at lunchtime.",
+    "She's particularly fond of the crisp paper on the barley sugars. First one end crackles and then the other. Even with the drawer firmly shut you can hear the sweet rattling around.",
+  ],
+  CannabisOff: [
+    "The greenhouse inspector's stamp pad bears one forbidden leaf. It folds its fingers neatly whenever he walks past.",
+    "It's quite a trick to fit all those points behind one line. The outer fingers go first. By the time the inspector reaches the counter even the stem is trying to hide.",
+  ],
+  CartonOff: [
+    "The milkman skipped this doorstep after an argument about cats, so the carton practises pouring nothing at all.",
+    "Every morning the little carton leans over the step and opens its lip for a count of two. The line stays across the way. Back it goes, full to the brim.",
+  ],
+  CctvOff: [
+    "A security camera fell asleep during the only burglary in forty years and keeps its lens covered from shame.",
+    "Every few seconds the heavy hood sinks a little lower on its bracket. Then a creak brings the whole thing upright with a start. The lens sneaks one blink beneath the cover.",
+  ],
+  ChessBishop: [
+    "The bishop reads confidential telegrams sideways because he never once walked straight, and tips his mitre to sealed envelopes.",
+    "He can make out a great deal from the angle of a stamp. Watch his little hat follow the writing downhill, then tip the other way as the slit gives a conspiratorial wink.",
+  ],
+  ChessKing: [
+    "The king signs for parcels one careful step at a time and privately dreams of sprinting down the corridor.",
+    "His feet keep to the rule. His cross has already reached the next door and his two splendid cheeks are puffing away in pursuit. He hopes the porter hasn't noticed.",
+  ],
+  ChessKnight: [
+    "The knight delivers memos in crooked hops, still tossing his mane over the night he leapt the sorting desk.",
+    "The first toss starts at the ear and travels down his neck. He paws the floor twice, dips his nose and takes the corner in the air. The last lock is still flying when he lands.",
+  ],
+  ChessPawn: [
+    "The pawn carries tea to every desk, counting her steps toward the far wall where interns become supervisors.",
+    "With every bob she sees another inch of the brass nameplate at the far end. Her collar tips like a tray, quick to catch the saucers on the way down.",
+  ],
+  ChessQueen: [
+    "The queen answers every switchboard line at once and polishes her crown points between rings out of old pride.",
+    "She takes the left call on one tip, the right on another. The middle jewel swells with the effort of remembering both names. Give her a third caller and all three points fly apart.",
+  ],
+  ChessRook: [
+    "The rook guards the registered mail, peering through his battlements and sliding along the counter only in straight lines.",
+    "He patrols the length of the shelf without tipping a single degree. Every time the band rises, a different pair of teeth peeps over it for a second look at the signature.",
+  ],
+  ChevronsFromAxisDashedHorizontal: [
+    "Two chevrons share a dotted fence and quarrel over the thermostat, storming off toward ceiling and floor each night.",
+    "Upstairs stamps a foot and the posts march sideways. Downstairs stamps back before the last one has stopped wobbling. For one breath they both come in to reason with each other. It never lasts.",
+  ],
+  ChevronsFromAxisDashedVertical: [
+    "Two ushers part the dotted curtain on the office stage every midnight, hoping someone finally walks through to applause.",
+    "One little shiver runs down the braid. The ushers dip together, sweep the two halves wide and bow to the empty aisle. They have the timing down to a whisker.",
+  ],
+  ChevronsToAxisDashedHorizontal: [
+    "A pair of shy chevrons practise their first kiss across a dotted line, losing nerve at the last millimetre.",
+    "The upper one leans in, counts to two and looks away a moment too soon. Even the dashes blush. When at last the two line up, a breath of white still runs between them.",
+  ],
+  ChevronsToAxisDashedVertical: [
+    "Two bookends squeeze the dotted spine of the overnight ledger, convinced pages will scatter if either one ever blinks.",
+    "They set their elbows wide and squeeze in two short pulses, the second for luck. The spine shortens obediently until someone lifts a finger. Then the whole index springs loose at both ends.",
+  ],
 };
