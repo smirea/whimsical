@@ -3751,4 +3751,84 @@ export const cast: Record<Name, string[]> = {
     "The filing sergeant lines the alphabet up shortest first and marches down the row with a pointer. The last letter always tries to sneak up front and gets tapped back.",
     "A gives a smart nod on the way past. Z edges up the file until the very point of the pointer comes down beside it.",
   ],
+  ArrowDownZA: [
+    "The returns clerk files backward on purpose since the night a letter for Zelda Zabriskie sat nine years under everyone else. Now the last names go down the chute first and he hums while they fall.",
+    "Watch the Z take the first little step. The A keeps a respectful distance until the arrow gives the chute a good downward tug.",
+  ],
+  ArrowUpAZ: [
+    "A choir mistress lines the night staff up by surname before the midnight hymn, Abbott at the front. She lifts her baton once and the whole row straightens from the top down.",
+    "The A has sung this part for years. Its little bar dips on the beat. The Z still has to shuffle sideways to find its place.",
+  ],
+  ArrowUpZA: [
+    "The lift boy once carried the directors up in reverse rank for a dare, Zimmer first, and nobody complained. He still calls the floors from the bottom of the alphabet as he hauls the rope.",
+    "There's a catch in the rope halfway up. He gives it a short pull, then a long one. The A at the bottom swings all the way home.",
+  ],
+  AudioLinesOff: [
+    "The night wireless was unplugged after it broadcast the postmaster snoring across three counties. It sits with a ruler laid over its mouth and only breathes, very carefully, through the outer bars.",
+    "The ruler can rock quite a way without letting a sound escape. The little bars at the ends take turns sneaking a breath when the other end is down.",
+  ],
+  AudioLinesX: [
+    "A recording of the mayor's speech was scratched the night the cat walked across the wax cylinder. The machine plays up to the same bar every time, then trips on its little cross.",
+    "The first bars get through in splendid order. At the far end the needles open like scissors, the last note comes out short and off we go again.",
+  ],
+  BadgeDollarSign: [
+    "A prospector paid for one telegram with a silver dollar and demanded his change in the same coin. The cashier's rosette still rings itself against the counter to test for the true note.",
+    "The high bend swings out and the low bend answers. Straight through the middle goes the clapper, quick enough to get two notes out of one swing.",
+  ],
+  BadgeIndianRupee: [
+    "The clerk from Madras kept his ledger tied with two cotton threads and a hooked knot. Every payday he loosens the top thread first, counts, then kicks the tail of the knot shut.",
+    "You can tell when the accounts agree. The second thread slips through the hook, the whole seal turns a notch and out goes that little tail.",
+  ],
+  BadgePoundSterling: [
+    "An old sovereign weight from the parcel scales who insists on being addressed as a pound. He hooks his thumb in his waistcoat, rocks on his flat foot and clears his throat.",
+    "He takes a good long breath before stating his weight. Up comes the hook, in goes the thumb and the sole of his shoe tips up at one end.",
+  ],
+  BadgeRussianRuble: [
+    "A fur trader mailed a samovar from Arkhangelsk and tipped the porter with this seal. It remembers the cold, so it stamps its one foot twice and blows into its round fist.",
+    "A long breath rounds the bowl. Two quick stamps shake the cold out of the stem, though the little bar across its ankle goes on shivering.",
+  ],
+  BadgeSwissFranc: [
+    "The watchmaker's nephew pays the mountain post in exact coin and checks it against three little rulers. He slides each one out in turn, shortest last, and never once overpays.",
+    "The upper ruler comes out to measure the coin. Halfway back it catches the middle one, which does the same small kindness for the one at the foot.",
+  ],
+  BadgeTurkishLira: [
+    "A ferryman on the strait took letters across for a coin and kept the fare under his tongue. His seal carries a half hull and one oar that he feathers against the current.",
+    "The long stroke takes the strain. As the oar slips across it, the little hull rides up and the scallops on the seal roll out behind.",
+  ],
+  BanknoteCheck: [
+    "The teller once passed a forged tenner and had to repay it out of her boots. She holds every note to the lamp now, squints through the middle, then ticks it.",
+    "The middle opens wide. One dot blinks, then its neighbour. Even the top edge of the note trembles while the pen makes up its mind.",
+  ],
+  BanknoteX: [
+    "A bill came back from the laundry in a shirt pocket, soft as cloth and no longer money. The cashier keeps it for sentiment and crosses it firmly whenever it tries the till.",
+    "The paper sags in her hand. Its loose corner makes a last bid for the drawer and down come the two strokes, one on top of the other.",
+  ],
+  BatteryExclamationPoint: [
+    "The night lantern ran dry during the Christmas rush and the whole sorting room worked by one candle. It has fretted ever since, rattling its cap well before the oil gets low.",
+    "The dot has already jumped by the time the warning comes down. The two halves of the lantern tug apart and the cap knocks for attention.",
+  ],
+  BookExclamationPoint: [
+    "The rule book fell open at page forty during an inspection and the inspector read the forbidden bit about pigeons aloud. It now slams itself shut whenever that page gets a draught.",
+    "A little twitch gives the page away. The cover swings on its spine and the warning rattles all the way down to the full stop.",
+  ],
+  Calendar1: [
+    "The first of the month is rent day for the pigeon loft and the porter never forgets. He straightens the single numeral on the wall like a tie, then taps both pegs for luck.",
+    "He gives the tie a tug at the knot. It comes loose again almost at once, so he props the line above it up a little higher.",
+  ],
+  CalendarArrowLeft: [
+    "She keeps a diary only to look up what the weather did on her wedding day. Every quiet hour she thumbs a page back, then another, wetting her finger at the corner.",
+    "Two strokes of her thumb send the arrow back. The corner keeps a curl in it for a moment after each page has gone by.",
+  ],
+  CalendarArrowRight: [
+    "The apprentice counts days until the travelling fair returns and has already torn off tomorrow twice by accident. His pencil runs ahead of him along the bottom of the page.",
+    "The shaft stretches first. The point bounds ahead and the page lifts at the corner, leaving the line across the top to catch up.",
+  ],
+  CircleChevronsUp: [
+    "The dumbwaiter sends hot soup to the telegraph floor and announces it with two raps on the pipe. The second bowl always chases the first up, eager not to arrive cold.",
+    "The little lift has just enough headroom for the first bowl to jump. The pipe stretches to let the next one hurry up underneath.",
+  ],
+  CircleDashedCheck: [
+    "A dressmaker's chalk circle, drawn round a hem that was pinned but never sewn. She ticks it anyway to keep her spirits up and walks the stitches round to look busy.",
+    "One stitch takes the place of the next. The tick gets halfway, hesitates, then makes a grand sweep as if the whole hem were finished.",
+  ],
 };
