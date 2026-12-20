@@ -471,4 +471,84 @@ export const cast: Record<Name, string[]> = {
     "There is a sliding hatch between the counter and the back room, and PanelLeft has run in the same groove since the office opened. The groove is worn smooth as a spoon.",
     "It slides too easily now. The divider glides out wide, the frame gives a little on that side, and on the way back it always overshoots and has to shuffle out again to find its mark.",
   ],
+  Sun: [
+    "Sun works days and overlaps the night shift for six minutes at dawn. It spends them at the east window, crouched below the sill with every ray tucked in, waiting for the right moment.",
+    "Then one ray peeps over. The rest come up round the ring like fingers being counted, and the whole face swells with a yawn it had hoped to hide. Somebody always pretends to be dazzled.",
+  ],
+  Moon: [
+    "Moon was hired to watch the office through the small hours and has nodded off on every shift since. It rocks back on its round side like a cradle, the top horn droops, and for a breath the whole crescent goes slack.",
+    "Then a floorboard creaks. Moon jolts upright, wide awake, with the lower horn arriving a moment after the rest.",
+  ],
+  Zap: [
+    "Zap once delivered a telegram to the bakery before anyone had written it. Nobody at the office can explain this and Zap cannot do it twice.",
+    "It keeps trying. The knee of the bolt folds down like a sprinter in the blocks, the bottom point jabs off first, and the top half has to hurry after. There are usually two false starts before the real one.",
+  ],
+  Sparkles: [
+    "The big star does conjuring at the staff party. The little cross is its wand and the round one is the coin, which is supposed to vanish.",
+    "The wand taps. The star flinches grandly. The coin ducks down very small, holds on as long as it can, and then pops back up bigger than before and rather pleased. The star has been promising a new trick since spring.",
+  ],
+  Cloud: [
+    "Cloud drifted in through the skylight one damp Thursday and was given the lost property shelf. It minds eleven umbrellas, a single glove and a trombone.",
+    "It has never been sure how much it can carry, so it keeps checking. The big hump takes a breath, passes it to the little hump, and the flat bottom dips in the middle to feel the weight.",
+  ],
+  Wifi: [
+    "Wifi learned to whistle from the kettle. Each night the little dot at the bottom takes a hop and sends one long note up over the rooftops, and the three arcs lift after it one by one.",
+    "Then it waits with the top arc cocked. The answer from the office in the next town comes down the same way, widest first, and lands on the dot with a small bump.",
+  ],
+  Volume2: [
+    "Volume used to call the queue numbers at the counter. One evening it called forty three so grandly that a pigeon fell off the sill.",
+    "It tests itself first these days. The cone gives a small cough and the near wave jumps. Then it cannot help itself, the big wave swings out wide after, and Volume sits there listening to the echo come back.",
+  ],
+  VolumeX: [
+    "Somebody asked for quiet during the Christmas rush and never came back to say it was over. Volume has kept its word for eleven months.",
+    "It is not easy. A word swells up in the cone, the two crossed strokes squeeze together to hold it in, and the whole thing shakes with the effort. Then the cone sags and the cross loosens, still crossed, ready for the next one.",
+  ],
+  Smartphone: [
+    "Smartphone spent a winter face down in a coat pocket in the cloakroom, ringing for someone who had already gone home. The coat never noticed.",
+    "So now it makes sure. Two quick shivers and it has walked itself an inch along the desk, with the little button sliding the other way. Then it hops back to where it started and waits to be picked up.",
+  ],
+  Monitor: [
+    "Monitor sat for years facing the wall in the back room, showing the night totals to a patch of plaster. Then somebody turned it round.",
+    "It has been making up for lost time. The screen cranes left on its thin neck, then right, with the foot planted and the neck always a little behind. At each end of the look the screen stretches wider to take more in.",
+  ],
+  RotateCcw: [
+    "The wall clock over the counter gains four minutes a night. RotateCcw winds it back by hand before the morning staff arrive, one tooth at a time, counting under its breath.",
+    "The corner hook digs in and pulls a notch. The long curve comes round after it. Another notch. Now and then the spring slips forward again and RotateCcw catches it with a jerk and loses count.",
+  ],
+  RotateCw: [
+    "RotateCw is the front wheel off the old delivery bicycle, hung on a nail by the back door. It still remembers the long hill down Mill Lane with a full basket.",
+    "It rocks back a little on the nail to get a run at it. Then it rolls forward a notch with the arrow out in front, coasts, and wobbles as it slows. The brakes were never much good.",
+  ],
+  Undo2: [
+    "Undo once posted a letter the clerk had meant to keep. It climbed into the pillar box after it and came back out an hour later with the envelope in its teeth and a great deal of soot.",
+    "The head still tugs to the left whenever a hand comes near, and the loop behind it pulls tight like a stitch being drawn out. Then a quick glance over the shoulder.",
+  ],
+  Redo2: [
+    "Redo files the second copy of everything. When a clerk changes their mind and then changes it back, Redo is already holding the page out before they have turned round.",
+    "It cannot quite hide how much it enjoys this. The loop at the back sways with satisfaction and the head gives two brisk little taps forward, the way a finger taps a counter.",
+  ],
+  RefreshCcw: [
+    "The two halves of Refresh share one desk and one chair. On the hour they swap, and each is certain the other got the warmer seat.",
+    "The top one sets off first. The bottom one follows a beat late, corners up like elbows as they squeeze past each other. Then they sit, look across, and both shuffle a little as if the chair were still wrong.",
+  ],
+  Share2: [
+    "Share overheard one piece of news at the counter in March and the whole street had it by lunch. It has been told nothing since and passes on everything anyway.",
+    "The left dot leans in and swells with it. The top dot gets the news first and pops, the bottom dot a moment after. Then the two on the right lean apart, each off to tell somebody else.",
+  ],
+  LogIn: [
+    "LogIn has worked here four years and still knocks before coming in. It steps back from the door to straighten up, then gives two taps on the frame.",
+    "The frame bulges a little at each one. LogIn waits with its tail giving a small wag, quite sure somebody is about to say come in. Nobody ever does, because everyone assumes it already has.",
+  ],
+  CloudDownload: [
+    "The night parcels come down from the loft on a length of string, and the cloud at the top holds the other end.",
+    "It lets go of each one a little later than it should. It draws the arrow up close first, sagging under the weight, because the loft is very quiet once a parcel has gone. Then down it drops, and the cloud floats up lighter and a bit lost.",
+  ],
+  KeyRound: [
+    "KeyRound opens the stamp cabinet and one other lock that nobody has found. It has tried the cellar door, the clock case and the cash tin.",
+    "When it thinks no one is looking it tries itself in the air. A small rock one way with the teeth swinging after, a rock back, and then a listening tilt with the little eye slid to one side, waiting for a click.",
+  ],
+  Shield: [
+    "Shield stood at the castle gate in a school play for two nights. Nothing attacked on either. It has kept the stance ever since in case there is a third night.",
+    "The shoulders square and the chest swells. It steps across to block the left, then across to block the right, with the bottom point always a pace behind. It has never once been in the right place.",
+  ],
 };
