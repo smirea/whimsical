@@ -951,4 +951,84 @@ export const cast: Record<Name, string[]> = {
     "For years the office has settled arguments with a glass marble in a saucer. Whichever side of the saucer it rolls to wins, and nobody is allowed to tilt.",
     "Everybody tilts. Circle Dot rocks its rim a hair one way and the marble rolls out toward the edge, circles, thinks better of it, and comes back to sit dead centre looking innocent.",
   ],
+  Database: [
+    "Three biscuit tins stand stacked in the strongroom, and between them they hold every receipt the office has ever issued. The bottom one hasn't been opened since the old king.",
+    "Database likes to be asked. The lid tips up on one edge for a look, the middle band slides out a finger's width like a tin being eased from a stack, and the bottom settles with a round contented sigh.",
+  ],
+  Network: [
+    "Bell wires run from the postmistress's desk to the counter and the yard door. She tugs. Something jumps at the far end.",
+    "Network is all three boxes and the wire between. The top one gives a little jerk downward, the tug travels along the crossbar, and the two below hop in turn like buckets on a yoke. Then the left one tugs back to say it heard.",
+  ],
+  GlobeLock: [
+    "Foreign mail travels in a sealed bag with a brass padlock, and nobody at the office holds the key. That has never stopped Globe Lock from checking.",
+    "The shackle lifts a hair to test itself and clacks down again. Behind it the round world turns its face partly away, as someone does when carrying a thing they have promised not to look at.",
+  ],
+  HardDrive: [
+    "My desk has a shallow drawer with two brass studs on the front, and I have kept the night's carbon copies in it for longer than I care to count.",
+    "Hard Drive is the drawer and it thinks out loud. One stud winks, then the other, the front lip slides a little way out, and the slanted lid above lifts as though something inside had rolled over in its sleep.",
+  ],
+  Cable: [
+    "Behind the switchboard there is one lead far longer than it has any need to be. It gets under chair legs. It has been skipped over, at a quiet hour, by at least two clerks.",
+    "Cable loves the skipping. Its long loop swings up one side and down the other, and the plugs on either end wiggle their prongs like someone keeping count with their fingers.",
+  ],
+  GitFork: [
+    "The copying clerk makes two of every notice, one for the door and one for the file. The copies start out identical and by morning one of them has a doodle in the margin.",
+    "Fork grows them on a single stalk. The two heads lean apart to look at different things, sway back to compare, and the one below, who wrote the original, shakes itself and says nothing.",
+  ],
+  GitCommitHorizontal: [
+    "Every message through the office gets threaded on a long wire over the counter, in order, with a brass bead after the last of the night. The bead is never moved back.",
+    "Commit slides out along the line to find its spot, tests it with a small press, and stamps itself down. The wire shivers out to both ends, and the bead sits there round and final.",
+  ],
+  GitPullRequest: [
+    "The junior has rewritten the notice about wet umbrellas and would like the postmistress to see it. She is busy. He has been standing by her desk for an hour with the page behind his back.",
+    "Pull Request does the same. The bent arm reaches up toward the tall line and stops short, the little ring below shifts from foot to foot, and the ring at the top pretends very hard to be reading.",
+  ],
+  GitMerge: [
+    "Two queues form at the counter most mornings, and at one minute to six the clerk waves them into one. It's Merge that brings the second lot over.",
+    "It comes round the bend at a jog. The long curve swings in toward the straight, the ring on the end slows up and steps alongside, and the first ring shuffles over half a pace to let it in.",
+  ],
+  Unplug: [
+    "Somebody pulled the switchboard jack out at a quarter past three to stop a caller who would not stop, and then went home without putting it back.",
+    "Unplug has been looking at its socket ever since. The two prongs twitch and reach across the gap, the other half tips its open mouth toward them, and the loose wires at either end trail out behind like untied laces.",
+  ],
+  Package: [
+    "Package was sealed at one minute to closing by a clerk already wearing a coat. The tape went on crooked and a finger short. Inside is a teacup wrapped in last Tuesday's newspaper.",
+    "So it travels holding its own lid down. When someone comes near, the loose end of the tape lifts to see who it is, and the whole top has to be patted flat again.",
+  ],
+  Box: [
+    "Box has stood under the counter since spring with nothing in it. It has heard every parcel go by on the trolley and learned the wheels by sound. One squeaks. That one usually carries books.",
+    "It keeps its top face turned toward the door and sits a little lower each time the trolley slows, making room in case this is the one.",
+  ],
+  Archive: [
+    "Archive holds eleven years of things somebody meant to look at again. A raffle stub. A map of a town two stops past the terminus. It has never been asked for any of them back.",
+    "It checks anyway. The lid comes up on one side, the little handle slides along to count, and everything is still there. The lid goes down softly so nothing wakes.",
+  ],
+  ClipboardList: [
+    "ClipboardList does the midnight round. Stamps, string, lamp oil, the stool with the short leg. Two things on the board tonight and it has counted both of them four times.",
+    "Each dot gets a firm tap and each line a small nod. Then the clip gives a pinch to hold its place, because somebody might speak, and then it would have to start over.",
+  ],
+  ClipboardCheck: [
+    "ClipboardCheck passed the new scales on their first morning and has gone back to look every night since. They were fine then. They are fine now. It weighs the same brass penny and writes the same tick.",
+    "The tick always starts short and careful, then runs long with relief. A tap of the clip makes it official, at least until tomorrow.",
+  ],
+  ClipboardCopy: [
+    "ClipboardCopy was taught the alphabet by tracing other people's letters through the window glass. It still learns everything that way. A recipe for plum cake, a tide table, a stranger's lovely capital Q.",
+    "It leaves a gap in its own edge for whatever is coming in. The arrow reaches out through the gap, takes hold, and draws it home very carefully.",
+  ],
+  Inbox: [
+    "In all its years on the counter Inbox has held every letter but its own. It knows the weight of a birthday card and the weight of a bill. Nothing has ever arrived addressed to the tray.",
+    "It still rocks forward at each footstep. The little dip in its front sinks to catch, and when the letter turns out to be someone else's, it holds on kindly.",
+  ],
+  ArchiveArrowUp: [
+    "The winter gloves were put away in March and forgotten by April. They have spent the summer at the bottom of the box, practising a polite knock.",
+    "At the first cold morning the arrow comes up and raps twice on the underside of the lid. The lid jumps. If nobody answers, the arrow waits just below with its head still raised.",
+  ],
+  FileImage: [
+    "FileImage is a picture of a hill behind the depot, taken a minute too early. The photographer wanted the sunrise and had a train to catch. The sun in the print is still a little low.",
+    "It has been finishing the job ever since. The sun edges up, the hillside leans to give it room, and the folded corner flicks like a shutter.",
+  ],
+  FileSpreadsheet: [
+    "FileSpreadsheet kept the ledger for the stamp drawer and was never out by a single penny. It lines its four small dashes up every evening like shoes by a door.",
+    "One of them will not stay. The bottom right drifts off toward the margin whenever it thinks nobody is counting, and has to be walked back along the row.",
+  ],
 };
