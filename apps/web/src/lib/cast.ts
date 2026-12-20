@@ -5031,4 +5031,164 @@ export const cast: Record<Name, string[]> = {
     "Two mountain climbers roped together in a snow cave. When one stands the valley between them dips and the other rises.",
     "They've agreed to take turns testing the roof. One head goes up, the rope sags with the weight of a boot and the whole ledge tips under the next climber.",
   ],
+  SquareLetterN: [
+    "The night porter zigzags between two filing towers, convinced his diagonal shortcut saves four seconds every round. He has timed it since the flood.",
+    "He takes the bend on one heel. The towers rock as he goes by, and by the time the second one has stopped wobbling he's halfway back again.",
+  ],
+  SquareLetterO: [
+    "The office porthole keeps watch for the dawn mail boat. It widens whenever footsteps pass and fogs itself counting ships that never docked.",
+    "The first glimpse is always a great round one. Then the glass narrows to bring a distant funnel into focus and even the window leans out for a better view.",
+  ],
+  SquareLetterPOff: [
+    "A parking sign struck off the rota when the courtyard closed. It still practises standing tall behind the bar, hoping someone needs a space.",
+    "It stretches its chest above the painted stripe and stands on one little toe below. When the corners finally shrug, the stripe rattles in its brackets and the brave chest sinks.",
+  ],
+  SquareLetterQ: [
+    "The queue clerk keeps one foot outside her booth so nobody cuts in. She taps it faster as the line of telegrams grows.",
+    "She starts at a measured pace. Then another sheaf arrives, the tapping runs away with her and the whole booth starts nodding along. One particularly smart kick sends her seal spinning.",
+  ],
+  SquareLetterR: [
+    "A retired sprinter sorting returns who never stopped stretching. His back leg lunges whenever the bell rings, as though a starting pistol just fired.",
+    "He tries one long lunge and a shorter one to make quite sure. His chest pumps above the planted foot. All it takes is a touch and he's off the blocks.",
+  ],
+  SquareLetterU: [
+    "A horseshoe magnet moonlighting as the lost property cup. It hums toward every dropped paperclip and blushes whenever one actually jumps in.",
+    "First the two tips reach for the clip. They draw together with a tremor that reaches the box, and the bottom of the cup dips under the astonishing weight of one paperclip.",
+  ],
+  SquareLetterW: [
+    "Twin weavers share one loom and one thermos. They pass the shuttle through the middle peak all night without ever dropping a thread.",
+    "One dips a valley while the other lifts hers. The little peak travels between them, the long arms follow it across and the loom tips just enough to pour.",
+  ],
+  SquareLetterX: [
+    "Two crossed knitting needles guard the sealed drawer. They rehearse a scissor snip in secret, dreaming of cutting the ribbon at a grand opening.",
+    "One long opening, two quick snips. The drawer flinches each time they close. Come the real ceremony they'll have to do something about the trembling afterwards.",
+  ],
+  SquareLetterZ: [
+    "The watchman dozes folded in his deckchair. Every snore slides him a little flatter until the kettle whistle jerks him upright again.",
+    "His head nods over one end and his slippers inch the other way. Three little snores shake the chair on the way down. Then up comes the back in one tremendous hurry.",
+  ],
+  SquareMousePointer: [
+    "An apprentice pointer hired to tap the right pigeonhole. It hops along the open corner, rehearsing its landing before every delivery it makes.",
+    "A high hop for the top shelf, a little hop for the lower one. Each time it lands, the ends of the pigeonhole wobble as if somebody inside had tapped back.",
+  ],
+  SquareRoundCorner: [
+    "A carpenter's apprentice sanding one corner of the notice board. It sweeps the curve again and again, testing the smoothness with a proud thumb.",
+    "The top lip of the board gives a little with each pass. A firm push takes the bow right out of the wood, and the apprentice gets a surprise when it comes back.",
+  ],
+  SwissFranc: [
+    "A tidy mountain cashier who stamps every receipt twice. Both little shelves must sit perfectly level or she starts the whole count again.",
+    "Watch the lower shelf slide into place for inspection. By the time she's tapped the upper one straight the bottom one has slipped again. There goes another receipt.",
+  ],
+  TextAlignCenter: [
+    "Three tightrope walkers of different heights share one wire. They shuffle sideways together until their middles agree, then all hold their breath.",
+    "The little one in the middle reaches both arms out for balance. A shuffle from the tall one starts a correction at the other end, and the whole act has to find its feet again.",
+  ],
+  TextAlignEnd: [
+    "Three commuters lean against the last tram door each night. The shortest always arrives late and bumps the others into the right hand rail.",
+    "The tall one gets there first. A second knock comes from down below and then, with a surprisingly long run up, the little one wedges in between. Nobody misses this tram.",
+  ],
+  TurkishLira: [
+    "A ferry captain on the strait saluting with two fingers. His coat tail billows whenever the tea seller passes carrying a full tray.",
+    "He can keep the salute going through quite a swell. It's the sight of the little glasses that gets him up on his toes, with both fingers high and his coat flying out behind him.",
+  ],
+  Airplay: [
+    "A kite keeper stationed below the big window. She tosses her triangle upward each hour, hoping the screen will finally catch the breeze.",
+    "She judges the weather by the corners of the frame. When they turn up she crouches down low, gives the kite a mighty throw and watches the whole window open to let it through.",
+  ],
+  Ambulance: [
+    "The office first aider drives a tea trolley with a cross taped on. She rehearses the corridor dash nightly, wheels squealing past the sorting desk.",
+    "The tape comes loose on the corners, so the cross seems to flash as she runs. At the door she drops all her weight on the handle and the little front wheels leave the lino.",
+  ],
+  Amphora: [
+    "An old wine jar keeps the office olive oil. It swings both handles like elbows while humming harvest songs from a sunken ship.",
+    "The tune starts up in one ear and comes out the other. The heavy belly keeps time against the tune, and on the high note both elbows go up together. Somehow the oil stays in.",
+  ],
+  Anchor: [
+    "The harbour desk's heaviest sleeper hangs from a hook by the door. He rocks himself gently, dreaming of mud and one particular friendly crab.",
+    "The ring gives a little start at the sound of footsteps. Below it the great arms keep swinging, tugging the shaft along behind them. It takes a good hard pull to get him out of the mud.",
+  ],
+  Angle: [
+    "A young surveyor measuring how far the office door stands ajar. She sweeps her arc wide, then narrows it, never quite trusting the hinge.",
+    "She plants one foot against the jamb. The other slides farther and farther across the boards until the floor itself seems to tip. She makes a tiny pencil mark and tries the whole thing again.",
+  ],
+  Antenna: [
+    "A rooftop gossip combing the night air with four fingers. She tilts toward every faint rumour and shivers when a distant station says her name.",
+    "She straightens all four fingers to catch the next word. The news rattles down the aerial so fast that the pole is still humming when she starts combing again.",
+  ],
+  Anvil: [
+    "The blacksmith's stubborn partner straightens bent staples for the office. It braces its horn before each blow and rings like a small church.",
+    "The feet stay planted through every stroke. The waist bows, the great slab jumps and that little horn goes on singing a much higher note all by itself.",
+  ],
+  Aperture: [
+    "A shy portrait photographer squinting at every visitor. Her six blades tighten when someone smiles and open wide once nobody is looking anymore.",
+    "She winds the shutter up until there is scarcely room to peek. Then the blades fly apart and there you are, caught in the instant you thought she was finished.",
+  ],
+  Apple: [
+    "The teacher's favourite, left on the supervisor's desk since autumn. It polishes itself by rocking and waves its stalk at anyone holding a knife.",
+    "One cheek gets a buff, then the other. The stem tries a friendly little wave. At the first hint of a cut it ducks down and springs up waving twice as hard.",
+  ],
+  Armchair: [
+    "The break room's widest listener has held forty years of secrets. It plumps its own cushion and opens its arms when tired feet approach.",
+    "The back inclines to catch the first confidence. Both arms draw close in sympathy and the cushion gives an encouraging bounce. Only the feet betray how exciting the story is.",
+  ],
+  Asterism: [
+    "Three sparklers left over from a retirement party. They take turns flaring so the dark corner by the stamp drawer never feels lonely.",
+    "The one at the top always strikes first. The spark goes round to the right and comes home by the left, just in time for another chorus.",
+  ],
+  Astroid: [
+    "A four pointed pincushion who was once a compass rose. It stretches north, then east, trying to remember where the old harbour lay.",
+    "A pin goes into the middle and all four tips tuck in. Pull it out and the whole cushion snaps taut, with a little shudder in each hollow side.",
+  ],
+  Atom: [
+    "A tiny juggler who cannot stop practising. Two hoops whirl around her nose and she hums louder as the tricks get faster.",
+    "She tips one hoop into the path of the other. Just when a collision seems certain she draws both loops tight and flings them out again without missing a note.",
+  ],
+  Avocado: [
+    "A plump night cook guarding a single precious stone. It rolls the pit around its belly like a worry bead before every difficult parcel.",
+    "The stone makes a slow circuit under the skin. The long end nods along as if the two have reached an agreement. A sudden squeeze sends the stone hopping for joy.",
+  ],
+  Axe: [
+    "A woodcutter's helper who splits kindling for the office stove. It practises its backswing nightly and admires the shine on its own cheek.",
+    "It draws back far enough to see itself in the blade. Down comes the edge, checked hard by the wood. The haft goes on bending for a moment after the blow.",
+  ],
+  Baby: [
+    "The postmaster's newborn sleeps in the outgoing tray. One curl bounces whenever she giggles, and she giggles at every rubber stamp thump.",
+    "She tries to keep a straight face. First one eye gives her away, then the other. By the time the ink dries her curl has sprung up and her mouth is wide open.",
+  ],
+  Backpack: [
+    "A schoolboy's satchel moonlighting as a courier. It hitches its strap, pats its front pocket and checks for the sandwich it lost last spring.",
+    "Three steps down the road and there's a suspicious lump. Up comes the pocket for a good look. Just the buckle again. Off it trots.",
+  ],
+  Bacon: [
+    "A wavy strip sizzles on the radiator behind the sorting desk. It curls its ends in pleasure and ripples whenever the heating clicks on.",
+    "The first click lifts one corner. By the second there's a wave running all the way to the other end, with the streak of fat hustling to keep up.",
+  ],
+  Balcony: [
+    "An opera lover who never got a ticket. She leans over her railing each midnight, fanning the awning arch to catch any music.",
+    "The conductor lifts his hands somewhere inside. Up goes the whole arch. Even the ironwork knows the tune and keeps time under her elbows.",
+  ],
+  Balloon: [
+    "A birthday leftover tied to the cash drawer since March. It tugs its string toward the skylight and squeaks when anyone mentions pins.",
+    "A little draught comes in with the customers. Up it goes to try the knot again. The bright spot rolls across its forehead and the string gets a terrific shake.",
+  ],
+  Ban: [
+    "The stern doorman with a sash across his chest. He swings his arm to block each side in turn and never once smiles.",
+    "He can stop a whole queue with one forearm. Watch the rim of his coat. It takes the weight a moment before the arm comes down.",
+  ],
+  Banana: [
+    "A crescent comedian rehearsing pratfalls on the linoleum. It peels its own stem back with a flourish and slides one step on purpose.",
+    "The trick is to let the audience see the slip coming. A nod, a long rock on that curved back, then the loose peel flies up to take the applause.",
+  ],
+  Bandage: [
+    "The gentle nurse of torn envelopes. It flexes over each imaginary knuckle, and its four tiny pores breathe in a slow careful round.",
+    "First one end pats the paper down, then the other checks the fold. Four little breaths later the letter can go on its way again.",
+  ],
+  Barcode: [
+    "Five lamp posts on a foggy street waiting for the scanner's red sweep. They lean together when it passes, each hoping to be read first.",
+    "The first lamp stretches up for a better view. The others copy it down the street. When the light catches them they stand shoulder to shoulder, then scramble back to their places.",
+  ],
+  Barrel: [
+    "A cooper's proudest daughter holding the office rainwater. She breathes out her staves and tightens her hoops again, sloshing softly on the turn.",
+    "She can feel the water climbing one side. Out goes her belly to make room, then up jumps the top hoop and the lower one follows with a clunk.",
+  ],
 };
