@@ -7951,4 +7951,124 @@ export const cast: Record<Name, string[]> = {
     "A plug who tasted lightning once and now sidles toward any socket it sees, prongs trembling with remembered fizz.",
     "The two pins get there first. A little shiver runs between them and the lightning, and the loose end of the cord can't help wagging along.",
   ],
+  PocketKnife: [
+    "A scout's knife who whittles toothpicks from pencil stubs all night, proudly unfolding a different blade for each customer.",
+    "He opens up at the sound of a pencil rolling across the counter. The handle rocks in his palm and a shiver runs clear down the saw. Even after he packs up, one blade flicks out for a last shaving.",
+  ],
+  PointerOff: [
+    "A hand forbidden to touch the wet stamps on the counter, hovering and wriggling its fingers with unbearable curiosity.",
+    "The index finger gets there first. The others take turns standing on tiptoe behind it while the line across the hand says no, no, no. Then the clerk looks up and the whole hand jerks away.",
+  ],
+  QuestionMark: [
+    "A fishhook dangling over the suggestion box all night, patiently angling for the one answer nobody ever posts.",
+    "There is a scrap of paper down there somewhere. The hook opens a little wider on each pass, trailing a round speck of bait. At the slightest tug it hauls up the speck and tries again.",
+  ],
+  RadioOff: [
+    "A wireless set unplugged after singing sea shanties all night, still mouthing every chorus silently behind the bar.",
+    "A twitch in the inner rings gives away the first line. By the refrain even the little mast is humming along. The bar stays firmly across the set, so only the bottles on the shelf know the tune.",
+  ],
+  ReceiptCent: [
+    "A penny receipt who believes every cent is a little moon, tracing its crescent nightly before folding into bed.",
+    "The crescent takes a little trip around the page, keeping time by the tick of its upright. A ripple passes through the torn paper. One last twist of the moon and the accounts can close for the night.",
+  ],
+  ReceiptEuro: [
+    "A foreign bill homesick for cafe saucers, fluttering its zigzag hem like a tablecloth on a windy seaside terrace.",
+    "One corner catches the breeze first. It runs the length of the hem and sets the crossbar sliding back and forth like a spoon in a saucer. The bill pulls itself smartly straight when the waiter comes.",
+  ],
+  RectangleGoggles: [
+    "A diver's mask that fogs up with daydreams, wiping itself clear to peer at the fish in the wallpaper.",
+    "A wrinkle at the nose clears a little patch of glass. The mask tips from ear to ear to follow a striped fish across the room. One good squint and there it is again, just above the skirting board.",
+  ],
+  RectangleVertical: [
+    "A blank door propped in the back corridor, practising its creak and swing for the day someone hangs it.",
+    "The left jamb has volunteered to be the hinge. The other side swings out of line, hangs there a moment and eases back. Every so often the door tries out the grand entrance it has planned for opening day.",
+  ],
+  RobotArm: [
+    "A crane arm from the parcel dock who secretly arranges paperclips into daisies whenever the supervisor's lamp dims.",
+    "There is a knack to picking up one clip at a time. The elbow folds, the forearm slips forward and the pincers meet almost at the tips. One quick opening lays a petal down without disturbing the others.",
+  ],
+  RockingChair: [
+    "Grandfather's chair creaks out a lullaby in the corner, rocking slower with each verse until the telegraph falls asleep.",
+    "The curved runner knows every dip in the floorboards. It rolls back under the seat and lets the old wood give a little at the top. Even when the chair leans forward to listen, there's another verse waiting.",
+  ],
+  RollerCoaster: [
+    "A fairground track folded into a desk drawer, replaying the scream at the second drop through every wobbling strut.",
+    "Someone only has to reach for the drawer handle. Up comes the first hill, down goes the dip and a little tremor races along the feet. The loop at the far end knows the loud bit by heart.",
+  ],
+  RugbyBall: [
+    "A muddy ball kicked through the office window decades ago, still spiralling in its sleep toward imaginary goal posts.",
+    "The glazier left the ball on the sill. Every evening a little twist runs from one end of the stitching to the other, and for a moment the narrow gap between the curtains looks just wide enough.",
+  ],
+  SaveAll: [
+    "Twin diskettes who keep each other's secrets on the shelf, the back one copying whatever the front one whispers.",
+    "The one in front tips a corner to tell the news. A moment later the same nod comes from behind. Even their little sliding catches have picked up the habit of passing things along.",
+  ],
+  SaveOff: [
+    "A diskette who swore to forget everything it hears, humming loudly with its shutter clamped whenever office gossip passes.",
+    "The trouble with humming is the vibration. It starts in the clipped corner and travels right down the bar across the door. Once the footsteps fade the shutter risks a look, then a smaller one for luck.",
+  ],
+  Scale3d: [
+    "A young architect's corner brace measuring the mailroom for a ballroom, stretching each arm to see how far.",
+    "The ceiling gets measured first. By the time the little round foot has paced out the floor, the brace is already marking a diagonal for the first couple to dance across. Give it a squeeze and the dance begins.",
+  ],
+  ScreenShare: [
+    "A lonely monitor who throws paper aeroplanes of its favourite pictures toward the lit window across the street.",
+    "Every picture gets the same careful pair of folds. As soon as the plane is off, the monitor leans out to watch it cross. Only the little foot remembers to stay on the sill.",
+  ],
+  SeparatorHorizontal: [
+    "A referee between two quarrelling paragraphs, arms spread wide, nudging each one back to its own side of the page.",
+    "The upper paragraph always starts it. One shove upstairs, a second downstairs and the referee has just enough time to brace the dividing line before the two come crowding back for another round.",
+  ],
+  SeparatorVertical: [
+    "A theatre usher parting the velvet curtain, holding two impatient queues apart all evening with a very straight back.",
+    "The secret is to breathe with the crowd. Both sides draw in together, both sides part together. Only a shiver travelling up the usher's spine gives away how many people are still waiting outside.",
+  ],
+  ServerCrash: [
+    "Two filing cabinets struck by one sneeze of lightning, sheepishly shuffling their scorched folders back into alphabetical order.",
+    "The flash is over in an instant. The drawers keep jumping long afterwards, one little light blinking at the other across the jagged gap. Just when the files are almost straight, the last spark goes off.",
+  ],
+  ServerOff: [
+    "A cabinet locked for the holidays, dreaming of drawers sliding open and quietly yawning under its dust sheet.",
+    "The top drawer yawns first. A long sigh works its way down to the bottom one, where the night light is having trouble staying awake. Even a knock only gets one sleepy blink.",
+  ],
+  ShipCargo: [
+    "A stout freighter carrying the office biscuits overseas, stacking crates a little higher whenever the harbour master looks away.",
+    "The sea gives the game away. Up comes the bow and there's a whole extra shelf of shortbread showing under the lid. By the time the wave passes, everything is perfectly respectable again.",
+  ],
+  ShipWheel: [
+    "A helm who misses storms, turning itself a few spokes each night to steer the building round the moon.",
+    "On still nights it can feel a whole gale in the handles. They bend behind the rim on the long swing, catch up at the turn and race ahead on the way home.",
+  ],
+  ShowerHead: [
+    "A watering rose from the caretaker's bathroom who sings scales after hours, spraying each note a little farther.",
+    "The low notes start at the lip. Each drop takes a turn stepping out in front of the others, until the rose draws one deep breath and sings all seven notes together.",
+  ],
+  ShrimpOff: [
+    "A shrimp excused from the staff buffet by a doctor's note, flexing its tail smugly behind the cordon.",
+    "It keeps the note stretched from corner to corner. On one side a feeler tests the air for butter. On the other the little forked tail practises a very impolite salute.",
+  ],
+  SplinePointer: [
+    "A cartographer's cursor learning calligraphy by candlelight, bending its rope into swan necks and tugging the knot to check.",
+    "The pen takes a short run at the paper. Halfway round the bend the far knot starts swinging and the lake gets a little more shoreline than it had yesterday.",
+  ],
+  SportShoe: [
+    "A sprinter's left shoe who lost its pair at the finish, tapping its toe to the remembered starting pistol.",
+    "It listens with the very tip of its toe. A little tap brings the heel up, a second sends the track sliding past, and for one lovely instant there are two sets of footsteps again.",
+  ],
+  SprayCan: [
+    "A shy muralist who paints tiny comets on the underside of desks, always shaking twice for courage first.",
+    "The first shake is for the tail and the second is for the star. A cautious dab on the cap lets a little constellation drift out where only the cleaners will see it.",
+  ],
+  SquareArrowDownLeftExit: [
+    "A cellar mouse slipping out by the low corner with a crumb, glancing back at the cheese it left.",
+    "The doorway opens a whisker wider. Halfway through, the little point twists round for one last look. Then the crumb shifts and both feet have to run to catch it.",
+  ],
+  SquareArrowDownRightExit: [
+    "A diver leaving the high board with a flourish, counting two somersaults before the deep pool of morning mail.",
+    "The board bends under both feet. Twice the tip rolls round its own little circle, the square kicks back, and the diver straightens out for the smallest splash in the building.",
+  ],
+  SquareArrowUpLeftExit: [
+    "A chimney sweep's brush bursting out of the top corner, proud of every sooty star it knocks loose.",
+    "A good chimney takes three stout strokes. The handle goes up first, the bristles fan at the mouth and the whole flue gives a little shiver that brings down the last star.",
+  ],
 };
