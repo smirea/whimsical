@@ -6991,4 +6991,44 @@ export const cast: Record<Name, string[]> = {
     "The office doorstop with a proud belly, he remembers holding the door through a storm and still leans into every draught.",
     "He plants his straight side and puts his weight into the curve. Even after the wind dies away, that magnificent waistcoat takes a while to settle. A fresh gust brings him smartly upright.",
   ],
+  LetterE: [
+    "A coat rack of three pegs that still counts the hats each midnight, hoping the bowler lost in March returns.",
+    "The middle peg gives a hopeful little jiggle. Then he checks each hook in turn, leaning out a bit farther on the last count in case somebody hung it on the end.",
+  ],
+  LetterF: [
+    "The office flag on a short pole salutes every outgoing mailbag, and once saluted so hard she fell into the inkwell.",
+    "She keeps the pole planted these days. The high corner catches the draught from the door, dips and flies up again. Even the little stripe below comes smartly to attention.",
+  ],
+  LetterG: [
+    "A night clerk who eats soup at his desk, forever lifting the spoon and pausing halfway to read one more telegram.",
+    "The spoon makes it as far as the middle of the bowl. His chair tips back. By the time he gets round to that mouthful even the steam has gone home.",
+  ],
+  LetterI: [
+    "The thinnest messenger in the building stands very straight in the corridor, practising for the day the palace needs a sentry.",
+    "He gains a whole inch at the first sound of boots. Up there the air moves rather more than he bargained for. His feet hold their post while the rest of him bows like a reed and springs to attention.",
+  ],
+  LetterK: [
+    "A retired cancan dancer who stamps parcels now, she cannot hear the telegraph click without kicking one leg up.",
+    "She starts the routine high, the way she used to do when the band came in a bar early. A hop on the straight leg gives her just enough time to change feet.",
+  ],
+  LetterL: [
+    "An old boot by the radiator who warms his toe each night and remembers marching a telegram across three counties.",
+    "He tests the boards twice with the tip of his toe. Then he rolls back on his heel for a good long think about the hill beyond the last postbox.",
+  ],
+  LetterM: [
+    "Two mountain peaks from a postcard, they joined the sorting room to echo each other's yodels across the pigeonholes all night.",
+    "The west peak takes the first high note. The east one knows exactly when to come in. Down in the pass the echo bobs between them while both mountains dig their heels in.",
+  ],
+  LetterN: [
+    "A zip line strung between two filing towers, she whisks notes downhill and giggles each time the towers sway.",
+    "She draws herself taut for the next envelope. A dip races down the wire and the receiving tower gives a delighted lurch. Back at the top the sender feels it a moment later.",
+  ],
+  LetterO: [
+    "A soap bubble blown by the cleaner at midnight, drifting past the desks and wishing only to last until sunrise.",
+    "Every time the door opens she goes oval with fright. A little higher, a little wider, and the draught has carried her safely past another sharp brass corner of the filing cabinet.",
+  ],
+  LetterQ: [
+    "The office cat curled in the out tray, apparently asleep, though her tail gives away every dream about the pigeon post.",
+    "She breathes so steadily you could set the office clock by her. Look down at the corner of the tray, though. That's a long stalk through the grass and two very quick pounces.",
+  ],
 };
