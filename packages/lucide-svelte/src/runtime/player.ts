@@ -175,7 +175,7 @@ function createPlayer() {
       owner.getAttribute("aria-expanded") === "true" ||
       owner.getAttribute("aria-checked") === "true" ||
       (node.hasAttribute("data-icon") && owner.getAttribute("aria-pressed") === "true"));
-    actor.open = actor.active || signal === "selected" || owner.getAttribute("aria-busy") === "true" ||
+    actor.open = actor.active || actor.busy || signal === "selected" || owner.getAttribute("aria-busy") === "true" ||
       (owner.localName === "summary" && !!owner.parentElement?.hasAttribute("open")) ||
       (owner.getAttribute("role") === "tab" && owner.getAttribute("aria-selected") === "true");
   }
@@ -354,8 +354,8 @@ function createPlayer() {
       state.hold = Math.max(follow(state.hold, target, rate), .56 * pulse(click, 0, .04, .12));
       // On exit, blend out the current pose without starting the next beat.
       // A quick re-entry resumes that same phase once the drawing is engaged.
-      if (actor.busy || (goal.over && (state.t < .15 || state.over >= .45))) state.t += dt / 1000;
-      else if (!state.over) state.t = 0;
+      if ((actor.busy || goal.over) && (state.t < .15 || state.over + state.open >= .45)) state.t += dt / 1000;
+      else if (!state.over && !state.open) state.t = 0;
       actor.paint(state);
       if (!actor.glance && !actor.busy && !state.swap && !state.over && state.open === goal.open && state.sleep === goal.sleep && state.click === 1 && state.hold === goal.hold &&
           state.near === goal.near && state.x === goal.x && state.y === goal.y) moving.delete(actor);

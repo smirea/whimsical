@@ -93,7 +93,8 @@ export const Minus: Drawing = root => {
     // One lump travels right to left, then settles into a sag at the centre.
     const width = 3;
     const lump = 2.5 * gulp - 1.7 * sag;
-    const at = Math.min(Math.max(mix(15.5, 7, ramp(beat, .22, 1.2)) + 5 * ramp(beat, 1.3, 1.6) + 3.5 * ramp(beat, 1.9, 2.3), left + width), Math.max(left + width, right - width));
+    const travel = mix(15.5, 7, ramp(beat, .22, 1.2)) + 5 * ramp(beat, 1.3, 1.6) + 3.5 * ramp(beat, 1.9, 2.3);
+    const at = Math.min(Math.max(mix(15.5, travel, over), left + width), Math.max(left + width, right - width));
     const top = level - lump;
     set(line, {
       d: `M${left} ${leftY}L${at - width} ${level}C${at - width / 2} ${level} ${at - width / 2} ${top} ${at} ${top}`

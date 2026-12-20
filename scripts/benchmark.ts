@@ -122,6 +122,25 @@ input("pointerout", 30, 30);
 settle();
 assert(states.every(state => state.t === 0 && state.near === 0));
 
+// Loading indicators run even inside disabled buttons. When busy clears,
+// blend out the last frame before resetting the clock.
+const loader = controls[0].firstElementChild!;
+controls[0].disabled = true;
+loader.setAttribute("data-icon-busy", "");
+await Promise.resolve();
+for (let i = 0; i < 48; i++) advance();
+const phase = states[0].t;
+assert(phase > .7);
+assert.deepEqual([states[0].open, states[0].over], [1, 0]);
+loader.removeAttribute("data-icon-busy");
+await Promise.resolve();
+advance();
+assert(states[0].open > 0 && states[0].open < 1 && states[0].t === phase);
+controls[0].disabled = false;
+await Promise.resolve();
+settle();
+assert.deepEqual(states[0], rest);
+
 attend(gallery, controls[0]);
 settle();
 assert.equal(hiddenPaints, 0);

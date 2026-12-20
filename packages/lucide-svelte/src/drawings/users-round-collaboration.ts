@@ -163,11 +163,11 @@ export const Bolt: Drawing = root => {
     pose(nut, { x: .5 * gx, y: .5 * gy, turn: 5 * gx + twist + 5 * test + 12 * hold - 22 * unwind, sx: 1 - .06 * test - .15 * hold + .04 * unwind });
     // The ring is round, so an oval that turns the other way shows it
     // working against the thread. It is a circle again whenever idle.
-    const squash = .4 * play + .35 * grip + .35 * hold;
+    const squash = .4 * play + .35 * grip + .35 * hold * state.over;
     const r = 4 + .7 * n + .3 * grip - .3 * test - .2 * hold + .4 * bounce;
     const cx = 12 + .9 * gx, cy = 12 + .9 * gy - .8 * bounce;
     set(ring, { cx, cy, rx: r + squash, ry: r - squash });
-    pose(ring, { cx, cy, turn: -360 * time / 2.4 - 60 * grip });
+    pose(ring, { cx, cy, turn: squash ? -360 * time / 2.4 - 60 * grip : 0 });
   };
 };
 

@@ -301,8 +301,11 @@ export const LoaderCircle: Drawing = root => {
     // skids on the same corner, its dot swelling as it brakes, while the tail
     // slides in behind it. Then the head sprints off and the tail streams.
     const lap = 1.22, u = (t % lap) / lap;
-    const bunch = ramp(u, 0, .24) * (1 - ramp(u, .34, .72));
-    const sprint = pulse(u, .34, .62, 1);
+    // When the clock pauses, ease to the closest whole turn. The player
+    // resumes only once the weight is full, so a lap never unwinds mid-spin.
+    const spin = ramp(over + open, 0, .45);
+    const bunch = spin * ramp(u, 0, .24) * (1 - ramp(u, .34, .72));
+    const sprint = spin * pulse(u, .34, .62, 1);
     const dart = (1 - hold) * pulse(click, 0, .26, .68);
     const tug = (1 - hold) * pulse(click, .27, .51, .85);
     const settle = (1 - hold) * pulse(click, .54, .75, 1);
@@ -321,13 +324,13 @@ export const LoaderCircle: Drawing = root => {
     const cx = 12 + r * Math.cos(angle), cy = 12 + r * Math.sin(angle);
     pose(root, {
       x: 1.26 * x * look, y: 1.26 * y * look,
-      turn: 360 * u + 40 * bunch + 17 * aim + 9 * (x - y) * look + 31 * skip
+      turn: 360 * (u - Math.round(u)) * spin + 40 * bunch + 17 * aim + 9 * (x - y) * look + 31 * skip
         - 31 * hold + 47 * dart + 22 * tug - 9 * settle + 12 * open * free,
     });
     // The still uses one arc. In motion its trailing quarter pulls inward
     // independently, meeting the rest of the orbit at a horizontal tangent.
-    const tail = t || curl ? `A${r - curl} ${r} 0 0 1 12 ${12 + r}` : "";
+    const tail = (t && spin) || curl ? `A${r - curl} ${r} 0 0 1 12 ${12 + r}` : "";
     set(trail, { d: `M${12 + r - curl} 12${tail}A${r} ${r} 0 ${sweep > 270 ? 1 : 0} 1 ${cx} ${cy}` });
-    set(head, { cx, cy, r: .42 * ramp(t, 0, .19) + .4 * bunch + .12 * sprint + .26 * aim + .3 * skip + .28 * dart + .36 * hold });
+    set(head, { cx, cy, r: .42 * spin * ramp(t, 0, .19) + .4 * bunch + .12 * sprint + .26 * aim + .3 * skip + .28 * dart + .36 * hold });
   };
 };
