@@ -1,5 +1,11 @@
 # @whimsical-icons/lucide-svelte
 
+## 0.3.1
+
+### Patch Changes
+
+- 2d7f8f6: Fix the error thrown on every scroll once an icon had followed the pointer (`Cannot set property top of #<DOMRectReadOnly>`). Icons now keep aiming at the right spot while the page scrolls.
+
 ## 0.3.0
 
 ### Minor Changes
