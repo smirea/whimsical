@@ -282,7 +282,12 @@ function createPlayer() {
       // should follow the file, never the buttons behind it.
       const catching = p?.drag && active && node.closest("[data-icon-drop]");
       if (p && !disabled && (hit || passing || catching) && (active || !surface || surface.contains(node))) {
-        const rect = actor.rect ??= node.getBoundingClientRect();
+        if (!actor.rect) {
+          // A scroll shifts this copy. A DOMRect's `top` and `left` can't be assigned.
+          const { left, top, width, height } = node.getBoundingClientRect();
+          actor.rect = { left, top, width, height };
+        }
+        const rect = actor.rect;
         const dx = p.x - (rect.left + rect.width / 2);
         const dy = p.y - (rect.top + rect.height / 2);
         // The radius includes the full icon size. Reach full strength at its edge.
