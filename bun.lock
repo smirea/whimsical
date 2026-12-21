@@ -38,7 +38,7 @@
     },
     "packages/lucide-svelte": {
       "name": "@whimsical-icons/lucide-svelte",
-      "version": "0.2.0",
+      "version": "0.3.0",
       "devDependencies": {
         "@sveltejs/package": "^3.0.3",
         "@typescript/native": "npm:typescript@^7.1.2",
