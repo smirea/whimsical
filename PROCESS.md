@@ -8,7 +8,7 @@ Work through the released set separately from expanding the collection. Save the
 
 `bun run inventory` compares the pinned Lucide catalog to the drawings in the checkout. `bun run inventory --json` emits ready and pending IDs and export names. Both are read-only. Aliases count once.
 
-[The queue](catalog/priority.txt) puts everyday interface actions first. The first groups balance common tasks with how often icons appeared in application imports. Further down, familiar families and general-purpose tools precede specialist variants. Each line groups up to ten canonical IDs. Keep entries in place as they ship. Inventory skips finished drawings, so the next run resumes without a second list of completed work. A new upstream ID starts at the end unless explicitly ranked.
+[The queue](catalog/priority.txt) puts everyday interface actions first. The first groups balance common tasks with how often icons appeared in application imports. Further down, familiar families and general-purpose tools precede specialist variants. Each line groups up to ten canonical IDs. Keep entries in place as they ship. Inventory skips finished drawings, so the next run resumes without a second list of completed work. A new upstream ID starts at the end unless explicitly ranked. Draft backstories and gesture notes for pending icons are saved in [the description catalog](catalog/descriptions.json) for future reference.
 
 ## Give each icon a part
 
