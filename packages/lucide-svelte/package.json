@@ -1,6 +1,6 @@
 {
   "name": "@whimsical-icons/lucide-svelte",
-  "version": "0.1.3",
+  "version": "0.2.0",
   "description": "Hand-animated Lucide icons for Svelte 5. Responds to proximity, hover, pressure, touch and keyboard input.",
   "license": "MIT AND ISC",
   "repository": {
